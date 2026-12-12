@@ -1,0 +1,29 @@
+눈은 왜 자꾸 깜빡일까요? 👁️
+1) 닫힘: 눈 둘레를 감싼 근육(눈둘레근)이 조이면서 눈꺼풀이 내려옵니다.
+2) 눈물: 내려오는 눈꺼풀이 눈물을 눈 표면에 고르게 펴 바릅니다.
+3) 닦기: 먼지 같은 자극물도 함께 쓸어 냅니다.
+4) 열림: 다른 근육(눈꺼풀올림근)이 눈꺼풀을 다시 들어 올립니다.
+이 모든 일이 0.1~0.15초 만에 끝납니다. 어른은 보통 1분에 약 17번 깜빡이는데, 글을 읽을 때는 4~5번으로 줄어듭니다. 화면을 오래 볼 때 일부러 깜빡여 주면 좋은 이유입니다.
+그리고 아기는 1분에 한두 번밖에 깜빡이지 않습니다.
+영상의 배속은 깜빡임 한 번을 0.15초로 잡아 계산했습니다.
+
+WHY DO WE BLINK? 👁️
+Why do we keep blinking? 👁️
+👉 A ring-shaped muscle around the eye tightens and the lid comes down
+👉 On the way, the lid spreads a fresh layer of tears across the eye
+👉 It sweeps away dust and other irritants too
+👉 Then a different muscle lifts the lid back up
+The whole thing takes 0.1 to 0.15 seconds. Adults blink about 17 times a minute, but only 4 to 5 times a minute while reading.
+And babies? Just once or twice a minute 🤯
+(Speed labels assume one blink takes 0.15 s.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 깜빡임은 눈물을 각막과 결막 표면에 펴 바르고 자극물을 없애는 눈의 필수 기능이다. 눈둘레근이 눈을 닫고 눈꺼풀올림근이 수축해 눈을 연다. 한 번의 깜빡임은 평균 100~150밀리초다. 어른은 실험실 환경에서 평균 1분에 약 17번 깜빡이고, 읽을 때는 1분에 4~5번으로 줄며, 아기는 평균 1분에 한두 번만 깜빡인다: Wikipedia, Blinking
+
+#눈깜빡임 #눈 #눈물 #인체 #과학상식 #blink #eyes #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
