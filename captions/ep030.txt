@@ -1,0 +1,30 @@
+건전지도 없는 교통카드가 어떻게 찍힐까요? 💳
+1) 전파: 단말기는 눈에 안 보이는 전파를 계속 내보냅니다.
+2) 코일: 카드 속에는 얇은 전선을 여러 번 감은 코일이 숨어 있습니다.
+3) 전기: 카드를 가까이 대면 코일이 그 전파의 일부를 받아 전기를 만듭니다.
+4) 통신: 그 전기로 칩이 깨어나 단말기와 정보를 주고받습니다.
+그래서 카드에는 건전지가 필요 없고, 약 10cm 안에서만 작동합니다. 정보는 1초에 수십만 비트(106~848kbit/s)씩 오갑니다.
+그리고 건전지 없이 전파로 응답하는 꼬리표의 특허는 1973년에 이미 나왔습니다.
+영상은 전파를 눈에 보이게 단순하게 그렸습니다.
+
+HOW TAP CARDS WORK 💳
+Your transit card has no battery. So how does it work? 💳
+👉 The reader constantly sends out invisible radio waves
+👉 Hidden inside the card is a thin coil of wire
+👉 Hold the card close and the coil captures some of that energy and turns it into electricity
+👉 That powers up the chip, which then talks with the reader
+That's why it needs no battery, and why it only works within about 10 cm. Data moves at 106 to 848 kbit/s.
+Plot twist: a battery-free radio tag was already patented in 1973.
+(Waves drawn visible and simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 비접촉식 카드는 건전지가 없고, 내장된 코일(인덕터)과 공진 유도 결합으로 들어오는 전자기 신호의 일부를 받아 정류해서 카드의 전자 회로를 움직인다. 전원 공급에는 약 10cm의 짧은 거리가 필요하다. ISO/IEC 14443 규격은 최대 10cm 거리에서 통신하며 데이터 속도는 106~848 kbit/s: Wikipedia, Contactless smart card
+• 수동형 태그는 리더가 보내는 전파의 에너지로 작동한다. 태그는 자신의 전기적 부하를 바꿔 리더의 장을 변조하고 리더가 이를 감지한다. 1973년 1월 23일 등록된 마리오 카둘로의 특허는 기억 장치가 있는 수동형 전파 응답기로, 현대 RFID의 첫 직계 조상으로 불린다: Wikipedia, Radio-frequency identification
+
+#교통카드 #RFID #비접촉카드 #코일 #기계의원리 #과학상식 #contactless #rfid #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

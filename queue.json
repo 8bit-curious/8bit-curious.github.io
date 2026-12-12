@@ -647,5 +647,13 @@
     "caption_file": "captions/ep028.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 30,
+    "title": "교통카드",
+    "video_url": "https://8bit-curious.github.io/videos/ep030_card_v1.mp4",
+    "caption_file": "captions/ep030.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
