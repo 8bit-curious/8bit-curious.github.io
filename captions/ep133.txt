@@ -1,0 +1,29 @@
+단 걸 먹으면 왜 졸음이 쏟아질까요? 😴
+1) 당: 단 음식의 당이 피 속으로 들어옵니다.
+2) 정리: 인슐린이 나와서 피 속의 다른 아미노산들(발린, 류신 등)을 근육으로 보냅니다. 트립토판은 그대로 남습니다.
+3) 통과: 뇌로 들어가는 문을 두고 다투던 경쟁자가 줄어서 트립토판이 뇌로 더 잘 들어갑니다.
+4) 졸음: 뇌에서 트립토판은 세로토닌을 거쳐 잠과 관련된 멜라토닌으로 바뀝니다.
+이 밖에도 깨어 있게 하는 오렉신 신경이 포도당에 억제된다는 설명, 식사 뒤에 몸을 쉬게 하는 부교감 신경이 활발해진다는 설명이 있습니다. 다만 정확한 원인은 아직 다 밝혀지지 않았고, 위 내용은 유력한 가설입니다.
+그리고 "피가 위장으로 몰려 뇌에 피가 모자라서 졸리다"는 말은 근거가 없습니다. 뇌로 가는 피는 식사 뒤에도 줄지 않습니다.
+일반적인 원리 설명이며 과정을 단순하게 그렸습니다.
+
+WHY SUGAR MAKES YOU SLEEPY 😴
+Why do sweets make you sleepy? 😴
+👉 Sugar from the food floods into your blood
+👉 Insulin shows up and sends other amino acids (valine, leucine...) into your muscles, but leaves tryptophan behind
+👉 With fewer rivals at the door, tryptophan gets into the brain more easily
+👉 There it becomes serotonin, then melatonin, the sleep-linked hormone
+Other ideas: glucose seems to quiet the orexin neurons that keep you awake, and after a meal your rest-mode (parasympathetic) nerves take over. The exact cause still isn't known. These are leading hypotheses.
+Plot twist: "blood rushes to your stomach and starves your brain" is not supported. Blood flow to the brain doesn't drop after a meal.
+(Simplified. General science, not medical advice.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 식곤증의 정확한 원인은 알려져 있지 않으며 여러 가설이 있다. 식사 뒤 부교감 신경의 활동이 늘고 교감 신경의 활동이 줄어든다. 인슐린은 발린, 류신, 아이소류신이 골격근으로 흡수되는 것을 자극하지만 트립토판의 흡수는 자극하지 않는다. 뇌에서 트립토판은 세로토닌으로, 다시 멜라토닌으로 바뀐다. 각성과 관련된 오렉신 신경 세포는 포도당으로 열리는 칼륨 통로에 의해 억제되는 것으로 보인다. 뇌로 가는 산소와 피의 흐름은 매우 엄격하게 조절되며 식사 뒤에도 떨어지지 않는다: Wikipedia, Postprandial somnolence
+
+#식곤증 #졸음 #혈당 #트립토판 #몸의원리 #과학상식 #foodcoma #sleepy #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
