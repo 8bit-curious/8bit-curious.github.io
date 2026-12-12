@@ -42,12 +42,22 @@ def load_posted(path):
         n = str(e.get("n") or e.get("번호") or e.get("num") or e.get("id") or "").strip()
         u = e.get("permalink") or e.get("url") or ""
         if n and isinstance(u, str):
-            out[n] = {"u": u, "d": str(e.get("date") or e.get("posted_at") or e.get("발행일") or "")[:10]}
+            out[n] = {"u": u, "d": str(e.get("date") or e.get("posted_at") or e.get("발행일") or "")[:10],
+                      "s": str(e.get("published_at") or e.get("date") or "")}
     return out
 
 
-def main(src, tpl, out, posted_path=None):
+def load_queue(path):
+    """queue.json(발행 대기열) 순서를 번호 -> 순번으로."""
+    if not path or not os.path.exists(path):
+        return {}
+    q = json.load(open(path, encoding="utf-8"))
+    return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q) if isinstance(e, dict)}
+
+
+def main(src, tpl, out, posted_path=None, queue_path=None):
     posted = load_posted(posted_path)
+    queue = load_queue(queue_path)
     cfgp = os.path.join(os.path.dirname(os.path.abspath(tpl)), "config.json")
     raw = json.load(open(cfgp, encoding="utf-8")) if os.path.exists(cfgp) else {}
     cfg = {"handle": re.sub(r"[^A-Za-z0-9._]", "", raw.get("handle", "")),
@@ -73,6 +83,11 @@ def main(src, tpl, out, posted_path=None):
         if p and not it["u"]:
             it["u"] = p["u"]
             it["d"] = it["d"] or p["d"]
+        # 정렬 키: 발행된 편은 발행 시각, 대기 중인 편은 대기열 순번
+        if p and p["s"]:
+            it["s"] = p["s"]
+        if not it["u"] and it["n"] in queue:
+            it["o"] = queue[it["n"]]
         u = it["u"]
         # 인스타그램 릴스/게시물 링크만 허용
         if u and not u.startswith(("https://www.instagram.com/", "https://instagram.com/")):
@@ -102,4 +117,4 @@ def main(src, tpl, out, posted_path=None):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:6])

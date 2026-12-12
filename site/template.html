@@ -154,7 +154,12 @@ chips.innerHTML = cats.map(c => '<button type="button" aria-pressed="' + (c === 
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, '');
 for (const i of items) i.h = norm([i.n, i.c, i.t, i.e, i.q, i.x, i.xe].join(' '));
-const order = (a, b) => (b.u ? 1 : 0) - (a.u ? 1 : 0) || (b.u ? String(b.d).localeCompare(String(a.d)) || (+b.n - +a.n) : (+a.n - +b.n));
+// 발행된 편: 최근 발행이 위 / 대기 중: 발행 예정 순서(대기열) / 나머지: 번호 순
+const rank = i => i.u ? 0 : i.o != null ? 1 : 2;
+const order = (a, b) => rank(a) - rank(b)
+  || (a.u ? String(b.s || b.d || '').localeCompare(String(a.s || a.d || '')) || (+b.n - +a.n) : 0)
+  || (a.o != null ? a.o - b.o : 0)
+  || (+a.n - +b.n);
 items.sort(order);
 
 function prod(i) {
