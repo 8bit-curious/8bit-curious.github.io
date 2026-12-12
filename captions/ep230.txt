@@ -1,0 +1,32 @@
+호루라기 속 구슬은 왜 들어 있을까요? 📣
+먼저 소리가 나는 원리부터.
+1) 안쪽: 불어 넣은 바람 줄기가 통 안으로 들어갑니다.
+2) 가득: 통 안의 공기가 빙글 돌면서 압력이 차오릅니다.
+3) 바깥: 밀려난 바람 줄기가 통 밖으로 빠집니다.
+4) 복귀: 압력이 빠지면 바람이 다시 안으로 들어갑니다.
+이 들락날락이 세게 불 때 1초에 약 2,800번 일어나고, 그 빠른 떨림이 삐익 소리가 됩니다.
+구슬은 통 안을 굴러다니며 바람을 가렸다 놓았다 합니다. 그래서 그냥 삐익이 아니라 삐리리릭 하고 떨리는 소리가 납니다.
+영상은 호루라기 단면을 단순하게 그린 것입니다.
+
+HOW A WHISTLE WORKS 📣
+Why is there a little ball inside a whistle? 📣
+First, how the sound happens:
+👉 Your breath shoots in and dives into the chamber
+👉 Air swirls inside and pressure builds
+👉 The jet gets pushed out of the chamber
+👉 Pressure drops and the jet flips back in
+Blow hard and that in-and-out happens about 2,800 times a second. That flutter is the tone.
+The ball tumbles around, blocking the air and letting it go. So instead of a flat beep you get that warbling prrreeet 🚨
+(Simplified cross-section.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 경찰 호루라기는 세게 불면 약 2,800Hz의 강한 음이 난다. 통 안에는 치우친 소용돌이가 생기고, 통 안의 흐름과 압력에 따라 바람 줄기가 통 안으로 향했다가 통 밖으로 밀려나기를 되풀이한다. 구슬이 든 호루라기에서는 구슬이 통 안을 불규칙하게 움직이며 공기 흐름을 가로막고 바꿔 떨리는 소리를 만든다: Wikipedia, Physics of whistles
+• 통 안에 구슬을 넣으면 구슬이 움직이면서 소리의 높낮이가 떨린다(트릴): US Patent 9361871, Whistle with non-spherical pea
+
+#호루라기 #소리의원리 #생활과학 #기계의원리 #과학상식 #whistle #sound #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
