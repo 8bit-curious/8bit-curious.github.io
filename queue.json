@@ -743,5 +743,13 @@
     "caption_file": "captions/ep042.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 43,
+    "title": "태양광 패널",
+    "video_url": "https://8bit-curious.github.io/videos/ep043_solar_v1.mp4",
+    "caption_file": "captions/ep043.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

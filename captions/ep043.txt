@@ -1,0 +1,29 @@
+햇빛이 어떻게 전기가 될까요? ☀️
+1) 빛: 햇빛 알갱이(광자)가 실리콘 속으로 들어옵니다.
+2) 전자: 광자가 실리콘에 묶여 있던 전자를 툭 쳐서 자유롭게 풀어 줍니다.
+3) 경계: 성질이 다른 두 층(n형, p형)의 경계에 있는 전기장이 풀려난 전자를 한쪽으로 몰아 줍니다.
+4) 전류: 몰린 전자가 전선을 따라 돌아 나가면 그것이 전류입니다.
+실리콘 셀 하나의 전압은 약 0.5~0.6V라서 여러 장을 줄줄이(직렬로) 이어 전압을 높입니다. 실리콘 셀의 실용 효율 한계는 약 26%입니다.
+그리고 한 겹짜리 셀은 이론으로도 햇빛 에너지의 약 33%까지만 전기로 바꿀 수 있습니다(쇼클리-콰이서 한계).
+영상은 셀을 옆에서 자른 단면을 단순하게 그린 것입니다.
+
+HOW SOLAR PANELS WORK ☀️
+How does sunlight turn into electricity? ☀️
+👉 Photons (particles of light) dive into the silicon
+👉 A photon knocks an electron loose from where it was stuck
+👉 The boundary between the two silicon layers (n-type and p-type) has a built-in electric field that pushes freed electrons to one side
+👉 Those electrons flow out through the wire, and that flow is your current
+One silicon cell makes only about 0.5 to 0.6 V, so panels wire many cells in series. Silicon's practical efficiency limit is around 26%.
+Plot twist: even in theory, a single-layer cell can turn only about 33% of sunlight into electricity (the Shockley-Queisser limit).
+(Cross-section, simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 태양 전지는 광기전 효과로 빛 에너지를 바로 전기로 바꾼다. 광자가 흡수되면 전자가 들떠 자유롭게 움직이고, 한쪽을 p형 다른 쪽을 n형으로 만든 접합의 전기장이 전하를 서로 반대쪽 전극으로 갈라 보낸다. 실리콘 셀 하나의 개방 전압은 최대 약 0.5~0.6V이고, 셀을 직렬로 이으면 전압이 더해진다. 실리콘 셀은 실용 효율 한계 약 26%에 가까워지고 있으며, 단일 접합의 이론 한계(쇼클리-콰이서 한계)는 33.16%다. 햇빛에서 직류 전기를 만든다: Wikipedia, Solar cell
+
+#태양광 #태양전지 #실리콘 #신재생에너지 #기계의원리 #과학상식 #solarpanel #photovoltaic #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
