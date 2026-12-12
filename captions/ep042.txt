@@ -1,0 +1,29 @@
+충전하면 배터리 안에서 무엇이 움직일까요? 🔋
+1) 충전: 충전기가 전자를 바깥 전선으로 -극(흑연) 쪽에 밀어 보냅니다.
+2) 이온: 동시에 리튬 이온이 전해질을 건너가 흑연 층 사이에 자리를 잡습니다.
+3) 사용: 폰을 쓸 때는 리튬 이온이 다시 +극으로 돌아갑니다.
+4) 전류: 그때 전자는 바깥 전선으로 돌아 나가면서 기기를 켭니다. 이것이 전류입니다.
+셀 하나의 전압은 3.6~3.7V이고, 보통 400~1,200번쯤 충전하고 쓰면 용량이 80%로 줄어듭니다. 가운데 분리막은 두 극이 직접 닿지 않게 막아 줍니다.
+그리고 리튬 이온 전지는 1991년에 처음 판매됐고, 이 발명은 2019년 노벨 화학상을 받았습니다.
+영상은 리튬 이온 전지 속을 단순하게 그린 것이며, 실제로는 전자와 이온이 동시에 움직입니다.
+
+HOW BATTERIES WORK 🔋
+What actually moves inside a battery when you charge it? 🔋
+👉 The charger pushes electrons through the outside wire to the negative side (graphite)
+👉 At the same time, lithium ions cross the electrolyte and tuck in between the graphite layers
+👉 When you use your phone, the lithium ions head back to the positive side
+👉 The electrons take the outside wire instead, and that flow is the current that powers things
+One cell gives 3.6 to 3.7 V and typically lasts 400 to 1,200 cycles before dropping to 80% capacity. A separator keeps the two sides from touching.
+Plot twist: first sold in 1991, this invention won the 2019 Nobel Prize in Chemistry.
+(Lithium-ion cell, simplified. In reality electrons and ions move at the same time.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 리튬 이온 전지에서 방전할 때 리튬 이온은 전해질을 지나 이동하고 전자는 바깥 회로를 통해 양극 쪽으로 이동한다. 충전할 때는 바깥 전원이 전압을 걸어 이 반응과 이동이 반대 방향으로 일어난다. 음극은 보통 흑연이고, 리튬 이온이 전극 구조 안으로 드나드는 것을 삽입(인터칼레이션)이라 한다. 두 전극은 분리막으로 단락을 막는다. 공칭 전압은 보통 3.6 또는 3.7V이고 수명은 400~1,200회(용량이 80%로 떨어질 때까지의 횟수로 표시)다. 1991년 소니가 세계 최초로 생산·판매했고, 휘팅엄·구디너프·요시노가 2019년 노벨 화학상을 받았다: Wikipedia, Lithium-ion battery
+
+#배터리 #리튬이온 #충전 #전지 #기계의원리 #과학상식 #battery #lithiumion #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
