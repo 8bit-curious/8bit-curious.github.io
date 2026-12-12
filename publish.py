@@ -45,8 +45,8 @@ def main():
             continue
         if ONLY and no != ONLY:
             continue
-        if not q.get("approved"):
-            continue
+        if not q.get("approved") and not DRY:
+            continue  # a dry run also checks items that are not approved yet
         if q.get("date") and q["date"] > today:
             continue
         item = q
