@@ -1007,5 +1007,13 @@
     "caption_file": "captions/ep092.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 139,
+    "title": "술과 빨간 얼굴",
+    "video_url": "https://8bit-curious.github.io/videos/ep139_flush_v1.mp4",
+    "caption_file": "captions/ep139.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
