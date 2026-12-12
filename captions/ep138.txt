@@ -1,0 +1,31 @@
+생선 기름은 왜 찬 바다에서도 굳지 않을까요? 🐟
+1) 곧음: 버터 같은 지방의 사슬(포화 지방산)은 곧은 막대 모양입니다. 그래서 빽빽이 쌓여 굳습니다.
+2) 꺾임: 생선 기름의 지방 사슬(EPA, DHA)은 군데군데 꺾여 있습니다. DHA는 여섯 군데, EPA는 다섯 군데입니다.
+3) 틈: 꺾인 사슬끼리는 빽빽이 쌓이지 못해 틈이 생깁니다.
+4) 액체: 그래서 차가워도 굳지 않고 흐릅니다. 찬물에 사는 물고기는 몸의 막이 굳지 않도록 이런 지방을 더 늘립니다.
+사람 몸은 이 지방을 5%도 못 만들어서 음식으로 얻습니다.
+그리고 사실 물고기도 스스로 만들지 못합니다. 바다의 조류와 식물 플랑크톤이 만든 것을 먹어서 얻습니다.
+영상의 분자 모양은 단순하게 그린 것입니다.
+
+WHY FISH OIL STAYS LIQUID 🐟
+Why does fish oil stay liquid even in freezing seas? 🐟
+👉 Butter-type fat chains (saturated) are straight rods, so they stack tight and go solid
+👉 Fish oil chains (EPA and DHA) are bent in several places. DHA has six of those bends, EPA has five
+👉 Bent chains can't pack closely, so there are gaps
+👉 That's why it stays runny in the cold. Cold-water fish actually add more of these fats to keep their cell membranes flexible
+Our bodies make less than 5% of what we'd need from other fats, so we get them from food.
+Plot twist: fish can't make them either. Marine algae and phytoplankton do, and fish get them by eating.
+(Molecule shapes simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 시스형 이중 결합은 지방산 사슬을 구부러지게 한다. 이중 결합이 하나인 올레산에는 꺾임이 하나 있고, 셋인 알파 리놀렌산은 갈고리 모양이 된다. 시스 결합은 지방산이 빽빽하게 쌓이는 것을 막아 지방이나 세포막의 녹는 온도에 영향을 준다. 포화 지방산은 불포화 지방산보다 녹는점이 높다: Wikipedia, Fatty acid
+• EPA는 탄소 20개에 이중 결합 5개, DHA는 탄소 22개에 이중 결합 6개다. 물고기는 오메가-3 지방산을 스스로 만들지 못하고 조류나 플랑크톤 같은 먹이에서 얻으며, EPA와 DHA는 자연에서 바다 조류와 식물 플랑크톤만 만든다. 사람이 짧은 오메가-3를 EPA, DHA로 바꾸는 효율은 5% 미만이라 음식으로 얻어야 한다: Wikipedia, Omega-3 fatty acid
+• 물고기는 찬물에서 낮은 온도에도 세포막이 유동성을 유지하도록 불포화 지방의 비율을 높인다: Wikipedia, Unsaturated fat
+
+#생선기름 #불포화지방 #오메가3 #지방산 #몸의원리 #과학상식 #fishoil #omega3 #chemistry #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
