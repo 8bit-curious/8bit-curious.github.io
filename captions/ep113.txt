@@ -1,0 +1,29 @@
+전동칫솔은 1분에 몇 번이나 떨릴까요? 🪥
+1) 모터: 손잡이 속 모터가 빠르게 힘을 만듭니다.
+2) 휙: 칫솔머리가 한쪽으로 움직입니다.
+3) 쓸기: 솔 끝이 치아 표면의 때(치태)를 쓸어 냅니다.
+4) 복귀: 곧바로 반대쪽으로 되돌아옵니다.
+음파 칫솔은 이 왕복을 1초에 200~400번, 1분이면 12,000~24,000번 반복합니다. 연구를 모아 본 결과 전동칫솔이 손 칫솔보다 치태를 더 잘 없앴다고 합니다.
+초음파 칫솔은 차원이 달라서 1분에 1억 9,200만 번 움직입니다.
+영상의 배속은 1초에 200번 왕복을 기준으로 계산했고, 그림은 단순하게 그렸습니다.
+
+HOW SONIC BRUSHES WORK 🪥
+How fast does an electric toothbrush really vibrate? 🪥
+👉 A motor in the handle makes the motion
+👉 The brush head swings one way
+👉 The bristle tips sweep plaque off the tooth
+👉 And it swings right back
+A sonic brush repeats that 200 to 400 times a second. That is 12,000 to 24,000 times a minute. A review of studies found powered brushes remove more plaque than manual ones.
+Ultrasonic brushes are on another level: 192 million movements a minute 🤯
+(Speed labels assume 200 swings per second. Simplified drawing.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 전동칫솔은 전기 모터로 움직임을 만든다. 음파 칫솔의 진동수는 보통 200~400Hz, 곧 분당 12,000~24,000번 왕복이다. 초음파 칫솔은 1.6MHz, 분당 1억 9,200만 번의 움직임으로 작동한다. 2014년 코크란 검토에 따르면 전동칫솔은 손 칫솔보다 치태를 더 많이 없애고 잇몸 염증을 줄인다: Wikipedia, Electric toothbrush
+
+#전동칫솔 #음파칫솔 #양치 #생활과학 #과학상식 #electrictoothbrush #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

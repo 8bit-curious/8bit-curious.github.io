@@ -295,5 +295,13 @@
     "caption_file": "captions/ep076.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 113,
+    "title": "전동칫솔",
+    "video_url": "https://8bit-curious.github.io/videos/ep113_toothbrush_v1.mp4",
+    "caption_file": "captions/ep113.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
