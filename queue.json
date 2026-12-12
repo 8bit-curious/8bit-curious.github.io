@@ -2,17 +2,19 @@
   {
     "no": 1,
     "title": "4행정 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep001_engine_c.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep001_engine_v3.mp4",
     "caption_file": "captions/ep001.txt",
     "date": "2026-12-12",
-    "approved": true
+    "approved": true,
+    "detail": 2
   },
   {
     "no": 3,
     "title": "재봉틀",
-    "video_url": "https://8bit-curious.github.io/videos/ep003_sewing.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep003_sewing_v2.mp4",
     "caption_file": "captions/ep003.txt",
-    "approved": true
+    "approved": true,
+    "detail": 2
   },
   {
     "no": 4,
