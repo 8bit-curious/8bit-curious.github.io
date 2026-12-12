@@ -1,0 +1,17 @@
+전자레인지는 불도 없이 무엇으로 음식을 데울까요? 🍲
+1) 마이크로파는 방향이 계속 뒤집히는 전기장입니다.
+2) 물 분자는 한쪽이 +, 반대쪽이 -라서 전기장 방향으로 몸을 돌립니다.
+3) 전기장이 뒤집히면 물 분자도 따라 뒤집힙니다.
+4) 이렇게 돌면서 서로 부딪치는 움직임이 곧 열입니다.
+이 전기장은 1초에 24억 5천만 번(2.45GHz) 진동합니다. 영상의 배속은 이 값으로 계산했습니다. 그리고 '속부터 익는다'는 말은 오해입니다. 마이크로파는 겉에서 약 1cm까지만 파고들고 그 안쪽은 열이 전해져 익습니다.
+
+HOW MICROWAVES HEAT FOOD 🍲
+No flame, so what heats the food? Microwaves are an electric field that keeps flipping direction. Water molecules have a positive and a negative end, so they keep turning to line up with the field. All that turning and jostling is heat. The field cycles 2.45 billion times a second. And the idea that microwaves cook "from the inside out" is a myth: they only penetrate about 1 cm, and the rest heats by conduction.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 가정용 전자레인지는 약 2.45GHz. 물과 지방 분자는 전기 쌍극자라 교류 전기장에 맞춰 계속 회전하려 하고 이것이 열이 된다. 음식 속으로는 약 1cm만 침투하며 '속부터 익는다'는 흔한 오해: Wikipedia, Microwave oven
+
+#전자레인지 #전자레인지원리 #생활과학 #microwave #physics #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

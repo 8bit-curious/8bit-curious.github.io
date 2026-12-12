@@ -1,0 +1,17 @@
+번개는 왜 한 번에 번쩍하지 않고 파르르 깜빡일까요? ⚡
+1) 구름에서 '선도'라는 방전이 약 45m씩 끊어 가며 내려옵니다.
+2) 땅의 높은 곳에서는 마중 나오는 방전이 올라갑니다.
+3) 둘이 만나 길이 이어지면 큰 전류가 한꺼번에 흐릅니다. 이것이 우리가 보는 번쩍임입니다.
+4) 그 길 속의 온도는 2만 7천 도를 넘기도 합니다.
+번개 한 번은 사실 보통 3~4번의 방전이고, 그 간격이 0.04~0.05초라서 깜빡여 보입니다. 번쩍임이 퍼지는 속도는 빛의 3분의 1에 이릅니다. 영상의 배속은 방전 간격 0.04초로 계산했습니다.
+
+HOW LIGHTNING WORKS ⚡
+Why does lightning flicker instead of flashing once? A leader works its way down from the cloud in steps of about 45 m. An upward streamer rises from the ground to meet it. When they connect, a huge current surges through the channel: the bright return stroke, spreading at up to a third of the speed of light and heating the channel past 27,800 °C. One flash is usually 3 or 4 strokes, 40 to 50 ms apart, and that is the flicker you see.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 음전하 선도는 끊어 가며 내려오고 마디 길이는 대부분 약 45m. 땅의 물체에서 위로 향하는 스트리머가 자란다. 귀환 뇌격은 빛의 속도의 최대 3분의 1(약 10만km/s)로 퍼지고 중심 온도는 27,800도를 넘을 수 있다. 한 번의 번개는 대개 3~4번의 뇌격이며 간격은 보통 40~50ms: Wikipedia, Lightning
+
+#번개 #번개의원리 #자연의원리 #날씨 #lightning #weather #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

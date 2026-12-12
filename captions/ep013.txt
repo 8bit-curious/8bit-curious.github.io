@@ -1,0 +1,19 @@
+피스톤이 없는 엔진, 로터리 엔진은 어떻게 돌까요? 🔺
+세모난 로터가 땅콩 모양 통 안에서 돌면서 방 세 개의 크기가 계속 바뀝니다.
+1) 흡입: 방이 넓어지며 혼합기를 빨아들입니다.
+2) 압축: 로터가 돌면 방이 좁아집니다.
+3) 폭발: 점화되면 폭발이 로터를 밀고, 로터가 가운데 축을 돌립니다.
+4) 배기: 방이 다시 좁아지며 탄 가스를 밀어냅니다.
+세 방이 동시에 서로 다른 행정을 해서, 축이 한 바퀴 돌 때마다 폭발이 한 번 일어납니다. 축이 4,500rpm이면 1초에 75번입니다. 로터가 한 바퀴 도는 동안 축은 세 바퀴 돕니다.
+
+HOW A ROTARY ENGINE WORKS 🔺
+An engine with no pistons: a triangular rotor turns inside a figure-eight-like housing, so the three chambers keep changing size. A chamber grows and draws in the mixture, shrinks and squeezes it, fires and pushes the rotor round, then shrinks again and sweeps the burnt gas out. All three chambers work at once, so there is one power pulse per shaft revolution: 75 a second at 4,500 rpm. The shaft turns three times for every turn of the rotor.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 세모꼴 로터가 8자에 가까운 하우징 안에서 돌고, 로터 한 바퀴에 편심축이 세 바퀴 돈다. 세 면이 각각 흡입, 압축, 팽창, 배기를 하며 축 한 바퀴마다 폭발이 한 번 일어난다: Wikipedia, Wankel engine
+• 1초 75번 폭발, 로터 1초 25바퀴: 4,500rpm ÷ 60, ÷ 3
+
+#로터리엔진 #방켈엔진 #엔진의원리 #작동원리 #rotaryengine #wankel #engine #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

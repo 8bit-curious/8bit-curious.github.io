@@ -1,0 +1,19 @@
+전기톱이나 작은 오토바이의 엔진은 작은데 왜 힘이 셀까요? 🏍️
+2행정 엔진은 크랭크가 한 바퀴 돌 때마다 폭발합니다.
+1) 압축: 피스톤이 올라가며 위쪽은 압축하고, 아래 크랭크실은 새 혼합기를 빨아들입니다.
+2) 폭발: 점화되면 피스톤이 내려가며 아래 혼합기를 누릅니다.
+3) 배기: 내려간 피스톤이 벽의 구멍을 열면 탄 가스가 빠져나갑니다.
+4) 소기: 눌려 있던 새 혼합기가 올라와 남은 가스를 밀어냅니다.
+밸브 없이 피스톤이 구멍을 여닫습니다. 4행정 엔진은 두 바퀴에 한 번 폭발하니, 같은 회전수라면 폭발 횟수가 2배입니다. 6,000rpm이면 1초에 100번입니다.
+
+HOW A 2-STROKE ENGINE WORKS 🏍️
+Why are chainsaw and small motorcycle engines so punchy for their size? A two-stroke fires on every turn of the crank. As the piston rises it compresses the charge above and draws fresh mixture into the sealed crankcase below. After ignition it drives down, uncovers the exhaust port, and the fresh mixture rushes up to sweep the burnt gas out. No valves: the piston itself opens and closes the ports. At the same rpm it fires twice as often as a four-stroke: 100 times a second at 6,000 rpm.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 2행정 엔진은 크랭크축 한 바퀴(피스톤 두 행정)에 동력 주기를 마친다. 피스톤이 포트를 여닫고, 밀폐된 크랭크실이 흡기 펌프 구실을 하며, 새 혼합기로 탄 가스를 밀어내는 소기를 한다. 4행정보다 무게 대비 출력이 높은 편이고 전기톱, 소형 오토바이, 선외기 등에 쓰인다: Wikipedia, Two-stroke engine
+• 1초 100번 폭발: 6,000rpm ÷ 60
+
+#2행정엔진 #엔진의원리 #작동원리 #twostroke #engine #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

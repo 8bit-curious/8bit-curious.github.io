@@ -1,0 +1,17 @@
+노이즈 캔슬링은 소리를 소리로 지웁니다. 🎧
+1) 이어폰 바깥의 마이크가 소음의 모양을 듣습니다.
+2) 칩이 그 모양을 위아래로 정확히 뒤집습니다.
+3) 스피커가 뒤집힌 소리를 같은 크기로 내보냅니다.
+4) 공기를 밀 때 당기고 당길 때 미는 셈이라, 두 소리가 만나면 서로 지워집니다.
+그래서 엔진 소리처럼 낮고 반복되는 소음에 특히 잘 듣습니다. 높은 소리는 이 방법이 어려워서 귀를 막는 이어팁 같은 차음이 맡습니다. 영상은 100Hz 소음을 기준으로 배속을 계산했습니다.
+
+HOW NOISE CANCELLING WORKS 🎧
+Noise cancelling erases sound with sound. A microphone on the outside measures the noise, a chip flips its waveform upside down, and the speaker plays that inverted copy at the same loudness. Where one wave pushes the air the other pulls, so they cancel. It works best on low, repeating noise like engine hum. High frequencies are better handled passively, by the seal of the ear tips.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 능동 소음 제어: 스피커가 원래 소리와 크기는 같고 위상이 뒤집힌 소리를 내 상쇄 간섭을 일으킨다. 헤드폰은 내장 마이크로 주변 소음을 잰다. 반복되는 낮은 소리에 적합하고 높은 주파수는 차음재 같은 수동 방식이 낫다: Wikipedia, Active noise control
+
+#노이즈캔슬링 #이어폰 #소리의원리 #noisecancelling #headphones #sound #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

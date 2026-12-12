@@ -1,0 +1,17 @@
+에어백은 충돌 후 얼마 만에 다 부풀까요? 💥
+1) 감지: 가속도 센서가 충돌 시작 후 0.015~0.03초 안에 터뜨릴지 판단합니다.
+2) 점화: 신호를 받은 가스 발생제에 불이 붙습니다.
+3) 팽창: 타면서 나온 가스가 약 0.02~0.03초 만에 에어백을 채웁니다.
+4) 받기: 충돌부터 0.06~0.08초면 완전히 부풀어, 몸이 앞으로 쏠릴 때쯤엔 이미 준비돼 있습니다.
+다 부풀면 곧바로 천의 구멍으로 가스가 빠지기 시작합니다. 영상은 충돌 후 0.08초를 반복해서 보여 주고, 배속은 이 길이로 계산했습니다. 에어백은 안전벨트와 함께 쓰는 장치입니다.
+
+HOW AIRBAGS WORK 💥
+How fast does an airbag fill? A tiny accelerometer decides whether to fire within 15 to 30 ms of the crash starting. The gas generator ignites and the gas inflates the bag in roughly 20 to 30 ms, so both front airbags are fully inflated within about 60 to 80 ms. Deflation begins immediately as gas escapes through vents in the fabric. This video loops the first 80 ms of a crash.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 전개 여부 판단은 충돌 시작 후 15~30ms, 추진제가 타며 나온 가스가 약 20~30ms에 에어백을 부풀리고, 60~80ms 안에 완전히 부푼다. 센서는 MEMS 가속도계, 전개 직후부터 천의 배기구로 가스가 빠진다: Wikipedia, Airbag
+
+#에어백 #에어백원리 #자동차 #작동원리 #airbag #car #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

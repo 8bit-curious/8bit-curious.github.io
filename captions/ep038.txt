@@ -1,0 +1,18 @@
+쿼츠 시계 속 수정은 1초에 몇 번 떨릴까요? ⌚
+정답은 32,768번입니다.
+1) 수정은 전기를 걸면 휘고, 휘면 다시 전기를 만듭니다(압전 효과). 그래서 작은 소리굽쇠 모양 수정이 스스로 계속 떨립니다.
+2) 떨리는 빠르기는 수정의 모양과 크기로 정해져 늘 일정합니다.
+3) 칩이 그 떨림을 2진수 15자리로 셉니다.
+4) 15자리가 다 차는 순간이 정확히 1초. 그때마다 모터가 초침을 한 칸 움직입니다.
+32,768은 2를 15번 곱한 수라서, 반으로 15번만 나누면 딱 1이 됩니다. 영상의 배속도 이 값으로 계산했습니다.
+
+HOW A QUARTZ WATCH WORKS ⌚
+How fast does the quartz in a watch vibrate? 32,768 times a second. Quartz bends when voltage is applied and makes voltage when it bends (the piezoelectric effect), so a tiny tuning-fork crystal keeps itself ringing at a rate fixed by its shape. A chip counts the swings with a 15-bit binary counter. Every time it fills up, exactly one second has passed and a tiny motor steps the second hand. 32,768 is 2 to the 15th power: halve it 15 times and you get 1.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 대부분의 쿼츠 시계는 소리굽쇠 모양 수정을 32,768Hz(2의 15제곱)로 진동시키고, 플립플롭 15단으로 나눠 1초 신호를 만들어 스텝 모터로 초침을 움직인다. 수정은 휘면 전기가 생기고 전기를 걸면 휜다(압전): Wikipedia, Quartz clock
+
+#쿼츠시계 #시계원리 #수정진동자 #작동원리 #quartz #watch #electronics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

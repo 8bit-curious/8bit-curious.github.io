@@ -1,0 +1,18 @@
+벌새는 어떻게 꽃 앞에 가만히 떠 있을까요? 🐦
+1) 날개를 앞으로 휘저으며 공기를 아래로 밀어냅니다.
+2) 끝에서 날개를 뒤집습니다.
+3) 뒤로 저을 때도 공기를 아래로 밀어냅니다.
+4) 다시 뒤집어 처음으로. 날개 끝은 8자를 그립니다.
+대부분 앞으로 저을 때(약 75%) 힘을 얻지만 뒤로 저을 때도 약 25%를 얻어서 제자리에 떠 있을 수 있습니다. 날갯짓은 종에 따라 1초에 약 12번에서 99번. 영상은 1초 50번을 기준으로 배속을 계산했습니다. 심장은 1분에 최대 1,260번까지 뜁니다.
+
+HOW HUMMINGBIRDS HOVER 🐦
+How does a hummingbird hang in mid-air? It sweeps its wings forward, flips them over, sweeps back and flips again, so the wingtips trace a figure 8. About 75% of the lift comes from the forward (down) stroke and 25% from the back stroke. Wingbeats range from about 12 a second in the largest species to 99 in small ones. This video uses 50 a second. The heart is even busier: up to 1,260 beats a minute.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 정지 비행 날갯짓은 큰 종 약 12회/초에서 작은 종 99회/초, 날개는 8자를 그리고 내리칠 때 75%, 올릴 때 25%의 양력을 얻는다. 심박수는 최대 분당 1,260회: Wikipedia, Hummingbird
+• 1초 21번: 1,260 ÷ 60
+
+#벌새 #날갯짓 #자연의원리 #hummingbird #slowmotion #nature #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

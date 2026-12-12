@@ -1,0 +1,17 @@
+목소리는 어떻게 전기 신호가 될까요? 🎤
+1) 목소리는 공기의 떨림입니다. 빽빽한 공기가 오면 진동판이 밀립니다.
+2) 진동판에 붙은 코일이 자석 사이에서 움직입니다.
+3) 성긴 공기가 오면 진동판이 반대로 끌려 나옵니다.
+4) 자석 속에서 코일이 움직이면 전기가 생깁니다(전자기 유도).
+그래서 공기의 떨림 모양 그대로 전기 신호가 만들어집니다. 이 방식이 다이내믹 마이크이고, 스피커와 원리가 같고 방향만 거꾸로입니다. 영상은 200Hz 목소리를 기준으로 배속을 계산했습니다.
+
+HOW A MICROPHONE WORKS 🎤
+How does a voice become an electrical signal? Sound is air vibrating. Dense air pushes a diaphragm in and thin air lets it spring back out. A small coil attached to the diaphragm moves inside a magnet's field, and that movement generates a voltage by electromagnetic induction. The signal copies the shape of the sound. This is a dynamic microphone: the same principle as a loudspeaker, run in reverse.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 다이내믹 마이크는 진동판에 붙은 작은 코일이 영구 자석의 자기장 안에서 움직여 전자기 유도로 전압을 만든다. 스피커와 같은 원리를 거꾸로 쓴다: Wikipedia, Microphone
+
+#마이크 #마이크원리 #소리의원리 #microphone #sound #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

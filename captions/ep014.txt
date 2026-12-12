@@ -1,0 +1,18 @@
+디젤 엔진에는 점화 플러그가 없습니다. 그럼 불은 어떻게 붙을까요? 🔥
+1) 흡입: 공기만 빨아들입니다.
+2) 압축: 공기를 15~23분의 1 부피로 꽉 누릅니다. 눌린 공기는 아주 뜨거워집니다.
+3) 폭발: 그 뜨거운 공기에 연료를 뿜으면 불꽃 없이 스스로 불이 붙습니다.
+4) 배기: 탄 가스를 내보냅니다.
+휘발유 엔진은 불꽃으로, 디젤 엔진은 압축열로 점화합니다. 3,000rpm이면 이 과정이 1초에 25번 반복됩니다. '디젤'은 이 엔진을 만든 루돌프 디젤의 이름입니다.
+
+HOW A DIESEL ENGINE WORKS 🔥
+A diesel engine has no spark plug. So what lights the fuel? It draws in air only, then squeezes it to between 1/15 and 1/23 of its volume. The squeezed air gets very hot. Fuel is sprayed in near the top of the stroke and ignites by itself. Petrol engines ignite with a spark, diesels with the heat of compression. At 3,000 rpm this happens 25 times a second. The engine is named after its inventor, Rudolf Diesel.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 디젤 엔진은 압축으로 뜨거워진 공기가 연료에 불을 붙인다(점화 플러그 없음). 압축비는 보통 15:1~23:1, 연료는 압축 행정이 끝날 무렵 분사. 발명가는 루돌프 디젤: Wikipedia, Diesel engine
+• 1초 25번 폭발: 3,000rpm ÷ 60 ÷ 2
+
+#디젤엔진 #엔진의원리 #작동원리 #diesel #engine #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

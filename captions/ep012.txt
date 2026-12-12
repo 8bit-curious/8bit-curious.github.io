@@ -1,0 +1,18 @@
+하드디스크 속 원판은 1초에 몇 바퀴나 돌까요? 💽
+1) 자성 물질을 얇게 입힌 원판이 쉬지 않고 돕니다.
+2) 팔 끝의 헤드가 원하는 트랙으로 움직입니다.
+3) 지나가는 자석의 방향이 바뀌는 곳을 0과 1로 읽습니다.
+4) 쓸 때는 헤드가 자석의 방향을 바꿔 놓습니다.
+7,200rpm 디스크는 1초에 120바퀴를 돕니다. 그런데 헤드는 원판에 닿지 않고 수십 나노미터 위를 떠서 날고 있습니다. 영상의 배속은 7,200rpm으로 계산했습니다.
+
+HOW A HARD DRIVE WORKS 💽
+How fast does the disk spin? A platter coated with a thin magnetic film spins nonstop. A head on the tip of an arm swings to the right track, reads changes in the direction of magnetization as bits, and writes by flipping that direction. A 7,200 rpm drive turns 120 times a second, and the head never touches the platter: it flies just tens of nanometres above it.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 소비자용 하드디스크 원판은 대부분 5,400 또는 7,200rpm. 얇은 강자성 막을 자화해 기록하고 자화 방향이 바뀌는 곳을 비트로 읽는다. 헤드는 수십 나노미터 높이로 떠 있다: Wikipedia, Hard disk drive
+• 1초 120바퀴: 7,200 ÷ 60
+
+#하드디스크 #HDD #컴퓨터원리 #작동원리 #harddrive #computer #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

@@ -1,0 +1,18 @@
+잉크젯 프린터는 잉크를 어떻게 쏠까요? 🖨️
+1) 잉크가 찬 작은 방 안에서 히터가 순간적으로 달아오릅니다.
+2) 잉크가 끓어 기포가 생기고, 그 기포가 잉크를 노즐 밖으로 밀어냅니다.
+3) 밀려난 잉크가 방울이 되어 종이로 날아갑니다.
+4) 기포가 쪼그라들면 새 잉크가 빨려 들어옵니다.
+열 방식 잉크젯의 원리입니다. 노즐 하나가 이 과정을 1초에 약 1만 번 반복하고, 방울 하나는 약 5피코리터(1리터의 2천억 분의 1)입니다. 영상은 1초 1만 번을 기준으로 배속을 계산했습니다.
+
+HOW INKJET PRINTERS WORK 🖨️
+How does an inkjet printer shoot ink? In a thermal inkjet, a tiny heater in an ink-filled chamber flashes hot. The ink next to it boils into a vapor bubble, and the pressure pushes a droplet out of the nozzle. When the bubble collapses, fresh ink is drawn in. Each nozzle can do this around 10,000 times a second, and one droplet is about 5 picolitres: 5 trillionths of a litre.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 열 방식 잉크젯: 히터에 전류 펄스가 흐르면 잉크가 급격히 기화해 기포가 생기고 압력이 잉크 방울을 밀어낸다. 기포가 수축하면 새 잉크가 채워진다. 분사 주파수는 노즐당 8~12kHz(이후 18kHz), 방울 부피 5피코리터: Wikipedia, Inkjet printing
+• 1리터의 2천억 분의 1: 1 ÷ (5 × 10⁻¹² L)
+
+#잉크젯 #프린터 #프린터원리 #작동원리 #inkjet #printer #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

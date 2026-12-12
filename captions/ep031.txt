@@ -1,0 +1,17 @@
+리모컨은 눈에 안 보이는 빛으로 무엇을 보낼까요? 📺
+1) 리모컨 끝의 LED가 적외선을 켭니다. 파장은 약 940나노미터로 사람 눈에는 보이지 않습니다.
+2) 그리고 바로 끕니다.
+3) 이 깜빡임을 1초에 약 38,000번 반복합니다. TV의 수신부는 이 박자로 깜빡이는 빛을 기다립니다.
+4) 깜빡임 묶음 사이의 간격 길이로 0과 1을 보냅니다. 버튼마다 조합이 다릅니다.
+정작 데이터는 1초에 4~120비트 정도로 깜빡임보다 훨씬 느리게 실립니다. 영상은 NEC 방식의 38kHz를 기준으로 배속을 계산했습니다.
+
+HOW A REMOTE CONTROL WORKS 📺
+What does a remote control send? An infrared LED at its tip flashes light around 940 nm, invisible to our eyes. It blinks at a fixed carrier rate, 38,000 times a second in the common NEC protocol, and the receiver in the TV waits for light blinking at exactly that beat. The lengths of the gaps between bursts spell out the 0s and 1s, and every button has its own code. The data itself is slow: typically 4 to 120 bits a second.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 리모컨은 적외선 LED로 명령을 보낸다. 파장은 약 870nm 또는 930~950nm, 반송파는 보통 33~40kHz(NEC 방식 38kHz), 대부분 펄스 사이 간격의 길이로 데이터를 싣고 데이터 속도는 보통 초당 4~120비트: Wikipedia, Consumer IR
+
+#리모컨 #적외선 #리모컨원리 #작동원리 #remotecontrol #infrared #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

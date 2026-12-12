@@ -1,0 +1,18 @@
+탈수는 빙빙 돌기만 하는데 물은 왜 빠질까요? 🌀
+1) 통이 빠르게 돌면 빨래는 통벽에 붙습니다.
+2) 돌던 물체는 사실 똑바로 나아가려 합니다(관성).
+3) 빨래는 통벽이 막아 주지만 물은 통벽의 구멍으로 빠져나갑니다.
+4) 빠져나온 물은 바깥 통을 타고 아래로 배수됩니다.
+물이 밖으로 밀려나는 것이 아니라, 직진하려던 물이 구멍을 만나 그대로 나가는 것입니다. 1,200rpm이면 1초에 20바퀴. 지름 50cm 통이라고 가정하면 빨래는 제 무게의 약 400배 힘으로 통벽에 눌립니다.
+
+HOW A SPIN CYCLE WORKS 🌀
+A spin cycle only spins, so why does the water leave? Anything moving in a circle is really trying to go straight. The drum wall keeps turning the clothes, but water can slip through the holes in the wall, so it carries on in a straight line and drains away. At 1,200 rpm the drum turns 20 times a second. Assuming a 50 cm drum, the clothes are pressed against the wall at about 400 times their own weight.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 요즘 세탁기는 대부분 1,000~1,600rpm으로 탈수하고, 회전수와 통 지름이 g값을 정하며 g값이 클수록 물이 더 빠진다: Wikipedia, Washing machine
+• 약 400배(지름 50cm 통 가정): (2π × 20)² × 0.25m ÷ 9.81
+
+#세탁기 #탈수 #원심력 #관성 #생활과학 #washingmachine #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
