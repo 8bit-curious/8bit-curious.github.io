@@ -1,0 +1,29 @@
+불은 무엇을 빼앗기면 꺼질까요? 🧯
+1) 조건: 불은 열, 연료(탈 것), 산소 세 가지가 다 있어야 탑니다. 이것을 불의 삼각형이라고 합니다.
+2) 분사: 분말 소화기의 손잡이를 누르면 통 속에 눌려 있던 질소가 가루를 밖으로 밀어냅니다.
+3) 덮기: 가루(제1인산암모늄)는 190도에서 녹아 흘러 불타는 것을 덮고 산소를 막습니다.
+4) 차단: 그리고 불이 타는 화학 반응 자체도 끊어 버립니다.
+이산화탄소 소화기는 산소를 밀어내서, 물은 열을 빼앗아 식혀서 불을 끕니다. 방법은 달라도 노리는 것은 같습니다.
+그러니까 열, 연료, 산소 셋 중 하나만 없애도 불은 꺼집니다.
+영상은 분말 소화기를 자른 단면을 단순하게 그린 것입니다. 불의 종류에 따라 맞는 소화기가 다르니 표시를 확인하세요.
+
+HOW FIRE EXTINGUISHERS WORK 🧯
+What do you have to take away to kill a fire? 🧯
+👉 Fire needs three things at once: heat, fuel and oxygen (the fire triangle)
+👉 Squeeze the handle of a dry-powder extinguisher and compressed nitrogen blasts the powder out
+👉 The powder (monoammonium phosphate) melts at 190 C, flows over the burning stuff and cuts off oxygen
+👉 It also interrupts the chemical reaction of burning itself
+CO2 extinguishers push the oxygen away, and water steals the heat. Different tricks, same target.
+Plot twist: remove just one of the three and the fire goes out.
+(Cutaway of a dry-powder type, simplified. Different fires need different extinguishers, so check the label.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 축압식 소화기는 밀어내는 기체가 소화 약제와 같은 통에 들어 있고, 분말 소화기에는 보통 질소를 쓴다. ABC 분말로 불리는 제1인산암모늄은 190도에서 녹아 흘러 불을 덮어 질식시키며, 분말 약제는 불의 삼각형(열, 연료, 산소)의 세 요소를 떼어 놓고 이들이 관여하는 화학 반응을 막아 불을 끈다. 이산화탄소는 주로 산소를 밀어내 불을 끄고, 물은 타는 물질을 식힌다: Wikipedia, Fire extinguisher
+
+#소화기 #불 #화재 #안전 #기계의원리 #과학상식 #fireextinguisher #firetriangle #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
