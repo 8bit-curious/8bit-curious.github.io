@@ -1,0 +1,29 @@
+버리는 배기가스로 어떻게 엔진 힘을 더할까요? 🌀
+1) 배기: 엔진에서 뜨거운 배기가스가 나옵니다.
+2) 터빈: 그 가스가 나가는 길에 터빈 바퀴를 돌립니다.
+3) 압축: 같은 축으로 이어진 반대쪽 바퀴(압축기)가 새 공기를 꾹 눌러 줍니다.
+4) 흡기: 엔진에 더 많은 공기가 들어가 같은 크기의 엔진에서 더 큰 힘이 나옵니다.
+터빈은 1분에 최대 25만 번이나 돕니다. 눌려서 뜨거워진 공기는 인터쿨러가 식혀 주고, 페달을 밟은 뒤 터빈이 속도를 낼 때까지 잠깐 늦는 현상을 터보 랙이라고 합니다.
+그리고 이 아이디어의 특허는 1905년, 스위스 기술자 알프레트 뷔히가 냈습니다.
+영상은 공기의 길을 단순하게 그린 것입니다.
+
+HOW A TURBO WORKS 🌀
+How do you get extra power from exhaust you were throwing away? 🌀
+👉 Hot exhaust gas leaves the engine
+👉 On its way out, it spins a turbine wheel
+👉 A second wheel on the same shaft (the compressor) squeezes fresh air
+👉 More air goes into the engine, so the same size engine makes more power
+That turbine can spin at up to 250,000 rpm. An intercooler cools the squeezed air, and the short wait while the turbine spools up is the famous turbo lag.
+Plot twist: the patent goes back to 1905, by Swiss engineer Alfred Büchi 🤯
+(Simplified air path.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 터보차저는 흡입 공기를 압축해 엔진에 더 많은 공기를 밀어 넣어 같은 배기량에서 더 큰 힘을 낸다. 터빈은 배기가스로 돌고, 축으로 압축기를 돌린다. 터빈은 1분에 최대 25만 번 돈다. 터보 랙은 가속 페달을 밟은 뒤 배기 흐름이 터빈을 충분히 돌려 압력이 오르기까지의 지연이다. 인터쿨러는 압축된 흡입 공기를 식힌다. 스위스 기술자 알프레트 뷔히의 1905년 특허가 터보차저의 시작으로 여겨진다: Wikipedia, Turbocharger
+
+#터보차저 #터보 #자동차 #엔진 #기계의원리 #과학상식 #turbo #cars #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
