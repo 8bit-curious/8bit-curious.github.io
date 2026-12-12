@@ -1,0 +1,30 @@
+엘리베이터 줄이 끊기면 정말 추락할까요? 🛗
+1) 여럿: 줄은 보통 2~6가닥이고, 한 가닥만으로도 정원 무게에 25%를 더한 무게를 버팁니다.
+2) 끊김: 그래도 만약 전부 끊겨 너무 빨리 내려가면
+3) 감지: 속도 감시 장치(조속기)가 바로 알아챕니다.
+4) 제동: 브레이크가 양쪽 레일을 꽉 물어 칸을 세웁니다.
+바닥에는 충격을 줄이는 완충기도 있습니다. 줄, 감시 장치, 브레이크, 완충기까지 안전장치가 겹겹이 있는 셈입니다.
+그리고 줄이 끊어져도 떨어지지 않게 하는 이 안전장치는 1853년 엘리샤 오티스가 발명했습니다.
+영상은 안전장치를 단순하게 그린 것입니다.
+
+WHY ELEVATORS DON'T FALL 🛗
+If an elevator cable snaps, do you actually fall? 🛗
+👉 There are usually 2 to 6 cables, and each one alone can hold the full rated load plus 25%
+👉 But say they all fail and the car drops too fast
+👉 A speed governor notices right away
+👉 Brakes clamp onto the guide rails and stop the car
+There are buffers at the bottom of the shaft too. Cables, governor, brakes, buffers: layer after layer of safety.
+Plot twist: the safety brake was invented by Elisha Otis back in 1853 🎩
+(Simplified drawing of the safety system.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 엘리베이터 칸은 보통 2~6가닥(고층은 12가닥 이상)의 줄이나 벨트에 매달리고, 한 가닥이 혼자서 정격 하중에 25%를 더한 무게를 버틸 수 있다. 조속기가 설계 최고 속도보다 빠른 하강을 감지하면 브레이크 슈가 수직 레일을 물게 한다. 승강로 바닥에는 유압·스프링·폴리우레탄 완충기가 있다: Wikipedia, Elevator
+• 엘리샤 오티스는 1853년에 줄이 끊어져도 엘리베이터가 떨어지지 않게 하는 안전장치를 발명했고, 1854년 뉴욕 수정궁에서 공개 시연을 했다: Wikipedia, Elisha Otis
+
+#엘리베이터 #안전장치 #생활과학 #기계의원리 #과학상식 #elevator #engineering #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
