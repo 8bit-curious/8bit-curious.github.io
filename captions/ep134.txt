@@ -1,0 +1,30 @@
+밥을 먹으면 혈당은 왜 오르내릴까요? 🎢
+1) 흡수: 먹은 탄수화물이 소화되어 당(포도당)이 되고 피 속으로 들어옵니다.
+2) 상승: 그래서 혈당이 오르고, 식사 시작 한 시간쯤 뒤에 가장 높아집니다.
+3) 신호: 췌장이 이를 알아채고 인슐린을 내보냅니다.
+4) 저장: 인슐린 신호를 받은 근육과 지방 세포가 문을 열어 당을 받아들이고, 간은 남는 당을 글리코겐으로 쌓아 둡니다. 그래서 혈당이 다시 내려갑니다.
+건강한 몸에서는 보통 140 mg/dL을 잘 넘지 않고 두세 시간이면 제자리로 돌아옵니다.
+반대로 혈당이 너무 낮아지면 글루카곤이라는 호르몬이 간에 쌓아 둔 당을 꺼내 다시 올려 줍니다. 몸은 이렇게 양쪽에서 혈당을 맞춥니다.
+영상은 건강한 몸을 기준으로 단순하게 그린 것이며, 건강 상담은 전문가에게 받으세요.
+
+THE BLOOD SUGAR RIDE 🎢
+Why does your blood sugar go up and down after a meal? 🎢
+👉 Carbs get digested into glucose, which enters your blood
+👉 Blood sugar climbs and peaks about an hour after you start eating
+👉 Your pancreas notices and releases insulin
+👉 Muscle and fat cells open their doors and take the glucose in, and the liver stores the extra as glycogen
+In a healthy body it rarely goes above 140 mg/dL and is back to baseline in 2 to 3 hours.
+Plot twist: if it drops too low, another hormone, glucagon, tells the liver to release sugar again. Your body steers from both sides.
+(Simplified, healthy body. Not medical advice.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 식사 뒤 혈당이 오르면 췌장 랑게르한스섬의 베타 세포에서 인슐린이 나오고, 인슐린은 간이 포도당을 글리코겐으로 바꾸게 하며 몸 세포의 약 3분의 2(주로 근육과 지방)가 GLUT4 수송체로 포도당을 받아들이게 해 혈당을 낮춘다. 혈당이 너무 낮아지면 알파 세포가 글루카곤을 내보내 간이 글리코겐을 포도당으로 분해하게 한다: Wikipedia, Blood sugar regulation
+• 당뇨가 없는 사람의 식후 혈당은 식사 시작 약 한 시간 뒤에 가장 높고, 140 mg/dL을 넘는 일이 드물며, 2~3시간 안에 식사 전 수준으로 돌아온다: Wikipedia, Postprandial glucose test
+
+#혈당 #인슐린 #췌장 #몸의원리 #인체 #과학상식 #bloodsugar #insulin #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
