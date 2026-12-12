@@ -1,0 +1,31 @@
+칼날은 바닥에만 있는데, 믹서기는 어떻게 위쪽 재료까지 갈아 버릴까요? 🌀
+1) 회전: 바닥의 칼날이 빠르게 돕니다.
+2) 밀기: 칼날이 액체를 밖으로 던지고, 액체는 벽을 타고 위로 올라갑니다.
+3) 흡입: 그만큼 가운데가 푹 꺼지며 소용돌이가 생기고, 위쪽 재료가 가운데로 빨려 내려옵니다.
+4) 분쇄: 내려온 재료를 칼날이 잘게 부숩니다. 이 순환이 계속 반복됩니다.
+아래가 좁은 통 모양도 재료를 칼날 쪽으로 모아 줍니다. 칼날이 1분에 20,000번, 1초로 치면 약 333번 도는 제품도 있습니다.
+그리고 빠른 칼날 뒤에서는 압력이 떨어져 작은 방울이 생기는데, 이 방울이 터지는 충격이 재료를 한 번 더 부숩니다.
+영상은 순환을 단순하게 그린 것이고, 회전수는 한 제품의 수치를 기준으로 했습니다.
+
+HOW A BLENDER BLENDS 🌀
+The blades sit at the very bottom, so how does a blender reach the stuff on top? 🌀
+👉 Blades spin fast at the bottom
+👉 They fling liquid outward, and it climbs up the walls
+👉 That leaves a dip in the middle, a vortex, and food on top gets pulled down the center
+👉 Blades chop whatever comes down. Then it loops, again and again
+The tapered jar helps funnel food toward the blades too. Some blenders hit 20,000 rpm, about 333 spins a second.
+Plot twist: pressure drops behind the fast blades and tiny bubbles form. When they collapse, the shock breaks the food up even more 🤯
+(Simplified flow. The rpm is from one product's spec.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 칼날이 돌면 소용돌이가 생기고, 소용돌이가 통 가운데에 진공을 만들어 재료를 가운데로 끌어당긴다. 아래가 좁아지는 통은 재료를 칼날 쪽으로 모아 준다: HowStuffWorks, How Blenders Work
+• 칼날은 내용물을 아래로 빨아들였다가 바깥으로 던진다. 칼날 위를 빠르게 지나는 액체의 압력이 떨어져 생긴 공동(캐비테이션) 방울이 터지면서 생기는 충격파가 내용물을 더 부순다: Gizmodo, The Science Inside Your Blender
+• 한 가정용 믹서기는 칼날이 1분에 20,000번 돈다고 소개된다: TechRadar, Nutribullet Power Core Blender
+
+#믹서기 #블렌더 #소용돌이 #생활과학 #기계의원리 #과학상식 #blender #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
