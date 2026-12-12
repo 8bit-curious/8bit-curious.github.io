@@ -415,5 +415,13 @@
     "caption_file": "captions/ep204.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 222,
+    "title": "물 털기의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep222_dogshake_v1.mp4",
+    "caption_file": "captions/ep222.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
