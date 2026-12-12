@@ -19,30 +19,34 @@
   {
     "no": 4,
     "title": "기계식 시계",
-    "video_url": "https://8bit-curious.github.io/videos/ep004_watch.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep004_watch_v2.mp4",
     "caption_file": "captions/ep004.txt",
-    "approved": true
+    "approved": true,
+    "detail": 2
   },
   {
     "no": 5,
     "title": "에어백",
-    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag_v2.mp4",
     "caption_file": "captions/ep005.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 6,
     "title": "카메라 셔터",
-    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v2.mp4",
     "caption_file": "captions/ep006.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 7,
     "title": "잉크젯 프린터",
-    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v2.mp4",
     "caption_file": "captions/ep007.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 8,
@@ -61,9 +65,10 @@
   {
     "no": 13,
     "title": "로터리 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v2.mp4",
     "caption_file": "captions/ep013.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 14,
@@ -75,9 +80,10 @@
   {
     "no": 24,
     "title": "세탁기 탈수",
-    "video_url": "https://8bit-curious.github.io/videos/ep024_spin.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v2.mp4",
     "caption_file": "captions/ep024.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 29,
@@ -103,30 +109,34 @@
   {
     "no": 38,
     "title": "쿼츠 시계",
-    "video_url": "https://8bit-curious.github.io/videos/ep038_quartz.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep038_quartz_v2.mp4",
     "caption_file": "captions/ep038.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 40,
     "title": "마이크",
-    "video_url": "https://8bit-curious.github.io/videos/ep040_mic.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep040_mic_v2.mp4",
     "caption_file": "captions/ep040.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 49,
     "title": "전자레인지",
-    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v2.mp4",
     "caption_file": "captions/ep049.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 62,
     "title": "번개",
-    "video_url": "https://8bit-curious.github.io/videos/ep062_lightning.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep062_lightning_v2.mp4",
     "caption_file": "captions/ep062.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 73,
