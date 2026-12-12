@@ -25,8 +25,14 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
+      - name: Random delay (scheduled runs only, 0 to 20 minutes)
+        if: github.event_name == 'schedule'
+        run: |
+          D=$((RANDOM % 1200))
+          echo "Waiting $D seconds"
+          sleep $D
       - uses: actions/checkout@v4
       - name: Publish next reel
         env:
