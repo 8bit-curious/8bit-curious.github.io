@@ -1,19 +1,21 @@
 근육은 어떻게 힘을 낼까요? 💪
-1) 붙음: 굵은 실(미오신)의 작은 머리가 가는 실(액틴)을 붙잡습니다.
-2) 당김: 머리가 꺾이면서 가는 실을 가운데로 당깁니다.
-3) 놓음: 머리가 손을 놓고 실에서 떨어집니다.
-4) 뻗음: 다음 자리로 뻗어 다시 붙잡습니다.
-실 자체의 길이는 그대로이고 서로 미끄러져 들어갈 뿐입니다. 이 힘의 연료는 ATP이고, 수많은 머리가 노를 젓듯 함께 당겨 근육 전체가 짧아집니다.
+쉽게 말하면 아주 작은 줄다리기입니다.
+1) 붙음: 근육 속의 작은 손들(미오신)이 옆에 있는 줄(액틴)을 꽉 잡습니다.
+2) 당김: 손목을 꺾듯이 줄을 안쪽으로 당깁니다.
+3) 놓음: 손을 놓고 잠깐 떨어집니다.
+4) 뻗음: 더 앞쪽을 다시 잡습니다.
+수많은 손이 번갈아 당기면 줄이 서로 겹쳐 들어가면서 근육 전체가 짧아집니다. 줄 자체의 길이는 그대로입니다. 손을 움직이는 연료는 ATP입니다.
 그리고 이 원리는 1954년 두 연구팀이 각각 따로 밝혔는데, 두 팀 모두에 헉슬리라는 과학자가 있었습니다(앤드루 헉슬리와 휴 헉슬리).
 영상의 배속은 한 번 당기는 데 0.05초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
 
 HOW MUSCLES PULL 💪
 How do your muscles actually pull? 💪
-👉 Tiny heads on the thick filament (myosin) grab the thin one (actin)
-👉 The heads bend and pull it toward the center
-👉 They let go
-👉 They reach for the next spot and grab again
-The filaments don't shrink. They just slide past each other, powered by ATP, with countless heads rowing together.
+Think of it as a microscopic tug of war.
+👉 Tiny hands (myosin) grab a rope next to them (actin)
+👉 They bend at the wrist and pull the rope inward
+👉 They let go for a moment
+👉 They grab again, a little further along
+With countless hands taking turns, the ropes slide over each other and the whole muscle shortens. The ropes themselves don't shrink. The fuel for every pull is ATP.
 Plot twist: two separate teams worked this out in 1954, and each one had a scientist named Huxley (Andrew Huxley and Hugh Huxley) 🤯
 (Speed labels assume one pull takes 0.05 s. Simplified drawing.)
 
