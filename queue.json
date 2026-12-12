@@ -503,5 +503,13 @@
     "caption_file": "captions/ep002.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 85,
+    "title": "하품",
+    "video_url": "https://8bit-curious.github.io/videos/ep085_yawn_v1.mp4",
+    "caption_file": "captions/ep085.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
