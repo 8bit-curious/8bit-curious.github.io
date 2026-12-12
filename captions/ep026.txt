@@ -1,0 +1,29 @@
+장갑을 끼면 스마트폰 화면이 왜 안 눌릴까요? 📱
+1) 격자: 화면 속에는 눈에 안 보이는 투명한 전선이 격자로 깔려 있습니다.
+2) 전기: 전선이 만나는 곳마다 약한 전기가 모여 있습니다.
+3) 손끝: 전기가 통하는 손가락이 가까이 오면 그 자리의 전기장이 바뀌어 값이 조금 줄어듭니다.
+4) 위치: 칩이 어느 칸이 줄었는지 찾아 누른 자리를 알아냅니다.
+보통 장갑은 전기가 통하지 않아 변화가 생기지 않습니다(얇은 장갑이나 전도성 실이 든 장갑은 됩니다). 칸마다 따로 재기 때문에 여러 손가락도 한꺼번에 알아보고, 닿기 직전의 손가락도 느낄 수 있습니다.
+손가락으로 쓰는 터치스크린은 1965년에 처음 소개됐습니다.
+영상의 격자는 실제보다 훨씬 성기게 그렸습니다.
+
+HOW TOUCHSCREENS WORK 📱
+Why doesn't your phone respond when you wear gloves? 📱
+👉 Inside the screen there's an invisible grid of clear wires
+👉 Every spot where two wires cross holds a tiny bit of charge
+👉 Your finger conducts electricity, so when it gets close it changes the field and that spot's reading drops
+👉 A chip checks every crossing and finds exactly where it dropped
+Normal gloves are insulators, so nothing changes (thin gloves or ones with conductive thread can work). Because every crossing is measured separately, it tracks several fingers at once, and can even sense a finger just before it touches.
+Plot twist: the finger-driven touchscreen was first described back in 1965.
+(Real grids are far finer than drawn.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 투영 정전식 터치스크린은 도체 격자를 쓰고, 도체에 차례로 전압 펄스를 걸면 교차하는 도체와 전기적으로 결합한다. 손가락이나 전도성 펜이 가까이 오면 그 자리의 전기장이 바뀌어 교차점의 정전 용량이 줄어든다. 모든 교차점을 재면 하나 이상의 터치 위치를 알 수 있고, 화면에 닿지 않은 가까운 손가락도 감지할 수 있다. 정전식 화면은 장갑 같은 절연 물질을 사이에 두면 손가락을 감지하지 못하는 경우가 많다(얇은 장갑이나 전도성 실이 든 장갑은 가능). E.A. 존슨이 1965년 글에서 손가락으로 쓰는 정전식 터치스크린을 처음 설명했다: Wikipedia, Touchscreen
+
+#터치스크린 #스마트폰 #정전식 #장갑 #기계의원리 #과학상식 #touchscreen #smartphone #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
