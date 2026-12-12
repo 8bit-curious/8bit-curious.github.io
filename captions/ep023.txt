@@ -1,0 +1,29 @@
+헬리콥터는 날개가 도는데 몸통은 왜 안 돌까요? 🚁
+1) 회전: 엔진이 큰 날개를 돌리면 몸통은 그 반대 방향으로 밀립니다.
+2) 반동: 그대로 두면 몸통이 날개와 반대로 빙글빙글 돌아 버립니다.
+3) 꼬리: 그래서 꼬리 끝의 작은 날개가 옆으로 바람을 밀어냅니다.
+4) 균형: 두 힘이 딱 맞아서 몸통이 가만히 있습니다.
+조종사는 페달로 꼬리 날개의 힘을 바꿔 좌우로 방향을 틉니다. 엔진 힘의 약 10%가 꼬리 날개로 갑니다. 꼬리가 긴 것도 적은 힘으로 버티기 위해서입니다.
+그리고 큰 날개 둘을 서로 반대로 돌리면 힘이 상쇄돼 꼬리 날개가 필요 없습니다.
+영상은 위에서 내려다본 그림입니다.
+
+WHY HELICOPTERS HAVE TAILS 🚁
+The rotor spins like crazy, so why doesn't the helicopter's body spin too? 🚁
+👉 When the engine turns the big rotor, the body gets pushed the opposite way
+👉 Left alone, the whole body would spin around under the rotor
+👉 So a small rotor on the tail pushes air sideways
+👉 The two forces cancel and the body holds still
+Pilots use pedals to change the tail rotor's push and turn left or right. About 10% of engine power goes to it. The long tail is leverage: less force needed.
+Plot twist: spin two big rotors in opposite directions and you don't need a tail rotor at all.
+(Top-down view.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 주 회전 날개가 돌면 몸통에 반대 방향의 회전력(반작용 토크)이 걸린다. 꼬리 날개나 다른 장치가 없으면 헬리콥터는 주 날개와 반대 방향으로 계속 돈다. 꼬리 날개의 미는 힘은 무게 중심에서 먼 긴 팔 끝에 작용해 이 회전력을 상쇄한다. 조종사는 페달로 꼬리 날개 깃의 각도를 바꿔 기수 방향을 돌린다. 엔진 힘의 약 10%가 꼬리 날개로 간다. 같은 축에서 서로 반대로 도는 두 날개(동축 반전)나 앞뒤 두 날개(탠덤)는 회전력이 서로 상쇄돼 꼬리 날개가 필요 없다: Wikipedia, Tail rotor
+
+#헬리콥터 #꼬리날개 #작용반작용 #항공 #기계의원리 #과학상식 #helicopter #aviation #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
