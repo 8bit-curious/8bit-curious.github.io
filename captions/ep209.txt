@@ -1,0 +1,31 @@
+뜨거운 것을 만지면 우리는 얼마나 빨리 알까요? ⚡
+1) 자극: 뜨거운 자극이 오면 피부의 신경 끝이 반응합니다.
+2) 유입: 나트륨이 신경 안으로 쏟아져 들어오며 전기 신호가 생깁니다.
+3) 점프: 신경은 전선처럼 절연체로 감싸여 있는데, 신호는 절연된 구간을 건너뛰고 다음 마디에서 다시 생깁니다.
+4) 전달: 이렇게 마디에서 마디로 징검다리처럼 달립니다.
+절연된 빠른 신경에서는 1초에 약 100m, 절연이 없는 가는 신경에서는 1초에 0.5~2m입니다. 손끝에서 척수까지를 1m로 치면 약 0.01초면 닿습니다.
+그래서 뜨거운 것을 만지면 생각하기도 전에 척수가 먼저 손을 빼게 합니다.
+영상은 빠른 신경 1초에 100m, 거리 1m를 가정해 단순하게 그렸습니다.
+
+HOW FAST NERVES FIRE ⚡
+Touch something hot. How fast does your body know? ⚡
+👉 Heat triggers a nerve ending in your skin
+👉 Sodium rushes into the nerve and creates an electrical signal
+👉 Nerves are wrapped in insulation like wires. The signal skips the insulated stretch and fires again at the next gap
+👉 Gap to gap, like stepping stones
+Fast insulated nerves carry signals at about 100 m/s. Thin bare ones manage just 0.5 to 2 m/s. Call it 1 m from fingertip to spinal cord: that's about 0.01 s.
+Plot twist: that's why your spinal cord pulls your hand away before you even think about it 🔥
+(Simplified. Assumes a fast nerve at 100 m/s and a 1 m path.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 절연된(말이집) 신경 섬유 가운데 빠른 것은 1초에 80~120m, 절연이 없는 C 섬유는 1초에 0.5~2m로 신호를 전한다: Wikipedia, Nerve conduction velocity
+• 도약 전도는 활동 전위가 말이집 신경에서 랑비에 마디에서 다음 마디로 전해지는 것이다. 절연되지 않은 마디에서만 이온이 막을 드나들고, 나트륨이 마디로 쏟아져 들어오며 생긴 전기적 힘이 축삭 안의 이온을 밀어 다음 마디로 전해진다: Wikipedia, Saltatory conduction
+• 움츠림 반사는 몸을 해로운 자극에서 지키는 척수 반사다. 뜨거운 물체를 만지면 적극적으로 생각하지 않고도 손을 뺀다: Wikipedia, Withdrawal reflex
+
+#신경 #반사신경 #뇌과학 #몸의원리 #인체의신비 #과학상식 #nerves #neuroscience #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
