@@ -196,7 +196,7 @@ function card(i) {
 }
 
 const q = document.getElementById('q'), list = document.getElementById('list'), count = document.getElementById('count'), more = document.getElementById('more');
-const PAGE = 60; let shown = PAGE, rows = [];
+const PAGE = 60; let shown = PAGE, rows = [], reqList = [];
 function render() { shown = PAGE; filter(); }
 function filter() {
   const t = norm(q.value);
@@ -204,7 +204,11 @@ function filter() {
   const np = rows.filter(i => i.u).length;
   count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개';
   more.hidden = rows.length <= shown;
-  list.innerHTML = rows.length ? rows.slice(0, shown).map(card).join('')
+  // 검색어가 있으면 공개된 신청(접수·제작 예정)도 함께 보여 준다
+  const rq = t && cat === '전체' && !onlyPub ? reqList.filter(r => norm(r.q).includes(t)) : [];
+  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증</span><span>' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
+  if (rq.length) count.textContent += ' · 신청 ' + rq.length + '개';
+  list.innerHTML = rows.length || rq.length ? (() => { const v = rows.slice(0, shown), k = v.filter(i => i.u).length; return v.slice(0, k).map(card).join('') + rqHtml + v.slice(k).map(card).join(''); })()
     : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>한 줄로 신청하면 다음 편 후보에 올려요.</p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
 }
 chips.addEventListener('click', e => {
@@ -217,6 +221,7 @@ document.getElementById('op').addEventListener('change', e => { onlyPub = e.targ
 q.addEventListener('input', render);
 function showReqs(list) {
   list = list.filter(r => r && (r.s === '공개' || r.s === '제작 예정') && String(r.q || '').trim()).slice(0, 100);
+  reqList = list; if (q.value) filter();
   document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증</h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
 }
 function parseCsv(t) {
