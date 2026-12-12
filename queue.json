@@ -1039,5 +1039,13 @@
     "caption_file": "captions/ep095.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 140,
+    "title": "다시 자라는 간",
+    "video_url": "https://8bit-curious.github.io/videos/ep140_liver_v1.mp4",
+    "caption_file": "captions/ep140.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
