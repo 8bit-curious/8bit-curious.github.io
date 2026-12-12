@@ -1,0 +1,28 @@
+신호등은 왜 하필 빨강, 노랑, 초록일까요? 🚦
+1) 철도: 신호등 색은 1800년대 철도에서 왔습니다. 그때는 빨강이 정지, 하양이 출발, 초록이 주의였습니다.
+2) 흰빛: 문제는 하양이었습니다. 빨간 색유리가 빠지면 그냥 하얀빛이 보여서 '출발'로 잘못 읽힐 수 있었습니다.
+3) 교체: 그래서 하양을 없애고 초록을 출발로 옮겼습니다.
+4) 노랑: 주의 자리는 노랑이 맡았습니다. 도로에서는 1920년 디트로이트의 경찰관 윌리엄 포츠가 빨강, 노랑, 초록 신호등을 만들었습니다.
+빨강이 정지인 데에는 이유가 있습니다. 눈에 보이는 빛 가운데 파장이 가장 길어 멀리서도 잘 보입니다. 1935년에는 미국이 이 삼색을 표준으로 정했습니다.
+그리고 철도 신호는 지금도 도로와 반대로 초록이 위, 빨강이 아래인 경우가 많습니다.
+
+WHY RED, YELLOW, GREEN 🚦
+Why are traffic lights red, yellow and green? 🚦
+👉 The colors come from 1800s railroads, where red meant stop, white meant go and green meant caution
+👉 White was the problem: if a colored lens fell out, the bare white light looked like "go"
+👉 So white was dropped and green became go
+👉 Yellow took over caution. On roads, Detroit police officer William Potts built the red-yellow-green light in 1920
+Red has the longest wavelength of visible light, so it can be seen from farther away. In 1935 the US made the three colors standard.
+Plot twist: railway signals usually still put green on top and red at the bottom, the reverse of road lights.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 1800년대 철도에서는 빨강이 정지, 하양이 진행, 초록이 주의였다. 색 렌즈가 빠지면 흰빛이 보여 진행 신호로 잘못 읽힐 수 있어 하양을 없애고, 초록을 진행으로 옮기고 노랑을 주의로 더했다. 빨강은 파장이 가장 길어 더 먼 거리에서 보인다. 1920년 디트로이트의 경찰관 윌리엄 포츠가 빨강·노랑·초록 방식을 고안했고, 1935년 미국 연방도로청이 이 삼색을 의무화했다: Mental Floss, The Reason Traffic Lights Are Red, Yellow, and Green
+• 1920년 디트로이트의 윌리엄 포츠가 만든 네 방향 삼색 신호등이 빨강, 초록과 함께 황색 '주의' 등을 처음 넣은 설계다. 철도 신호는 대체로 초록이 위, 빨강이 아래로 도로 신호와 반대다: Wikipedia, Traffic light
+
+#신호등 #빨강노랑초록 #철도 #역사 #잡학 #과학상식 #trafficlight #history #railroad #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
