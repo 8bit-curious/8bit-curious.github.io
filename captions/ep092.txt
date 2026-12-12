@@ -1,0 +1,29 @@
+경매에서 이긴 사람이 왜 손해를 볼까요? 🔨
+(가정: 진짜 가치 10억 원인 유전, 다섯 사람이 5억~15억 원으로 짐작. 원리를 보여 주는 예시입니다.)
+1) 물건: 땅속 유전처럼 진짜 값을 아무도 정확히 모르는 물건이 있습니다.
+2) 짐작: 입찰자들은 저마다 값을 짐작해 가격을 써냅니다. 누구는 낮게, 누구는 높게 봅니다.
+3) 낙찰: 가장 높게 짐작한 사람이 이깁니다.
+4) 손해: 짐작들의 평균이 진짜 값에 가깝다면, 1등은 그보다 높게 본 사람입니다. 예시에서는 10억 원짜리에 15억 원을 냅니다.
+이것을 '승자의 저주'라고 부릅니다. 입찰자가 많을수록 누군가 크게 과대평가할 가능성이 커져 저주도 심해집니다.
+그래서 노련한 입찰자는 "내가 이겼다면 내 짐작이 높았다는 뜻"이라고 보고 일부러 짐작보다 낮게 써냅니다.
+
+THE WINNER'S CURSE 🔨
+Why do auction winners so often lose money? 🔨
+(Assumption: an oil field truly worth 10, five bidders guessing between 5 and 15. An example to show the idea.)
+👉 Nobody knows exactly what the item is worth
+👉 Each bidder makes a guess and bids it. Some guess low, some high
+👉 The highest guess wins
+👉 If the average guess is about right, the top guess is too high. Here the winner pays 15 for something worth 10
+That's the winner's curse. The more bidders there are, the more likely someone badly overestimates, so the curse gets worse.
+Plot twist: savvy bidders treat winning as bad news about the value, so they bid below their own guess on purpose.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 승자의 저주는 공통 가치 경매에서 일어날 수 있는 현상이다. 입찰자들은 물건의 가치를 저마다 추정하고, 가장 높게 추정한 사람이 낙찰받는다. 평균 입찰가가 정확하다면 최고 입찰자는 가치를 과대평가한 것이므로 낙찰자는 값을 더 치르기 쉽다. 실제 가치 1,000만 달러 유전에 500만~2,000만 달러의 추정이 나오는 예가 대표적이다. 입찰자가 많을수록 승자의 저주는 심해진다. 노련한 입찰자는 처음 추정보다 낮게 써내(bid shading) 이를 피한다: Wikipedia, Winner's curse
+
+#경매 #승자의저주 #경제상식 #돈의원리 #심리 #게임이론 #auction #winnerscurse #economics #gametheory #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

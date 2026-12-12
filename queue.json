@@ -999,5 +999,13 @@
     "caption_file": "captions/ep091.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 92,
+    "title": "승자의 저주",
+    "video_url": "https://8bit-curious.github.io/videos/ep092_auction_v1.mp4",
+    "caption_file": "captions/ep092.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
