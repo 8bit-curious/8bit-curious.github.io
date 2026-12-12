@@ -1,0 +1,29 @@
+비행기 엔진은 무엇을 밀어내서 앞으로 갈까요? ✈️
+1) 흡입: 앞의 큰 날개(팬)가 공기를 빨아들입니다.
+2) 압축: 압축기가 공기를 꾹꾹 눌러 담습니다.
+3) 연소: 연료를 뿌려 태우면 가스가 뜨겁게 부풉니다.
+4) 분출: 가스를 뒤로 세차게 뿜고, 그 반동으로 앞으로 나아갑니다.
+나가는 가스는 터빈을 돌리고, 터빈은 축으로 이어진 앞쪽 압축기와 팬을 돌립니다. 회전축은 1분에 수천 번 넘게 돕니다. 여객기 엔진(터보팬)은 가운데를 거치지 않고 옆길로 보낸 바람도 전체 힘의 30~70%를 냅니다.
+결국 엔진이 밀어내는 것은 공기입니다. 풍선을 불어서 놓으면 날아가는 것과 같은 원리입니다.
+영상은 터보팬 엔진을 단순하게 그린 것입니다.
+
+HOW A JET ENGINE WORKS ✈️
+What does a jet engine actually push against? ✈️
+👉 A big fan up front sucks in air
+👉 The compressor squeezes it tight
+👉 Fuel is sprayed in and burned, so the gas gets hot and expands
+👉 It blasts out the back, and the reaction pushes the plane forward
+On the way out, the gas spins a turbine, which drives the compressor and fan through a shaft at thousands of rpm. On airliners, the air that bypasses the core makes 30 to 70% of the thrust.
+So the engine pushes air. Same trick as a balloon you blow up and let go 🎈
+(Simplified turbofan.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 제트 엔진은 흡입구와 압축기로 공기를 압축하고, 연료와 섞어 연소실에서 태운 뒤, 뜨거운 고압 가스를 터빈과 노즐로 내보낸다. 압축기는 터빈이 돌린다. 유체 줄기를 뒤로 빠르게 뿜어내는 데 필요한 힘이 엔진을 앞으로 미는 추력이 된다. 회전부는 1분에 수천 번 넘게 돈다. 터보팬의 옆길(바이패스) 바람은 전체 추력의 30~70%를 낸다: Wikipedia, Jet engine
+
+#제트엔진 #비행기 #항공 #기계의원리 #과학상식 #jetengine #aviation #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

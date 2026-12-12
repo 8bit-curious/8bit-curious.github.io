@@ -511,5 +511,13 @@
     "caption_file": "captions/ep085.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 15,
+    "title": "제트 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep015_jet_v1.mp4",
+    "caption_file": "captions/ep015.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
