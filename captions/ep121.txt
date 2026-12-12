@@ -1,4 +1,5 @@
-가루 한 숟갈이 어떻게 물 한 컵을 머금을까요? 💧
+얇은 기저귀는 어떻게 그 많은 물을 머금을까요? 💧
+비밀은 기저귀 속에 든 흡수 가루(고흡수성 수지)입니다.
 1) 물: 흡수 가루의 알갱이는 긴 사슬이 그물처럼 엮인 구조입니다.
 2) 붙음: 물이 닿으면 물 분자가 사슬에 달라붙습니다.
 3) 팽창: 그물이 쭉 늘어나면서 알갱이가 부풉니다.
@@ -7,8 +8,9 @@
 그런데 소금물(0.9%)에서는 약 50배로 뚝 떨어집니다. 물속의 이온이 방해하기 때문입니다.
 영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다. 실제로 부푸는 데는 훨씬 오래 걸립니다.
 
-THE POWDER THAT DRINKS 💧
-How can a spoonful of powder hold a cup of water? 💧
+HOW DIAPERS HOLD WATER 💧
+How does a thin diaper hold so much water? 💧
+The secret is the absorbent powder inside (superabsorbent polymer).
 👉 Each grain is a net of long chains tied together
 👉 When water arrives, the water molecules stick to the chains
 👉 The net stretches and the grain swells
