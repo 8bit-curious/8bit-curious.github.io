@@ -1,0 +1,29 @@
+QR코드는 일부가 가려져도 왜 읽힐까요? 🔳
+1) 기준: 세 모서리의 큰 네모로 코드의 위치와 방향을 잡습니다.
+2) 칸: 검은 칸은 1, 흰 칸은 0. 칸 하나가 한 비트입니다.
+3) 여분: 진짜 정보 옆에 복구용 여분 정보를 함께 적어 둡니다.
+4) 복구: 일부가 가려지거나 지워져도 그 여분으로 계산해서 되살립니다.
+보통 수준(M)이면 15%까지 망가져도 읽힙니다. 그래서 가운데에 로고를 넣어도 읽힙니다. 가장 작은 QR코드는 가로세로 21칸입니다.
+그리고 QR코드는 원래 1994년 일본에서 자동차 부품을 관리하려고 만든 것입니다.
+영상의 QR은 실제로 읽히는 코드이고(내용: 8BIT CURIOUS), 구역 색은 단순하게 나눠 칠했습니다.
+
+HOW QR CODES WORK 🔳
+Why does a QR code still scan when part of it is covered? 🔳
+👉 The three big corner squares tell the scanner where the code is and which way is up
+👉 Black is 1, white is 0. Every little square is one bit
+👉 Next to the real data, the code stores extra backup data
+👉 If part gets covered or scratched, math rebuilds the missing piece from that backup
+At the common level (M), up to 15% can be damaged and it still reads. That's why a logo can sit in the middle. The smallest QR is 21 by 21 squares.
+Plot twist: it was invented in 1994 in Japan to track car parts 🚗
+(The QR in the video really scans. Region colors are simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• QR코드는 1994년 일본 덴소 웨이브의 하라 마사히로가 자동차 부품 표시용으로 발명했다. 칸은 흰색(0)과 검은색(1)이며, 판독기는 왼쪽 위, 오른쪽 위, 왼쪽 아래 모서리의 위치 찾기 무늬 세 개로 코드를 찾는다. 오류 정정 수준 L은 데이터의 7%, 수준 M은 15%를 복구할 수 있다. 오류 정정 덕분에 색이나 로고를 코드 안에 넣어도 읽힌다. 버전 1은 21x21칸이고 한 변의 칸 수는 4 x 버전 + 17이다: Wikipedia, QR code
+
+#QR코드 #큐알코드 #오류정정 #생활과학 #기계의원리 #과학상식 #qrcode #tech #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
