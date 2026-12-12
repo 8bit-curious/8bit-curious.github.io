@@ -1,5 +1,7 @@
 name: Publish reel
 
+# 정시 실행은 외부 크론(cron-job.org)이 workflow_dispatch(source=cron)로 호출한다.
+# 아래 GitHub schedule은 예비용. 어느 쪽이 먼저 돌든 slot_guard가 시간대(1·7·13·19시 KST)당 1편만 올린다.
 on:
   schedule:
     - cron: "17 16 * * *"   # 01:17 KST 시작(+0~20분 지연). 하루 4회, 6시간마다
@@ -15,6 +17,10 @@ on:
       only_no:
         description: "특정 번호만 올리기 (비우면 다음 차례)"
         required: false
+      source:
+        description: "cron = 외부 크론 정기 실행(지연 + 중복 방지 적용). 손으로 돌릴 땐 비워 두기"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -29,24 +35,37 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Random delay (scheduled runs only, 0 to 20 minutes)
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.source == 'cron'
         run: |
           D=$((RANDOM % 1200))
           echo "Waiting $D seconds"
           sleep $D
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: One reel per slot (scheduled runs only)
+        id: guard
+        if: github.event_name == 'schedule' || inputs.source == 'cron'
+        run: python3 -I .github/scripts/slot_guard.py guard
       - name: Publish next reel
+        if: steps.guard.outputs.skip != 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
           ONLY_NO: ${{ inputs.only_no }}
         run: python3 publish.py
       - name: Save result
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           if [ -n "$(git status --porcelain posted.json)" ]; then
             git config user.name "8bit-curious-bot"
             git config user.email "actions@users.noreply.github.com"
             git add posted.json
             git commit -m "Record published reel"
-            git push
+            # 다른 작업이 main에 자주 푸시하므로, 밀리면 최신본 위에 다시 얹어 최대 6번 재시도
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              sleep $((i * 10))
+            done
+            echo "posted.json push failed" ; exit 1
           fi
