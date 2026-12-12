@@ -887,5 +887,13 @@
     "caption_file": "captions/ep135.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 65,
+    "title": "밀물과 썰물",
+    "video_url": "https://8bit-curious.github.io/videos/ep065_tide_v1.mp4",
+    "caption_file": "captions/ep065.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

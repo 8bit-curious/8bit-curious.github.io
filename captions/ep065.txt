@@ -1,0 +1,29 @@
+바닷물은 왜 하루에 두 번 오르내릴까요? 🌊
+1) 달: 달의 중력이 지구와 바다를 끌어당깁니다.
+2) 앞쪽: 달에 가까운 쪽 바다는 더 세게 끌려 달 쪽으로 부풉니다.
+3) 뒤쪽: 달에서 먼 쪽 바다는 덜 끌려서 뒤에 남듯 반대쪽으로 부풉니다. 그래서 부푼 곳이 두 군데입니다.
+4) 자전: 지구가 하루에 한 바퀴 돌면서 이 두 곳을 차례로 지나갑니다. 그래서 밀물이 두 번 옵니다.
+밀물 간격은 정확히 12시간이 아니라 약 12시간 25분입니다. 달도 같은 방향으로 돌고 있어서 지구가 조금 더 돌아야 하기 때문입니다.
+해도 바다를 끌어당기는데 그 힘은 달의 46%쯤입니다. 해와 달이 한 줄에 서는 초승과 보름에는 힘이 합쳐져 밀물이 더 커집니다.
+영상의 크기와 거리는 과장한 것이고, 실제 바다는 지형에 따라 더 복잡하게 움직입니다.
+
+HOW TIDES WORK 🌊
+Why does the sea rise and fall twice a day? 🌊
+👉 The Moon's gravity pulls on Earth and its oceans
+👉 Water on the near side gets pulled harder and bulges toward the Moon
+👉 Water on the far side gets pulled less, so it's kind of left behind and bulges the other way
+👉 Earth spins through both bulges once a day, so you get two high tides
+They come about 12 h 25 min apart, not exactly 12 h, because the Moon is moving along its orbit too.
+Plot twist: the Sun pulls as well, about 46% as strongly as the Moon. When the Sun and Moon line up (new and full moon), the tides get bigger.
+(Sizes and distances are exaggerated. Real coastlines make it messier.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 달의 중력은 지구의 가까운 쪽을 먼 쪽보다 더 세게 당겨 지구와 달을 잇는 선을 따라 지구를 살짝 잡아 늘이고, 바다는 달 쪽과 반대쪽으로 부푼다. 지구가 자전하며 이 두 부푼 곳을 지나 대부분의 곳에서 하루 두 번 밀물이 온다. 달이 하늘의 같은 자리로 돌아오는 데 약 24시간 50분이 걸려 주된 주기는 약 12시간 25.2분이다. 해의 기조력은 달의 46%이며, 초승과 보름에 해와 달이 한 줄에 서면 조차가 가장 큰 사리가 된다: Wikipedia, Tide
+
+#밀물 #썰물 #달 #바다 #조석 #과학상식 #tides #moon #ocean #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
