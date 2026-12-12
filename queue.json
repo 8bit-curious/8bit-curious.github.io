@@ -583,5 +583,13 @@
     "caption_file": "captions/ep021.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 22,
+    "title": "에스컬레이터",
+    "video_url": "https://8bit-curious.github.io/videos/ep022_escalator_v1.mp4",
+    "caption_file": "captions/ep022.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

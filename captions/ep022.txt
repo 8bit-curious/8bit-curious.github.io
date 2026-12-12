@@ -1,0 +1,29 @@
+에스컬레이터 계단은 어디로 사라질까요? 🛗
+1) 고리: 계단은 사슬로 하나로 이어진 커다란 고리입니다.
+2) 모터: 위쪽에 숨은 모터가 톱니로 사슬을 끌어 올립니다.
+3) 레일: 앞바퀴와 뒷바퀴가 서로 다른 레일을 타서, 경사에서도 발판은 늘 수평입니다.
+4) 납작: 끝에서는 두 레일이 모여 계단이 납작해지고, 바닥 밑으로 들어갑니다.
+밑으로 돌아간 계단은 아래에서 다시 나옵니다. 손잡이도 같은 톱니에 이어져 같은 속도로 돕니다. 속도는 보통 1초에 0.3~0.9m입니다.
+그리고 처음으로 작동한 에스컬레이터는 1896년 뉴욕 코니아일랜드 바닷가에 설치됐습니다.
+영상은 속을 단순하게 그렸습니다.
+
+HOW ESCALATORS WORK 🛗
+Where do escalator steps go when they vanish? 🤔
+👉 The steps are all linked by a chain into one giant loop
+👉 A hidden motor at the top pulls that chain with a gear
+👉 Front and rear wheels ride on separate tracks, so every step stays level on the slope
+👉 At the ends the tracks meet, the steps flatten out and slide under the floor
+Then they travel back underneath and pop out again at the bottom. The handrail runs off the same gear, so it matches the speed: usually 0.3 to 0.9 m per second.
+Plot twist: the first working escalator was set up in 1896 at Coney Island, New York 🎡
+(A simplified cutaway.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 에스컬레이터의 계단은 닫힌 고리를 이루는 이어진 금속 사슬로 연결돼 있다. 한 레일은 앞바퀴를, 다른 레일은 뒷바퀴를 이끌어 경사 구간에서 계단 모양이 되고, 위와 아래 끝에서는 두 레일이 모여 계단이 납작해진다. 빗살 판이 계단과 바닥 사이 틈을 줄인다. 계단은 구조물 아래쪽을 따라 되돌아온다. 위쪽 승강장에 모터와 주 구동 톱니가, 아래쪽에 되돌림 톱니가 있다. 손잡이는 주 구동 톱니와 이어진 사슬로 끌려 계단과 같은 속도로 움직인다. 기울기는 보통 30도 또는 35도, 속도는 0.3~0.9 m/s. 제시 리노가 처음으로 작동하는 에스컬레이터를 만들어 1896년 뉴욕 코니아일랜드의 부두 옆에 설치했다: Wikipedia, Escalator
+
+#에스컬레이터 #계단 #생활과학 #기계의원리 #과학상식 #escalator #engineering #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
