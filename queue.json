@@ -51,16 +51,18 @@
   {
     "no": 8,
     "title": "스피커",
-    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker_v2.mp4",
     "caption_file": "captions/ep008.txt",
-    "approved": true
+    "approved": true,
+    "detail": 2
   },
   {
     "no": 12,
     "title": "하드디스크",
-    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v2.mp4",
     "caption_file": "captions/ep012.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 13,
@@ -73,9 +75,10 @@
   {
     "no": 14,
     "title": "디젤 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v2.mp4",
     "caption_file": "captions/ep014.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 24,
@@ -88,23 +91,26 @@
   {
     "no": 29,
     "title": "노이즈 캔슬링",
-    "video_url": "https://8bit-curious.github.io/videos/ep029_noisecancel.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep029_noisecancel_v2.mp4",
     "caption_file": "captions/ep029.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 31,
     "title": "리모컨",
-    "video_url": "https://8bit-curious.github.io/videos/ep031_remote.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep031_remote_v2.mp4",
     "caption_file": "captions/ep031.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 33,
     "title": "형광등",
-    "video_url": "https://8bit-curious.github.io/videos/ep033_fluorescent.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep033_fluorescent_v2.mp4",
     "caption_file": "captions/ep033.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 38,
@@ -141,22 +147,25 @@
   {
     "no": 73,
     "title": "벌새",
-    "video_url": "https://8bit-curious.github.io/videos/ep073_hummingbird.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep073_hummingbird_v2.mp4",
     "caption_file": "captions/ep073.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 74,
     "title": "딱총새우",
-    "video_url": "https://8bit-curious.github.io/videos/ep074_shrimp.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep074_shrimp_v2.mp4",
     "caption_file": "captions/ep074.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   },
   {
     "no": 184,
     "title": "2행정 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v2.mp4",
     "caption_file": "captions/ep184.txt",
-    "approved": false
+    "approved": false,
+    "detail": 2
   }
 ]
