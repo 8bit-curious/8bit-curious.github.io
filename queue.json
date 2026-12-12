@@ -12,20 +12,20 @@
     "title": "재봉틀",
     "video_url": "https://8bit-curious.github.io/videos/ep003_sewing.mp4",
     "caption_file": "captions/ep003.txt",
-    "approved": false
+    "approved": true
   },
   {
     "no": 4,
     "title": "기계식 시계",
     "video_url": "https://8bit-curious.github.io/videos/ep004_watch.mp4",
     "caption_file": "captions/ep004.txt",
-    "approved": false
+    "approved": true
   },
   {
     "no": 8,
     "title": "스피커",
     "video_url": "https://8bit-curious.github.io/videos/ep008_speaker.mp4",
     "caption_file": "captions/ep008.txt",
-    "approved": false
+    "approved": true
   }
 ]
