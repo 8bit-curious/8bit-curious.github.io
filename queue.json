@@ -455,5 +455,13 @@
     "caption_file": "captions/ep226.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 227,
+    "title": "메트로놈",
+    "video_url": "https://8bit-curious.github.io/videos/ep227_metronome_v1.mp4",
+    "caption_file": "captions/ep227.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
