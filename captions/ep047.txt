@@ -1,0 +1,29 @@
+압력밥솥은 왜 더 빨리 익을까요? 🍚
+1) 밀폐: 뚜껑과 고무 패킹이 김(수증기)이 새지 않게 꽉 가둡니다.
+2) 압력: 갇힌 김이 쌓이면서 솥 안의 압력이 올라갑니다.
+3) 온도: 압력이 높으면 물의 끓는점이 올라갑니다. 바깥보다 약 1기압 높을 때 물은 121도까지 뜨거워집니다.
+4) 추: 넘치는 압력은 추가 들썩이면서 조금씩 빼 줍니다.
+더 뜨거운 물과 김으로 익히니까 조리 시간이 보통의 3분의 1 정도로 줄어듭니다. 기압이 낮아 물이 낮은 온도에서 끓는 높은 산에서 특히 쓸모가 있고, 추가 막히면 안전밸브가 대신 김을 뺍니다.
+그리고 압력솥의 원조는 1679년 드니 파팽이 만든 증기 찜통입니다.
+영상은 밥솥을 자른 단면을 단순하게 그린 것입니다.
+
+HOW PRESSURE COOKERS WORK 🍚
+Why does a pressure cooker cook so much faster? 🍚
+👉 The lid and its rubber gasket seal the steam inside
+👉 Trapped steam piles up and the pressure rises
+👉 Higher pressure raises water's boiling point: at about 1 bar above normal, water gets to 121 C
+👉 Extra pressure is let out a little at a time by the jiggling weight
+Hotter water and steam cook food in roughly a third of the usual time. It's especially handy at high altitude, where thin air makes water boil cooler. If the weight clogs, a safety valve takes over.
+Plot twist: the ancestor of this pot is Denis Papin's steam digester from 1679.
+(Cutaway view, simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 밀폐된 압력솥에서는 물이 끓으면서 생긴 증기가 갇혀 압력이 올라간다. 물의 끓는점은 압력이 높을수록 올라가며, 대기압보다 15psi(약 1바) 높은 압력에서 물은 121도에서 끓는다. 조리 시간은 보통 일반 조리법의 3분의 1로 줄일 수 있다. 무게추는 증기 압력에 들려 넘치는 압력을 내보내고, 패킹은 뚜껑과 솥 사이로 공기나 증기가 새지 않게 막는다. 조절 장치가 막히면 안전밸브가 증기가 빠질 예비 통로가 된다. 압력솥은 높은 곳의 낮은 기압을 보완하는 데 쓸 수 있다. 1679년 프랑스 물리학자 드니 파팽이 증기 찜통(스팀 다이제스터)을 발명했다: Wikipedia, Pressure cooker
+
+#압력밥솥 #압력솥 #끓는점 #밥 #기계의원리 #과학상식 #pressurecooker #boilingpoint #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
