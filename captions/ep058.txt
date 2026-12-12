@@ -1,0 +1,30 @@
+얼음 위는 왜 미끄러울까요? ⛸️
+1) 얼음: 얼음 속 물 분자는 서로를 꽉 붙잡고 줄지어 있습니다.
+2) 겉면: 그런데 맨 위 분자는 위쪽에 붙잡을 짝이 없어서 헐겁습니다. 그래서 겉면은 반쯤 물 같은 아주 얇은 층이 됩니다.
+3) 마찰: 스케이트 날이 스치면 마찰열이 생겨 얼음을 조금 더 녹입니다.
+4) 물막: 우리는 이 얇은 물막 위를 미끄러지는 것입니다. 영하 10도쯤에서 겉면 층은 나노미터 두께라고 합니다.
+"날이 눌러서 얼음이 녹는다"는 오래된 설명은 영하 4도 아래에서는 맞지 않습니다. 실제 피겨 링크 얼음은 영하 5.5도쯤으로 더 차갑습니다.
+겉면 층과 마찰열 중 무엇이 더 큰 이유인지는 과학자들이 아직도 연구하고 있습니다.
+영상의 분자는 크게 과장해 단순하게 그린 것입니다.
+
+WHY ICE IS SLIPPERY ⛸️
+Why is ice so slippery? ⛸️
+👉 Inside ice, water molecules hold each other in a tight grid
+👉 The top layer has no partners above, so it stays loose, kind of half liquid
+👉 A sliding blade adds friction heat and melts a little more
+👉 So you are gliding on a super thin film of water (only nanometers thick at around -10 C)
+The old "pressure melts the ice" story fails below -4 C, and figure skating rinks are kept even colder, around -5.5 C.
+Plot twist: which effect matters most is still debated by scientists.
+(Molecules are drawn hugely oversized and simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 압력으로 얼음이 녹는다는 19세기 설명대로라면 영하 4도 아래에서는 스케이트를 탈 수 없어야 하지만, 피겨 스케이팅에 알맞은 얼음 온도는 영하 5.5도, 아이스하키는 영하 9도다. 마찰열이 얼음을 녹인다는 설명(1939년 보든과 휴스)과 겉면 분자가 아래 얼음과 제대로 결합하지 못해 반쯤 액체로 남는다는 설명이 있으며, 마찰 원리는 아직 연구가 진행 중이다: Wikipedia, Ice
+• 얼음 겉면에는 압력과 관계없이 얇은 막이 생기며(표면 녹음), 영하 10도 부근에서 그 두께는 나노미터 수준이다. 압력, 표면 녹음, 마찰이 모두 기여할 수 있고 표면 녹음과 마찰 중 무엇이 주된 원인인지는 논쟁이 이어지고 있다: Wikipedia, Premelting
+
+#얼음 #스케이트 #겨울 #마찰 #생활과학 #과학상식 #ice #slippery #iceskating #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

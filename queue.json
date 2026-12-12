@@ -831,5 +831,13 @@
     "caption_file": "captions/ep057.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 58,
+    "title": "얼음이 미끄러운 이유",
+    "video_url": "https://8bit-curious.github.io/videos/ep058_ice_v1.mp4",
+    "caption_file": "captions/ep058.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
