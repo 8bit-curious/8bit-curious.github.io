@@ -1,0 +1,29 @@
+줄 하나에서 어떻게 소리가 날까요? 🎸
+1) 휘어: 튕긴 줄이 한쪽으로 휘어집니다.
+2) 복원: 팽팽한 힘이 줄을 제자리로 당깁니다.
+3) 넘김: 힘이 남아 반대쪽까지 넘어갑니다.
+4) 복귀: 다시 돌아오면 한 번의 떨림입니다.
+이 떨림이 1초에 110번 반복되면 기타 5번 줄의 낮은 '라' 음이 됩니다. 줄이 팽팽할수록 빨리 떨려 높은 음이 나고, 굵고 무거운 줄은 느리게 떨려 낮은 음이 납니다. 1636년 메르센이 정리한 법칙입니다.
+그리고 줄 길이를 절반으로 누르면 떨림이 딱 2배 빨라져 한 옥타브 위 음이 납니다.
+영상의 줄 움직임은 실제보다 크게 그렸습니다.
+
+HOW A STRING SINGS 🎸
+How does one string make music? 🎸
+👉 A plucked string bends to one side
+👉 Tension pulls it back
+👉 It overshoots to the other side
+👉 It comes back again, and that's one vibration
+Do that 110 times a second and you hear the low A of a guitar's 5th string. Tighter strings vibrate faster (higher notes), heavier strings slower (lower notes). Mersenne worked this out in 1636.
+Plot twist: press the string at half its length and it vibrates exactly twice as fast, one octave up 🤯
+(String movement is exaggerated in the drawing.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 메르센의 법칙: 팽팽한 줄의 고유 진동수는 줄 길이에 반비례하고, 당기는 힘의 제곱근에 비례하며, 길이당 질량의 제곱근에 반비례한다. 프랑스의 수학자이자 음악 이론가 마랭 메르센이 1636년 '보편 화음론'에서 제시했다. 다른 조건이 같을 때 길이를 절반으로 하면 한 옥타브(2 대 1) 위 음이 된다: Wikipedia, Mersenne's laws
+
+#기타 #소리의원리 #진동 #과학상식 #음악 #guitar #physics #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
