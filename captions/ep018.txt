@@ -1,0 +1,29 @@
+기어를 바꾸면 왜 페달이 가벼워질까요? 🚲
+1) 밟기: 페달이 앞 톱니를 한 바퀴 돌리면
+2) 체인: 체인이 앞 톱니의 톱니 수(예: 36개)만큼 당겨집니다.
+3) 톱니: 뒤 톱니가 12개라면 36 ÷ 12 = 3, 뒷바퀴가 세 바퀴나 돕니다.
+4) 바퀴: 한 번 밟아 멀리 가지만 그만큼 힘이 듭니다.
+뒤 톱니를 36개짜리로 바꾸면 페달 한 바퀴에 뒷바퀴도 딱 한 바퀴만 돕니다. 조금씩 가는 대신 페달이 가벼워집니다.
+그래서 빨리 달릴 때는 작은 뒤 톱니, 오르막에서는 큰 뒤 톱니를 씁니다.
+영상의 톱니 수(앞 36, 뒤 12와 36)는 예시이고, 1분에 80번 밟는 속도를 가정했습니다.
+
+HOW BIKE GEARS WORK 🚲
+Why does pedaling get easier when you shift gears? 🚲
+👉 One turn of the pedals spins the front chainring once
+👉 That pulls the chain by the chainring's tooth count, say 36 teeth
+👉 With a 12-tooth cog in back, 36 ÷ 12 = 3. The rear wheel spins three times
+👉 You go far per pedal stroke, but it takes more force
+Switch to a 36-tooth cog and one pedal turn gives exactly one wheel turn. Less distance, much lighter pedal.
+So: small cog for speed, big cog for hills ⛰️
+(Tooth counts are an example. Assumes pedaling at 80 rpm.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 체인 구동 자전거의 기어비는 앞 톱니(체인링)의 톱니 수를 뒤 톱니(스프로킷)의 톱니 수로 나눈 값이다. 낮은 기어(작은 앞 톱니나 큰 뒤 톱니)는 더 적은 힘으로 밟지만 더 빨리 밟아야 한다. '전개 거리'는 페달 한 바퀴에 자전거가 나아가는 거리다: Wikipedia, Bicycle gearing
+
+#자전거 #기어 #변속기 #생활과학 #기계의원리 #과학상식 #cycling #bikegears #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
