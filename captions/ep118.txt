@@ -1,0 +1,31 @@
+달군 팬에 물을 튀기면 왜 구슬처럼 굴러다닐까요? 🍳
+1) 닿음: 물방울이 아주 뜨거운 팬에 닿습니다.
+2) 증기: 닿는 순간 물방울의 아랫면이 수증기로 변합니다.
+3) 뜸: 이 증기 막이 물방울을 살짝 띄워 올립니다.
+4) 미끌: 팬에 직접 닿지 않으니 구슬처럼 미끄러져 다닙니다.
+증기 막이 열을 막아 주기 때문에 물방울은 오히려 천천히 마릅니다. 물은 약 193도부터 이런 일이 생깁니다.
+그래서 168도에서는 거의 바로 증발한 물방울이 202도에서는 152초나 버텼다는 기록이 있습니다. 더 뜨거운데 더 오래 남는 셈입니다.
+이 현상은 1756년 독일 의사 라이덴프로스트가 관찰해 그의 이름이 붙었습니다. 달군 팬은 위험하니 따라 하실 때는 조심하세요.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+
+WHY DROPS DANCE ON PANS 🍳
+Why do water drops dance on a hot pan? 🍳
+👉 A drop lands on a very hot pan
+👉 Its underside instantly turns to steam
+👉 That steam layer lifts the drop
+👉 With no contact, it skates around like a bead
+The steam layer also insulates the drop, so it actually dries slower. For water this starts at about 193°C.
+Plot twist: a drop that vanished almost at once at 168°C lasted 152 seconds at 202°C. Hotter pan, longer life 🤯
+It is called the Leidenfrost effect, after the German doctor who described it in 1756. Careful with hot pans.
+(Speed labels assume the scene takes half a second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 라이덴프로스트 효과는 액체가 끓는점보다 훨씬 뜨거운 표면 가까이에서 단열 구실을 하는 증기 층을 만들어 빨리 끓지 않게 되는 현상이다. 방울은 표면에 직접 닿지 않고 그 위에 떠 있다. 요리할 때 달군 팬에 물을 뿌리면 흔히 볼 수 있는데, 물방울이 작은 공처럼 뭉쳐 이리저리 미끄러진다. 물의 라이덴프로스트 점은 약 193도다. 그보다 낮은 온도에서는 물방울이 치익 소리를 내며 빨리 증발한다. 168도에서 거의 바로 증발한 물방울이 202도에서는 152초 동안 남아 있었다는 기록이 있다. 1756년 독일 의사 요한 고틀로프 라이덴프로스트가 관찰했다: Wikipedia, Leidenfrost effect
+
+#라이덴프로스트 #물방울 #프라이팬 #요리과학 #과학상식 #leidenfrost #kitchenscience #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
