@@ -1,0 +1,31 @@
+우리 몸속에 1초에 150번 도는 모터가 있다는 사실, 알고 계셨나요? ⚙️
+1) 유입: 막 한쪽에 쌓인 양성자(수소 이온)가 모터로 흘러듭니다.
+2) 회전: 그 힘으로 고리와 가운데 축이 돕니다.
+3) 조임: 축이 머리 속 주머니를 눌러 조입니다.
+4) 완성: 재료(ADP와 인산)가 붙어서 ATP 한 개가 나옵니다.
+이 모터의 이름은 ATP 합성 효소. 세포 속 발전소인 미토콘드리아의 막에 박혀 있고, 가운데 축은 1초에 약 150바퀴 돕니다. 주머니가 3개라서 3분의 1바퀴씩 끊어 돕니다.
+반대로 ATP를 써서 스스로 돌 수도 있습니다.
+영상의 한 주기는 3분의 1바퀴이고, 구조는 단순하게 그렸습니다.
+
+THE MOTOR IN YOUR CELLS ⚙️
+There's a motor inside you spinning 150 times a second ⚙️
+👉 Protons piled up on one side of a membrane flow into the motor
+👉 That flow turns a ring and a central axle
+👉 The axle squeezes a pocket in the head
+👉 The parts (ADP + phosphate) snap together into one ATP
+It's called ATP synthase. It sits in the membrane of your mitochondria, and the axle turns about 150 times a second, in 120° steps because the head has 3 pockets.
+Plot twist: it can also run the other way, spinning ON ATP 🤯
+(One cycle here is a third of a turn. Structure is simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 미토콘드리아의 ATP 합성 효소는 안쪽 막에 있고, 양성자 구동력을 회전 방식으로 ATP 합성에 연결한다. ATP를 만들 때 가운데 회전축은 1초에 약 150번 돈다: MRC Mitochondrial Biology Unit, ATP synthase
+• 양성자가 통로를 지나며 고리를 돌린다. 회전은 머리의 반응 자리 3곳에 맞춰 120도씩 끊어진다. 머리 부분은 한 바퀴에 ATP 3개를 분해하며 ATP의 힘으로도 돈다: Proton-driven rotation of FoF1 (PMC4629669)
+• 양성자가 모터를 지나며 둥근 회전자를 돌리고, 회전자가 축을 돌리면 머리 부분이 발전기가 되어 ATP를 만든다: PDB-101 Molecule of the Month, ATP Synthase
+
+#ATP #미토콘드리아 #세포 #인체 #과학상식 #atpsynthase #biology #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
