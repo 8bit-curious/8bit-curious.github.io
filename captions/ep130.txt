@@ -1,0 +1,29 @@
+햇빛을 쬐면 피부에서 무슨 일이 생길까요? ☀️
+1) 햇빛: 햇빛 속 자외선B가 피부 속으로 들어옵니다.
+2) 변신: 피부 속에 있던 재료(7-디하이드로콜레스테롤)가 변해 비타민 D3가 됩니다.
+3) 가공: 비타민 D3는 간과 콩팥을 차례로 거치며 실제로 일하는 형태로 바뀝니다.
+4) 흡수: 그렇게 만들어진 활성형은 장에서 칼슘을 더 잘 흡수하게 돕습니다.
+자외선B의 파장은 290~315nm입니다. 겨울이 긴 고위도 지역에서는 겨울 끝에 혈중 수치가 여름 끝보다 낮아질 수 있습니다. 비타민 D는 뼈의 형성과 유지에 필요합니다.
+그리고 유리창은 자외선B를 거의 다 막습니다. 창가에서 쬐는 햇빛으로는 이 과정이 거의 일어나지 않습니다.
+몸속 경로를 단순하게 그린 그림이며, 일반적인 원리 설명입니다.
+
+HOW SKIN MAKES VITAMIN D ☀️
+What actually happens in your skin when the sun hits it? ☀️
+👉 UVB in sunlight sinks into your skin
+👉 A molecule already sitting there (7-dehydrocholesterol) turns into vitamin D3
+👉 The liver, then the kidneys, convert it into its active form
+👉 That active form helps your gut absorb more calcium
+UVB means wavelengths of 290 to 315 nm. In high-latitude places, blood levels can be lower at the end of winter than at the end of summer. Vitamin D is needed to build and maintain bones.
+Plot twist: window glass blocks almost all UVB, so sunlight through a window barely runs this process.
+(Simplified diagram. General science, not medical advice.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 피부의 7-디하이드로콜레스테롤이 파장 290~315nm의 자외선B와 반응해 프리비타민 D3가 되고, 이것이 저절로 비타민 D3(콜레칼시페롤)로 바뀐다. 콜레칼시페롤은 간에서 칼시페디올로, 다시 콩팥에서 생물학적 활성형인 칼시트리올로 바뀐다. 비타민 D는 장의 칼슘 흡수를 늘리는 일을 맡는다. 유리가 자외선B를 거의 완전히 막기 때문에 창문을 통과한 빛으로는 부족하다. 고위도 지역에서는 겨울 끝 혈중 농도가 여름 끝보다 3분의 1에서 절반까지 낮을 수 있다: Wikipedia, Vitamin D
+
+#비타민D #햇빛 #자외선 #뼈 #몸의원리 #과학상식 #vitamind #sunlight #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
