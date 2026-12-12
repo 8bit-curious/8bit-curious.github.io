@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""8BIT CURIOUS reel publisher. One run publishes at most one reel.
+
+Reads queue.json, skips anything already in posted.json, and publishes the
+first item that is approved and whose date (KST) is today or earlier.
+The access token comes from the IG_TOKEN environment variable only.
+"""
+import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+API = os.environ.get("IG_API", "https://graph.facebook.com/v23.0")
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841438948005940")
+TOKEN = os.environ.get("IG_TOKEN", "")
+DRY = os.environ.get("DRY_RUN", "false").lower() == "true"
+ONLY = os.environ.get("ONLY_NO", "").strip()
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def call(method, path, params=None):
+    params = dict(params or {})
+    url = f"{API}/{path}"
+    data = None
+    if method == "GET":
+        if params:
+            url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, method=method)
+    req.add_header("Authorization", f"Bearer {TOKEN}")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace").replace(TOKEN, "***") if TOKEN else e.read().decode()
+        sys.exit(f"API error {e.code} on {method} {path}: {body}")
+
+
+def main():
+    queue = json.load(open("queue.json", encoding="utf-8"))
+    posted = json.load(open("posted.json", encoding="utf-8")) if os.path.exists("posted.json") else {}
+    today = datetime.datetime.now(KST).date().isoformat()
+    item = None
+    for q in queue:
+        no = str(q["no"])
+        if no in posted:
+            continue
+        if ONLY and no != ONLY:
+            continue
+        if not q.get("approved"):
+            continue
+        if q.get("date") and q["date"] > today:
+            continue
+        item = q
+        break
+    if not item:
+        print("Nothing to publish.")
+        return
+    caption = open(item["caption_file"], encoding="utf-8").read().strip()
+    print(f"Next: #{item['no']} {item['title']} -> {item['video_url']}")
+    try:
+        head = urllib.request.Request(item["video_url"], method="HEAD")
+        with urllib.request.urlopen(head, timeout=30) as r:
+            print("Video URL OK:", r.status, r.headers.get("Content-Type"), r.headers.get("Content-Length"))
+    except Exception as e:
+        sys.exit(f"Video URL is not reachable yet: {e}")
+    if DRY:
+        me = call("GET", IG_USER_ID, {"fields": "username"})
+        print(f"Dry run OK. Token works for @{me.get('username')}. Caption length {len(caption)}.")
+        return
+    if not TOKEN:
+        sys.exit("IG_TOKEN secret is missing.")
+    box = call("POST", f"{IG_USER_ID}/media", {
+        "media_type": "REELS", "video_url": item["video_url"],
+        "caption": caption, "share_to_feed": "true"})
+    cid = box["id"]
+    for _ in range(20):
+        time.sleep(30)
+        st = call("GET", cid, {"fields": "status_code,status"})
+        print("status:", st.get("status_code"))
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            sys.exit(f"Container failed: {st}")
+    else:
+        sys.exit("Timed out waiting for the video to process.")
+    media = call("POST", f"{IG_USER_ID}/media_publish", {"creation_id": cid})
+    link = call("GET", media["id"], {"fields": "permalink"}).get("permalink", "")
+    posted[str(item["no"])] = {"title": item["title"], "permalink": link, "date": today,
+                               "published_at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
+    json.dump(posted, open("posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print("Published:", link)
+
+
+if __name__ == "__main__":
+    main()

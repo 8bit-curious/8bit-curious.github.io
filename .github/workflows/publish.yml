@@ -1,0 +1,45 @@
+name: Publish reel
+
+on:
+  schedule:
+    - cron: "30 22 * * *"   # 07:30 KST
+    - cron: "30 3 * * *"    # 12:30 KST
+    - cron: "0 12 * * *"    # 21:00 KST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = 올리지 않고 토큰과 대기열만 확인"
+        type: boolean
+        default: true
+      only_no:
+        description: "특정 번호만 올리기 (비우면 다음 차례)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish next reel
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          ONLY_NO: ${{ inputs.only_no }}
+        run: python3 publish.py
+      - name: Save result
+        run: |
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git config user.name "8bit-curious-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add posted.json
+            git commit -m "Record published reel"
+            git push
+          fi

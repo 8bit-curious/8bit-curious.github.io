@@ -1,0 +1,19 @@
+엔진 속에서는 1초에 25번씩 폭발이 일어납니다. 1/256 속도로 늦춰 봤습니다. ⚙️
+
+흡입 → 압축 → 폭발 → 배기. 이 네 박자가 한 세트이고, 한 세트 동안 크랭크는 두 바퀴 돕니다.
+3,000rpm이면 한 세트에 0.04초. 실린더 하나가 1초에 25번, 4기통이면 1초에 100번 폭발합니다.
+그런데 힘을 내는 건 네 번 중 폭발 한 번뿐입니다. 나머지 세 번은 플라이휠의 관성으로 돕니다.
+
+HOW A 4-STROKE ENGINE WORKS ⚙️
+Intake → compression → power → exhaust: four strokes, two turns of the crank, one bang.
+At 3,000 rpm one full cycle takes 0.04 s. That is 25 bangs a second per cylinder, 100 for a 4-cylinder.
+Only one stroke in four makes power. The flywheel's inertia carries the other three.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• Four-stroke cycle (1 power stroke per 2 crank revolutions): Wikipedia, "Four-stroke engine"
+• 25 bangs a second: 3,000 rpm ÷ 60 ÷ 2
+
+#엔진의원리 #작동원리 #잡학사전 #8비트 #픽셀아트 #howitworks #engine #pixelart #chiptune #8bitcurious
