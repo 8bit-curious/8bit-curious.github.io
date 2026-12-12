@@ -1,0 +1,19 @@
+건전지도 없는 기계식 시계는 어떻게 똑딱거릴까요? ⌚
+1) 좌우로 흔들리는 밸런스 휠이 포크를 툭 치면 잠겨 있던 톱니 하나가 풀립니다. (틱)
+2) 풀려난 톱니가 포크를 밀고, 그 힘이 밸런스 휠을 계속 흔들리게 합니다.
+3) 머리카락처럼 가는 스프링이 휠을 되돌리면 반대쪽에서 같은 일이 일어납니다. (톡)
+4) 그 사이 톱니바퀴는 잠겨 있어서 한 번에 반 칸씩만 나아갑니다.
+태엽의 힘을 조금씩만 내보내는 이 장치가 탈진기입니다. 요즘 시계는 보통 1초에 8번, 1시간에 28,800번 똑딱입니다. 영상의 배속은 이 값으로 계산했습니다.
+
+HOW A MECHANICAL WATCH TICKS ⌚
+No battery, so what makes a mechanical watch tick? The swinging balance wheel knocks the pallet fork and frees one tooth of the escape wheel. That tooth pushes the fork, which keeps the balance swinging. A hair-thin spring brings the balance back and the same thing happens on the other side. Between ticks the wheel is locked, so the mainspring's power is released in tiny steps. Many modern watches tick 8 times a second: 28,800 an hour.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 요즘 기계식 손목시계의 흔한 진동수 28,800회/시: WatchTime, How Does a Mechanical Watch Actually Work
+• 레버 탈진기의 잠금, 풀림, 충격 과정과 똑딱 소리: Wikipedia, Lever escapement
+• 1초 8번, 하루 691,200번, 1년 약 2억 5천만 번: 28,800 ÷ 3,600, × 24, × 365
+
+#기계식시계 #시계원리 #탈진기 #작동원리 #mechanicalwatch #escapement #horology #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

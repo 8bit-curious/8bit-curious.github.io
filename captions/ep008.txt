@@ -1,0 +1,18 @@
+얇은 진동판 하나가 어떻게 온갖 소리를 낼까요? 🔊
+1) 코일에 전류가 흐르면 코일이 전자석이 되어 뒤쪽 영구 자석에 밀려 나갑니다.
+2) 코일에 붙은 진동판이 공기를 밀어 빽빽한 공기층을 만듭니다.
+3) 전류 방향이 바뀌면 이번에는 자석이 코일을 당깁니다.
+4) 공기가 성기게 벌어집니다. 이 밀고 당김이 퍼져 나가는 것이 소리입니다.
+영상은 1초에 100번 떨리는 100Hz 음을 기준으로 배속을 계산했습니다. 사람이 듣는 가장 높은 소리는 1초에 약 2만 번 떨려서, 고음용 스피커는 작고 가볍게 만듭니다.
+
+HOW A SPEAKER WORKS 🔊
+How can one thin cone make every sound? Current in the voice coil turns it into an electromagnet, and the permanent magnet behind it pushes it out. The cone squeezes the air. When the current flips, the coil is pulled back and the air thins out. That push and pull, spreading through the air, is sound. Shown here: a 100 Hz bass note. The highest notes we can hear shake about 20,000 times a second, which is why tweeters are small and light.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 코일의 전류 방향이 바뀌면 영구 자석이 코일을 밀고 당기고, 코일에 붙은 진동판이 공기를 밀고 당긴다. 고음용 트위터는 작다: HowStuffWorks, How Speakers Work
+• 사람이 듣는 소리는 약 20~20,000Hz: OpenStax College Physics 2e, 17.6 Hearing
+
+#스피커 #스피커원리 #소리의원리 #작동원리 #speaker #sound #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

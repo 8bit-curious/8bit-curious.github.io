@@ -1,0 +1,19 @@
+재봉틀 바늘은 천을 빠져나가지 않는데 어떻게 매듭이 생길까요? 🧵
+비밀은 바늘 끝에 뚫린 바늘귀와 천 아래에서 도는 훅입니다.
+1) 바늘이 윗실을 물고 천 아래로 내려갑니다.
+2) 바늘이 살짝 올라오면 천 아래에 실 고리가 생깁니다.
+3) 회전하는 훅이 그 고리를 낚아 밑실이 감긴 북 둘레로 한 바퀴 돌립니다.
+4) 실채기가 윗실을 당기면 윗실과 밑실이 천 속에서 맞물립니다.
+가정용 고속 재봉틀은 이 과정을 1분에 1,500번, 1초에 25번 반복합니다. 영상의 배속은 이 속도를 기준으로 계산했습니다.
+
+HOW A SEWING MACHINE WORKS 🧵
+The needle never passes all the way through the fabric, so how is the stitch tied? The eye sits at the needle's tip. It carries the top thread down, leaves a loop as it rises, and a spinning hook carries that loop around the bobbin. The take-up lever pulls it tight and the two threads lock inside the fabric. A fast home machine does this 1,500 times a minute. Slow-motion ratios on screen are computed from that speed.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+Sources
+• 가정용 고속 직선 재봉틀 최고 1,500땀/분: Brother PQ1500SL product page
+• 바늘이 올라올 때 고리가 생기고 훅이 고리를 북집 둘레로 돌린다, 훅은 바늘 1회에 2회전: FIRGELLI, Sewing Machine Rotary Hook Mechanism
+
+#재봉틀 #재봉틀원리 #작동원리 #sewingmachine #lockstitch #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
