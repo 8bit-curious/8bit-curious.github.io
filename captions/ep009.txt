@@ -1,0 +1,27 @@
+피아노 건반을 누르면 안에서 무슨 일이 생길까요? 🎹
+1) 누름: 건반은 시소입니다. 앞을 누르면 뒤쪽이 올라가 망치를 밀어 올립니다.
+2) 놓침: 망치가 줄에 닿기 1~3mm 앞에서, 밀던 부품(잭)이 쏙 빠집니다.
+3) 타격: 망치는 관성만으로 날아가 줄을 치고 바로 튕겨 나옵니다. 그래서 줄이 마음껏 울립니다.
+4) 복귀: 망치가 다 내려오기도 전에 잭이 제자리로 돌아와 다시 칠 준비를 합니다.
+건반을 누르고 있는 동안에는 댐퍼가 들려 줄이 계속 울리고, 손을 떼면 댐퍼가 내려와 소리를 멈춥니다. 이 연타 장치 덕분에 그랜드 피아노는 한 건반을 1초에 최대 15번까지 칠 수 있습니다. 영상의 배속은 이 속도로 계산했습니다.
+
+HOW A PIANO KEY WORKS 🎹
+What actually happens inside a piano when you press a key? 🎹
+👉 The key is a seesaw: press the front and the back rises, pushing the hammer up
+👉 Just 1 to 3 mm before the string, the part doing the pushing (the jack) slips away
+👉 The hammer flies the rest of the way on its own, hits the string and bounces right off, so the string is free to ring
+👉 Before the hammer has even landed, the jack is back in place for the next note
+While you hold the key, a felt damper stays lifted and the string keeps ringing. Thanks to this repetition action, a grand piano can repeat one key up to 15 times a second 🤯
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 건반은 1초에 최대 15번까지 칠 수 있다. 연타 장치(이중 이스케이프먼트)는 에라르가 발명: Yamaha, Musical Instrument Guide: The Structure of the Piano
+• 렛오프 거리는 보통 1~3mm, 쉬는 망치와 줄 사이는 45~47mm: KTH, Five Lectures on the Acoustics of the Piano (Askenfelt)
+• 망치의 마지막 움직임은 관성만으로 이뤄지고, 치고 나서 튕겨 내려와 줄의 떨림을 막지 않는다. 건반을 누르는 동안 댐퍼가 줄에서 들린다. 에라르의 이중 이스케이프먼트 특허 1808, 1821년: Wikipedia, Action (piano)
+
+#피아노 #피아노원리 #건반 #작동원리 #piano #pianoaction #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

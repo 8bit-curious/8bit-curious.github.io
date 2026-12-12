@@ -57,6 +57,14 @@
     "detail": 2
   },
   {
+    "no": 9,
+    "title": "피아노",
+    "video_url": "https://8bit-curious.github.io/videos/ep009_piano.mp4",
+    "caption_file": "captions/ep009.txt",
+    "approved": false,
+    "detail": 2
+  },
+  {
     "no": 12,
     "title": "하드디스크",
     "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v2.mp4",
