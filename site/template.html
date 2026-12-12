@@ -56,7 +56,9 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .lock{margin-top:auto;padding-top:8px;font-size:13px;color:var(--pk)}
 .ad{margin-top:8px;border-top:2px dashed #3a4a80;padding-top:8px;font-size:14px}.ad .lb{display:inline-block;background:#fff1e8;color:#0b1026;font-size:12px;padding:0 6px;margin-bottom:4px}.ad b{display:block}.ad p{margin:2px 0;color:var(--dim);font-size:13px}.ad a{font-size:14px}
 #disc{margin-top:8px}
-.empty{grid-column:1/-1;background:#000;border:3px solid var(--pk);padding:22px;text-align:center}
+.tr{display:block;font-size:13px;color:var(--dim);font-weight:400;margin-top:2px;line-height:1.4}
+.card .go small,.chips button small{display:block;font-size:11px;opacity:.8;line-height:1.2}.chips button small{display:inline}
+.follow .tr{color:#3a2a10}.empty{grid-column:1/-1;background:#000;border:3px solid var(--pk);padding:22px;text-align:center}
 .empty p{margin:0 0 10px}
 .ask{background:var(--panel);padding:22px 0;margin-top:8px}
 .ask h3{margin:0 0 6px;color:var(--or);font-size:20px}
@@ -92,17 +94,17 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
    </svg>
    <div>
     <h1>8비트 잡학사전</h1>
-    <div class="en"><span id="enn"></span>매일 늘어나는 원리 백과사전</div>
+    <div class="en"><span id="enn"></span>매일 늘어나는 원리 백과사전<small class="tr">How things work, explained in pixels</small></div>
    </div>
   </div>
-  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 30초 픽셀 릴스로 볼 수 있어요. Search any “how does it work” and watch it in 30 seconds.</p>
+  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 30초 픽셀 릴스로 볼 수 있어요.<small class="tr">Ever wondered how something works? Search in Korean or English and watch the answer in a 30-second pixel-art reel.</small></p>
   <div class="prog" id="prog"></div>
  </div>
 </header>
 
 <div class="search">
  <div class="wrap">
-  <div class="box"><span aria-hidden="true">?</span><input id="q" type="search" placeholder="엔진, 무지개, elevator, 번호(12)…" aria-label="원리 검색" autocomplete="off"></div>
+  <div class="box"><span aria-hidden="true">?</span><input id="q" type="search" placeholder="엔진, 무지개, elevator, rainbow, No.12…" aria-label="원리 검색 / Search" autocomplete="off"></div>
   <div class="chips" id="chips"></div>
  </div>
 </div>
@@ -110,15 +112,15 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
 <main class="wrap">
  <div id="count" aria-live="polite"></div>
  <div id="list"></div>
- <button type="button" id="more">더 보기</button>
+ <button type="button" id="more">더 보기 · Load more</button>
 </main>
 
 <section class="ask">
  <div class="wrap">
-  <h3>찾는 원리가 없나요?</h3>
-  <p id="askp">궁금한 걸 한 줄로 남겨 주세요. 골라서 다음 편 후보에 올려요. 새 원리는 매일 이 사전에 자동으로 추가됩니다.</p>
+  <h3>찾는 원리가 없나요? <small class="tr">Can’t find it? Ask us.</small></h3>
+  <p id="askp">궁금한 걸 한 줄로 남겨 주세요. 골라서 다음 편 후보에 올려요. 새 원리는 매일 이 사전에 자동으로 추가됩니다.<small class="tr">Leave your question in one line (any language). We pick the best ones for upcoming reels, and new entries are added every day.</small></p>
   <form id="askf" hidden>
-   <div class="box"><input id="askq" maxlength="80" placeholder="예: 비행기는 왜 하얀색일까?" aria-label="궁금한 주제" autocomplete="off"><button type="submit">보내기</button></div>
+   <div class="box"><input id="askq" maxlength="80" placeholder="예: 비행기는 왜 하얀색일까? / Why are planes white?" aria-label="궁금한 주제 / Your question" autocomplete="off"><button type="submit">보내기 · Send</button></div>
    <div id="askm" aria-live="polite"></div>
   </form>
   <div id="reqs"></div>
@@ -127,13 +129,13 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
 
 <footer>
  <div class="wrap">
-  8비트 잡학사전은 과학·생활 원리를 쉽게 풀어 보는 교육용 콘텐츠입니다. 설명은 원리를 단순화했으며, 출처는 각 릴스 캡션에 있어요. <span id="upd"></span><div id="disc"></div>
+  8비트 잡학사전은 과학·생활 원리를 쉽게 풀어 보는 교육용 콘텐츠입니다. 설명은 원리를 단순화했으며, 출처는 각 릴스 캡션에 있어요. <span id="upd"></span><small class="tr">8BIT CURIOUS explains science and everyday mechanisms for education. Explanations are simplified; sources are listed in each reel’s caption.</small><div id="disc"></div>
  </div>
 </footer>
 
 <div class="follow">
  <div class="wrap">
-  <p><b>매일 새 원리 3개 이상</b><br>사전이 커지는 걸 같이 보려면 팔로우</p>
+  <p><b>매일 새 원리 3개+</b><br>3+ new reels daily</p>
   <a id="fl" href="https://www.instagram.com/">팔로우</a>
  </div>
 </div>
@@ -151,7 +153,7 @@ document.getElementById('fl').href = igUrl;
 document.getElementById('fl').textContent = at;
 document.querySelector('.ask p').insertAdjacentHTML('beforeend', ' <a href="' + igUrl + '">' + esc(at) + '</a>');
 if (items.some(i => i.pn)) document.getElementById('disc').textContent = CFG.disclosure || '‘광고 · 관련 제품’ 표시가 있는 내용은 광고입니다. 운영자는 한국암웨이 사업자(ABO)로서 제품 구매 시 수수료를 받을 수 있습니다.';
-if (DATA.updated) document.getElementById('upd').textContent = '마지막 업데이트 ' + DATA.updated + '.';
+if (DATA.updated) document.getElementById('upd').textContent = '마지막 업데이트 Updated ' + DATA.updated + '.';
 
 const pub = items.filter(i => i.u);
 const td = new Date(), pad = n => String(n).padStart(2, '0');
@@ -159,12 +161,13 @@ const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.get
 const today = ymd(td), yest = ymd(new Date(td - 864e5));
 const isNew = i => !!i.u && (i.d === today || i.d === yest);
 const stat = (n, l) => '<div class="stat"><b>' + n.toLocaleString('ko-KR') + '</b><span>' + l + '</span></div>';
-document.getElementById('prog').innerHTML = stat(pub.length, '공개된 원리') + stat(items.filter(isNew).length, '새로 공개(2일)') + stat(items.length - pub.length, '공개 예정');
+document.getElementById('prog').innerHTML = stat(pub.length, '공개된 원리<small class="tr">Explained</small>') + stat(items.filter(isNew).length, '새로 공개<small class="tr">New</small>') + stat(items.length - pub.length, '공개 예정<small class="tr">Coming soon</small>');
 const cats = ['전체', ...new Set(items.map(i => i.c).filter(Boolean))];
 let cat = '전체', onlyPub = false;
 const chips = document.getElementById('chips');
-chips.innerHTML = cats.map(c => '<button type="button" aria-pressed="' + (c === cat) + '">' + esc(c) + '</button>').join('')
-  + '<label><input type="checkbox" id="op"> 공개된 것만</label>';
+const CEN = {'전체': 'All', '기계': 'Machines', '전자·IT': 'Tech', '생활 과학': 'Everyday science', '자연': 'Nature', '몸': 'Body', '돈·사회': 'Money', '잡학': 'Trivia'};
+chips.innerHTML = cats.map(c => '<button type="button" data-c="' + esc(c) + '" aria-pressed="' + (c === cat) + '">' + esc(c) + (CEN[c] ? ' <small>' + CEN[c] + '</small>' : '') + '</button>').join('')
+  + '<label><input type="checkbox" id="op"> 공개된 것만 · Reels only</label>';
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, '');
 for (const i of items) i.h = norm([i.n, i.c, i.t, i.e, i.q, i.x, i.xe].join(' '));
@@ -181,7 +184,7 @@ function prod(i) {
   return '<div class="ad"><span class="lb">광고 · 관련 제품</span><b>' + esc(i.pn) + '</b>'
     + (i.pw ? '<p>' + esc(i.pw) + '</p>' : '')
     + (i.hf ? '<p>이 제품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>' : '')
-    + (i.pl ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기</a>' : '')
+    + (i.pl ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기 · Product info</a>' : '')
     + '</div>';
 }
 function card(i) {
@@ -189,10 +192,10 @@ function card(i) {
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
-    + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기</a>' + prod(i) + '</article>';
+    + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기<small>Watch the 30s reel</small></a>' + prod(i) + '</article>';
   return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
-    + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요</div></article>';
+    + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';
 }
 
 const q = document.getElementById('q'), list = document.getElementById('list'), count = document.getElementById('count'), more = document.getElementById('more');
@@ -202,18 +205,18 @@ function filter() {
   const t = norm(q.value);
   rows = items.filter(i => (cat === '전체' || i.c === cat) && (!onlyPub || i.u) && (!t || (/^\d+$/.test(t) ? i.n === t : i.h.includes(t))));
   const np = rows.filter(i => i.u).length;
-  count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개';
+  count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개 · ' + rows.length + ' entries';
   more.hidden = rows.length <= shown;
   // 검색어가 있으면 공개된 신청(접수·제작 예정)도 함께 보여 준다
   const rq = t && cat === '전체' && !onlyPub ? reqList.filter(r => norm(r.q).includes(t)) : [];
-  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증</span><span>' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
+  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증 · Requested</span><span>' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
   if (rq.length) count.textContent += ' · 신청 ' + rq.length + '개';
   list.innerHTML = rows.length || rq.length ? (() => { const v = rows.slice(0, shown), k = v.filter(i => i.u).length; return v.slice(0, k).map(card).join('') + rqHtml + v.slice(k).map(card).join(''); })()
-    : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>한 줄로 신청하면 다음 편 후보에 올려요.</p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
+    : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.<small class="tr">Not in the encyclopedia yet.</small></p><p>한 줄로 신청하면 다음 편 후보에 올려요.<small class="tr">Ask for it and it may become a reel.</small></p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기 · Ask below</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
 }
 chips.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  cat = b.textContent;
+  cat = b.dataset.c;
   chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
   render();
 });
@@ -222,7 +225,7 @@ q.addEventListener('input', render);
 function showReqs(list) {
   list = list.filter(r => r && (r.s === '공개' || r.s === '제작 예정') && String(r.q || '').trim()).slice(0, 100);
   reqList = list; if (q.value) filter();
-  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증</h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
+  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증 <small class="tr">Requested by viewers</small></h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
 }
 function parseCsv(t) {
   const rows = []; let row = [], f = '', q = false;
@@ -254,7 +257,7 @@ if (CFG.form_action && CFG.form_entry) {
     try {
       await fetch(CFG.form_action, {method: 'POST', mode: 'no-cors', body});
       document.getElementById('askq').value = '';
-      m.textContent = '고마워요! 검토 후 목록에 올라가요. 제작되면 팔로우 피드에서 먼저 볼 수 있어요.';
+      m.textContent = '고마워요! 검토 후 목록에 올라가요. Thanks! We’ll review it soon.';
     } catch (err) { m.textContent = '보내지 못했어요. 잠시 뒤 다시 시도하거나 인스타 DM으로 보내 주세요.'; }
   });
 } else {
