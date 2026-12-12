@@ -1,0 +1,29 @@
+2월 29일은 왜 4년마다 올까요? 📅
+1) 공전: 지구가 해를 한 바퀴 도는 데는 약 365.2422일이 걸립니다.
+2) 남음: 달력의 한 해는 365일이라 해마다 약 6시간이 남습니다.
+3) 하루: 4년을 모으면 거의 하루가 됩니다. 그래서 4년마다 2월 29일을 넣습니다.
+4) 조정: 그런데 남는 시간은 정확히 6시간이 아니라 조금 모자랍니다. 4년마다 하루를 넣으면 400년에 약 3일이 넘칩니다.
+그래서 100으로 나누어떨어지는 해는 윤년에서 빼고, 400으로 나누어떨어지는 해는 다시 윤년으로 둡니다. 1900년은 평년, 2000년은 윤년이었던 이유입니다.
+이렇게 해도 달력의 평균 한 해는 365.2425일이라 실제보다 해마다 약 26초 깁니다.
+그림의 크기와 거리는 실제와 다릅니다.
+
+WHY WE HAVE LEAP YEARS 📅
+Why does February 29 show up every four years? 📅
+👉 One trip around the Sun takes about 365.2422 days
+👉 The calendar year has 365, so roughly 6 hours are left over each year
+👉 After 4 years that's almost a full day, so we add February 29
+👉 But the leftover is slightly less than 6 hours, so adding a day every 4 years overshoots by about 3 days per 400 years
+The fix: century years are not leap years, unless they divide by 400. That's why 1900 wasn't a leap year but 2000 was.
+Plot twist: even so, the calendar averages 365.2425 days, still about 26 seconds too long every year.
+(Sizes and distances not to scale.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 평균 태양년은 약 365.2422일이고 율리우스력의 한 해는 365.25일이다. 그레고리력에서는 4로 나누어떨어지는 해가 윤년이지만, 100으로 나누어떨어지는 해는 400으로도 나누어떨어져야 윤년이다. 그래서 1700, 1800, 1900년은 윤년이 아니고 1600년과 2000년은 윤년이다. 평균 한 해 길이는 365 + 1/4 − 1/100 + 1/400 = 365.2425일이다. 율리우스력은 400년에 약 3일씩 어긋난다: Wikipedia, Leap year
+
+#윤년 #2월29일 #달력 #지구 #공전 #잡학 #leapyear #calendar #earth #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
