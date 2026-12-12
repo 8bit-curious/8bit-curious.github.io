@@ -1,0 +1,30 @@
+전자책 화면은 왜 종이처럼 보일까요? 📖
+1) 캡슐: 화면 속에는 아주 작은 캡슐이 가득하고, 캡슐마다 흰 알갱이(+)와 검은 알갱이(-)가 들어 있습니다.
+2) 전압: 캡슐 아래 전극에 + 또는 - 전기를 겁니다.
+3) 이동: 같은 전기끼리는 밀어내므로, 아래가 +면 흰 알갱이가 위로, -면 검은 알갱이가 위로 올라갑니다.
+4) 글자: 위에 떠오른 색이 모여 글자와 그림이 됩니다.
+캡슐 하나는 약 0.04mm(초기 방식 기준), 흰 알갱이는 지름 약 0.001mm입니다. 이 화면은 스스로 빛을 내지 않고 주변 빛을 반사해서 종이처럼 보입니다.
+그리고 전기를 끊어도 알갱이가 그 자리에 있어서 글자가 그대로 남습니다.
+영상은 화면을 옆에서 자른 단면을 실제보다 훨씬 크게 그린 것입니다.
+
+HOW E-INK WORKS 📖
+Why does an e-reader screen look like paper? 📖
+👉 The screen is packed with tiny capsules, each holding white (+) and black (-) pigment
+👉 An electrode under each capsule is set to + or -
+👉 Like charges repel: a + electrode pushes white to the top, a - electrode pushes black up
+👉 Whatever floats to the top is the color you see, and that makes the page
+A capsule is about 0.04 mm across (early design) and a white pigment grain about 1 micron. The screen makes no light of its own. It just reflects the light around you.
+Plot twist: cut the power and the grains stay where they are, so the image stays too.
+(Cross-section, drawn way bigger than real.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• E Ink 화면은 투명한 기름 속에 양전하를 띤 흰 안료와 음전하를 띤 검은 안료가 든 투명 마이크로캡슐로 이루어진다: Wikipedia, E Ink
+• 전기영동 디스플레이에서는 지름 약 1마이크로미터의 이산화 타이타늄 입자를 쓴다. 두 판 사이에 전압을 걸면 입자가 반대 전하를 띤 판 쪽으로 이동한다. 초기 방식의 캡슐은 지름 약 40마이크로미터였다. 전자종이는 주변 빛을 반사해 종이에 찍힌 잉크처럼 보이고, 많은 전자종이 기술은 전기 없이도 글자와 그림을 그대로 유지한다: Wikipedia, Electronic paper
+
+#전자잉크 #전자책 #이북리더 #디스플레이 #기계의원리 #과학상식 #eink #ereader #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
