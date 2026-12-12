@@ -1,0 +1,29 @@
+스테이플러 철심은 어떻게 매번 안쪽으로 예쁘게 접힐까요? 📎
+1) 누름: 손잡이를 누르면 납작한 칼날이 내려와 맨 앞 철심 하나만 떼어 밀어 냅니다.
+2) 뚫음: 뾰족한 두 다리가 종이를 뚫고 내려갑니다.
+3) 접힘: 종이 아래에는 둥근 홈이 파인 받침판이 기다리고 있습니다. 다리 끝이 홈을 미끄럼틀처럼 타면서 안쪽으로 말립니다. 철심은 그냥 내려갈 뿐이고, 접는 일은 홈이 합니다.
+4) 복귀: 스프링이 머리를 올리고, 다른 스프링이 다음 철심을 맨 앞으로 밀어 줍니다.
+그리고 숨은 기능 하나. 많은 스테이플러는 받침판을 돌릴 수 있는데, 돌리면 다리가 바깥으로 접혀서 나중에 쉽게 뺄 수 있는 임시 고정이 됩니다.
+영상의 배속은 1초에 2번 찍는다고 가정해 계산했습니다.
+
+HOW A STAPLER WORKS 📎
+Ever wonder how a staple folds so neatly every single time? 📎
+👉 Press: a flat blade comes down and pushes just the front staple off the strip
+👉 Its two sharp legs pierce straight through the paper
+👉 Under the paper waits the anvil, a metal plate with two curved grooves. The leg tips ride the grooves like a slide and curl inward. The staple only goes down, the groove does the bending
+👉 One spring lifts the head back up, another pushes the next staple to the front
+Bonus: on many staplers you can flip the anvil. The legs then bend outward, making a temporary pin that pulls out easily 🤯
+(Speed labels assume 2 staples per second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 받침판(앤빌)은 철심 끝을 보통 안쪽으로 굽히는 작은 금속판이다. 요즘 스테이플러 대부분은 받침판을 돌리거나 밀어 바깥으로 굽히는 임시 고정(피닝)으로 바꿀 수 있고, 이렇게 박은 철심은 쉽게 빠진다. 이 기능은 거의 쓰이지 않는다: Wikipedia, Stapler
+• 스프링이 철심 묶음을 앞으로 밀고, 머리를 누르면 금속판이 맨 앞 철심을 밀어낸다. 철심 끝이 종이를 뚫고 받침판의 둥근 홈에 들어가 안쪽으로 굽는다. 다른 스프링이 머리를 다시 올린다: Bizfluent, How Does a Stapler Work?
+• 칼날은 단두대처럼 내려올 때마다 묶음에서 철심 하나를 떼어 낸다. 스프링은 철심을 줄 맞춰 밀고 칼날을 제자리로 올린다: How Products Are Made, Stapler
+
+#스테이플러 #호치키스 #작동원리 #문구 #사무용품 #stapler #officehacks #engineering #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
