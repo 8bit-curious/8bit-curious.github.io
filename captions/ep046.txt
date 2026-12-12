@@ -1,0 +1,29 @@
+보온병은 전기도 없이 어떻게 온도를 지킬까요? ☕
+1) 이중: 보온병은 병 속에 병이 하나 더 들어 있고, 두 병은 목에서만 이어져 있습니다.
+2) 진공: 두 벽 사이의 공기를 빼서, 열이 물질을 타고 건너가는 길(전도와 대류)을 끊습니다.
+3) 반사: 은빛으로 입힌 면은 빛처럼 날아가는 열(복사)을 되돌려 보냅니다.
+4) 마개: 마지막으로 남은 길인 입구는 마개가 막습니다.
+1892년 제임스 듀어가 발명했고, 찬 음료도 같은 원리로 차갑게 지켜 줍니다. 열이 가장 많이 새는 곳은 진공이 없는 목과 입구입니다.
+그러니까 보온병은 무엇을 데우거나 식히는 것이 아니라, 열이 오가는 길을 막을 뿐입니다.
+영상은 보온병을 세로로 자른 단면입니다.
+
+HOW A THERMOS WORKS ☕
+How does a thermos keep things hot with no power? ☕
+👉 It's a bottle inside a bottle, joined only at the neck
+👉 The air between the two walls is pumped out, so heat can't cross by conduction or convection
+👉 The silvered surfaces reflect heat that travels as radiation
+👉 The last way out, the opening, is plugged by the stopper
+James Dewar invented it in 1892, and it keeps cold drinks cold the same way. Most of the heat that does escape goes through the neck, where there's no vacuum.
+Plot twist: a thermos never heats or cools anything. It only blocks the paths heat can take.
+(Cutaway view.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 진공 보온병은 1892년 제임스 듀어가 발명했으며, 한 병 안에 다른 병을 넣고 목에서 이어 붙인 구조다. 두 병 사이의 틈에서 공기를 일부 빼 진공에 가깝게 만들어 전도와 대류로 인한 열 전달을 크게 줄인다. 틈을 마주 보는 면에 은도금을 하면 열복사로 인한 전달을 줄일 수 있다. 열은 대부분 진공이 없는 목과 입구로 전달된다. 내용물을 오랫동안 뜨겁게 또는 차갑게 유지하는 데 쓴다: Wikipedia, Vacuum flask
+
+#보온병 #진공 #열전달 #텀블러 #기계의원리 #과학상식 #thermos #vacuumflask #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
