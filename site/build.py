@@ -52,7 +52,10 @@ def load_queue(path):
     if not path or not os.path.exists(path):
         return {}
     q = json.load(open(path, encoding="utf-8"))
-    return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q) if isinstance(e, dict)}
+    # 발행기와 같은 규칙: 검수 완료(approved)된 편이 목록 순서대로 먼저 나가고, 나머지는 그 뒤
+    q = [e for e in q if isinstance(e, dict)]
+    q = [e for e in q if e.get("approved")] + [e for e in q if not e.get("approved")]
+    return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q)}
 
 
 def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
