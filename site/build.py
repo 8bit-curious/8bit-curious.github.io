@@ -1,0 +1,105 @@
+"""8비트 잡학사전 사이트 빌더.
+
+사용: python3 -I build.py <sheet.json|sheet.csv> <template.html> <out.html> [posted.json]
+
+posted.json(발행기가 쌓는 번호별 릴스 주소)이 있으면 릴스 링크를 그걸로 채운다.
+
+sheet.json 은 Google Sheets get_values 결과({"values": [[헤더...], [행...]]}) 그대로.
+공개 열만 골라 페이지에 넣는다. '연동 제품', '연동 구분', '사실 검증', '승인' 같은
+내부 열은 절대 페이지에 들어가지 않는다(아래 PUBLIC 목록에 있는 열만 읽음).
+"""
+import csv, json, sys, datetime, os, re
+
+# 헤더 이름(앞부분 일치) -> 페이지용 키. 여기 없는 열은 읽지 않는다.
+PUBLIC = [
+    ("번호", "n"), ("분류", "c"), ("주제", "t"), ("English Title", "e"),
+    ("핵심 질문", "q"), ("발행일", "d"), ("한줄 설명", "x"),
+    ("Short Explanation", "xe"), ("릴스 링크", "u"),
+    ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"),
+    ("연동 구분", "pk"),  # 건강기능식품 여부 판별에만 쓰고 페이지에는 넣지 않음
+]
+
+
+def load(path):
+    if path.endswith(".json"):
+        data = json.load(open(path, encoding="utf-8"))
+        if "content" in data:
+            data = data["content"]
+        return data["values"]
+    return list(csv.reader(open(path, encoding="utf-8-sig")))
+
+
+def load_posted(path):
+    if not path or not os.path.exists(path):
+        return {}
+    d = json.load(open(path, encoding="utf-8"))
+    out = {}
+    if isinstance(d, dict):
+        d = [dict(v, n=k) if isinstance(v, dict) else {"n": k, "permalink": v} for k, v in d.items()]
+    for e in d:
+        if not isinstance(e, dict):
+            continue
+        n = str(e.get("n") or e.get("번호") or e.get("num") or e.get("id") or "").strip()
+        u = e.get("permalink") or e.get("url") or ""
+        if n and isinstance(u, str):
+            out[n] = {"u": u, "d": str(e.get("date") or e.get("posted_at") or e.get("발행일") or "")[:10]}
+    return out
+
+
+def main(src, tpl, out, posted_path=None):
+    posted = load_posted(posted_path)
+    cfgp = os.path.join(os.path.dirname(os.path.abspath(tpl)), "config.json")
+    raw = json.load(open(cfgp, encoding="utf-8")) if os.path.exists(cfgp) else {}
+    cfg = {"handle": re.sub(r"[^A-Za-z0-9._]", "", raw.get("handle", "")),
+           "en_name": str(raw.get("en_name", "")),
+           # off: 제품 안 보임 / name: 제품명·문구만 / link: 링크까지
+           "products": raw.get("products", "off") if raw.get("products") in ("off", "name", "link") else "off",
+           "disclosure": str(raw.get("disclosure", ""))}
+    rows = load(src)
+    head = [h.strip() for h in rows[0]]
+    idx = {}
+    for prefix, key in PUBLIC:
+        for i, h in enumerate(head):
+            if h.startswith(prefix):
+                idx[key] = i
+                break
+    items = []
+    for r in rows[1:]:
+        get = lambda k: (r[idx[k]].strip() if k in idx and idx[k] < len(r) else "")
+        if not get("t"):
+            continue
+        it = {k: get(k) for _, k in PUBLIC}
+        p = posted.get(it["n"])
+        if p and not it["u"]:
+            it["u"] = p["u"]
+            it["d"] = it["d"] or p["d"]
+        u = it["u"]
+        # 인스타그램 릴스/게시물 링크만 허용
+        if u and not u.startswith(("https://www.instagram.com/", "https://instagram.com/")):
+            it["u"] = ""
+        if not it["u"]:
+            # 공개 전 항목은 설명을 숨기고 질문만 보여준다
+            it["x"] = it["xe"] = ""
+        hf = "건강기능식품" in it.pop("pk")
+        if not it["pl"].startswith("https://") or cfg["products"] != "link":
+            it["pl"] = ""
+        # 제품은 공개된 원리에만, 설정이 켜져 있을 때만. 건강기능식품은 공식 문구가 있어야 노출
+        if cfg["products"] == "off" or not it["u"] or not it["pn"] or (hf and not it["pw"]):
+            it["pn"] = it["pw"] = it["pl"] = ""
+        if it["pn"]:
+            it["hf"] = 1
+            if not hf:
+                del it["hf"]
+        items.append(it)
+    published = sum(1 for i in items if i["u"])
+    today = datetime.date.today().isoformat()
+    payload = json.dumps({"items": items, "updated": today}, ensure_ascii=False)
+    payload = payload.replace("</", "<\\/")
+    cfgs = json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/")
+    html = open(tpl, encoding="utf-8").read().replace("/*DATA*/null", payload).replace("/*CFG*/null", cfgs)
+    open(out, "w", encoding="utf-8").write(html)
+    print(f"{len(items)} items, {published} published -> {out}")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:5])

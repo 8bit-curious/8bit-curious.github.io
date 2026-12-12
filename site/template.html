@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8비트 잡학사전</title>
+<meta name="claude:search" content="8비트 잡학사전의 원리 검색 페이지. 방문자가 궁금한 원리를 한글이나 영어로 검색하고 분류별로 둘러본 뒤 30초 픽셀아트 릴스로 이동한다. 짙은 밤하늘색 바탕에 주황과 하늘색 픽셀 글꼴을 쓴 레트로 게임 화면 같은 모습이며, 매일 새 항목이 채워지는 백과사전형 링크 페이지다. 결과는 60개씩 더 보기로 이어진다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<style>
+:root{color-scheme:dark;--bg:#0b1026;--panel:#1d2b53;--ink:#fff1e8;--dim:#9aa3c7;--or:#ffa300;--bl:#29adff;--pk:#ff77a8;--px:'Galmuri11','Galmuri9',ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--px);overflow-x:clip;padding-bottom:84px}
+a{color:var(--bl)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{padding:28px 0 18px;background:
+ radial-gradient(2px 2px at 12% 30%,#fff3 50%,transparent 51%),
+ radial-gradient(2px 2px at 78% 18%,#fff4 50%,transparent 51%),
+ radial-gradient(2px 2px at 60% 70%,#fff2 50%,transparent 51%),
+ radial-gradient(2px 2px at 30% 85%,#fff3 50%,transparent 51%)}
+.top{display:flex;gap:18px;align-items:center}
+.top svg{flex:none;width:76px;height:76px;image-rendering:pixelated}
+h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);line-height:1.05;color:var(--or);text-shadow:3px 3px 0 #7e2553}
+.en{color:var(--bl);font-size:14px;letter-spacing:.06em;margin-top:6px}
+.lead{margin:16px 0 0;font-size:17px;max-width:60ch}
+.prog{margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stat{background:#000;border:3px solid var(--panel);padding:8px 10px;line-height:1.2}.stat b{display:block;font-size:24px;color:var(--or)}.stat span{font-size:13px;color:var(--dim)}
+#more{display:block;margin:0 auto 28px;min-height:48px;padding:10px 28px;background:var(--bl);color:#0b1026;border:0;box-shadow:4px 4px 0 #000;cursor:pointer}#more[hidden]{display:none}
+.new{background:var(--pk);color:#0b1026;padding:0 6px;margin-inline-start:6px}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:3px solid var(--panel)}
+.box{display:flex;border:3px solid var(--bl);background:#000;box-shadow:4px 4px 0 var(--panel)}
+.box span{padding:0 12px;display:grid;place-items:center;color:var(--bl);font-size:20px}
+#q{flex:1;border:0;background:none;padding:12px 4px;font-size:17px;outline:none}
+#q::placeholder{color:#6b74a0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
+.chips button{flex:none;min-height:40px;padding:6px 14px;background:var(--panel);border:2px solid var(--panel);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#0b1026}
+.chips label{flex:none;display:flex;align-items:center;gap:6px;padding:0 6px;color:var(--dim);font-size:14px;cursor:pointer}
+.chips input{width:18px;height:18px;accent-color:var(--or)}
+#count{color:var(--dim);font-size:14px;margin:14px 0 8px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-bottom:24px}
+.card{background:var(--panel);border:3px solid #000;box-shadow:4px 4px 0 #000;padding:14px 16px;display:flex;flex-direction:column;gap:6px;scroll-margin-top:140px}
+.card:target{border-color:var(--or)}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
+.meta .tag{color:var(--bl)}
+.card h2{margin:0;font-size:20px;line-height:1.3}
+.card .e{font-size:13px;color:var(--dim)}
+.card .q{margin:4px 0 0;color:var(--or)}
+.card .x{margin:0;font-size:15px}
+.card .xe{margin:0;font-size:13px;color:var(--dim)}
+.card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
+.card.soon{background:#141c3d;border-style:dashed;border-color:#2c3a6b;box-shadow:none}
+.card.soon h2{color:#c9cde4}
+.lock{margin-top:auto;padding-top:8px;font-size:13px;color:var(--pk)}
+.ad{margin-top:8px;border-top:2px dashed #3a4a80;padding-top:8px;font-size:14px}.ad .lb{display:inline-block;background:#fff1e8;color:#0b1026;font-size:12px;padding:0 6px;margin-bottom:4px}.ad b{display:block}.ad p{margin:2px 0;color:var(--dim);font-size:13px}.ad a{font-size:14px}
+#disc{margin-top:8px}
+.empty{grid-column:1/-1;background:#000;border:3px solid var(--pk);padding:22px;text-align:center}
+.empty p{margin:0 0 10px}
+.ask{background:var(--panel);padding:22px 0;margin-top:8px}
+.ask h3{margin:0 0 6px;color:var(--or);font-size:20px}
+.ask p{margin:0;max-width:62ch}
+footer{padding:22px 0;color:var(--dim);font-size:13px}
+.follow{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--or);color:#0b1026;border-top:3px solid #000}
+.follow .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.follow p{margin:0;font-size:15px;line-height:1.3}
+.follow a{flex:none;background:#0b1026;color:var(--ink);text-decoration:none;padding:10px 16px;min-height:44px;display:grid;place-items:center;box-shadow:3px 3px 0 #7e2553}
+.gear{transform-origin:16px 16px;animation:spin 6s steps(8) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.gear{animation:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true">
+    <rect x="3" y="5" width="22" height="24" fill="#7e2553"/><rect x="5" y="5" width="20" height="22" fill="#ffa300"/>
+    <rect x="5" y="27" width="20" height="2" fill="#fff1e8"/><rect x="8" y="9" width="12" height="2" fill="#0b1026"/>
+    <rect x="8" y="13" width="9" height="2" fill="#0b1026"/>
+    <g class="gear"><rect x="13" y="13" width="6" height="6" fill="#29adff"/><rect x="15" y="10" width="2" height="12" fill="#29adff"/><rect x="10" y="15" width="12" height="2" fill="#29adff"/><rect x="15" y="15" width="2" height="2" fill="#0b1026"/></g>
+   </svg>
+   <div>
+    <h1>8비트 잡학사전</h1>
+    <div class="en"><span id="enn"></span>매일 늘어나는 원리 백과사전</div>
+   </div>
+  </div>
+  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 30초 픽셀 릴스로 볼 수 있어요. Search any “how does it work” and watch it in 30 seconds.</p>
+  <div class="prog" id="prog"></div>
+ </div>
+</header>
+
+<div class="search">
+ <div class="wrap">
+  <div class="box"><span aria-hidden="true">?</span><input id="q" type="search" placeholder="엔진, 무지개, elevator, 번호(12)…" aria-label="원리 검색" autocomplete="off"></div>
+  <div class="chips" id="chips"></div>
+ </div>
+</div>
+
+<main class="wrap">
+ <div id="count" aria-live="polite"></div>
+ <div id="list"></div>
+ <button type="button" id="more">더 보기</button>
+</main>
+
+<section class="ask">
+ <div class="wrap">
+  <h3>찾는 원리가 없나요?</h3>
+  <p>인스타그램 DM으로 궁금한 걸 보내 주세요. 다음 편 후보에 올려요. 새 원리는 매일 이 사전에 자동으로 추가됩니다.</p>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  8비트 잡학사전은 과학·생활 원리를 쉽게 풀어 보는 교육용 콘텐츠입니다. 설명은 원리를 단순화했으며, 출처는 각 릴스 캡션에 있어요. <span id="upd"></span><div id="disc"></div>
+ </div>
+</footer>
+
+<div class="follow">
+ <div class="wrap">
+  <p><b>매일 새 원리 3개 이상</b><br>사전이 커지는 걸 같이 보려면 팔로우</p>
+  <a id="fl" href="https://www.instagram.com/">팔로우</a>
+ </div>
+</div>
+
+<script>
+{
+const DATA = /*DATA*/null || {items: [], updated: ''};
+const CFG = /*CFG*/null || {}; const HANDLE = CFG.handle || ''; const EN = CFG.en_name || '';
+if (EN) document.getElementById('enn').textContent = EN + ' · ';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const items = DATA.items.slice();
+const igUrl = 'https://www.instagram.com/' + (HANDLE ? HANDLE + '/' : '');
+const at = HANDLE ? '@' + HANDLE : '인스타그램';
+document.getElementById('fl').href = igUrl;
+document.getElementById('fl').textContent = at;
+document.querySelector('.ask p').insertAdjacentHTML('beforeend', ' <a href="' + igUrl + '">' + esc(at) + '</a>');
+if (items.some(i => i.pn)) document.getElementById('disc').textContent = CFG.disclosure || '‘광고 · 관련 제품’ 표시가 있는 내용은 광고입니다. 운영자는 한국암웨이 사업자(ABO)로서 제품 구매 시 수수료를 받을 수 있습니다.';
+if (DATA.updated) document.getElementById('upd').textContent = '마지막 업데이트 ' + DATA.updated + '.';
+
+const pub = items.filter(i => i.u);
+const td = new Date(), pad = n => String(n).padStart(2, '0');
+const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const today = ymd(td), yest = ymd(new Date(td - 864e5));
+const isNew = i => !!i.u && (i.d === today || i.d === yest);
+const stat = (n, l) => '<div class="stat"><b>' + n.toLocaleString('ko-KR') + '</b><span>' + l + '</span></div>';
+document.getElementById('prog').innerHTML = stat(pub.length, '공개된 원리') + stat(items.filter(isNew).length, '새로 공개(2일)') + stat(items.length - pub.length, '공개 예정');
+const cats = ['전체', ...new Set(items.map(i => i.c).filter(Boolean))];
+let cat = '전체', onlyPub = false;
+const chips = document.getElementById('chips');
+chips.innerHTML = cats.map(c => '<button type="button" aria-pressed="' + (c === cat) + '">' + esc(c) + '</button>').join('')
+  + '<label><input type="checkbox" id="op"> 공개된 것만</label>';
+
+const norm = s => String(s || '').toLowerCase().replace(/\s+/g, '');
+for (const i of items) i.h = norm([i.n, i.c, i.t, i.e, i.q, i.x, i.xe].join(' '));
+const order = (a, b) => (b.u ? 1 : 0) - (a.u ? 1 : 0) || (b.u ? String(b.d).localeCompare(String(a.d)) || (+b.n - +a.n) : (+a.n - +b.n));
+items.sort(order);
+
+function prod(i) {
+  if (!i.pn) return '';
+  return '<div class="ad"><span class="lb">광고 · 관련 제품</span><b>' + esc(i.pn) + '</b>'
+    + (i.pw ? '<p>' + esc(i.pw) + '</p>' : '')
+    + (i.hf ? '<p>이 제품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>' : '')
+    + (i.pl ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기</a>' : '')
+    + '</div>';
+}
+function card(i) {
+  const id = 'p' + esc(i.n);
+  if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
+    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
+    + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
+    + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기</a>' + prod(i) + '</article>';
+  return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + '</span></div>'
+    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
+    + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요</div></article>';
+}
+
+const q = document.getElementById('q'), list = document.getElementById('list'), count = document.getElementById('count'), more = document.getElementById('more');
+const PAGE = 60; let shown = PAGE, rows = [];
+function render() { shown = PAGE; filter(); }
+function filter() {
+  const t = norm(q.value);
+  rows = items.filter(i => (cat === '전체' || i.c === cat) && (!onlyPub || i.u) && (!t || (/^\d+$/.test(t) ? i.n === t : i.h.includes(t))));
+  const np = rows.filter(i => i.u).length;
+  count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개';
+  more.hidden = rows.length <= shown;
+  list.innerHTML = rows.length ? rows.slice(0, shown).map(card).join('')
+    : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>';
+}
+chips.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  cat = b.textContent;
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+document.getElementById('op').addEventListener('change', e => { onlyPub = e.target.checked; render(); });
+q.addEventListener('input', render);
+more.addEventListener('click', () => { shown += PAGE; filter(); });
+render();
+function jump() {
+  const h = location.hash.slice(1);
+  if (!/^p\d+$/.test(h)) return;
+  if (!document.getElementById(h)) { q.value = h.slice(1); render(); }
+  const el = document.getElementById(h); if (el) el.scrollIntoView();
+}
+addEventListener('hashchange', jump); jump();
+}
+</script>
+</body>
+</html>
