@@ -52,9 +52,8 @@ def load_queue(path):
     if not path or not os.path.exists(path):
         return {}
     q = json.load(open(path, encoding="utf-8"))
-    # 발행기와 같은 규칙: 검수 완료(approved)된 편이 목록 순서대로 먼저 나가고, 나머지는 그 뒤
+    # 검수 탭의 "업로드 No."와 같은 기준: 대기열 목록 순서 그대로
     q = [e for e in q if isinstance(e, dict)]
-    q = [e for e in q if e.get("approved")] + [e for e in q if not e.get("approved")]
     return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q)}
 
 
