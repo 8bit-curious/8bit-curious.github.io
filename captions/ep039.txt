@@ -1,0 +1,31 @@
+휴대폰은 지문을 어떻게 읽을까요? 👆
+1) 누름: 손가락을 센서 위에 올립니다.
+2) 칸: 정전식 센서에는 지문 줄 하나보다 작은 칸이 빽빽하게 깔려 있습니다.
+3) 차이: 지문의 튀어나온 곳은 칸에 가까워 전기 신호가 크고, 들어간 곳은 공기 틈이 있어 신호가 작습니다.
+4) 지도: 칸마다 읽은 값을 모으면 지문 지도가 됩니다.
+500ppi 센서 기준으로 한 칸은 약 0.05mm입니다(25.4mm ÷ 500으로 계산한 예시). 그다음 줄이 끊긴 곳, 갈라진 곳 같은 특징을 저장해 둔 것과 비교합니다. 지문은 태어나기 전 15주쯤에 만들어집니다.
+그리고 유전자가 같은 일란성 쌍둥이도 지문은 서로 다릅니다.
+영상은 정전식 센서를 옆에서 본 단면으로, 실제보다 훨씬 크게 그렸습니다. 광학식과 초음파식 센서는 방식이 다릅니다.
+
+HOW FINGERPRINT SENSORS WORK 👆
+How does your phone read a fingerprint? 👆
+👉 You rest your finger on the sensor
+👉 A capacitive sensor is packed with cells smaller than a single ridge
+👉 Ridges sit closer to the cells, so their signal is stronger. Valleys leave an air gap, so it's weaker
+👉 Read every cell and you get a map of the print
+At 500 ppi each cell is about 0.05 mm. The phone then compares features like ridge endings and splits with what it saved. Your prints formed around week 15 before birth.
+Plot twist: even identical twins have different fingerprints.
+(Capacitive type, side view, drawn way bigger than real. Optical and ultrasonic sensors work differently.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 정전식 지문 센서는 아주 작은 칸(셀)이 배열된 반도체 칩이고 칸은 지문 융선 하나보다 작다. 손가락 표면이 축전기의 판 구실을 해, 융선은 칸에 더 가까워 정전 용량이 크고 골은 공기 틈이 있어 작다. 회로가 이 차이를 전압으로 바꾸고 프로세서가 칸마다 읽어 전체 그림을 만든다: HowStuffWorks, How Fingerprint Scanners Work
+• Touch ID 센서는 정전식이며 두께 170마이크로미터, 해상도 500ppi다: Wikipedia, Touch ID
+• 지문의 특징점에는 융선이 갑자기 끝나는 곳과 하나가 둘로 갈라지는 곳이 있다. 대조 알고리즘은 저장해 둔 지문 틀과 새 지문을 비교한다. 지문의 특징은 태아 15주쯤에 만들어지고 시간이 지나도 변하지 않는다. 일란성 쌍둥이도 지문이 같지 않다: Wikipedia, Fingerprint
+
+#지문인식 #지문 #센서 #스마트폰 #기계의원리 #과학상식 #fingerprint #sensor #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
