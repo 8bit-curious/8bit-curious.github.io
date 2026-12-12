@@ -1,0 +1,29 @@
+위성은 내 위치를 어떻게 알아낼까요? 🛰️
+1) 신호: GPS 위성은 지금 시각과 자기 위치를 계속 방송합니다.
+2) 시간: 폰은 그 신호가 오는 데 걸린 시간을 잽니다.
+3) 거리: 걸린 시간에 빛의 속도를 곱하면 위성까지의 거리가 나옵니다.
+4) 위치: 여러 위성까지의 거리가 한 점에서 만나는 곳이 내 위치입니다.
+위성은 약 20,200km 높이에서 돌고, 머리 바로 위 위성 기준으로 신호는 약 0.07초 만에 도착합니다(20,200km ÷ 빛의 속도로 계산). 폰 시계는 위성의 원자시계만큼 정확하지 않아서, 시계 오차까지 풀려면 위성이 최소 4개 필요합니다.
+그리고 위성 시계는 상대성 효과로 지상보다 하루에 38마이크로초 빨리 가서, 이 차이를 미리 보정해 둡니다.
+사실은 위성이 내 위치를 아는 것이 아니라, 폰이 스스로 계산하는 것입니다. 그림의 크기와 거리는 실제 비율이 아닙니다.
+
+HOW GPS WORKS 🛰️
+How does GPS know where you are? 🛰️
+👉 Each satellite keeps broadcasting the current time and its own position
+👉 Your phone measures how long that signal took to arrive
+👉 Travel time x the speed of light = distance to that satellite
+👉 The spot where the distances from several satellites meet is you
+The satellites orbit about 20,200 km up, so a signal from straight overhead takes roughly 0.07 s. Your phone's clock is not atomic-grade, so it needs at least 4 satellites to solve for its own clock error too.
+Plot twist: thanks to relativity, satellite clocks run 38 microseconds a day fast, and GPS corrects for it.
+(The satellites don't know where you are. Your phone does the math. Not to scale.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• GPS 위성은 고도 약 20,200km의 중궤도를 돌며 공전 주기는 약 11시간 58분이다. 위성은 서로 동기화된 매우 안정적인 원자시계를 싣고, 자기 위치와 시각 기록을 계속 방송한다. 신호를 보낸 때와 받은 때의 시간 차는 위성까지의 거리에 비례한다. 수신기 시계는 위성 시계만큼 정확하지 않아, 네 가지 미지수(위치 셋과 시계 오차)를 구하려면 최소 4개의 위성이 보여야 한다. 상대성 효과로 위성 시계는 지상 시계보다 하루 38마이크로초 빨리 가며, GPS 설계가 이 차이를 보정한다: Wikipedia, Global Positioning System
+
+#GPS #위성 #위치 #상대성이론 #기계의원리 #과학상식 #gps #satellite #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
