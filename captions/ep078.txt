@@ -1,0 +1,29 @@
+박쥐는 캄캄한 밤에 어떻게 벌레를 잡을까요? 🦇
+1) 발사: 박쥐가 아주 높은 소리를 쏘아 보냅니다. 대부분 사람 귀에는 들리지 않는 높이입니다.
+2) 반사: 소리가 벌레에 부딪혀 메아리로 돌아옵니다.
+3) 거리: 소리를 쏜 때부터 메아리가 돌아올 때까지 걸린 시간으로 거리를 압니다.
+4) 방향: 두 귀에 닿는 시간과 세기의 작은 차이로 방향까지 알아냅니다.
+먹이를 찾을 때는 1초에 10~20번 쏘다가, 가까워질수록 빨라져서 잡기 직전에는 1초에 200번까지 쏩니다. 소리 세기는 최대 140데시벨로 측정된 적도 있습니다.
+실험에서는 0.5mm도 안 되게 떨어진 두 물체까지 구별했습니다.
+영상의 소리는 사람이 들을 수 있게 낮춘 것이고, 소리의 모양은 눈에 보이게 그린 것입니다.
+
+HOW BATS SEE WITH SOUND 🦇
+How do bats catch bugs in total darkness? 🦇
+👉 The bat fires a very high-pitched call, mostly above what we can hear
+👉 The sound bounces off the bug and comes back as an echo
+👉 The time the echo takes tells the bat how far away it is
+👉 Tiny differences between its two ears tell it the direction
+While searching it calls 10 to 20 times a second. As it closes in, it speeds up to as many as 200 calls a second right before the catch. Calls have been measured at up to 140 dB.
+Plot twist: in experiments, bats could tell apart two targets less than 0.5 mm from each other.
+(Clicks are pitched down so you can hear them. Sound waves drawn visible.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 박쥐는 소리를 내보내고 주변 물체에서 돌아오는 메아리를 듣는다. 소리를 낸 때와 메아리 사이의 시간 차로 거리를, 두 귀에 닿는 시간과 세기의 차이로 방향을 안다. 박쥐의 소리는 14,000Hz에서 100,000Hz가 훨씬 넘는 범위이고 세기는 60~140데시벨로 측정되었다. 먹이를 찾을 때는 1초에 10~20번 소리를 내다가 먹이를 발견하면 점점 빨라져 마지막에는 1초에 200번에 이른다. 실험에서 박쥐는 0.5mm도 안 되게 떨어진 두 표적을 구별했다: Wikipedia, Animal echolocation
+
+#박쥐 #초음파 #메아리 #동물 #자연 #과학상식 #bat #echolocation #ultrasound #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
