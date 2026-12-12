@@ -599,5 +599,13 @@
     "caption_file": "captions/ep023.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 89,
+    "title": "카페인",
+    "video_url": "https://8bit-curious.github.io/videos/ep089_caffeine_v1.mp4",
+    "caption_file": "captions/ep089.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
