@@ -1,0 +1,31 @@
+전기면도기는 칼날이 그렇게 빨리 움직이는데 왜 살을 베지 않을까요? 🪒
+1) 진입: 얇은 금속 망의 작은 구멍으로 수염이 들어옵니다.
+2) 접근: 망 바로 아래에서 칼날이 옆으로 달려옵니다.
+3) 싹둑: 구멍의 모서리와 칼날이 가위의 두 날처럼 만나 수염을 자릅니다.
+4) 복귀: 칼날은 곧바로 반대쪽으로 되돌아갑니다.
+칼날은 망 안쪽에만 있어서 살에는 망만 닿습니다. 칼날이 1분에 13,000번, 1초로 치면 약 217번 왕복하는 제품도 있습니다.
+그리고 전기로 움직이는 면도기의 첫 특허는 무려 1898년에 출원되었습니다.
+영상은 망 방식 면도기를 단순하게 그린 것이고, 왕복 횟수는 한 제품의 수치를 기준으로 했습니다.
+
+HOW A FOIL SHAVER CUTS 🪒
+The blades move crazy fast, so why doesn't an electric shaver cut your skin? 🪒
+👉 Hairs poke through tiny holes in a thin metal foil
+👉 Right under the foil, a blade slides sideways
+👉 The edge of the hole and the blade meet like scissors. Snip
+👉 The blade darts straight back
+The blades stay behind the foil, so only the foil touches your skin. Some shavers run at 13,000 cycles a minute, about 217 a second.
+Plot twist: the first patent for an electric razor was filed back in 1898 🤯
+(Simplified foil shaver. The cycle rate is from one product's spec.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 망 방식 전기면도기는 구멍이 뚫린 망 아래에 칼날이 줄지어 있고, 이 칼날이 망 아래에서 빠르게 떨면서 털을 깎는다: Coolblue, How do you shave with a shaving foil system?
+• 한 망 방식 면도기는 1분에 13,000번 왕복하는 리니어 모터를 쓰고, 망이 털을 붙잡아 자른다고 설명한다: Panasonic ES-ST25 product page
+• 전기로 움직이는 면도기의 첫 특허는 존 프랜시스 오루크가 받았고 1898년에 출원되었다. 제이컵 시크는 1930년에 전기면도기 특허를 받아 현대 전기면도기의 아버지로 불린다: Wikipedia, Electric shaver
+
+#전기면도기 #면도 #생활과학 #기계의원리 #과학상식 #shaver #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
