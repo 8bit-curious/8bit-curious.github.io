@@ -383,5 +383,13 @@
     "caption_file": "captions/ep201.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 219,
+    "title": "모기 소리의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep219_mosquito_v1.mp4",
+    "caption_file": "captions/ep219.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
