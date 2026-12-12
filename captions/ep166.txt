@@ -1,0 +1,32 @@
+밥은 몸속에서 어떻게 에너지가 될까요? ⚡
+음식에서 얻은 힘은 마지막에 세포 속 아주 작은 회전 모터(ATP 합성효소)를 돌리는 데 쓰입니다.
+1) 흐름: 수소 이온이 막을 지나가면서 모터를 돌립니다.
+2) 담기: 모터 머리의 빈자리에 재료 두 개(ADP와 인산)가 들어갑니다.
+3) 조임: 회전이 그 자리를 꽉 조여 둘을 붙입니다. 이것이 ATP입니다.
+4) 방출: 자리가 다시 열리면서 완성된 ATP가 나옵니다.
+ATP는 세포의 에너지 화폐로 불립니다. 우리 몸은 같은 ATP를 하루에 1,000번 넘게 재활용해서, 하루에 만들고 쓰는 양을 다 합치면 약 50kg이나 됩니다.
+이 모터의 원리를 밝힌 과학자들은 1997년 노벨 화학상을 받았습니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+
+THE MOTOR INSIDE YOUR CELLS ⚡
+How does food actually become energy? ⚡
+In the end, the energy from food drives a tiny rotary motor in your cells called ATP synthase.
+👉 Protons flow through a membrane and spin the motor
+👉 Two parts (ADP and phosphate) load into a slot in the motor's head
+👉 The turning squeezes the slot shut and joins them. That is ATP
+👉 The slot opens again and the finished ATP pops out
+ATP is called the cell's energy currency. Each one gets recycled over 1,000 times a day, so in total you make and use about 50 kg of it daily 🤯
+Working this out won a Nobel Prize in 1997.
+(Speed labels assume the scene takes half a second. Simplified drawing.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• ATP 합성효소에서는 수소 이온(양성자)이 막을 지날 때 FO 부분의 일부가 회전한다. 활성 자리는 '느슨한' 상태에서 ADP와 인산을 받아들이고, '꽉 조인' 상태에서 새로 만든 ATP를 강하게 붙잡았다가, '열린' 상태로 돌아가 ATP를 내놓는다. 이를 밝힌 보이어와 워커는 1997년 노벨 화학상의 절반을 나눠 받았다: Wikipedia, ATP synthase
+• ATP는 세포 안 에너지 전달의 '분자 화폐 단위'로 불린다. 보통의 어른은 하루에 합성과 분해를 통해 약 50kg(약 100몰)의 ATP를 재활용하며, ATP 하나는 하루에 1,000~1,500번 재활용된다: Wikipedia, Adenosine triphosphate
+
+#ATP #에너지 #세포 #미토콘드리아 #과학상식 #biology #cellenergy #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
