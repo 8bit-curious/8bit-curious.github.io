@@ -567,5 +567,13 @@
     "caption_file": "captions/ep020.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 87,
+    "title": "귀가 먹먹한 이유",
+    "video_url": "https://8bit-curious.github.io/videos/ep087_earpop_v1.mp4",
+    "caption_file": "captions/ep087.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
