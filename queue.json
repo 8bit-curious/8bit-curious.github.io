@@ -447,5 +447,13 @@
     "caption_file": "captions/ep205.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 226,
+    "title": "뉴턴의 요람",
+    "video_url": "https://8bit-curious.github.io/videos/ep226_cradle_v1.mp4",
+    "caption_file": "captions/ep226.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
