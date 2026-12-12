@@ -1,0 +1,29 @@
+코너를 돌 때 양쪽 바퀴는 왜 다르게 돌까요? 🚗
+1) 직진: 똑바로 갈 때는 두 바퀴가 똑같이 돕니다. 가운데 작은 톱니는 스스로 돌지 않고 통째로 함께 돕니다.
+2) 코너: 코너에서는 바깥 바퀴가 더 먼 길을 가야 합니다.
+3) 자전: 그러면 가운데 작은 톱니가 스스로 돌기 시작합니다.
+4) 분배: 그 덕분에 안쪽 바퀴는 느리게, 바깥 바퀴는 빠르게 돕니다. 두 바퀴 속도의 평균은 그대로입니다.
+이 장치가 없으면 코너에서 바퀴가 미끄러져야 합니다. 약점도 있습니다. 한쪽이 미끄러운 곳에 있으면 그 바퀴만 헛돌 수 있습니다.
+그리고 이 톱니 원리는 2천 년 전 그리스의 안티키테라 기계에서도 달의 모양을 나타내는 데 쓰였습니다.
+영상의 속도 숫자(0.6배, 1.4배)는 예시이고, 장치는 단순하게 그렸습니다.
+
+HOW A DIFFERENTIAL WORKS 🚗
+Why do a car's left and right wheels spin at different speeds in a corner? 🚗
+👉 Going straight, both wheels turn the same. The small gears in the middle just ride along
+👉 In a corner, the outer wheel has farther to travel
+👉 So those small gears start spinning on their own
+👉 That lets the inner wheel slow down while the outer one speeds up. The average stays the same
+Without a differential, a tire has to slip in every corner. The weak spot: on a slippery patch, that one wheel can spin while the other gets almost nothing.
+Plot twist: the Antikythera mechanism used differential gearing about 2,000 years ago, to show the Moon's phases 🌙
+(The 0.6x and 1.4x speeds are just an example.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 차동 장치는 구동축의 두 바퀴가 코너에서 서로 다른 속도로 돌 수 있게 한다(바깥 바퀴가 더 먼 길을 간다). 고카트처럼 차동 장치가 없는 차는 바퀴가 미끄러지는 것에 의존한다. 두 바퀴의 저항이 같으면 가운데 작은 톱니는 스스로 돌지 않고 두 톱니가 같은 속도로 돈다. 코너에서는 작은 톱니가 돌아 한쪽은 느려지고 다른 쪽은 빨라지며, 한 축의 속도는 나머지 둘의 평균이다. 열린 차동 장치는 접지력이 낮은 바퀴로 힘이 쏠려 그 바퀴만 헛돌 수 있다. 안티키테라 기계(기원전 100~70년경)는 달의 모양을 나타내는 데 차동 톱니를 썼다: Wikipedia, Differential (mechanical device)
+
+#차동기어 #디퍼렌셜 #자동차 #톱니바퀴 #기계의원리 #과학상식 #differential #cars #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
