@@ -1,0 +1,29 @@
+에어컨을 켜면 방 안의 더위는 어디로 갈까요? ❄️
+1) 흡수: 실내기 속 차가운 관(증발기)이 방 공기의 열을 빨아들입니다.
+2) 운반: 관 속의 냉매가 그 열을 싣고 벽을 지나 실외기로 갑니다.
+3) 방출: 실외기가 그 열을 바깥 공기에 뿜어냅니다. 그래서 실외기 바람이 뜨겁습니다.
+4) 제습: 방 공기 속 습기는 차가운 관에 닿아 물방울이 되어 밖으로 빠집니다.
+냉매가 흐르는 방향을 뒤집으면 같은 기계가 난방기(히트 펌프)가 됩니다. 현대식 전기 에어컨은 1902년 윌리스 캐리어가 설계했습니다.
+그리고 그 첫 에어컨은 사람이 아니라 인쇄소의 종이와 잉크를 위해, 온도와 습도를 맞추려고 만든 기계였습니다.
+영상은 방 안과 밖을 단순하게 그린 것입니다. 냉매가 도는 자세한 과정은 냉장고 편과 같습니다.
+
+HOW AIR CONDITIONERS WORK ❄️
+When the A/C is on, where does the room's heat go? ❄️
+👉 The cold coil in the indoor unit (the evaporator) absorbs heat from the room air
+👉 Refrigerant in the pipes carries that heat through the wall
+👉 The outdoor unit dumps it into the outside air, which is why it blows hot
+👉 Humidity in the room condenses on the cold coil and drains away as water
+Reverse the flow and the same machine becomes a heater (a heat pump). Willis Carrier designed the first modern electrical air conditioner in 1902.
+Plot twist: it wasn't built for people. It was made for a printing company, to control temperature and humidity for paper and ink.
+(Simplified. The refrigerant loop is the same one as in a fridge.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 에어컨은 닫힌 공간에서 열을 없애 실내 온도를 쾌적하게 만드는 과정이다. 분리형에서 실내 쪽 코일은 증발기이고, 실외기(응축기)에서 열이 주변으로 내보내진다. 공기가 증발기에서 이슬점 아래로 식으면 수분이 응결한다. 히트 펌프는 방향 전환 밸브를 써서 냉방과 난방을 모두 할 수 있다. 1902년 윌리스 캐리어가 뉴욕 브루클린의 석판 인쇄·출판 회사를 위해 최초의 현대식 전기 에어컨으로 널리 인정받는 장치를 설계했으며, 온도와 습도를 함께 조절해 컬러 인쇄에서 종이와 잉크를 안정시키는 것이 목적이었다: Wikipedia, Air conditioning
+
+#에어컨 #실외기 #냉방 #제습 #기계의원리 #과학상식 #airconditioner #heatpump #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

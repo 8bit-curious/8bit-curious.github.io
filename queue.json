@@ -815,5 +815,13 @@
     "caption_file": "captions/ep050.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 51,
+    "title": "에어컨",
+    "video_url": "https://8bit-curious.github.io/videos/ep051_aircon_v1.mp4",
+    "caption_file": "captions/ep051.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
