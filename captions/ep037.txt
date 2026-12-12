@@ -1,0 +1,29 @@
+빛은 휘어진 유리 속을 어떻게 달릴까요? 💡
+1) 빛: 레이저가 머리카락처럼 가는 유리 심 속으로 빛을 깜빡이며 쏩니다.
+2) 반사: 빛이 심의 벽에 비스듬히 닿으면 새지 않고 전부 튕겨 나옵니다(전반사).
+3) 굽이: 그래서 유리가 휘어져 있어도 빛은 계속 튕기며 길을 따라갑니다.
+4) 신호: 빛의 깜빡임이 0과 1이 되어 정보를 전합니다.
+빛이 지나는 유리 심의 지름은 약 0.009mm(8~10마이크로미터)이고, 유리 속에서 빛은 1초에 약 20만 km를 갑니다. 먼 거리에서는 70~150km마다 약해진 빛을 다시 키워 줍니다.
+그리고 대륙 사이의 인터넷도 바다 밑에 깔린 광케이블로 오갑니다.
+영상에서는 심을 실제보다 훨씬 굵게, 빛의 길을 단순하게 그렸습니다.
+
+HOW FIBER OPTICS WORK 💡
+How does light travel through bent glass? 💡
+👉 A laser blinks light into a glass core as thin as a hair
+👉 When light hits the core wall at a shallow angle, all of it reflects back in (total internal reflection)
+👉 So even when the fiber bends, the light keeps bouncing along
+👉 Those blinks are the 1s and 0s of your data
+The core is only about 9 microns wide, and light moves through the glass at roughly 200,000 km/s. On long routes the signal is boosted every 70 to 150 km.
+Plot twist: the internet between continents runs through fiber cables on the sea floor.
+(Core drawn much thicker than real, light path simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 광섬유는 심(코어)과 그보다 굴절률이 낮은 클래딩으로 되어 있다. 빛이 심과 클래딩의 경계에 임계각보다 큰 각도로 닿으면 전반사되어 심 안에 갇히고, 섬유가 도파관 구실을 한다. 단일 모드 광섬유의 심은 보통 지름 8~10마이크로미터, 클래딩은 125마이크로미터다. 섬유 속 빛의 속도는 어림잡아 초속 약 20만 km다. 장거리 구간의 중계 간격은 70~150km다. 손실이 가장 낮은 광섬유는 특히 해저 통신 케이블에 쓰인다: Wikipedia, Optical fiber
+
+#광섬유 #광케이블 #전반사 #인터넷 #기계의원리 #과학상식 #fiberoptics #totalinternalreflection #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

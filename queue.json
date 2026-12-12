@@ -703,5 +703,13 @@
     "caption_file": "captions/ep130.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 37,
+    "title": "광섬유",
+    "video_url": "https://8bit-curious.github.io/videos/ep037_fiber_v1.mp4",
+    "caption_file": "captions/ep037.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
