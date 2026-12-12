@@ -1,0 +1,30 @@
+마그마는 왜 갑자기 솟구칠까요? 🌋
+1) 상승: 마그마는 주변 바위보다 가벼워서 위로 떠오릅니다.
+2) 기체: 마그마 속에는 수증기 같은 기체가 높은 압력에 눌려 녹아 있습니다.
+3) 거품: 마그마가 올라와 위에서 누르는 압력이 줄면, 녹아 있던 기체가 거품으로 빠져나옵니다.
+4) 분출: 거품이 확 부풀면서 마그마를 밀어 올려 터져 나옵니다. 흔든 탄산음료의 뚜껑을 딴 것과 비슷합니다.
+끈적한 마그마일수록 기체가 빠져나가지 못해 크게 터지고, 분출 기둥은 45km 높이까지 올라가기도 합니다.
+반대로 하와이의 화산처럼 묽고 기체가 적은 마그마는 터지지 않고 조용히 흘러나옵니다.
+영상은 화산을 자른 단면을 단순하게 그린 것입니다.
+
+HOW VOLCANOES ERUPT 🌋
+Why does magma suddenly blast out of a volcano? 🌋
+👉 Magma is less dense than the rock around it, so it floats upward
+👉 It carries gas dissolved under huge pressure
+👉 As it rises and the pressure drops, that gas comes out as bubbles
+👉 The bubbles expand fast and shove the magma out. A lot like opening a shaken soda
+Stickier magma traps its gas and explodes harder. Eruption columns can reach 45 km high.
+Plot twist: runny, gas-poor magma (like in Hawaii) doesn't explode at all. It just flows.
+(Cutaway, simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 마그마는 근원 암석보다 밀도가 낮아 부력으로 지표 쪽으로 올라온다. 지표에 가까워져 위에서 누르는 압력이 줄면 녹아 있던 기체가 액체에서 거품으로 빠져나오고, 이 거품은 마그마의 밀도를 크게 낮춰 위로 밀어 올리는 데 한몫한다. 상승 중 기체가 빠르게 빠져나오면 분출은 대개 폭발적이다. 규산이 많은 마그마는 매우 끈적하고 현무암질 마그마는 점성이 낮다: Wikipedia, Magma
+• 마그마성 분출은 마그마 속 기체가 감압되며 마그마를 밀어내는 것이다. 하와이식 분출은 기체가 적고 매우 묽은 현무암질 용암이 폭발 없이 흘러나오고, 점성이 큰 마그마는 기체가 빠져나가기 어려워 압력이 쌓인다. 플리니식 분출 기둥은 2~45km 높이에 이른다: Wikipedia, Volcanic eruption
+
+#화산 #마그마 #용암 #지구과학 #자연 #과학상식 #volcano #magma #eruption #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
