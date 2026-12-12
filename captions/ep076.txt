@@ -1,18 +1,20 @@
 물방울이 떨어지면 왜 왕관 모양이 생길까요? 💧
-1) 충돌: 물방울이 수면에 부딪힙니다.
-2) 퍼짐: 밀려난 물이 옆으로 얇은 막처럼 퍼져 나갑니다.
-3) 왕관: 그 막이 위로 솟아오르면서 작은 왕관 모양이 됩니다.
-4) 기둥: 이어서 가운데에서 물기둥이 쏙 솟아오릅니다.
+1) 충돌: 떨어진 물방울의 힘이 수면의 물을 밀어냅니다.
+2) 퍼짐: 밀려난 물이 옆과 위로 얇은 벽처럼 솟아오릅니다.
+3) 왕관: 벽의 끝은 표면장력 때문에 방울방울 뭉칩니다. 그래서 뾰족뾰족한 왕관 모양이 됩니다.
+4) 기둥: 이어서 가운데 물이 되튀어 물기둥으로 솟아오릅니다.
+왕관의 뿔이 생기는 원리는 수도꼭지의 가는 물줄기가 방울로 끊어지는 것과 같습니다. 물은 겉넓이를 줄이려고 동그랗게 뭉치기 때문입니다(레일리-플라토 불안정).
 이 장면은 1908년 워딩턴이 처음 사진으로 체계적으로 연구했고, 우유 방울 왕관 사진으로 널리 알려졌습니다.
 그리고 2005년 실험에서는 지름 3.4mm 방울 주변의 공기를 약 0.2기압까지 빼자 튀는 현상이 억제되었습니다. 공기도 한몫한다는 뜻입니다.
 영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
 
 WHY DROPS MAKE CROWNS 💧
 Why does a falling drop make a tiny crown? 💧
-👉 A drop hits the surface
-👉 The water it pushes aside shoots out sideways in a thin sheet
-👉 The sheet rises and forms a little crown
-👉 Then a jet pops up from the middle
+👉 The falling drop shoves the surface water aside
+👉 That water shoots out and up as a thin wall
+👉 Surface tension makes the rim of the wall bead up, and those beads are the points of the crown
+👉 Then the middle rebounds as a jet
+It's the same reason a thin stream from a tap breaks into drops: water pulls itself into blobs to shrink its surface (the Rayleigh-Plateau instability).
 Worthington first studied this with photographs in 1908, and a famous milk-drop photo made it iconic.
 Plot twist: in a 2005 experiment with 3.4 mm drops, lowering the air pressure to about 0.2 atm suppressed the splash. The air matters too 🤯
 (Speed labels assume the scene takes half a second. Simplified drawing.)
@@ -25,5 +27,7 @@ Picture and music are generated entirely by code. 그림과 음악은 모두 코
 
 Sources
 • 튐(스플래시)은 고요하던 액체 표면이 갑자기 흐트러지는 현상이다. 방울이 액체나 고체 표면에 부딪히면 보통 작은 왕관을 닮은 대칭 모양이 생기고, 이어 되튀는 물기둥이 만들어지기도 한다. 워딩턴(1908)이 사진으로 튐을 처음 체계적으로 연구했고, 불투명한 우유를 쓴 해럴드 에저턴의 사진이 유명하다. 2005년 연구에서는 기압을 어떤 값 아래로 낮추면 튐이 억제되었는데, 지름 3.4mm 방울의 경우 약 20킬로파스칼(0.2기압)이었다: Wikipedia, Splash (fluid mechanics)
+• 왕관 튐에서 가장자리가 작은 방울들로 나뉘는 것은 레일리-플라토 불안정 때문이며, 방울의 평균 개수는 그 불안정에서 가장 잘 자라는 파장으로 정해진다: Rayleigh-Plateau instability causes the crown splash (arXiv:0806.3050)
+• 플라토-레일리 불안정은 떨어지는 물줄기가 왜 작은 방울들로 끊어지는지 설명한다. 표면장력이 액체의 겉넓이를 줄이려 하기 때문이다: Wikipedia, Plateau-Rayleigh instability
 
 #물방울 #왕관현상 #고속촬영 #과학상식 #자연 #splash #slowmotion #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
