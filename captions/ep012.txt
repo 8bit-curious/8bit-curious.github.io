@@ -1,17 +1,17 @@
 하드디스크 속 원판은 1초에 몇 바퀴나 돌까요? 💽
-1) 자성 물질을 얇게 입힌 원판이 쉬지 않고 돕니다.
-2) 팔 끝의 헤드가 원하는 트랙으로 움직입니다.
-3) 지나가는 자석의 방향이 바뀌는 곳을 0과 1로 읽습니다.
-4) 쓸 때는 헤드가 자석의 방향을 바꿔 놓습니다.
-7,200rpm 디스크는 1초에 120바퀴를 돕니다. 그런데 헤드는 원판에 닿지 않고 수십 나노미터 위를 떠서 날고 있습니다. 영상의 배속은 7,200rpm으로 계산했습니다.
+1) 반짝이는 원판이 레코드판처럼 쉬지 않고 돕니다.
+2) 바늘 같은 팔이 원하는 자리로 움직입니다.
+3) 원판에는 아주 작은 자석이 가득합니다. 그 방향이 만드는 무늬를 0과 1로 읽습니다.
+4) 저장할 때는 팔 끝이 자석의 방향을 바꿔 적습니다. 전기가 꺼져도 자석은 그대로 남습니다.
+7,200rpm 디스크는 1초에 120바퀴를 돕니다. 그런데 팔 끝은 원판에 닿지 않고 수십 나노미터 위를 떠서 날고 있습니다. 영상의 배속은 7,200rpm으로 계산했습니다.
 
 HOW A HARD DRIVE WORKS 💽
 How fast is the disk inside a hard drive spinning? 💽
-👉 A platter coated with a thin magnetic film spins nonstop
-👉 A head on the tip of an arm swings over to the right track
-👉 It reads changes in the direction of magnetization as bits
-👉 It writes by flipping that direction
-A 7,200 rpm drive turns 120 times a second, and the head never touches the platter. It flies just tens of nanometres above it 🤯
+👉 A shiny disk spins nonstop, like a record
+👉 An arm swings over to the right spot
+👉 The disk is covered in tiny magnets, and their pattern is read as 0s and 1s
+👉 To save something, the arm's tip flips those magnets. They stay put even with the power off
+A 7,200 rpm drive turns 120 times a second, and the arm never touches the disk. It flies just tens of nanometres above it 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
