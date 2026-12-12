@@ -623,5 +623,13 @@
     "caption_file": "captions/ep026.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 27,
+    "title": "바코드",
+    "video_url": "https://8bit-curious.github.io/videos/ep027_barcode_v1.mp4",
+    "caption_file": "captions/ep027.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
