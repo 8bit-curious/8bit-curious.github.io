@@ -479,5 +479,13 @@
     "caption_file": "captions/ep209.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 229,
+    "title": "개구리 혀",
+    "video_url": "https://8bit-curious.github.io/videos/ep229_frog_v1.mp4",
+    "caption_file": "captions/ep229.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
