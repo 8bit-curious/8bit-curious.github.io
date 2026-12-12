@@ -66,6 +66,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
            "products": raw.get("products", "off") if raw.get("products") in ("off", "name", "link") else "off",
            "disclosure": str(raw.get("disclosure", "")),
            "form_action": raw.get("form_action", "") if str(raw.get("form_action", "")).startswith("https://docs.google.com/forms/") else "",
+           "req_csv": raw.get("req_csv", "") if str(raw.get("req_csv", "")).startswith("https://docs.google.com/spreadsheets/d/e/") else "",
            "form_entry": raw.get("form_entry", "") if re.fullmatch(r"entry\.\d+", str(raw.get("form_entry", ""))) else ""}
     rows = load(src)
     head = [h.strip() for h in rows[0]]

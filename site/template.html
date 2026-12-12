@@ -215,8 +215,29 @@ chips.addEventListener('click', e => {
 });
 document.getElementById('op').addEventListener('change', e => { onlyPub = e.target.checked; render(); });
 q.addEventListener('input', render);
-const reqs = DATA.reqs || [];
-if (reqs.length) document.getElementById('reqs').innerHTML = '<h4>신청된 궁금증</h4><ul>' + reqs.map(r => '<li>' + esc(r.q) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + esc(r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>';
+function showReqs(list) {
+  list = list.filter(r => r && (r.s === '공개' || r.s === '제작 예정') && String(r.q || '').trim()).slice(0, 100);
+  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증</h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
+}
+function parseCsv(t) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+    else if (c !== '\r') f += c;
+  }
+  if (f || row.length) { row.push(f); rows.push(row); }
+  return rows;
+}
+showReqs(DATA.reqs || []);
+// 시트에서 '공개·제작 예정'으로 고른 신청만 모은 탭(웹 게시 CSV)을 바로 읽어 최신으로 바꾼다
+if (CFG.req_csv) fetch(CFG.req_csv, {cache: 'no-store'}).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+  const rows = parseCsv(t).slice(1);
+  showReqs(rows.map(r => ({q: r[0], s: r[1]})));
+}).catch(() => {});
 const askf = document.getElementById('askf');
 if (CFG.form_action && CFG.form_entry) {
   askf.hidden = false;
