@@ -1,0 +1,29 @@
+문고리를 잡으면 왜 찌릿할까요? ⚡
+1) 걷기: 걸을 때 신발과 바닥이 닿았다 떨어지면서 전자가 옮겨 옵니다.
+2) 쌓임: 건조한 날(습도 15%)에는 비닐 바닥을 6m만 걸어도 몸에 최대 12,000V가 쌓일 수 있습니다.
+3) 접근: 쌓인 전하는 빠져나갈 길을 기다립니다.
+4) 찌릿: 금속 문고리에 닿는 순간 전하가 한꺼번에 빠져나가며 번쩍합니다. 이 방전은 100만분의 1초도 걸리지 않습니다.
+전압은 높지만 에너지가 아주 작아서 따끔하고 끝납니다. 그리고 3,000V보다 낮으면 사람은 느끼지도 못합니다.
+습도 80%에서는 같은 거리를 걸어도 약 1,500V밖에 쌓이지 않습니다. 건조할수록 더 찌릿한 이유입니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+
+WHY DOORKNOBS ZAP YOU ⚡
+Why does a doorknob zap you? ⚡
+👉 Every step, your shoes touch and leave the floor, and electrons transfer over
+👉 On a dry day (15% humidity), just 6 m of walking on a vinyl floor can build up to 12,000 volts on your body
+👉 That charge sits there, waiting for a way out
+👉 Touch a metal doorknob and it all jumps at once. The spark is over in less than a millionth of a second
+The voltage is high but the energy is tiny, so it only stings. Below about 3,000 V you would not even feel it.
+At 80% humidity the same walk builds only about 1,500 V. That is why dry days zap harder 🤯
+(Speed labels assume the scene takes half a second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 두 물질이 닿으면 전자가 한쪽에서 다른 쪽으로 옮겨 갈 수 있다. 비닐 바닥 위를 6m(20피트) 걸으면 상대습도 15%에서는 최대 12kV, 80%에서는 약 1.5kV가 쌓인다. 3,000V 아래의 전위는 보통 사람이 느끼지 못한다. 정전기 충격은 쌓인 전하가 주변으로 흘러 중화되는 방전이며, 사람 몸의 방전 에너지는 밀리줄 수준이고 100만분의 1초 안에 끝난다: Wikipedia, Static electricity
+
+#정전기 #찌릿 #겨울 #생활과학 #과학상식 #staticelectricity #sciencefacts #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
