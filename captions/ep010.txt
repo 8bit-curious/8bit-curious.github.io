@@ -1,0 +1,30 @@
+볼펜은 똑같이 눌렀는데 왜 한 번은 심이 나오고, 한 번은 들어갈까요? 🖊️
+1) 누름: 버튼(누름 막대)이 초록색 캠을 홈 밖으로 밀어 냅니다.
+2) 걸림: 홈에서 풀려난 캠은 비스듬한 톱니를 타고 살짝 돕니다. 손을 떼면 스프링이 밀어 올리지만 얕은 턱에 걸려서, 심이 나온 채로 멈춥니다.
+3) 다시 누름: 캠이 턱에서 풀리고 또 살짝 돕니다.
+4) 복귀: 이번에는 깊은 홈을 만나, 스프링이 캠과 심을 끝까지 밀어 넣습니다.
+얕은 턱과 깊은 홈이 번갈아 있어서, 같은 동작이 번갈아 다른 결과를 냅니다. 전기 없이 '나옴/들어감' 두 상태를 기억하는 작은 기계 스위치인 셈입니다.
+오른쪽 큰 그림은 볼펜 안쪽 둘레를 펼쳐서 그린 것입니다. 영상의 배속은 1초에 3번 왕복(딸깍 6번)한다고 가정해 계산했습니다.
+
+HOW A CLICK PEN WORKS 🖊️
+Ever wonder why the same click pushes the tip out, then pulls it back in? 🖊️
+👉 Press: the button (plunger) pushes a little cam out of its slot
+👉 Freed from the slot, slanted teeth make the cam turn a bit. Let go and the spring pushes it back, but it lands on a shallow ledge. Tip stays out ✅
+👉 Press again: the cam comes off the ledge and turns a bit more
+👉 This time it meets a deep slot, so the spring pushes everything all the way back in
+Ledge, slot, ledge, slot. A tiny mechanical switch that remembers two states with zero electricity 🤯
+(The big view is the inside of the pen unrolled flat. Speed labels assume 3 full out-and-in trips per second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 딸깍 장치는 누름 막대, 캠, 안내 핀, 스프링, 심으로 이뤄지고, 버튼을 누를 때마다 심이 나온 상태와 들어간 상태 두 가지를 오간다: Wikipedia, Retractable pen
+• 누름 막대가 캠을 고정 턱 밖으로 밀어 내면 비스듬한 톱니를 타고 캠이 돈다. 손을 떼면 스프링이 캠을 밀어 올려 고정 턱에 걸리고(심 나옴), 다시 누르면 걸림이 풀린다: CUNY Academic Commons, Technical description: retractable pen
+• 기본 부품은 캠, 통 모양 누름 막대, 고정 턱 세 가지: Make: How Does a Retractable Pen Work?
+• 누를 때마다 캠이 다음 자리로 넘어가고, 손을 떼면 직전과 다른 턱에 내려앉는다: Position Is Everything, How Do Pens Retract?
+
+#볼펜 #볼펜원리 #딸깍 #작동원리 #문구 #clickpen #retractablepen #engineering #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
