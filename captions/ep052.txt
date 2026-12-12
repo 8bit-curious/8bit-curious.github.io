@@ -1,0 +1,30 @@
+라이터는 어떻게 엄지 한 번에 불이 붙을까요? 🔥
+1) 굴림: 엄지가 강철 톱니바퀴를 굴리면, 아래에서 스프링이 밀어 올리고 있던 부싯돌이 갈리면서 불똥이 튑니다.
+2) 가스: 엄지가 그대로 레버를 누르면 밸브가 열립니다. 통 속에서 액체로 있던 부탄이 가스가 되어 올라옵니다.
+3) 점화: 불똥이 가스를 만나 불이 붙습니다.
+4) 놓음: 손을 떼면 밸브가 닫히고 불은 바로 꺼집니다.
+굴리고 누르는 한 번의 동작에 '불똥'과 '가스'가 함께 들어 있는 셈입니다.
+그리고 부싯돌이라고 부르는 그 작은 막대는 사실 돌이 아닙니다. 1903년에 발명된 페로세륨이라는 합금이고, 튀는 불똥은 최고 약 3,300도에 이릅니다.
+영상의 배속은 1초에 2번 켠다고 가정해 계산했습니다.
+
+HOW A LIGHTER WORKS 🔥
+How does a lighter make fire with one flick of your thumb? 🔥
+👉 Your thumb spins a steel wheel against a tiny spring-loaded "flint", scraping off a shower of sparks
+👉 The same motion lands on the lever and opens a valve. Butane that sits as a liquid in the tank comes out as gas
+👉 Spark meets gas, and you get a flame
+👉 Let go, the valve shuts and the flame dies instantly
+One move delivers both the spark and the fuel.
+Fun twist: that "flint" is not a stone at all. It's ferrocerium, an alloy invented in 1903, and its sparks can reach about 3,300°C 🤯
+(Speed labels assume 2 lights per second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 부탄 라이터는 액화 부탄을 밸브가 달린 구멍으로 일정하게 내보내고, 불똥을 튀기는 동작과 밸브를 여는 동작이 하나로 묶여 있다. 밸브를 놓으면 불이 꺼진다: Wikipedia, Lighter
+• 라이터 부싯돌은 페로세륨이라는 합금으로, 단단한 강철 바퀴에 긁히면 떨어져 나온 조각이 공기 중에서 빠르게 타며 불똥이 된다. 불똥은 최고 3,315도에 이를 수 있다. 1903년 카를 아우어 폰 벨스바흐가 발명했고, 진짜 부싯돌(flint)과는 다른 물질이다: Wikipedia, Ferrocerium
+
+#라이터 #라이터원리 #부싯돌 #작동원리 #생활과학 #lighter #ferrocerium #engineering #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
