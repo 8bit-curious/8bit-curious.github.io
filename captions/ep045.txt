@@ -1,0 +1,29 @@
+쇠로 만든 배는 왜 가라앉지 않을까요? 🚢
+1) 밀기: 배가 물에 들어가면 잠긴 부피만큼 물을 밀어냅니다.
+2) 부력: 물은 밀려난 물의 무게와 똑같은 힘으로 배를 위로 밉니다(아르키메데스의 원리).
+3) 균형: 배는 그 힘이 자기 무게와 같아지는 깊이에서 멈춥니다.
+4) 공기: 배 속은 대부분 공기라서 배 전체로 보면 물보다 가볍습니다(평균 밀도가 낮음).
+같은 쇠라도 속이 꽉 찬 덩어리는 밀어내는 물이 적어서 바로 가라앉습니다. 짐을 실을수록 배는 더 깊이 잠기고, 바닷물은 온도와 짠 정도에 따라 밀도가 달라집니다.
+그래서 배 옆에는 "여기까지만 잠기게 실어라" 하는 한계선(만재흘수선)이 그려져 있습니다.
+영상은 배를 자른 단면을 단순하게 그린 것입니다.
+
+WHY STEEL SHIPS FLOAT 🚢
+Why doesn't a ship made of steel sink? 🚢
+👉 When a ship settles into water, it pushes aside water equal to its sunken volume
+👉 The water pushes back up with a force equal to the weight of that displaced water (Archimedes' principle)
+👉 The ship stops sinking at the depth where that force matches its own weight
+👉 A ship is mostly air inside, so as a whole it's less dense than water
+A solid lump of the same steel displaces far less water, so it sinks. More cargo means the ship rides deeper, and seawater density changes with temperature and salt.
+Plot twist: that mark painted on a ship's side is the legal limit for how deep it may be loaded (the Plimsoll line).
+(Cross-section, simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 유체에 잠긴 물체는 그 물체가 밀어낸 유체의 무게와 같은 힘으로 떠받쳐진다(아르키메데스의 원리). 유체보다 밀도가 큰 물체는 가라앉고 작은 물체는 뜨며, 뜨는 물체는 자기 무게와 같은 무게의 유체를 밀어내는 높이에서 자리를 잡는다. 배는 물보다 훨씬 밀도가 큰 강철로 만들어도 뜨는데, 공기를 담은 부피를 감싸고 있어 전체 평균 밀도가 물보다 작기 때문이다. 바닷물의 밀도는 온도와 염분에 따라 달라진다. 플림솔 선(만재흘수선)은 상선에 짐을 실을 수 있는 법적 한계를 나타낸다: Wikipedia, Buoyancy
+
+#배 #부력 #아르키메데스 #밀도 #기계의원리 #과학상식 #ship #buoyancy #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

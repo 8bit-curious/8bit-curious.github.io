@@ -767,5 +767,13 @@
     "caption_file": "captions/ep132.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 45,
+    "title": "배가 뜨는 이유",
+    "video_url": "https://8bit-curious.github.io/videos/ep045_ship_v1.mp4",
+    "caption_file": "captions/ep045.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
