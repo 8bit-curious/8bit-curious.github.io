@@ -1,0 +1,17 @@
+# 발행 누락 감지: 외부 크론이 각 발행 시간대 약 1시간 뒤(2:30, 8:30, 14:30, 20:30 KST)에 호출한다.
+# 이번 시간대에 올라간 릴스가 없으면 실패로 끝나고, GitHub이 실패 메일을 보낸다.
+name: Check reel published
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Was a reel published in this slot?
+        run: python3 -I .github/scripts/slot_guard.py check
