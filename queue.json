@@ -1015,5 +1015,13 @@
     "caption_file": "captions/ep139.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 93,
+    "title": "카드 결제의 길",
+    "video_url": "https://8bit-curious.github.io/videos/ep093_card_v1.mp4",
+    "caption_file": "captions/ep093.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
