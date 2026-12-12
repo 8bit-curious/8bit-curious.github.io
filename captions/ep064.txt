@@ -1,0 +1,28 @@
+하늘은 왜 파랗고 노을은 왜 붉을까요? 🌤️
+1) 햇빛: 햇빛은 하얗게 보이지만 모든 색이 섞여 있습니다.
+2) 충돌: 이 빛이 공기 분자에 부딪힙니다.
+3) 산란: 이때 파장이 짧은 파란빛이 사방으로 훨씬 잘 흩어집니다. 흩어지는 정도는 파장의 네제곱에 반비례해서, 파란빛(450nm로 계산)은 빨간빛(650nm)보다 약 4배 더 흩어집니다.
+4) 하늘: 그래서 흩어진 파란빛이 온 하늘에서 눈으로 들어와 하늘이 파랗게 보입니다.
+해가 질 때는 햇빛이 공기를 훨씬 길게 지나옵니다. 파란빛은 오는 길에 흩어져 빠지고, 남은 붉은빛이 노을이 됩니다.
+영상의 공기 분자는 크게 과장해 단순하게 그린 것입니다.
+
+WHY THE SKY IS BLUE 🌤️
+Why is the sky blue, and why are sunsets red? 🌤️
+👉 Sunlight looks white but it's every color mixed together
+👉 That light runs into air molecules
+👉 Short-wavelength blue gets scattered in all directions way more than red (about 4x, comparing 450 nm with 650 nm)
+👉 So blue light reaches your eyes from all over the sky
+At sunset, sunlight takes a much longer path through the air. The blue gets scattered out along the way.
+Plot twist: the sunset is just what's left over, the reds and oranges.
+(Air molecules drawn hugely oversized.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 하늘빛은 레일리 산란 때문이며 산란 정도는 파장의 네제곱에 반비례한다. 그래서 파란빛이 파장이 긴 빨간빛이나 초록빛보다 더 강하게 산란한다. 해가 뜨고 질 때는 햇빛이 대기를 지나는 길이 길어져 파란빛과 초록빛이 많이 산란되어 빠지고, 햇빛은 주황에서 빨강이 많아진다: Wikipedia, Diffuse sky radiation
+
+#하늘 #노을 #빛 #산란 #날씨 #과학상식 #bluesky #sunset #rayleighscattering #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
