@@ -1,0 +1,30 @@
+땅은 왜 갑자기 흔들릴까요? 🌏
+1) 밀림: 단층 양쪽의 땅덩어리는 해마다 몇 cm씩 서로 반대로 밀립니다.
+2) 휨: 그런데 단층면은 꽉 맞물려 있어서 못 움직이고, 대신 주변 땅이 활처럼 휘면서 힘이 쌓입니다.
+3) 끊김: 버티다가 한계를 넘는 순간 단층이 뚝 미끄러집니다.
+4) 파동: 휜 땅이 제자리로 튕겨 돌아가면서 쌓였던 힘이 파동이 되어 사방으로 퍼집니다. 이것이 지진입니다.
+1906년 샌프란시스코 지진 전에는 50년 동안 단층 주변 땅이 3.2m나 휘어 있었습니다.
+그리고 규모가 1 커질 때마다 에너지는 약 32배가 됩니다. 규모 7은 규모 5의 약 1,000배입니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+
+WHY THE GROUND SHAKES 🌏
+Why does the ground suddenly shake? 🌏
+👉 The land on each side of a fault creeps in opposite directions, a few centimeters a year
+👉 But the fault itself is locked, so the land around it bends like a bow and stores energy
+👉 Past the limit, the fault suddenly slips
+👉 The bent land snaps back and the stored energy races out as waves. That is the earthquake
+Before the 1906 San Francisco quake, the land near the fault had bent 3.2 m over 50 years.
+And every +1 in magnitude means about 32x more energy. A magnitude 7 releases about 1,000x a magnitude 5 🤯
+(Speed labels assume the scene takes half a second.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 단층 양쪽의 암석은 해마다 몇 cm씩 천천히 변형되며 탄성 에너지를 쌓고, 버티는 한계를 넘으면 갑자기 움직이면서 쌓인 에너지를 내놓고 거의 원래 모양으로 튕겨 돌아간다. 리드는 1906년 샌프란시스코 지진 전 50년 동안 샌안드레아스 단층 주변 땅이 3.2m 휜 증거를 찾았다: Wikipedia, Elastic-rebound theory
+• 지진 규모가 1 커질 때마다 내놓는 에너지는 약 30배(규모 6.0은 5.0의 약 32배)가 된다. 단층면은 걸리는 곳이 있어 붙었다 미끄러지기를 반복한다: Wikipedia, Earthquake
+
+#지진 #단층 #지구과학 #과학상식 #자연 #earthquake #sciencefacts #geology #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
