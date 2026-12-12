@@ -1,0 +1,29 @@
+환율은 누가 정할까요? 💱
+(화면의 환율 숫자는 원리를 보여 주기 위한 예시입니다.)
+1) 시장: 대부분의 나라에서 환율은 외환 시장에서 매 순간 정해집니다.
+2) 수요: 달러를 사려는 사람이 많아지면 달러값이 오릅니다.
+3) 공급: 달러를 팔려는 사람이 많아지면 달러값이 내립니다.
+4) 금리: 보통 금리가 높은 나라의 돈은 찾는 사람이 늘어 값이 오르는 쪽으로 힘을 받습니다.
+누군가 숫자를 정해 주는 것이 아니라 사려는 힘과 팔려는 힘이 맞서는 자리에서 값이 정해집니다. 이 시장은 주말을 빼고 하루 24시간 열려 있고, 2013년 조사에서 하루 거래액이 5조 달러를 넘었습니다.
+다만 정부가 환율을 일정한 값에 묶어 두는 나라도 있습니다.
+
+HOW EXCHANGE RATES MOVE 💱
+Who actually sets exchange rates? 💱
+(The numbers on screen are made-up examples to show the idea.)
+👉 For most currencies the rate is set moment by moment in the foreign exchange market
+👉 More people wanting dollars pushes the dollar up
+👉 More people selling dollars pushes it down
+👉 Higher interest rates generally attract more demand for a currency
+Nobody announces the number. It's wherever buying and selling pressure balance. The market trades 24 hours a day except weekends, and a 2013 survey put daily trading above $5 trillion.
+Plot twist: some countries skip all this and fix their rate.
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 변동 환율제에서 환율은 외환 시장에서 수요와 공급의 힘으로 정해진다. 어떤 통화에 대한 수요가 공급보다 많으면 그 통화의 가치가 오른다. 일반적으로 한 나라의 금리가 높을수록 그 통화에 대한 수요가 커진다. 외환 시장은 주말을 빼고 하루 24시간 거래되며, 국제결제은행의 2013년 조사에서 하루 거래액은 5조 3천억 달러였다. 나라마다 환율 제도를 정하며 환율을 고정해 두는 제도도 있다: Wikipedia, Exchange rate
+
+#환율 #달러 #외환시장 #경제상식 #돈의원리 #금리 #exchangerate #forex #economics #moneyfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
