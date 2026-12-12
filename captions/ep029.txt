@@ -11,6 +11,9 @@ Noise cancelling erases sound with sound. A microphone on the outside measures t
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 능동 소음 제어: 스피커가 원래 소리와 크기는 같고 위상이 뒤집힌 소리를 내 상쇄 간섭을 일으킨다. 헤드폰은 내장 마이크로 주변 소음을 잰다. 반복되는 낮은 소리에 적합하고 높은 주파수는 차음재 같은 수동 방식이 낫다: Wikipedia, Active noise control
 

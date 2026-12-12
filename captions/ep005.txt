@@ -11,6 +11,9 @@ How fast does an airbag fill? A tiny accelerometer decides whether to fire withi
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 전개 여부 판단은 충돌 시작 후 15~30ms, 추진제가 타며 나온 가스가 약 20~30ms에 에어백을 부풀리고, 60~80ms 안에 완전히 부푼다. 센서는 MEMS 가속도계, 전개 직후부터 천의 배기구로 가스가 빠진다: Wikipedia, Airbag
 

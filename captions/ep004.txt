@@ -11,6 +11,9 @@ No battery, so what makes a mechanical watch tick? The swinging balance wheel kn
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 요즘 기계식 손목시계의 흔한 진동수 28,800회/시: WatchTime, How Does a Mechanical Watch Actually Work
 • 레버 탈진기의 잠금, 풀림, 충격 과정과 똑딱 소리: Wikipedia, Lever escapement

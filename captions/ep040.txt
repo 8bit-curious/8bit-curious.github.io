@@ -11,6 +11,9 @@ How does a voice become an electrical signal? Sound is air vibrating. Dense air 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 다이내믹 마이크는 진동판에 붙은 작은 코일이 영구 자석의 자기장 안에서 움직여 전자기 유도로 전압을 만든다. 스피커와 같은 원리를 거꾸로 쓴다: Wikipedia, Microphone
 

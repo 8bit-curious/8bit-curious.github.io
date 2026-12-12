@@ -11,6 +11,9 @@ A fluorescent lamp actually flickers 120 times a second. Electrons race through 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 형광등은 저압 수은 증기 방전등. 전류가 수은 증기를 들뜨게 해 자외선이 나오고, 유리관 안쪽 형광 물질이 이를 가시광선으로 바꾼다. 자기식 안정기를 쓰면 100 또는 120Hz로 깜빡인다: Wikipedia, Fluorescent lamp
 • 1초 120번: 60Hz × 2

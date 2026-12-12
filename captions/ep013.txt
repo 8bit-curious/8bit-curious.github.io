@@ -12,6 +12,9 @@ An engine with no pistons: a triangular rotor turns inside a figure-eight-like h
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 세모꼴 로터가 8자에 가까운 하우징 안에서 돌고, 로터 한 바퀴에 편심축이 세 바퀴 돈다. 세 면이 각각 흡입, 압축, 팽창, 배기를 하며 축 한 바퀴마다 폭발이 한 번 일어난다: Wikipedia, Wankel engine
 • 1초 75번 폭발, 로터 1초 25바퀴: 4,500rpm ÷ 60, ÷ 3

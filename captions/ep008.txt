@@ -11,6 +11,9 @@ How can one thin cone make every sound? Current in the voice coil turns it into 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 코일의 전류 방향이 바뀌면 영구 자석이 코일을 밀고 당기고, 코일에 붙은 진동판이 공기를 밀고 당긴다. 고음용 트위터는 작다: HowStuffWorks, How Speakers Work
 • 사람이 듣는 소리는 약 20~20,000Hz: OpenStax College Physics 2e, 17.6 Hearing

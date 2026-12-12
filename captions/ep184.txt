@@ -12,6 +12,9 @@ Why are chainsaw and small motorcycle engines so punchy for their size? A two-st
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 2행정 엔진은 크랭크축 한 바퀴(피스톤 두 행정)에 동력 주기를 마친다. 피스톤이 포트를 여닫고, 밀폐된 크랭크실이 흡기 펌프 구실을 하며, 새 혼합기로 탄 가스를 밀어내는 소기를 한다. 4행정보다 무게 대비 출력이 높은 편이고 전기톱, 소형 오토바이, 선외기 등에 쓰인다: Wikipedia, Two-stroke engine
 • 1초 100번 폭발: 6,000rpm ÷ 60

@@ -11,6 +11,9 @@ A spin cycle only spins, so why does the water leave? Anything moving in a circl
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 요즘 세탁기는 대부분 1,000~1,600rpm으로 탈수하고, 회전수와 통 지름이 g값을 정하며 g값이 클수록 물이 더 빠진다: Wikipedia, Washing machine
 • 약 400배(지름 50cm 통 가정): (2π × 20)² × 0.25m ÷ 9.81

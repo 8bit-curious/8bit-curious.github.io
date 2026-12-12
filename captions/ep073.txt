@@ -11,6 +11,9 @@ How does a hummingbird hang in mid-air? It sweeps its wings forward, flips them 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search all kinds of curious knowledge via the link in our profile.
+
 Sources
 • 정지 비행 날갯짓은 큰 종 약 12회/초에서 작은 종 99회/초, 날개는 8자를 그리고 내리칠 때 75%, 올릴 때 25%의 양력을 얻는다. 심박수는 최대 분당 1,260회: Wikipedia, Hummingbird
 • 1초 21번: 1,260 ÷ 60
