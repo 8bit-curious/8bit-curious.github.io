@@ -327,5 +327,13 @@
     "caption_file": "captions/ep121.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 174,
+    "title": "백혈구",
+    "video_url": "https://8bit-curious.github.io/videos/ep174_phago_v1.mp4",
+    "caption_file": "captions/ep174.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

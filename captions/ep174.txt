@@ -1,0 +1,29 @@
+백혈구는 세균을 어떻게 잡아먹을까요? 🦠
+1) 발견: 백혈구 표면의 수용체가 세균을 알아보고 달라붙습니다.
+2) 감쌈: 세포막이 팔처럼 뻗어 나와 세균을 감쌉니다.
+3) 가둠: 세균은 세포 안의 주머니(식포)에 갇힙니다.
+4) 분해: 소화 효소가 든 주머니(리소좀)가 합쳐지고, 안이 산성으로 변하면서 효소가 세균을 분해합니다.
+이렇게 0.5마이크로미터보다 큰 알갱이를 통째로 삼키는 일을 식세포 작용이라고 하고, 호중구와 대식세포가 주로 맡습니다.
+이 현상은 140여 년 전 메치니코프가 연구해 1883년에 이름을 붙였습니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+
+HOW WHITE CELLS EAT GERMS 🦠
+How does a white blood cell eat a germ? 🦠
+👉 Receptors on its surface recognize the germ and grab on
+👉 The membrane reaches out like arms and wraps around it
+👉 The germ ends up sealed in a pouch inside the cell
+👉 Enzyme-filled pouches (lysosomes) fuse with it, it turns acidic, and the germ is digested
+Swallowing particles bigger than 0.5 micrometers like this is called phagocytosis. Neutrophils and macrophages do most of it.
+It was studied and named by Metchnikoff back in 1883, more than 140 years ago 🤯
+(Speed labels assume the scene takes half a second. Simplified drawing.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 식세포 작용은 세포가 세포막으로 큰 알갱이(0.5마이크로미터 이상)를 감싸 삼켜 세포 안에 식포라는 칸을 만드는 과정이다. 수용체가 대상을 알아보고, 액틴과 미오신의 수축 장치가 삼키는 일을 돕는다. 식포는 리소좀과 합쳐져 내용물이 분해되며, 점점 산성이 되면서 분해 효소가 활성화된다. 호중구와 대식세포가 대표적인 식세포다. 일리야 메치니코프가 연구하고 이름을 붙였다(1880, 1883): Wikipedia, Phagocytosis
+
+#백혈구 #면역 #식세포작용 #인체 #과학상식 #whitebloodcell #immunesystem #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
