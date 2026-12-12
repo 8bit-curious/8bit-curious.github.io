@@ -1,0 +1,29 @@
+자동문은 내가 온 걸 어떻게 알까요? 🚪
+1) 발사: 문 위의 센서가 눈에 안 보이는 전파(마이크로파)를 계속 내보냅니다.
+2) 반사: 사람에게 부딪힌 전파는 센서로 되돌아옵니다.
+3) 변화: 사람이 다가오면 되돌아온 전파의 물결이 보낸 것과 달라집니다.
+4) 열림: 센서가 그 변화를 알아채면 모터가 문을 엽니다.
+그래서 가만히 서 있으면 변화가 없어 잘 느끼지 못합니다. 체온에서 나오는 적외선을 보는 센서나 발판을 쓰는 문도 있습니다.
+자동 미닫이문은 1954년에 발명됐지만, 약 2천 년 전 알렉산드리아의 헤론도 불의 열로 열리는 자동문을 만들었습니다.
+영상은 전파를 눈에 보이게 단순하게 그렸습니다.
+
+HOW AUTOMATIC DOORS WORK 🚪
+How does an automatic door know you're there? 🚪
+👉 A sensor above the door keeps sending out invisible microwaves
+👉 The waves hit you and bounce back to the sensor
+👉 If you're walking toward it, the returning waves come back changed
+👉 The sensor spots that change and tells a motor to open the door
+That's why standing perfectly still can fool it. Other doors watch for the infrared from your body heat, or use a pressure mat.
+The sliding automatic door dates from 1954, but Heron of Alexandria built a fire-powered automatic door about 2,000 years ago 🔥
+(Waves drawn visible and simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 자동문은 마이크로파, 적외선 센서, 압력 발판 등으로 사람을 감지한다. 마이크로파 동작 감지기는 도플러 레이더 원리를 써서 마이크로파를 계속 내보내고, 물체의 움직임 때문에 반사파에 생기는 위상 변화를 감지한다(센서 쪽으로 다가오거나 멀어지는 움직임). 수동 적외선 센서는 아무것도 내보내지 않고 사람 피부에서 나오는 적외선(체온)을 감지한다. 동작 감지기의 흔한 쓰임새가 상점과 공공건물의 자동문이다. 디 호턴과 루 휴잇이 1954년 첫 자동 미닫이문을 발명했다. 서기 1세기 알렉산드리아의 헤론은 불의 열로 움직이는, 알려진 첫 자동문을 발명했다: Wikipedia, Automatic door / Motion detector
+
+#자동문 #센서 #전파 #도플러 #기계의원리 #과학상식 #automaticdoor #sensor #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

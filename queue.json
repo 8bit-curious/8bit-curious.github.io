@@ -607,5 +607,13 @@
     "caption_file": "captions/ep089.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 25,
+    "title": "자동문",
+    "video_url": "https://8bit-curious.github.io/videos/ep025_autodoor_v1.mp4",
+    "caption_file": "captions/ep025.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
