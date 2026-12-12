@@ -170,7 +170,7 @@ chips.innerHTML = cats.map(c => '<button type="button" data-c="' + esc(c) + '" a
   + '<label><input type="checkbox" id="op"> 공개된 것만 · Reels only</label>';
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, '');
-for (const i of items) i.h = norm([i.n, i.c, i.t, i.e, i.q, i.x, i.xe].join(' '));
+for (const i of items) i.h = norm([i.c, i.t, i.e, i.q, i.x, i.xe].join(' '));
 // 발행된 편: 최근 발행이 위 / 대기 중: 발행 예정 순서(대기열) / 나머지: 번호 순
 const rank = i => i.u ? 0 : i.o != null ? 1 : 2;
 const order = (a, b) => rank(a) - rank(b)
@@ -178,6 +178,12 @@ const order = (a, b) => rank(a) - rank(b)
   || (a.o != null ? a.o - b.o : 0)
   || (+a.n - +b.n);
 items.sort(order);
+// 화면 번호(No.)는 업로드 순서: 발행된 편은 발행 순서대로 1, 2, 3…, 발행 예정 편은 대기열 순서대로 그 뒤 번호
+{
+  const pubs = items.filter(i => i.u).sort((a, b) => String(a.s || a.d || '').localeCompare(String(b.s || b.d || '')) || (+a.n - +b.n));
+  pubs.forEach((i, k) => { i.dn = k + 1; });
+  items.filter(i => !i.u && i.o != null).sort((a, b) => a.o - b.o).forEach((i, k) => { i.dn = pubs.length + k + 1; });
+}
 
 function prod(i) {
   if (!i.pn) return '';
@@ -188,12 +194,13 @@ function prod(i) {
     + '</div>';
 }
 function card(i) {
-  const id = 'p' + esc(i.n);
-  if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
+  const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
+  const no = i.dn ? 'No.' + i.dn : '준비 중 · Planned';
+  if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
     + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기<small>Watch the 30s reel</small></a>' + prod(i) + '</article>';
-  return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>No.' + esc(i.n) + '</span></div>'
+  return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';
 }
@@ -203,7 +210,7 @@ const PAGE = 60; let shown = PAGE, rows = [], reqList = [];
 function render() { shown = PAGE; filter(); }
 function filter() {
   const t = norm(q.value);
-  rows = items.filter(i => (cat === '전체' || i.c === cat) && (!onlyPub || i.u) && (!t || (/^\d+$/.test(t) ? i.n === t : i.h.includes(t))));
+  rows = items.filter(i => (cat === '전체' || i.c === cat) && (!onlyPub || i.u) && (!t || (/^\d+$/.test(t) ? String(i.dn) === t : i.h.includes(t))));
   const np = rows.filter(i => i.u).length;
   count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개 · ' + rows.length + ' entries';
   more.hidden = rows.length <= shown;
