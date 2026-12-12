@@ -319,5 +319,13 @@
     "caption_file": "captions/ep111.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 121,
+    "title": "흡수체",
+    "video_url": "https://8bit-curious.github.io/videos/ep121_absorb_v1.mp4",
+    "caption_file": "captions/ep121.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
