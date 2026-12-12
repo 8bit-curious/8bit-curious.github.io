@@ -9,6 +9,14 @@
     "detail": 2
   },
   {
+    "no": 5,
+    "title": "에어백",
+    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag_v3.mp4",
+    "caption_file": "captions/ep005.txt",
+    "approved": true,
+    "detail": 3
+  },
+  {
     "no": 3,
     "title": "재봉틀",
     "video_url": "https://8bit-curious.github.io/videos/ep003_sewing_v4.mp4",
@@ -21,15 +29,15 @@
     "title": "기계식 시계",
     "video_url": "https://8bit-curious.github.io/videos/ep004_watch_v3.mp4",
     "caption_file": "captions/ep004.txt",
-    "approved": false,
+    "approved": true,
     "detail": 3
   },
   {
-    "no": 5,
-    "title": "에어백",
-    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag_v3.mp4",
-    "caption_file": "captions/ep005.txt",
-    "approved": true,
+    "no": 8,
+    "title": "스피커",
+    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker_v3.mp4",
+    "caption_file": "captions/ep008.txt",
+    "approved": false,
     "detail": 3
   },
   {
@@ -45,22 +53,6 @@
     "title": "잉크젯 프린터",
     "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v3.mp4",
     "caption_file": "captions/ep007.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 8,
-    "title": "스피커",
-    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker_v3.mp4",
-    "caption_file": "captions/ep008.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 9,
-    "title": "피아노",
-    "video_url": "https://8bit-curious.github.io/videos/ep009_piano_v3.mp4",
-    "caption_file": "captions/ep009.txt",
     "approved": false,
     "detail": 3
   },
@@ -173,6 +165,14 @@
     "title": "2행정 엔진",
     "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v3.mp4",
     "caption_file": "captions/ep184.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
+    "no": 9,
+    "title": "피아노",
+    "video_url": "https://8bit-curious.github.io/videos/ep009_piano_v3.mp4",
+    "caption_file": "captions/ep009.txt",
     "approved": false,
     "detail": 3
   }
