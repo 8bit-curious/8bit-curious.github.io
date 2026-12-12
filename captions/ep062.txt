@@ -6,7 +6,12 @@
 번개 한 번은 사실 보통 3~4번의 방전이고, 그 간격이 0.04~0.05초라서 깜빡여 보입니다. 번쩍임이 퍼지는 속도는 빛의 3분의 1에 이릅니다. 영상의 배속은 방전 간격 0.04초로 계산했습니다.
 
 HOW LIGHTNING WORKS ⚡
-Why does lightning flicker instead of flashing once? A leader works its way down from the cloud in steps of about 45 m. An upward streamer rises from the ground to meet it. When they connect, a huge current surges through the channel: the bright return stroke, spreading at up to a third of the speed of light and heating the channel past 27,800 °C. One flash is usually 3 or 4 strokes, 40 to 50 ms apart, and that is the flicker you see.
+Why does lightning flicker instead of flashing just once? ⚡
+👉 A leader works its way down from the cloud in steps of about 45 m
+👉 An upward streamer rises from the ground to meet it
+👉 They connect, and a huge current surges through the channel: the bright return stroke
+👉 It spreads at up to a third of the speed of light and heats the channel past 27,800 °C
+One flash is usually 3 or 4 strokes, 40 to 50 ms apart. That's the flicker you see 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

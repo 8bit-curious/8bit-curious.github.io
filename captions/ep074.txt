@@ -6,7 +6,11 @@
 소리는 최대 약 218데시벨(물속 기준), 길이는 0.001초도 안 됩니다. 기포가 터질 때는 약한 빛까지 나는데, 그 온도는 순간 4,700도 이상으로 추정됩니다. 영상의 배속은 0.001초를 기준으로 계산했습니다.
 
 HOW A PISTOL SHRIMP SNAPS 🦐
-How does a finger-sized shrimp fire a "gun"? It snaps its big claw shut so fast that water squirts out at about 90 km/h. The pressure drops so low that a cavitation bubble forms, and when that bubble collapses the shock stuns the prey. The click peaks around 218 dB (underwater reference) and lasts under a millisecond. The collapse even gives off a faint flash of light, implying a temperature above 4,700 °C.
+How does a finger-sized shrimp fire a "gun"? 🦐
+👉 It snaps its big claw shut so fast that water squirts out at about 90 km/h
+👉 The pressure drops so low that a cavitation bubble forms
+👉 The bubble collapses, and the shock stuns the prey
+The click peaks around 218 dB (underwater reference) and lasts under a millisecond. The collapse even gives off a faint flash of light, implying a temperature above 4,700 °C 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

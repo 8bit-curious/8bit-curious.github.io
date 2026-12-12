@@ -6,7 +6,12 @@
 태엽의 힘을 조금씩만 내보내는 이 장치가 탈진기입니다. 요즘 시계는 보통 1초에 8번, 1시간에 28,800번 똑딱입니다. 영상의 배속은 이 값으로 계산했습니다.
 
 HOW A MECHANICAL WATCH TICKS ⌚
-No battery, so what makes a mechanical watch tick? The swinging balance wheel knocks the pallet fork and frees one tooth of the escape wheel. That tooth pushes the fork, which keeps the balance swinging. A hair-thin spring brings the balance back and the same thing happens on the other side. Between ticks the wheel is locked, so the mainspring's power is released in tiny steps. Many modern watches tick 8 times a second: 28,800 an hour.
+No battery. So what makes a mechanical watch tick? 🤔
+👉 The swinging balance wheel knocks the pallet fork and frees ONE tooth of the escape wheel
+👉 That tooth kicks the fork back, which keeps the balance swinging
+👉 A hair-thin spring brings the balance home, and it all repeats on the other side
+👉 Between ticks the wheel is locked, so the mainspring lets its power out in tiny steps
+Many modern watches tick 8 times a second. That's 28,800 an hour 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

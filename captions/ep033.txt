@@ -6,7 +6,12 @@
 그래서 자기식 안정기를 쓰는 형광등은 1초에 120번(50Hz 나라에서는 100번) 깜빡입니다. 너무 빨라서 눈으로는 느끼기 어렵습니다. 영상의 배속은 60Hz로 계산했습니다.
 
 HOW FLUORESCENT LAMPS WORK 💡
-A fluorescent lamp actually flickers 120 times a second. Electrons race through the tube and hit mercury atoms, which give off invisible ultraviolet light. The phosphor coating inside the glass turns that UV into visible light. Mains power is alternating current, so each time the current passes through zero the light dims. With a magnetic ballast that means 120 flickers a second on 60 Hz power, or 100 on 50 Hz. Too fast for our eyes to notice.
+Your fluorescent lamp flickers 120 times a second. You just can't see it 💡
+👉 Electrons race through the tube and hit mercury atoms
+👉 The atoms give off invisible ultraviolet light
+👉 The phosphor coating inside the glass turns that UV into visible light
+👉 Mains power is AC, so every time the current passes through zero, the light dims
+With a magnetic ballast that's 120 flickers a second on 60 Hz power, or 100 on 50 Hz. Too fast for our eyes to notice.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

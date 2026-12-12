@@ -7,7 +7,12 @@
 32,768은 2를 15번 곱한 수라서, 반으로 15번만 나누면 딱 1이 됩니다. 영상의 배속도 이 값으로 계산했습니다.
 
 HOW A QUARTZ WATCH WORKS ⌚
-How fast does the quartz in a watch vibrate? 32,768 times a second. Quartz bends when voltage is applied and makes voltage when it bends (the piezoelectric effect), so a tiny tuning-fork crystal keeps itself ringing at a rate fixed by its shape. A chip counts the swings with a 15-bit binary counter. Every time it fills up, exactly one second has passed and a tiny motor steps the second hand. 32,768 is 2 to the 15th power: halve it 15 times and you get 1.
+How fast does the quartz in your watch vibrate? 32,768 times a second ⌚
+👉 Quartz bends when you apply voltage, and makes voltage when it bends (the piezoelectric effect)
+👉 So a tiny tuning-fork crystal keeps itself ringing at a rate fixed by its shape
+👉 A chip counts the swings with a 15-bit binary counter
+👉 Every time it fills up, exactly one second has passed and a tiny motor steps the second hand
+Why 32,768? It's 2 to the 15th power. Halve it 15 times and you get 1 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

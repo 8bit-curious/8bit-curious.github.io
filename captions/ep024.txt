@@ -6,7 +6,12 @@
 물이 밖으로 밀려나는 것이 아니라, 직진하려던 물이 구멍을 만나 그대로 나가는 것입니다. 1,200rpm이면 1초에 20바퀴. 지름 50cm 통이라고 가정하면 빨래는 제 무게의 약 400배 힘으로 통벽에 눌립니다.
 
 HOW A SPIN CYCLE WORKS 🌀
-A spin cycle only spins, so why does the water leave? Anything moving in a circle is really trying to go straight. The drum wall keeps turning the clothes, but water can slip through the holes in the wall, so it carries on in a straight line and drains away. At 1,200 rpm the drum turns 20 times a second. Assuming a 50 cm drum, the clothes are pressed against the wall at about 400 times their own weight.
+A spin cycle only spins. So why does the water leave? 🌀
+👉 Anything moving in a circle is really trying to go straight
+👉 The drum wall keeps turning the clothes back in
+👉 But water can slip through the holes in the wall
+👉 So it just carries on in a straight line and drains away
+At 1,200 rpm the drum turns 20 times a second. Assuming a 50 cm drum, your clothes are pressed to the wall at about 400 times their own weight 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

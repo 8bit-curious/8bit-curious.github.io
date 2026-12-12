@@ -7,7 +7,12 @@
 세 방이 동시에 서로 다른 행정을 해서, 축이 한 바퀴 돌 때마다 폭발이 한 번 일어납니다. 축이 4,500rpm이면 1초에 75번입니다. 로터가 한 바퀴 도는 동안 축은 세 바퀴 돕니다.
 
 HOW A ROTARY ENGINE WORKS 🔺
-An engine with no pistons: a triangular rotor turns inside a figure-eight-like housing, so the three chambers keep changing size. A chamber grows and draws in the mixture, shrinks and squeezes it, fires and pushes the rotor round, then shrinks again and sweeps the burnt gas out. All three chambers work at once, so there is one power pulse per shaft revolution: 75 a second at 4,500 rpm. The shaft turns three times for every turn of the rotor.
+An engine with no pistons? Meet the rotary 🔺
+👉 A triangular rotor turns inside a figure-eight-like housing, so three chambers keep changing size
+👉 A chamber grows and draws in the mixture
+👉 It shrinks and squeezes it, fires, and pushes the rotor round
+👉 Then it shrinks again and sweeps the burnt gas out
+All three chambers work at once, so you get one power pulse per shaft turn: 75 a second at 4,500 rpm. And the shaft turns 3 times for every turn of the rotor 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

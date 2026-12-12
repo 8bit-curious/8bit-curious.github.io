@@ -6,7 +6,12 @@
 그래서 공기의 떨림 모양 그대로 전기 신호가 만들어집니다. 이 방식이 다이내믹 마이크이고, 스피커와 원리가 같고 방향만 거꾸로입니다. 영상은 200Hz 목소리를 기준으로 배속을 계산했습니다.
 
 HOW A MICROPHONE WORKS 🎤
-How does a voice become an electrical signal? Sound is air vibrating. Dense air pushes a diaphragm in and thin air lets it spring back out. A small coil attached to the diaphragm moves inside a magnet's field, and that movement generates a voltage by electromagnetic induction. The signal copies the shape of the sound. This is a dynamic microphone: the same principle as a loudspeaker, run in reverse.
+How does your voice turn into an electrical signal? 🎤
+👉 Sound is air vibrating
+👉 Dense air pushes a diaphragm in, thin air lets it spring back out
+👉 A small coil on the diaphragm moves inside a magnet's field
+👉 That movement generates a voltage (electromagnetic induction), and the signal copies the shape of the sound
+This is a dynamic microphone: basically a loudspeaker running in reverse 🔁
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

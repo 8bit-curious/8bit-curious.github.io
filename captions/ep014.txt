@@ -6,7 +6,12 @@
 휘발유 엔진은 불꽃으로, 디젤 엔진은 압축열로 점화합니다. 3,000rpm이면 이 과정이 1초에 25번 반복됩니다. '디젤'은 이 엔진을 만든 루돌프 디젤의 이름입니다.
 
 HOW A DIESEL ENGINE WORKS 🔥
-A diesel engine has no spark plug. So what lights the fuel? It draws in air only, then squeezes it to between 1/15 and 1/23 of its volume. The squeezed air gets very hot. Fuel is sprayed in near the top of the stroke and ignites by itself. Petrol engines ignite with a spark, diesels with the heat of compression. At 3,000 rpm this happens 25 times a second. The engine is named after its inventor, Rudolf Diesel.
+A diesel engine has no spark plug. So what lights the fuel? 🔥
+👉 It draws in air only
+👉 Then squeezes it to between 1/15 and 1/23 of its volume
+👉 Squeezed air gets VERY hot
+👉 Fuel is sprayed in near the top of the stroke and ignites by itself
+Petrol engines light up with a spark, diesels with the heat of compression. At 3,000 rpm that's 25 times a second. Named after its inventor, Rudolf Diesel.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

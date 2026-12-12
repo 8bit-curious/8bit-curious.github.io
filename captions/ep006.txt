@@ -6,7 +6,12 @@
 막이 더 빨리 움직이는 것이 아니라 틈을 좁혀서 빠른 셔터 속도를 만듭니다. 막이 24mm를 지나는 데 3.6ms가 걸리는 셔터라면 틈은 약 1.7mm입니다. 그래서 사진은 한순간이 아니라 위에서 아래로 차례차례 찍힙니다.
 
 HOW A CAMERA SHUTTER WORKS 📷
-How can a shutter open and close in 1/4000 of a second? A focal-plane shutter has two curtains. The first starts down, and the second follows 1/4000 s later, so a thin slit sweeps across the sensor. Each point sees light only while the slit passes. The curtains do not move faster for fast shutter speeds: the slit just gets narrower. With a 3.6 ms curtain travel over 24 mm, the slit is about 1.7 mm wide.
+How can a shutter open and close in 1/4000 of a second? 📷
+👉 A focal-plane shutter has TWO curtains
+👉 The first one drops, and the second follows just 1/4000 s later
+👉 So a thin slit sweeps across the sensor, and each point only sees light while it passes
+👉 Faster shutter speed? The curtains don't move faster. The slit just gets narrower
+With a 3.6 ms curtain travel over 24 mm, that slit is only about 1.7 mm wide 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

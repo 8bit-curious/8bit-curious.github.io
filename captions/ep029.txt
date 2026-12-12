@@ -6,7 +6,12 @@
 그래서 엔진 소리처럼 낮고 반복되는 소음에 특히 잘 듣습니다. 높은 소리는 이 방법이 어려워서 귀를 막는 이어팁 같은 차음이 맡습니다. 영상은 100Hz 소음을 기준으로 배속을 계산했습니다.
 
 HOW NOISE CANCELLING WORKS 🎧
-Noise cancelling erases sound with sound. A microphone on the outside measures the noise, a chip flips its waveform upside down, and the speaker plays that inverted copy at the same loudness. Where one wave pushes the air the other pulls, so they cancel. It works best on low, repeating noise like engine hum. High frequencies are better handled passively, by the seal of the ear tips.
+Noise cancelling erases sound... with more sound 🎧
+👉 A microphone on the outside measures the noise
+👉 A chip flips that waveform upside down
+👉 The speaker plays the flipped copy at the same loudness
+👉 Where one wave pushes the air, the other pulls. They cancel out
+It works best on low, repeating noise like engine hum. High frequencies are handled better by the seal of the ear tips.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

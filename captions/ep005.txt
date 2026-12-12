@@ -6,7 +6,12 @@
 다 부풀면 곧바로 천의 구멍으로 가스가 빠지기 시작합니다. 영상은 충돌 후 0.08초를 반복해서 보여 주고, 배속은 이 길이로 계산했습니다. 에어백은 안전벨트와 함께 쓰는 장치입니다.
 
 HOW AIRBAGS WORK 💥
-How fast does an airbag fill? A tiny accelerometer decides whether to fire within 15 to 30 ms of the crash starting. The gas generator ignites and the gas inflates the bag in roughly 20 to 30 ms, so both front airbags are fully inflated within about 60 to 80 ms. Deflation begins immediately as gas escapes through vents in the fabric. This video loops the first 80 ms of a crash.
+How fast does an airbag fill? Faster than a blink 👀
+👉 A tiny sensor decides whether to fire within 15 to 30 ms of the crash
+👉 The gas generator ignites and fills the bag in roughly 20 to 30 ms
+👉 Both front airbags are fully inflated within about 60 to 80 ms
+👉 Then it starts deflating right away, as gas escapes through vents in the fabric
+This video loops just the first 80 ms of a crash 💥
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

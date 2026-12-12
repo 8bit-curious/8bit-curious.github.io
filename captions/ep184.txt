@@ -7,7 +7,12 @@
 밸브 없이 피스톤이 구멍을 여닫습니다. 4행정 엔진은 두 바퀴에 한 번 폭발하니, 같은 회전수라면 폭발 횟수가 2배입니다. 6,000rpm이면 1초에 100번입니다.
 
 HOW A 2-STROKE ENGINE WORKS 🏍️
-Why are chainsaw and small motorcycle engines so punchy for their size? A two-stroke fires on every turn of the crank. As the piston rises it compresses the charge above and draws fresh mixture into the sealed crankcase below. After ignition it drives down, uncovers the exhaust port, and the fresh mixture rushes up to sweep the burnt gas out. No valves: the piston itself opens and closes the ports. At the same rpm it fires twice as often as a four-stroke: 100 times a second at 6,000 rpm.
+Why are chainsaw and small motorcycle engines so punchy for their size? 🏍️
+👉 A two-stroke fires on EVERY turn of the crank
+👉 As the piston rises it squeezes the charge above and draws fresh mixture into the sealed crankcase below
+👉 After ignition it drives down and uncovers the exhaust port
+👉 Fresh mixture rushes up and sweeps the burnt gas out
+No valves: the piston itself opens and closes the ports. At the same rpm it fires twice as often as a four-stroke: 100 times a second at 6,000 rpm.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

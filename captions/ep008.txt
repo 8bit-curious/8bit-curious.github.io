@@ -6,7 +6,12 @@
 영상은 1초에 100번 떨리는 100Hz 음을 기준으로 배속을 계산했습니다. 사람이 듣는 가장 높은 소리는 1초에 약 2만 번 떨려서, 고음용 스피커는 작고 가볍게 만듭니다.
 
 HOW A SPEAKER WORKS 🔊
-How can one thin cone make every sound? Current in the voice coil turns it into an electromagnet, and the permanent magnet behind it pushes it out. The cone squeezes the air. When the current flips, the coil is pulled back and the air thins out. That push and pull, spreading through the air, is sound. Shown here: a 100 Hz bass note. The highest notes we can hear shake about 20,000 times a second, which is why tweeters are small and light.
+How can one thin cone make every sound you hear? 🔊
+👉 Current turns the voice coil into an electromagnet
+👉 The permanent magnet behind it pushes the coil out, and the cone squeezes the air
+👉 The current flips, the coil gets pulled back, and the air thins out
+👉 That push and pull spreading through the air IS sound
+Shown here: a 100 Hz bass note. The highest notes we can hear shake about 20,000 times a second, which is why tweeters are small and light 🎶
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

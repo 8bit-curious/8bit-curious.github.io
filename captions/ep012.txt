@@ -6,7 +6,12 @@
 7,200rpm 디스크는 1초에 120바퀴를 돕니다. 그런데 헤드는 원판에 닿지 않고 수십 나노미터 위를 떠서 날고 있습니다. 영상의 배속은 7,200rpm으로 계산했습니다.
 
 HOW A HARD DRIVE WORKS 💽
-How fast does the disk spin? A platter coated with a thin magnetic film spins nonstop. A head on the tip of an arm swings to the right track, reads changes in the direction of magnetization as bits, and writes by flipping that direction. A 7,200 rpm drive turns 120 times a second, and the head never touches the platter: it flies just tens of nanometres above it.
+How fast is the disk inside a hard drive spinning? 💽
+👉 A platter coated with a thin magnetic film spins nonstop
+👉 A head on the tip of an arm swings over to the right track
+👉 It reads changes in the direction of magnetization as bits
+👉 It writes by flipping that direction
+A 7,200 rpm drive turns 120 times a second, and the head never touches the platter. It flies just tens of nanometres above it 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

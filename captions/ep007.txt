@@ -6,7 +6,12 @@
 열 방식 잉크젯의 원리입니다. 노즐 하나가 이 과정을 1초에 약 1만 번 반복하고, 방울 하나는 약 5피코리터(1리터의 2천억 분의 1)입니다. 영상은 1초 1만 번을 기준으로 배속을 계산했습니다.
 
 HOW INKJET PRINTERS WORK 🖨️
-How does an inkjet printer shoot ink? In a thermal inkjet, a tiny heater in an ink-filled chamber flashes hot. The ink next to it boils into a vapor bubble, and the pressure pushes a droplet out of the nozzle. When the bubble collapses, fresh ink is drawn in. Each nozzle can do this around 10,000 times a second, and one droplet is about 5 picolitres: 5 trillionths of a litre.
+How does an inkjet printer actually shoot ink? 🖨️
+👉 A tiny heater inside an ink-filled chamber flashes hot
+👉 The ink touching it boils into a vapor bubble
+👉 The pressure pushes one droplet out of the nozzle
+👉 The bubble collapses and fresh ink gets pulled in
+Each nozzle can do this around 10,000 times a second. One droplet is about 5 picolitres: 5 trillionths of a litre 🤯
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.

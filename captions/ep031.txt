@@ -6,7 +6,12 @@
 정작 데이터는 1초에 4~120비트 정도로 깜빡임보다 훨씬 느리게 실립니다. 영상은 NEC 방식의 38kHz를 기준으로 배속을 계산했습니다.
 
 HOW A REMOTE CONTROL WORKS 📺
-What does a remote control send? An infrared LED at its tip flashes light around 940 nm, invisible to our eyes. It blinks at a fixed carrier rate, 38,000 times a second in the common NEC protocol, and the receiver in the TV waits for light blinking at exactly that beat. The lengths of the gaps between bursts spell out the 0s and 1s, and every button has its own code. The data itself is slow: typically 4 to 120 bits a second.
+What does your remote actually send to the TV? 📺
+👉 An infrared LED at its tip flashes light around 940 nm, invisible to our eyes
+👉 It blinks at a fixed beat: 38,000 times a second in the common NEC protocol
+👉 The TV's receiver only listens for light blinking at exactly that beat
+👉 The gaps between bursts spell out the 0s and 1s, and every button has its own code
+The data itself is slow: typically 4 to 120 bits a second.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
