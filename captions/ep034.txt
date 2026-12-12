@@ -1,0 +1,29 @@
+선도 없는데 전기가 어떻게 건너갈까요? 🔋
+1) 코일: 충전 패드 속 코일에 방향이 계속 바뀌는 전기(교류)가 흐릅니다.
+2) 자기: 그러면 코일 위로 출렁이는 자기장이 생깁니다.
+3) 유도: 이 자기장이 폰 속 코일을 지나면서 전기를 만들어 냅니다(전자기 유도).
+4) 충전: 폰은 그 전기를 한 방향으로 고쳐서 배터리에 담습니다.
+두 코일은 보통 5mm쯤 떨어져 있고, 멀어지면 힘이 약해져 4cm쯤이 한계입니다. 전기 방향은 1초에 10만 번 넘게 바뀝니다.
+그리고 폰은 충전기에게 전기를 더 달라, 덜 달라는 신호도 보냅니다.
+영상은 옆에서 본 모습으로, 자기장을 눈에 보이게 단순하게 그렸습니다.
+
+HOW WIRELESS CHARGING WORKS 🔋
+No wire, so how does power get into your phone? 🔋
+👉 The coil inside the pad carries alternating current, flipping direction nonstop
+👉 That creates a pulsing magnetic field above the coil
+👉 The field passes through a second coil in your phone and induces a current there
+👉 The phone straightens that current out and stores it in the battery
+The two coils usually sit about 5 mm apart, and around 4 cm is the limit. The current flips more than 100,000 times a second.
+Plot twist: your phone also sends signals back, asking the charger for more or less power.
+(Side view, field drawn visible and simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• Qi 무선 충전은 두 평면 코일 사이의 전자기 유도를 쓴다. 충전기의 송신 코일이 진동하는 자기장을 만들고, 이 자기장이 패러데이 유도 법칙에 따라 수신 코일에 교류를 유도한다. 두 코일이 가까워야 전력 전달 효율이 좋다. 수신기는 전파 정류기로 전류를 정류하고 축전기로 거른 뒤 충전 회로로 보낸다. 폰은 후방 산란 변조로 충전기에 신호를 보내 전력을 더 또는 덜 요청한다. 코일 간격은 보통 5mm이고 최대 4cm까지 가능하다. 기준 설계는 105~205kHz에서 동작한다: Wikipedia, Qi (standard)
+
+#무선충전 #전자기유도 #코일 #스마트폰 #기계의원리 #과학상식 #wirelesscharging #induction #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

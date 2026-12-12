@@ -671,5 +671,13 @@
     "caption_file": "captions/ep129.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 34,
+    "title": "무선 충전",
+    "video_url": "https://8bit-curious.github.io/videos/ep034_wireless_v1.mp4",
+    "caption_file": "captions/ep034.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
