@@ -2,9 +2,9 @@ name: Publish reel
 
 on:
   schedule:
-    - cron: "30 22 * * *"   # 07:30 KST
-    - cron: "30 3 * * *"    # 12:30 KST
-    - cron: "0 12 * * *"    # 21:00 KST
+    - cron: "17 22 * * *"   # 07:17 KST 시작(+0~20분 지연), 정각·30분 혼잡 회피
+    - cron: "17 3 * * *"    # 12:17 KST 시작
+    - cron: "47 11 * * *"   # 20:47 KST 시작
   workflow_dispatch:
     inputs:
       dry_run:
