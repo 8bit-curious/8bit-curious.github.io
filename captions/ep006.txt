@@ -12,7 +12,7 @@ Simplified visuals for educational purposes. 이해를 돕기 위해 단순화�
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 포컬 플레인 셔터는 막 두 장을 쓰고, 빠른 셔터 속도는 막의 속도를 바꾸지 않고 틈을 좁혀서 만든다. Nikon FM2의 막 이동 시간은 3.6ms: Wikipedia, Focal-plane shutter

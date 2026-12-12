@@ -12,7 +12,7 @@ Simplified visuals for educational purposes. 이해를 돕기 위해 단순화�
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 리모컨은 적외선 LED로 명령을 보낸다. 파장은 약 870nm 또는 930~950nm, 반송파는 보통 33~40kHz(NEC 방식 38kHz), 대부분 펄스 사이 간격의 길이로 데이터를 싣고 데이터 속도는 보통 초당 4~120비트: Wikipedia, Consumer IR

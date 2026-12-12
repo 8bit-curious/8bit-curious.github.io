@@ -7,13 +7,19 @@
 가정용 고속 재봉틀은 이 과정을 1분에 1,500번, 1초에 25번 반복합니다. 영상의 배속은 이 속도를 기준으로 계산했습니다.
 
 HOW A SEWING MACHINE WORKS 🧵
-The needle never passes all the way through the fabric, so how is the stitch tied? The eye sits at the needle's tip. It carries the top thread down, leaves a loop as it rises, and a spinning hook carries that loop around the bobbin. The take-up lever pulls it tight and the two threads lock inside the fabric. A fast home machine does this 1,500 times a minute. Slow-motion ratios on screen are computed from that speed.
+The needle never goes all the way through the fabric. So how does it tie a stitch? 🤔
+👉 The eye is at the TIP of the needle
+👉 It carries the top thread down and leaves a tiny loop on the way back up
+👉 A spinning hook grabs that loop and swings it around the bobbin
+👉 The take-up lever pulls tight and the two threads lock inside the fabric
+A fast home machine does this 1,500 times a minute. That's 25 stitches every second 🤯
+(Slow-mo speeds on screen are calculated from that number.)
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 가정용 고속 직선 재봉틀 최고 1,500땀/분: Brother PQ1500SL product page

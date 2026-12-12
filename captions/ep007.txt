@@ -12,7 +12,7 @@ Simplified visuals for educational purposes. 이해를 돕기 위해 단순화�
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 열 방식 잉크젯: 히터에 전류 펄스가 흐르면 잉크가 급격히 기화해 기포가 생기고 압력이 잉크 방울을 밀어낸다. 기포가 수축하면 새 잉크가 채워진다. 분사 주파수는 노즐당 8~12kHz(이후 18kHz), 방울 부피 5피코리터: Wikipedia, Inkjet printing

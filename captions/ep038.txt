@@ -13,7 +13,7 @@ Simplified visuals for educational purposes. 이해를 돕기 위해 단순화�
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 대부분의 쿼츠 시계는 소리굽쇠 모양 수정을 32,768Hz(2의 15제곱)로 진동시키고, 플립플롭 15단으로 나눠 1초 신호를 만들어 스텝 모터로 초침을 움직인다. 수정은 휘면 전기가 생기고 전기를 걸면 휜다(압전): Wikipedia, Quartz clock

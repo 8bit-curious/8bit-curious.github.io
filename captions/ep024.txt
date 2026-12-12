@@ -12,7 +12,7 @@ Simplified visuals for educational purposes. 이해를 돕기 위해 단순화�
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search all kinds of curious knowledge via the link in our profile.
+🔎 Search every curious fact 👉 link in bio
 
 Sources
 • 요즘 세탁기는 대부분 1,000~1,600rpm으로 탈수하고, 회전수와 통 지름이 g값을 정하며 g값이 클수록 물이 더 빠진다: Wikipedia, Washing machine
