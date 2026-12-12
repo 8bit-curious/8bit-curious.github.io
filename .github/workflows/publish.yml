@@ -6,7 +6,6 @@ on:
     - cron: "17 22 * * *"   # 07:17 KST
     - cron: "17 4 * * *"    # 13:17 KST
     - cron: "17 10 * * *"   # 19:17 KST
-    - cron: "57 12 12 12 *" # 임시: 2026-12-12 21:57 KST 자동 실행 테스트(사용자 요청), 확인 뒤 삭제
   workflow_dispatch:
     inputs:
       dry_run:
