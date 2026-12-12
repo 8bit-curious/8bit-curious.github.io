@@ -61,6 +61,15 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .ask{background:var(--panel);padding:22px 0;margin-top:8px}
 .ask h3{margin:0 0 6px;color:var(--or);font-size:20px}
 .ask p{margin:0;max-width:62ch}
+#askf{margin-top:14px;max-width:620px}
+#askq{flex:1;border:0;background:none;padding:12px;font-size:16px;outline:none}
+#askf button{border:0;background:var(--or);color:#0b1026;padding:0 18px;min-height:48px;cursor:pointer}
+#askm{min-height:24px;margin-top:8px;font-size:14px;color:var(--bl)}
+#reqs h4{margin:20px 0 8px;font-size:16px}
+#reqs ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+#reqs li{background:#000;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+#reqs li span{flex:none;font-size:12px;color:#0b1026;background:var(--bl);padding:2px 8px;align-self:center}
+#reqs li span.mk{background:var(--or)}
 footer{padding:22px 0;color:var(--dim);font-size:13px}
 .follow{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--or);color:#0b1026;border-top:3px solid #000}
 .follow .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
@@ -107,7 +116,12 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
 <section class="ask">
  <div class="wrap">
   <h3>찾는 원리가 없나요?</h3>
-  <p>인스타그램 DM으로 궁금한 걸 보내 주세요. 다음 편 후보에 올려요. 새 원리는 매일 이 사전에 자동으로 추가됩니다.</p>
+  <p id="askp">궁금한 걸 한 줄로 남겨 주세요. 골라서 다음 편 후보에 올려요. 새 원리는 매일 이 사전에 자동으로 추가됩니다.</p>
+  <form id="askf" hidden>
+   <div class="box"><input id="askq" maxlength="80" placeholder="예: 비행기는 왜 하얀색일까?" aria-label="궁금한 주제" autocomplete="off"><button type="submit">보내기</button></div>
+   <div id="askm" aria-live="polite"></div>
+  </form>
+  <div id="reqs"></div>
  </div>
 </section>
 
@@ -191,7 +205,7 @@ function filter() {
   count.textContent = (t || cat !== '전체' ? '검색 결과 ' : '전체 ') + rows.length.toLocaleString('ko-KR') + '개 · 공개 ' + np.toLocaleString('ko-KR') + '개';
   more.hidden = rows.length <= shown;
   list.innerHTML = rows.length ? rows.slice(0, shown).map(card).join('')
-    : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>';
+    : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>한 줄로 신청하면 다음 편 후보에 올려요.</p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
 }
 chips.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
@@ -201,6 +215,25 @@ chips.addEventListener('click', e => {
 });
 document.getElementById('op').addEventListener('change', e => { onlyPub = e.target.checked; render(); });
 q.addEventListener('input', render);
+const reqs = DATA.reqs || [];
+if (reqs.length) document.getElementById('reqs').innerHTML = '<h4>신청된 궁금증</h4><ul>' + reqs.map(r => '<li>' + esc(r.q) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + esc(r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>';
+const askf = document.getElementById('askf');
+if (CFG.form_action && CFG.form_entry) {
+  askf.hidden = false;
+  askf.addEventListener('submit', async e => {
+    e.preventDefault();
+    const v = document.getElementById('askq').value.trim(), m = document.getElementById('askm');
+    if (!v) return;
+    const body = new URLSearchParams(); body.set(CFG.form_entry, v);
+    try {
+      await fetch(CFG.form_action, {method: 'POST', mode: 'no-cors', body});
+      document.getElementById('askq').value = '';
+      m.textContent = '고마워요! 검토 후 목록에 올라가요. 제작되면 팔로우 피드에서 먼저 볼 수 있어요.';
+    } catch (err) { m.textContent = '보내지 못했어요. 잠시 뒤 다시 시도하거나 인스타 DM으로 보내 주세요.'; }
+  });
+} else {
+  document.getElementById('askp').insertAdjacentHTML('beforeend', ' 인스타그램 DM으로 보내 주세요.');
+}
 more.addEventListener('click', () => { shown += PAGE; filter(); });
 render();
 function jump() {

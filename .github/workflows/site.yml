@@ -29,7 +29,7 @@ jobs:
       - name: 페이지 만들기
         run: |
           mkdir -p _site
-          python3 -I site/build.py site/topics.json site/template.html _site/index.html posted.json queue.json
+          python3 -I site/build.py site/topics.json site/template.html _site/index.html posted.json queue.json site/requests.json
           if [ -d videos ]; then cp -r videos _site/videos; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3

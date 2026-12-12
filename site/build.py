@@ -55,7 +55,7 @@ def load_queue(path):
     return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q) if isinstance(e, dict)}
 
 
-def main(src, tpl, out, posted_path=None, queue_path=None):
+def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
     posted = load_posted(posted_path)
     queue = load_queue(queue_path)
     cfgp = os.path.join(os.path.dirname(os.path.abspath(tpl)), "config.json")
@@ -64,7 +64,9 @@ def main(src, tpl, out, posted_path=None, queue_path=None):
            "en_name": str(raw.get("en_name", "")),
            # off: 제품 안 보임 / name: 제품명·문구만 / link: 링크까지
            "products": raw.get("products", "off") if raw.get("products") in ("off", "name", "link") else "off",
-           "disclosure": str(raw.get("disclosure", ""))}
+           "disclosure": str(raw.get("disclosure", "")),
+           "form_action": raw.get("form_action", "") if str(raw.get("form_action", "")).startswith("https://docs.google.com/forms/") else "",
+           "form_entry": raw.get("form_entry", "") if re.fullmatch(r"entry\.\d+", str(raw.get("form_entry", ""))) else ""}
     rows = load(src)
     head = [h.strip() for h in rows[0]]
     idx = {}
@@ -108,7 +110,12 @@ def main(src, tpl, out, posted_path=None, queue_path=None):
         items.append(it)
     published = sum(1 for i in items if i["u"])
     today = datetime.date.today().isoformat()
-    payload = json.dumps({"items": items, "updated": today}, ensure_ascii=False)
+    reqs = []
+    if reqs_path and os.path.exists(reqs_path):
+        for r in json.load(open(reqs_path, encoding="utf-8")):
+            if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정") and str(r.get("q", "")).strip():
+                reqs.append({"q": str(r["q"]).strip()[:80], "s": r["s"]})
+    payload = json.dumps({"items": items, "updated": today, "reqs": reqs[:100]}, ensure_ascii=False)
     payload = payload.replace("</", "<\\/")
     cfgs = json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/")
     html = open(tpl, encoding="utf-8").read().replace("/*DATA*/null", payload).replace("/*CFG*/null", cfgs)
@@ -117,4 +124,4 @@ def main(src, tpl, out, posted_path=None, queue_path=None):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:6])
+    main(*sys.argv[1:7])
