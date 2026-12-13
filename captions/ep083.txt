@@ -1,4 +1,4 @@
-눈은 왜 자꾸 깜빡일까요? 👁️
+눈은 왜 이렇게 자주 깜빡일까요? 👁️
 
 눈 표면은 아주 얇은 눈물 막으로 덮여 있어요. 바깥은 기름, 가운데는 물, 안쪽은 점액, 세 겹이에요. 눈을 뜨고 있는 동안 이 막은 조금씩 날아가 얇아지고, 마르면 따끔한 신호가 와요.
 
@@ -9,8 +9,8 @@
 
 한 번에 0.1~0.15초, 어른은 보통 1분에 약 17번 깜빡여요. 깨어 있는 16시간으로 치면 하루 약 1만 6천 번이에요.
 
-🔍 깜빡이는 동안 왜 세상이 안 꺼질까?
-깜빡이는 순간 뇌가 시각 정보를 잠깐 꺼 두고 앞뒤 장면을 이어 붙여요. 그래서 하루 1만 번 넘게 눈을 감아도 어두워지는 걸 거의 못 느껴요.
+🔍 그렇게 자주 감는데 왜 못 느낄까?
+눈을 감는 짧은 순간에는 뇌가 들어오는 정보를 잠깐 낮춰 두고 앞뒤 장면을 이어 붙여요. 그래서 하루 1만 번 넘게 눈을 감아도 깜깜해지는 걸 거의 느끼지 못해요.
 
 🔍 화면을 오래 보면 왜 눈이 뻑뻑할까?
 집중해서 읽거나 화면을 볼 때는 1분에 4~5번으로 줄어요. 눈물 막을 새로 바르는 횟수가 줄어드니 더 말라요. 가끔 일부러 깜빡여 주면 좋아요.
@@ -19,7 +19,7 @@
 
 그림은 단순화한 일반 원리 설명이에요.
 
-WHY DO WE BLINK? 👁️
+WHY DO WE BLINK SO OFTEN? 👁️
 Why do we keep blinking? 👁️ Your eye is coated in a thin three-layer tear film (oil, water, mucus) that slowly evaporates while your eyes are open. A ring muscle closes the lid, which spreads fresh tears like a wiper and sweeps dust to the inner corner, where tears drain into your nose. Another muscle lifts the lid back. Each blink takes 0.1-0.15 s, about 17 times a minute. Why doesn't the world go dark? Your brain briefly suppresses vision and stitches the moments together. Focused reading drops you to 4-5 blinks a minute, so eyes dry out. Plot twist: babies blink only once or twice a minute.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
