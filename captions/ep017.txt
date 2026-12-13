@@ -1,4 +1,5 @@
-코너를 돌 때 양쪽 바퀴는 왜 다르게 돌까요? 🚗
+거의 모든 자동차의 양쪽 바퀴 사이에는 '차동 기어'라는 톱니 뭉치가 숨어 있어요. 🚗
+이 톱니 덕분에 차가 코너를 부드럽게 돌 수 있습니다. 코너에서 양쪽 바퀴는 왜 다르게 돌아야 할까요?
 1) 직진: 똑바로 갈 때는 두 바퀴가 똑같이 돕니다. 가운데 작은 톱니는 스스로 돌지 않고 통째로 함께 돕니다.
 2) 코너: 코너에서는 바깥 바퀴가 더 먼 길을 가야 합니다.
 3) 자전: 그러면 가운데 작은 톱니가 스스로 돌기 시작합니다.
@@ -9,7 +10,7 @@
 코너를 돌 때 바깥 바퀴는 안쪽 바퀴보다 먼 길을 가요. 차동 기어는 두 바퀴의 다툼을 말리는 중재자죠. 🚗
 
 HOW A DIFFERENTIAL WORKS 🚗
-Why do a car's left and right wheels spin at different speeds in a corner? 🚗
+Almost every car hides a little gear set between its wheels: the differential 🚗 Why do the two wheels need to spin at different speeds in a corner?
 👉 Going straight, both wheels turn the same. The small gears in the middle just ride along
 👉 In a corner, the outer wheel has farther to travel
 👉 So those small gears start spinning on their own
