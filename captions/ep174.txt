@@ -1,29 +1,29 @@
-백혈구는 세균을 어떻게 찾아내 잡아먹을까요? 🦠
-
-백혈구는 피를 타고 온몸을 순찰하는 경비대예요.
-
-1) 경보 냄새: 상처가 나서 세균이 들어오면 주변 세포들이 경보 물질을 내뿜어요. 백혈구는 이 물질이 진한 쪽으로 냄새를 따라가듯 움직여요(화학주성).
-2) 벽 통과: 몸을 납작하게 바꿔 혈관 벽의 좁은 틈을 비집고 조직으로 나와요.
-3) 알아보기: 표면의 수용체가 세균의 겉무늬를 알아보고 달라붙어요. 세균에 항체 같은 '꼬리표'가 붙어 있으면 훨씬 더 잘 알아봐요.
-4) 감싸기: 세포막이 팔처럼 뻗어 나와 세균을 감싸요.
-5) 가두기: 세균은 세포 안의 주머니(식포)에 갇혀요.
-6) 분해: 효소가 든 주머니(리소좀)가 합쳐지고, 안이 산성으로 바뀌면서 효소가 세균을 녹여요.
-
-🔍 누가 이 일을 할까?
-가장 많고 가장 먼저 달려오는 호중구, 그리고 몸집이 크고 오래 일하는 청소부 대식세포가 주로 맡아요. 0.5마이크로미터보다 큰 알갱이를 통째로 삼켜요. 이 과정을 '식세포 작용'이라고 해요.
-
-🔍 고름은 왜 생길까?
-상처의 누런 고름은 세균과 싸우다 지친 호중구와 세균 잔해가 모인 거예요. 몸속에서 전투가 있었다는 표시예요.
-
-🔄 반전: 이 사냥은 1883년 메치니코프가 불가사리 유충에 가시를 꽂고, 세포들이 몰려와 가시를 둘러싸는 걸 보고 처음 알아냈어요.
-
-그림은 단순화한 일반 원리 설명이에요.
+백혈구는 세균을 어떻게 잡아먹을까요? 🦠
+1) 발견: 백혈구 표면의 수용체가 세균을 알아보고 달라붙습니다.
+2) 감쌈: 세포막이 팔처럼 뻗어 나와 세균을 감쌉니다.
+3) 가둠: 세균은 세포 안의 주머니(식포)에 갇힙니다.
+4) 분해: 소화 효소가 든 주머니(리소좀)가 합쳐지고, 안이 산성으로 변하면서 효소가 세균을 분해합니다.
+이렇게 0.5마이크로미터보다 큰 알갱이를 통째로 삼키는 일을 식세포 작용이라고 하고, 호중구와 대식세포가 주로 맡습니다.
+이 현상은 140여 년 전 메치니코프가 연구해 1883년에 이름을 붙였습니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
 
 HOW WHITE CELLS EAT GERMS 🦠
-How do white blood cells hunt germs? 🦠 They patrol your blood. When germs get in, nearby cells release chemical alarms, and white cells follow the trail (chemotaxis), squeezing through gaps in vessel walls. Surface receptors recognize the germ (antibody "tags" make it easier), the membrane reaches out and wraps it, and it's sealed in a pouch. Enzyme sacs (lysosomes) fuse in, the pouch turns acidic, and the germ is digested. This is phagocytosis, done mostly by fast-arriving neutrophils and big cleanup macrophages. Pus is mostly worn-out neutrophils and germ debris. Plot twist: Metchnikoff discovered it in 1883 by sticking a thorn into starfish larvae.
+How does a white blood cell eat a germ? 🦠
+👉 Receptors on its surface recognize the germ and grab on
+👉 The membrane reaches out like arms and wraps around it
+👉 The germ ends up sealed in a pouch inside the cell
+👉 Enzyme-filled pouches (lysosomes) fuse with it, it turns acidic, and the germ is digested
+Swallowing particles bigger than 0.5 micrometers like this is called phagocytosis. Neutrophils and macrophages do most of it.
+It was studied and named by Metchnikoff back in 1883, more than 140 years ago 🤯
+(Speed labels assume the scene takes half a second. Simplified drawing.)
 
-그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Phagocytosis, Neutrophil, Élie Metchnikoff)
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
-#백혈구 #면역 #식세포작용 #호중구 #몸의원리 #과학상식 #whitebloodcell #immunesystem #humanbody #sciencefacts #잡학사전 #8bitcurious
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 식세포 작용은 세포가 세포막으로 큰 알갱이(0.5마이크로미터 이상)를 감싸 삼켜 세포 안에 식포라는 칸을 만드는 과정이다. 수용체가 대상을 알아보고, 액틴과 미오신의 수축 장치가 삼키는 일을 돕는다. 식포는 리소좀과 합쳐져 내용물이 분해되며, 점점 산성이 되면서 분해 효소가 활성화된다. 호중구와 대식세포가 대표적인 식세포다. 일리야 메치니코프가 연구하고 이름을 붙였다(1880, 1883): Wikipedia, Phagocytosis
+
+#백혈구 #면역 #식세포작용 #인체 #과학상식 #whitebloodcell #immunesystem #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
