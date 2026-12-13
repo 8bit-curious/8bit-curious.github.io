@@ -19,7 +19,7 @@ for it in q:
         s=open(c).read()
         m=re.search(r'title_kr\s*=\s*"([^"]+)".*?title_en\s*=\s*"([^"]+)"',s,re.S) or re.search(r'["\']title["\']\s*:\s*["\']([^"\']+)["\'].*?["\'](?:en|title_en|sub)["\']\s*:\s*["\']([^"\']+)',s,re.S)
         if m: t=m.groups();break
-    o=dict(t=8,text_bottom=600,stage_bottom=1700,zoom=1.0,shift=80,title_mid=760); o.update(over.get(no,{}))
+    o=dict(t=8,text_bottom=600,stage_bottom=1700,zoom=1.0,shift=0,title_mid=960); o.update(over.get(no,{}))
     out=f'covers/ep{int(no):03d}.jpg'
     cover.make('videos/'+vb,o['t'],o.get('kr',t[0]),o.get('en',t[1]),out,0,o['text_bottom'],960,o['stage_bottom'],o['zoom'],o['shift'],o['title_mid'])
     rows.append((no,t[0],t[1]))
