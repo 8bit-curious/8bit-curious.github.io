@@ -1,4 +1,5 @@
-버리는 배기가스로 어떻게 엔진 힘을 더할까요? 🌀
+작은 엔진 차에 '터보'가 붙으면 왜 힘이 세질까요? 🌀
+요즘은 작은 승용차부터 트럭, 경주용 차까지 터보를 단 차가 많습니다. 비밀은 그냥 버려지던 배기가스에 있습니다.
 1) 배기: 엔진에서 뜨거운 배기가스가 나옵니다.
 2) 터빈: 그 가스가 나가는 길에 터빈 바퀴를 돌립니다.
 3) 압축: 같은 축으로 이어진 반대쪽 바퀴(압축기)가 새 공기를 꾹 눌러 줍니다.
@@ -9,7 +10,7 @@
 터보차저는 버려질 배기가스로 바람개비를 돌려요. 엔진이 자기 날숨으로 다시 숨을 불어넣는 셈이죠. 🌬️
 
 HOW A TURBO WORKS 🌀
-How do you get extra power from exhaust you were throwing away? 🌀
+Why does a small car get so much punch once it has a turbo? 🌀 The secret is exhaust it was throwing away anyway.
 👉 Hot exhaust gas leaves the engine
 👉 On its way out, it spins a turbine wheel
 👉 A second wheel on the same shaft (the compressor) squeezes fresh air
