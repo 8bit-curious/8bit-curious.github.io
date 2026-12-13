@@ -19,15 +19,9 @@ Plot twist: soap can't tell dish grease from the natural oils on your skin, so l
 And "coconut-derived" doesn't automatically mean gentle. Common SLS is made from coconut and palm oils too. Mildness depends on the type of surfactant: sugar-based ones (alkyl polyglucosides) are used in products for sensitive skin.
 (Speed labels assume the scene takes half a second. Molecules drawn hugely oversized.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 계면활성제는 물을 좋아하는 '머리'와 물을 싫어하는 '꼬리'를 가진 화합물이다. 두 액체 사이의 계면 장력을 낮추고, 물속에서는 꼬리가 안쪽 중심을 이루는 덩어리(미셀)를 만든다. 기름은 물에 흩어지고 계면활성제는 기름과 물의 경계에 자리한다. 세계 계면활성제 생산량은 한 해 약 1,500만 톤이며 그 절반가량이 비누다. 이 낱말(surfactant)은 '표면에서 활동하는 물질'을 줄인 말로 1950년에 만들어졌다: Wikipedia, Surfactant
-• 모든 세정 성분이 그렇듯 라우릴황산나트륨(SLS)은 피부의 기름을 없애고 피부와 눈에 자극을 줄 수 있다. SLS는 값싼 코코넛 기름과 야자 기름에서 만든 혼합물의 성분이기도 하다: Wikipedia, Sodium dodecyl sulfate
-• 알킬 폴리글리코사이드는 당에서 얻는 식물 유래 계면활성제로 원료는 보통 전분과 지방이다. 생분해되고 민감한 피부에도 안전해 개인 위생 용품에 쓰인다: Wikipedia, Alkyl polyglycoside
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Surfactant, Sodium dodecyl sulfate, Alkyl polyglycoside)
 
 #주방세제 #설거지 #계면활성제 #생활과학 #과학상식 #dishsoap #surfactant #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious

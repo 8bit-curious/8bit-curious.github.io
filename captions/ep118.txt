@@ -21,14 +21,9 @@ That's why cooks use the water-drop test on stainless steel: rolling beads mean 
 It is called the Leidenfrost effect, after the German doctor who described it in 1756. Careful with hot pans.
 (Speed labels assume the scene takes half a second.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 라이덴프로스트 효과는 액체가 끓는점보다 훨씬 뜨거운 표면 가까이에서 단열 구실을 하는 증기 층을 만들어 빨리 끓지 않게 되는 현상이다. 방울은 표면에 직접 닿지 않고 그 위에 떠 있다. 요리할 때 달군 팬에 물을 뿌리면 흔히 볼 수 있는데, 물방울이 작은 공처럼 뭉쳐 이리저리 미끄러진다. 물의 라이덴프로스트 점은 약 193도다. 그보다 낮은 온도에서는 물방울이 치익 소리를 내며 빨리 증발한다. 168도에서 거의 바로 증발한 물방울이 202도에서는 152초 동안 남아 있었다는 기록이 있다. 1756년 독일 의사 요한 고틀로프 라이덴프로스트가 관찰했다: Wikipedia, Leidenfrost effect
-• 스테인리스 팬에 물을 떨어뜨려 바로 증발하지 않고 굴러다니면 알맞게 달궈진 것이다. 재료의 수분이 팬에 닿아 증기가 되면서 재료 표면을 팬과 떼어 놓는다고 설명한다. 차가운 재료는 팬 온도를 떨어뜨려 달라붙게 할 수 있고, 단백질이 금속에 붙는 까닭에는 과학적으로 합의된 설명이 없다: Popular Science, Use the Leidenfrost effect to make your stainless steel pan non-stick
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Leidenfrost effect), Popular Science, Use the Leidenfrost effect to make your stainless steel pan non-stick
 
 #라이덴프로스트 #물방울 #프라이팬 #요리과학 #과학상식 #leidenfrost #kitchenscience #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
