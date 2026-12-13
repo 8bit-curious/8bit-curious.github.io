@@ -1,30 +1,26 @@
-같은 밥인데 채소를 먼저 먹으면 무엇이 달라질까요? 🥗
-1) 채소: 채소를 먼저 먹으면 식이섬유가 위에 먼저 도착합니다.
-2) 젤: 끈적한 식이섬유는 물을 머금어 걸쭉한 젤이 됩니다.
-3) 지연: 이 젤 때문에 음식이 위에서 장으로 천천히 내려갑니다.
-4) 완만: 당이 천천히 흡수되니 혈당도 완만하게 오릅니다.
-한 작은 연구(2015년, 2형 당뇨 성인 11명)에서는 같은 식사를 순서만 바꿔 채소와 단백질을 먼저, 탄수화물을 15분 뒤에 먹었더니 1시간 뒤 혈당이 약 37% 낮았습니다. 사람 수가 적은 연구이고 사람마다 다를 수 있습니다.
-같은 밥상도 먹는 순서에 따라 몸은 다르게 받아들입니다.
-영상의 곡선은 이해를 돕는 예시 그림입니다. 건강 상담은 전문가에게 받으세요.
+같은 밥인데 채소를 먼저 먹으면 뭐가 달라질까요? 🥗
+위를 '대기실'이라고 생각하면 쉬워요.
 
-WHY EAT VEGGIES FIRST 🥗
-Same meal, but you eat the veggies first. What changes? 🥗
-👉 The fiber from the veggies reaches your stomach first
-👉 Viscous fiber soaks up water and turns into a thick gel
-👉 That gel makes food leave the stomach more slowly
-👉 Sugar gets absorbed more slowly, so blood sugar rises more gently
-In one small 2015 study (11 adults with type 2 diabetes), eating vegetables and protein first and carbs 15 minutes later gave about 37% lower blood sugar at the 1 hour mark. Small study, and results vary from person to person.
-Plot twist: same plate, different order, different curve.
-(The curves are an illustration. Not medical advice.)
+1) 위는 대기실: 먹은 음식은 위에 잠시 머물다가, 출구(유문)를 지나 조금씩 장으로 넘어갑니다.
+2) 밥 먼저: 장에서는 소화 효소가 밥의 녹말을 포도당으로 잘라 피로 보냅니다. 밥부터 먹으면 이 당이 한꺼번에 몰려와 혈당이 빨리 오릅니다.
+3) 채소 먼저: 채소의 끈적한(점성) 식이섬유는 물을 머금어 걸쭉한 젤이 됩니다.
+4) 젤 그물: 이 젤이 위가 비는 속도를 늦추고, 녹말을 효소로부터 가려서 당이 풀려나는 속도를 늦춥니다.
+5) 느린 입장: 같은 양의 당이라도 천천히 들어오니 혈당 곡선이 완만해집니다.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+🔍 실제로 해 봤더니?
+2015년 한 연구에서 2형 당뇨가 있는 성인 11명이 같은 식사를 순서만 바꿔 먹었어요. 채소와 단백질을 먼저 먹고 15분 뒤에 밥과 빵을 먹었더니, 탄수화물을 먼저 먹었을 때보다 혈당이 30분에 약 29%, 1시간에 약 37%, 2시간에 약 17% 낮았습니다.
+🔍 왜 고기도 먼저?
+단백질과 지방도 위가 비는 속도를 늦추는 쪽으로 작용한다고 알려져 있어, 연구에서는 채소와 함께 먼저 먹게 했어요.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+🔄 반전: 사람 수가 적고 당뇨가 있는 사람들을 대상으로 한 연구라서, 모든 사람에게 같은 효과가 있는지는 더 확인이 필요합니다.
 
-Sources
-• 끈적한(점성) 식이섬유는 소화 중에 물을 끌어들여 걸쭉한 젤을 만들고, 위가 비는 속도와 장 통과를 늦추며 탄수화물을 효소로부터 가려 포도당 흡수를 늦춘다. 탄수화물 식사에 점성 다당류를 더하면 식후 혈당을 낮출 수 있다: Wikipedia, Dietary fiber
-• 메트포르민 치료 중인 2형 당뇨 성인 11명이 같은 식사(628kcal)를 순서만 바꿔 먹은 교차 연구에서, 채소와 단백질을 먼저 먹고 15분 뒤 탄수화물을 먹었을 때 탄수화물을 먼저 먹었을 때보다 혈당이 30분에 28.6%, 60분에 약 37%, 120분에 16.8% 낮았다: Shukla 외, Diabetes Care 2015;38(7):e98
+영상의 곡선은 이해를 돕는 예시 그림입니다. 건강 상태는 전문가와 상담하세요.
 
-#혈당 #식이섬유 #채소먼저 #식사순서 #몸의원리 #과학상식 #bloodsugar #fiber #foodorder #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+VEGGIES FIRST, WHAT CHANGES? 🥗
+Same meal, veggies first. What changes? 🥗 Your stomach is a waiting room that lets food into the gut a little at a time. Viscous fiber from veggies soaks up water into a gel that slows stomach emptying and shields starch from digestive enzymes, so sugar arrives slower and the curve is gentler. In a 2015 study of 11 adults with type 2 diabetes, eating veggies and protein 15 minutes before carbs cut blood sugar about 37% at one hour. Small study, more research needed. (Not medical advice.)
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Dietary fiber), Shukla et al., Diabetes Care 2015
+
+#채소먼저 #식사순서 #혈당 #식이섬유 #몸의원리 #과학상식 #veggiesfirst #bloodsugar #fiber #sciencefacts #잡학사전 #8bitcurious
