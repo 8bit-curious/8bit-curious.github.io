@@ -1,31 +1,27 @@
-술을 마시면 왜 얼굴이 빨개질까요? 🍺
-몸을 공장처럼 보면 술은 두 단계로 처리됩니다.
-1) 술: 알코올이 피를 타고 간으로 갑니다.
-2) 분해: 첫 번째 효소가 알코올을 아세트알데히드로 바꿉니다.
-3) 처리: 두 번째 효소(ALDH2)가 아세트알데히드를 순한 아세트산으로 바꿉니다.
-4) 밀림: 두 번째 효소가 약한 사람은 여기서 일이 밀려 아세트알데히드가 쌓입니다.
-이렇게 쌓인 아세트알데히드 때문에 얼굴이 붉어집니다. 한국·중국·일본인의 약 30~50%가 이런 체질이고, 타고난 유전자 차이입니다.
-얼굴이 빨개지는 사람이 술을 계속 마시면 식도암 위험이 더 높다는 연구들도 있습니다. 빨개지는 것은 몸이 보내는 "줄이라"는 신호로 보는 편이 좋습니다.
-영상은 몸속 과정을 공장처럼 단순하게 그린 것입니다.
+술 한 잔에 얼굴이 빨개지는 사람, 왜 그럴까요? 🍺
+몸을 공장처럼 보면 술은 두 대의 기계를 거쳐 처리돼요.
+
+1) 흡수: 알코올은 작은 분자라 위와 장에서 빠르게 피로 들어가 간으로 갑니다.
+2) 효소 1: 첫 번째 기계(ADH)가 알코올을 아세트알데히드로 바꿔요.
+3) 가시 공: 아세트알데히드는 몸에 해로운 중간 물질이라 빨리 치워야 해요.
+4) 효소 2: 두 번째 기계(ALDH2)가 이를 순한 아세트산으로 바꿉니다.
+5) 처리 속도: 간 공장의 속도는 정해져 있어서 빨리, 많이 마시면 벨트가 밀려요.
+
+🔍 왜 어떤 사람만 빨개질까?
+ALDH2 유전자에 한 글자 차이(ALDH2*2)가 있는 사람은 두 번째 기계가 타고나길 느려요. 그래서 가시 공이 쌓이고, 얼굴·목이 붉어지고 심장이 빨리 뛰며 메스꺼움이나 두통이 올 수 있어요. 한국·중국·일본인의 약 30~50%가 이런 반응을 보입니다.
+
+🔍 마시다 보면 괜찮아질까?
+기계의 세기는 타고나는 것이라, 참고 마시면 가시 공이 몸에 더 오래 머물 뿐이에요. 이 체질인 사람이 술을 계속 마시면 식도암 위험이 높아진다는 연구들도 있어요.
+
+🔄 반전: 빨개지는 얼굴은 부끄러운 게 아니라 "줄이라"는 몸의 경고등이에요.
+
+몸속 과정을 공장처럼 단순하게 그린 일반 원리 설명이에요.
 
 WHY ALCOHOL FLUSHES 🍺
-Why does alcohol turn some faces red? 🍺
-Think of the body as a factory with two stations.
-👉 Alcohol travels to the liver
-👉 Enzyme 1 turns alcohol into acetaldehyde
-👉 Enzyme 2 (ALDH2) turns acetaldehyde into mild acetate
-👉 If enzyme 2 is weak, work jams up and acetaldehyde accumulates
-That build-up is what causes the flush. About 30 to 50% of Chinese, Japanese and Koreans react this way, and it's genetic.
-Plot twist: studies link flushing in people who keep drinking with a higher risk of esophageal cancer. A red face is your body saying go easy.
-(Body drawn as a simple factory.)
+Why do some people turn red after one drink? 🍺 The liver handles alcohol with two machines: enzyme 1 (ADH) turns alcohol into acetaldehyde, a harmful middle product, and enzyme 2 (ALDH2) turns that into mild acetate. The factory has a fixed speed. About 30-50% of Chinese, Japanese and Koreans inherit a slow enzyme 2 (ALDH2*2), so acetaldehyde piles up: red face, fast heartbeat, sometimes nausea. Pushing through doesn't train the enzyme, and studies link drinking with this trait to higher esophageal cancer risk. Plot twist: the red face is a warning light.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Alcohol flush reaction, Ethanol metabolism)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 알코올 홍조 반응은 아세트알데히드가 쌓여 생긴다. 알코올은 아세트알데히드로 분해되고, 아세트알데히드를 분해하는 효소가 ALDH2인데 이 효소가 부족하면 아세트알데히드가 쌓인다. 중국·일본·한국인의 약 30~50%가 이 반응을 보이며 ALDH2 유전자 변이(rs671)와 관련된다. 이 반응은 술을 마시는 사람에게서 식도암 위험 증가와도 관련이 있다: Wikipedia, Alcohol flush reaction
-
-#술 #얼굴빨개짐 #효소 #간 #몸의원리 #과학상식 #alcohol #asianflush #enzymes #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#술 #얼굴빨개짐 #효소 #간 #몸의원리 #과학상식 #alcohol #asianflush #enzymes #sciencefacts #잡학사전 #8bitcurious
