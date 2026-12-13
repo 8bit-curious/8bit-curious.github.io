@@ -1,29 +1,28 @@
-멍은 왜 색이 변할까요? 🩹
-1) 충격: 부딪히면 피부 밑의 가는 핏줄(모세혈관)이 터집니다.
-2) 고임: 새어 나온 피가 피부 밑에 고입니다.
-3) 분해: 청소 세포가 피 속의 붉은 색소, 헤모글로빈을 먹어서 분해합니다.
-4) 변색: 분해되는 단계마다 색이 달라집니다.
-헤모글로빈은 검붉고 푸른 색, 그다음 물질은 차례로 초록, 노랑, 황갈색입니다. 이 물질들이 치워지면서 멍이 옅어지고, 작은 멍은 보통 2주 안에 사라집니다.
-그리고 색이 아직 남아 있어도 속의 조직은 이미 회복된 경우가 많습니다.
-영상은 피부 속을 단순하게 그렸습니다.
+멍은 왜 보라에서 초록, 노랑으로 변할까요? 🩹
+
+1) 충격: 부딪히면 피부는 멀쩡해도 그 밑의 가는 핏줄(모세혈관)이 터져요.
+2) 고임: 새어 나온 피가 피부 밑에 고여 붉은 보라색이 돼요. 피부를 거쳐 보면 푸르스름하게 보이기도 해요.
+3) 구멍 막기: 몸은 먼저 혈소판과 응고 단백질로 터진 구멍을 막아 출혈을 멈춰요.
+4) 청소 세포: 대식세포 같은 청소 세포가 와서 고인 적혈구를 먹어 치워요.
+5) 초록: 적혈구 속 붉은 색소(헤모글로빈)를 쪼개면 초록 색소(빌리베르딘)가 돼요.
+6) 노랑: 초록 색소를 다시 바꾸면 노란 색소(빌리루빈)가 돼요.
+7) 갈색: 남은 철은 황갈색 보따리(헤모시데린)에 담겨 나중에 다시 쓰여요.
+8) 사라짐: 색소가 하나씩 치워지면서 멍이 옅어져요. 작은 멍은 보통 2주 안에 나아요.
+
+🔍 왜 멍이 처음보다 커지고 짙어질까?
+고인 피가 시간이 지나며 주변 조직으로 스며 퍼지기 때문이에요. 그래서 하루 이틀 뒤에 더 커 보이기도 해요.
+
+⚠️ 부딪힌 적이 없는데 멍이 자주 생기거나 유난히 크면 진료를 받아 보는 게 좋아요.
+
+🔄 반전: 겉의 색은 마지막 청소 흔적일 뿐이에요. 속의 조직은 색이 다 빠지기 한참 전에 먼저 회복되는 경우가 많아요.
+
+그림은 단순화한 일반 원리 설명이에요.
 
 WHY BRUISES CHANGE COLOR 🩹
-Why does a bruise go through all those colors? 🩹
-👉 A bump breaks tiny blood vessels under your skin
-👉 The leaked blood pools there
-👉 Cleanup cells eat the red pigment in blood, hemoglobin, and break it down
-👉 Every step of that breakdown has its own color
-Hemoglobin looks red-blue. What it turns into next is green, then yellow, then golden brown. As those get cleared away the bruise fades, usually within 2 weeks for a small one.
-Plot twist: the tissue underneath is often repaired well before the color is gone.
-(A simplified picture of the skin.)
+Why do bruises go purple, then green, then yellow? 🩹 A bump bursts tiny vessels under unbroken skin, and leaked blood pools into a purple patch. Platelets and clotting proteins plug the leak, then cleanup cells (macrophages) eat the trapped red blood cells. Breaking down hemoglobin makes green biliverdin, then yellow bilirubin, while iron is packed into brownish hemosiderin for reuse. As the pigments are cleared, the bruise fades, usually within two weeks. Frequent unexplained bruises are worth a doctor's visit. Plot twist: the tissue underneath usually heals well before the color is gone.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bruise, Coagulation)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 멍은 대개 외상으로 모세혈관이 손상돼 그 자리에 피가 새어 나와 생긴다. 시간이 지나며 피가 주변 조직으로 스며 멍이 짙어지고 퍼진다. 멍의 색은 헤모글로빈이 세포에게 먹혀(식세포 작용) 차례로 분해되면서 생긴다: 헤모글로빈은 붉고 푸른 색, 빌리베르딘은 초록, 빌리루빈은 노랑, 헤모시데린은 황갈색. 이 물질들이 치워지면서 멍이 옅어진다. 작은 멍은 보통 2주 안에 낫고, 속의 조직은 색이 사라지기 한참 전에 회복되는 경우가 많다: Wikipedia, Bruise
-
-#멍 #헤모글로빈 #피부 #몸의원리 #과학상식 #건강상식 #bruise #humanbody #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#멍 #상처 #피부 #혈액 #몸의원리 #과학상식 #bruise #healing #humanbody #sciencefacts #잡학사전 #8bitcurious
