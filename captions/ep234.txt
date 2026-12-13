@@ -1,0 +1,35 @@
+밥 먹고 늘어난 당은 어떻게 세포 안으로 들어갈까요? 🔑
+세포를 창고, 인슐린을 열쇠라고 생각하면 쉬워요.
+1) 당: 밥을 먹으면 소화된 당(포도당)이 피 속으로 들어와 혈당이 올라갑니다.
+2) 열쇠: 혈당이 오르면 췌장이 인슐린을 피로 내보냅니다. 인슐린이 바로 '열쇠'입니다.
+3) 문: 인슐린이 근육 세포 겉의 자물쇠(인슐린 수용체)에 꽂히면, 평소 세포 안에 숨어 있던 당 전용 문(GLUT4)이 세포 벽으로 올라옵니다.
+4) 입장: 열린 문으로 당이 들어가 에너지로 쓰이거나 저장됩니다.
+인슐린이 줄어들면 문은 다시 안으로 숨습니다. 그래서 밥을 먹고 나서 오른 혈당이 다시 내려옵니다.
+그런데 뇌세포는 다른 문을 써서 열쇠(인슐린) 없이도 당을 받아들입니다.
+다음 이야기: 다 쓰지 못하고 남은 당은 어디로 갈까요?
+일반적인 원리 설명이며 과정을 단순하게 그렸습니다.
+
+INSULIN IS A KEY 🔑
+How does the sugar from your meal actually get INTO your cells? 🔑
+Think of a cell as a storehouse and insulin as the key.
+👉 You eat, digested sugar (glucose) enters your blood
+👉 Your pancreas releases insulin: the key
+👉 The key fits a lock on muscle cells (the insulin receptor), and doors that were hidden inside (GLUT4) move up to the cell wall
+👉 Sugar walks through the doors and is used for energy or stored
+When insulin drops, the doors hide again. That's why blood sugar comes back down after a meal.
+Plot twist: brain cells use different doors and take in sugar without the key at all.
+Next up: where does leftover sugar go?
+(Simplified. General science, not medical advice.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 인슐린은 혈당이 높을 때 췌장 이자섬의 베타 세포에서 나와 피로 들어가고, 간, 지방, 골격근 세포의 포도당 흡수를 늘린다. 근육과 지방에서는 GLUT4 포도당 수송체를 세포막으로 데려와 흡수를 늘린다: Wikipedia, Insulin
+• GLUT4는 주로 지방 조직과 근육(골격근, 심장근)에 있다. 인슐린이 낮을 때는 대부분 세포 안 소포에 숨어 있다가, 인슐린이 세포막의 수용체에 붙으면 빠르게 세포막으로 옮겨진다: Wikipedia, GLUT4
+• 뇌는 인슐린과 상관없이 포도당을 받아들인다(신경 세포는 주로 GLUT3, 혈관 장벽은 GLUT1): Virginia Tech, Introduction to Neuroscience, Neuron and astrocyte metabolism
+
+#인슐린 #혈당 #포도당 #세포 #몸의원리 #과학상식 #insulin #bloodsugar #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
