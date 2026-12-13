@@ -1,29 +1,29 @@
 추우면 왜 닭살이 돋을까요? 🥶
-1) 추위: 찬 공기가 피부에 닿으면
-2) 신호: 신경(교감 신경)이 털뿌리로 신호를 보냅니다.
-3) 수축: 털뿌리마다 붙어 있는 작은 근육(털세움근)이 털을 잡아당깁니다.
-4) 쭈뼛: 털이 똑바로 서고, 당겨진 자리가 오돌토돌 솟습니다.
-털이 많은 동물은 선 털이 공기를 가두어 몸을 따뜻하게 하고, 몸집이 커 보여 적을 겁주기도 합니다. 털이 적은 사람에게는 흔적처럼 남은 반응으로 여겨집니다.
-그리고 소름은 추울 때만이 아니라 무섭거나 음악에 감동했을 때도 돋습니다.
-영상은 피부 단면을 단순하게 그린 것입니다.
+
+털뿌리마다 아주 작은 근육(털세움근)이 하나씩 붙어 있어요. 털주머니와 피부 바로 아래를 비스듬히 잇고 있어요.
+
+1) 센서: 찬 공기가 닿으면 피부의 온도 센서가 '추워!'를 뇌에 알려요.
+2) 자동 신호: 내 뜻과 상관없이 움직이는 신경(교감신경)이 털뿌리로 신호를 보내요. 그래서 소름은 일부러 돋게 하거나 멈출 수 없어요.
+3) 당김: 작은 근육이 수축하며 비스듬히 누운 털을 잡아당겨요.
+4) 오돌토돌: 털이 쭈뼛 서고, 근육이 당긴 자리의 피부가 솟아요. 털 뽑은 닭 껍질 같아서 '닭살'이라고 불러요.
+
+🔍 이 반응은 원래 무엇에 쓰였을까?
+털이 많은 동물은 선 털 사이에 공기가 갇혀 따뜻한 코트가 돼요. 또 털이 부풀면 몸집이 커 보여 적을 겁주기도 해요. 고양이가 놀라면 털을 부풀리는 것과 같아요.
+
+🔍 사람에게는 쓸모가 있을까?
+털이 적은 사람에게는 효과가 거의 없는, 흔적처럼 남은 반응으로 여겨져요. 추울 때 몸을 진짜로 데우는 건 근육이 빠르게 떠는 '떨림'이에요.
+
+😱 무서울 때 소름이 돋는 것도 같은 신경 때문이에요. 위험을 느끼면 투쟁-도피 반응과 함께 교감신경이 켜져요.
+
+🔄 반전: 좋은 음악이나 감동적인 장면에도 소름이 돋아요. 강한 감정이 같은 스위치를 켜는 거예요.
+
+피부 단면을 단순하게 그린 일반 원리 설명이에요.
 
 WHY WE GET GOOSEBUMPS 🥶
-Why do we get goosebumps when it's cold? 🥶
-👉 Cold air hits your skin
-👉 Nerves (the fight-or-flight kind) send a signal to each hair root
-👉 A tiny muscle attached to the root contracts and tugs the hair
-👉 The hair stands straight up, and the tugged spot rises into a bump
-In furry animals, raised hair traps a layer of air for warmth and makes them look bigger to scare off enemies. For mostly hairless humans, it's thought to be a leftover reflex.
-Plot twist: it isn't just cold. Fear and even music can set it off 🎶
-(Simplified skin cross-section.)
+Why do we get goosebumps? 🥶 Every hair has a tiny muscle (arrector pili) at its root. When skin sensors feel cold, automatic sympathetic nerves fire, the muscles contract, and the hairs stand up while the skin around them bumps out, like a plucked chicken. In furry animals, raised fur traps a warm layer of air and makes them look bigger to scare off enemies (think puffed-up cats). For mostly hairless humans it's a leftover reflex; shivering is what really warms us. Fear flips the same switch through the fight-or-flight response. Plot twist: a moving song can give you goosebumps too.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Goose bumps, Shivering, Arrector pili muscle)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 소름은 털뿌리마다 붙은 작은 근육(털세움근)이 수축해 털을 똑바로 당겨 세우는 것이다. 교감 신경계가 일으키는 반사이고, 추위, 간지럼, 공포나 환희 같은 강한 감정, 음악으로도 생긴다. 털이 있는 동물은 선 털이 공기를 가두어 단열층을 만들고, 몸집이 커 보이게 해 적을 위협한다. 사람에게는 흔적 반사로 여겨지기도 한다: Wikipedia, Goose bumps
-
-#소름 #닭살 #피부 #몸의원리 #인체의신비 #과학상식 #goosebumps #skin #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#소름 #닭살 #피부 #교감신경 #몸의원리 #과학상식 #goosebumps #skin #humanbody #sciencefacts #잡학사전 #8bitcurious
