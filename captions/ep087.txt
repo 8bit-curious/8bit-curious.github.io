@@ -1,29 +1,28 @@
 비행기에서 귀는 왜 먹먹해질까요? ✈️
-1) 방: 고막 안쪽에는 작은 공기 방(가운데귀)이 있습니다.
-2) 기압: 비행기가 내려가면 바깥 기압이 높아집니다.
-3) 눌림: 안쪽 방의 기압은 그대로라서 고막이 안으로 눌리고, 잘 떨리지 못해 소리가 먹먹해집니다.
-4) 뻥: 침을 삼키면 목과 이어진 가느다란 관이 열려 공기가 들어오고, 기압이 같아지면서 뻥 하고 풀립니다.
-이 관은 평소에는 닫혀 있다가 삼킬 때 열립니다. 길이는 약 35mm, 굵기는 약 3mm입니다. 그래서 하품을 하거나 껌을 씹어도 풀립니다.
-이륙할 때는 반대로 방 안의 공기가 부풀어 관을 통해 밖으로 밀려 나갑니다.
-영상은 귀 속을 단순하게 그렸습니다.
+
+고막 안쪽에는 작은 공기 방(가운데귀)이 있어요. 고막은 북처럼 떨려 소리를 안으로 전하는데, 양쪽 기압이 같아야 잘 떨려요. 이 공기 방은 가느다란 관(유스타키오관, 길이 약 35mm, 굵기 약 3mm)으로 목과 이어져 있고, 이 관은 평소에 닫혀 있어요.
+
+1) 내려가면: 비행기가 땅에 가까워질수록 바깥 기압이 높아져요.
+2) 먹먹: 관이 닫혀 있어서 안쪽 공기 방의 기압은 그대로예요. 그래서 고막이 안으로 눌리고, 잘 떨리지 못해 소리가 먹먹해져요.
+3) 꿀꺽, 뻥: 침을 삼키면 목의 근육이 관을 잡아당겨 열어요. 공기가 들어와 기압이 같아지면서 '뻥' 하고 풀려요.
+
+🔍 다른 방법은?
+하품을 하거나 껌을 씹어도 관이 열려요. 코를 막고 입을 다문 채 아주 살짝 불어 주는 방법도 있어요(세게 불면 안 돼요).
+
+🔍 왜 착륙할 때 더 먹먹할까?
+올라갈 때는 방 안의 공기가 부풀어 닫힌 관을 밀고 저절로 빠져나가요. 내려갈 때는 바깥 공기가 닫힌 관을 밀고 들어가기 어려워서 일부러 열어 줘야 해요.
+
+🤧 감기로 코가 막히면 관 입구도 부어서 잘 열리지 않아요. 그래서 더 아플 수 있어요. 코막힘이 심할 때 비행기를 타야 하면 미리 상담해 보는 게 좋아요.
+
+🔄 반전: 고속 엘리베이터나 긴 터널, 높은 산길에서도 같은 일이 생겨요. 빠르게 기압이 바뀌는 곳이면 어디든요.
+
+귀 속을 단순하게 그린 일반 원리 설명이에요.
 
 WHY EARS POP ✈️
-Why do your ears feel blocked on a plane? ✈️
-👉 Behind your eardrum there's a tiny room of air: the middle ear
-👉 When the plane descends, the air pressure outside goes up
-👉 The air inside hasn't caught up, so the eardrum gets pushed inward and can't vibrate well. Everything sounds muffled
-👉 Swallow and a thin tube to your throat opens. Air flows in, the pressure evens out, pop!
-That tube stays shut until you swallow. It's about 35 mm long and 3 mm wide. Yawning or chewing gum opens it too.
-Plot twist: on takeoff it runs the other way, and air pushes out of the middle ear instead.
-(A simplified picture of the ear.)
+Why do your ears feel blocked on a plane? ✈️ Behind your eardrum is a tiny air room (the middle ear), linked to your throat by a thin tube (about 35 mm long) that usually stays shut. The eardrum vibrates best when pressure is equal on both sides. As the plane descends, outside pressure rises, the eardrum is pushed inward, and sounds go muffled. Swallowing pulls the tube open, air flows in, and pop! Yawning, chewing gum, or a very gentle blow with your nose pinched also work. Going up, expanding air escapes on its own, which is why landing feels worse. A stuffy nose can keep the tube shut. Plot twist: fast elevators and tunnels do it too.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Eustachian tube, Atmospheric pressure, Ear barotrauma)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 유스타키오관은 코 뒤쪽 목(비인두)과 가운데귀를 이어 가운데귀의 기압을 바깥 기압과 맞춘다. 평소에는 닫혀 있다가 삼킬 때 열리며, 하품이나 껌 씹기로도 열 수 있다. 이륙 때는 바깥 기압이 낮아져 가운데귀의 공기가 팽창해 관으로 밀려 나가고, 하강 때는 바깥 기압이 높아져 가운데귀가 살짝 진공이 되므로 삼키기 등으로 관을 열어 줘야 한다. 기압 차이는 고막과 귓속뼈의 움직임을 줄여 일시적으로 소리가 잘 안 들리게 한다. 관이 열릴 때 작은 '뻥' 소리가 난다. 어른의 관은 길이 약 35mm, 지름 약 3mm: Wikipedia, Eustachian tube
-
-#귀먹먹 #비행기 #기압 #고막 #몸의원리 #과학상식 #earpop #airplane #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#귀먹먹 #비행기 #기압 #고막 #몸의원리 #과학상식 #earpop #airplane #humanbody #sciencefacts #잡학사전 #8bitcurious
