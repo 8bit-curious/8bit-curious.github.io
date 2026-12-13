@@ -1,29 +1,30 @@
 커피는 졸음을 어떻게 속일까요? ☕
-1) 쌓임: 깨어 있는 동안 뇌에는 아데노신이라는 물질이 쌓입니다.
-2) 결합: 아데노신이 수용체에 붙으면 졸음 신호가 켜집니다.
-3) 커피: 카페인은 아데노신과 모양이 비슷해서 그 자리를 대신 차지합니다.
-4) 차단: 자리는 막지만 신호는 켜지 않습니다. 그래서 덜 졸리게 느껴집니다.
-졸음이 사라진 것이 아니라 잠시 가려진 셈입니다. 카페인은 마신 뒤 1~2시간이면 피 속 농도가 최고가 되고, 절반이 빠지는 데는 3~7시간이 걸립니다(건강한 어른 기준, 사람마다 다름).
-그래서 카페인은 잠드는 시간을 늦출 수 있습니다.
-영상은 뇌 속을 단순하게 그렸습니다.
 
-HOW CAFFEINE WORKS ☕
-How does coffee trick your sleepiness? ☕
-👉 While you're awake, a molecule called adenosine piles up in your brain
-👉 When it docks on its receptors, the sleepy signal switches on
-👉 Caffeine has a similar shape, so it takes those same slots
-👉 It blocks the slot but doesn't switch the signal on. So you feel less sleepy
-The sleepiness isn't gone, just hidden for a while. Caffeine peaks in your blood about 1 to 2 hours after you drink it, and half of it takes 3 to 7 hours to clear (healthy adults, it varies).
-That's why caffeine can push back the time you fall asleep 🌙
-(A simplified picture of the brain.)
+1) 졸음 모래시계: 뇌가 에너지를 쓰고 나면 아데노신이라는 조각이 남아요. 깨어 있는 동안 이 '졸음 열쇠'가 계속 쌓여요.
+2) 자물쇠: 뇌세포에는 이 열쇠가 딱 맞는 자물쇠(아데노신 수용체)가 있어요.
+3) 졸음 신호: 열쇠가 꽂혀 돌아가면 뇌 활동이 느려지고 졸음이 와요. 열쇠가 많을수록 더 졸려요.
+4) 커피 한 잔: 카페인은 약 45분 안에 흡수되고 1~2시간이면 피 속 농도가 가장 높아져요.
+5) 가짜 열쇠: 카페인은 아데노신과 모양이 닮아서 자물쇠에 꽂히지만, 돌아가지는 않아요.
+6) 막힌 신호: 구멍을 막아 진짜 열쇠가 못 들어가니 졸음 신호가 덜 켜져요.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+🔍 오후 커피가 왜 밤잠을 방해할까?
+카페인의 반감기는 건강한 어른 기준 3~7시간이에요. 오후 3시에 마신 커피가 밤 10시에도 꽤 남아 있을 수 있어요.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+🔍 커피가 떨어지면 왜 확 졸릴까?
+카페인이 구멍을 막는 동안에도 진짜 열쇠는 계속 쌓이고 있어요. 카페인이 빠지면 쌓인 열쇠가 자물쇠를 찾아가요. 느낌은 사람마다 달라요.
 
-Sources
-• 아데노신은 깨어 있는 동안 뇌에 쌓이고 아데노신 수용체에 붙어 졸음을 부른다. 카페인은 구조가 비슷해 그 수용체에 붙어 아데노신을 막지만 수용체를 활성화하지는 않아 일시적으로 졸음을 덜어 준다. 카페인은 45분 안에 흡수되고 피 속 농도는 1~2시간 안에 최고가 된다. 건강한 어른의 반감기는 3~7시간이다. 카페인은 잠을 늦추거나 막을 수 있고, 사람에 따라 수면 방해의 정도가 다르다: Wikipedia, Caffeine
+🔍 왜 점점 덜 들을까?
+매일 마시면 뇌가 자물쇠를 더 만들어서, 같은 양으로는 덜 막히게 돼요(내성).
 
-#카페인 #커피 #졸음 #아데노신 #몸의원리 #과학상식 #caffeine #coffee #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+🔄 반전: 카페인은 열쇠를 막을 뿐 치우지는 못해요. 졸음 열쇠를 진짜로 치우는 건 잠뿐이에요. 자는 동안 아데노신이 줄어들거든요.
+
+그림은 단순화한 일반 원리 설명이에요.
+
+HOW COFFEE FOOLS SLEEPINESS ☕
+How does coffee trick your sleepiness? ☕ While you're awake, your brain builds up adenosine, a leftover from using energy. These "sleep keys" fit locks (adenosine receptors) on brain cells, and turned keys slow the brain down. Caffeine, absorbed within about 45 minutes, looks like adenosine: it plugs the lock but won't turn, so the sleepy signal stays muted. Its half-life is 3-7 hours, so afternoon coffee can linger at bedtime. Meanwhile real keys keep piling up, and daily coffee makes the brain build extra locks (tolerance). Plot twist: only sleep actually clears the keys.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Caffeine, Adenosine)
+
+#카페인 #커피 #졸음 #수면 #몸의원리 #과학상식 #caffeine #coffee #sleep #sciencefacts #잡학사전 #8bitcurious
