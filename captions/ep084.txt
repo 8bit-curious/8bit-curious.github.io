@@ -1,30 +1,30 @@
 '딸꾹' 소리는 어디서 날까요? 😮
-1) 경련: 숨 쉴 때 쓰는 근육인 횡격막(가로막)이 갑자기 움찔 수축합니다.
-2) 들숨: 폐가 확 늘어나면서 공기가 빨려 들어옵니다.
-3) 닫힘: 그런데 약 0.035초 만에 목에 있는 성대 문이 탁 닫힙니다. 눈 깜빡임(0.1초 이상)보다 짧은 시간입니다.
-4) 딸꾹: 들어오던 공기가 갑자기 막히면서 '딸꾹' 소리가 납니다.
-빨리 먹거나 탄산음료를 마시면 잘 생기고, 엄마 배 속의 아기도 딸꾹질을 합니다.
-가장 긴 기록은 1922년부터 1990년까지 무려 68년입니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+
+폐 아래에는 돔 모양의 근육, 횡격막이 있어요. 숨을 들이쉴 때마다 아래로 내려가 폐를 넓혀 주는 숨 근육이에요. 횡격막은 목에서 내려오는 신경 줄(횡격신경)과 미주신경의 명령을 받아 움직여요.
+
+1) 움찔: 이 신경 신호가 꼬이면 횡격막이 내 뜻과 상관없이 갑자기 움찔 수축해요.
+2) 들숨: 폐가 확 늘어나며 공기가 빨려 들어와요.
+3) 문 닫힘: 그런데 약 0.035초 만에 목의 성대 문(성문)이 탁 닫혀요. 눈 깜빡임(0.1초 이상)보다 빨라요.
+4) 딸꾹: 들어오던 공기가 갑자기 막히면서 '딸꾹' 소리가 나요.
+
+🔍 왜 시작될까?
+빨리 먹거나 탄산음료를 마시거나 공기를 많이 삼키면 위가 갑자기 부풀어요. 위는 횡격막 바로 아래에 있어서, 부푼 위가 횡격막과 신경을 건드려 신호가 꼬일 수 있어요.
+
+🔍 왜 이런 반사가 있을까?
+아직 확실한 답은 없어요. 엄마 배 속의 아기도 딸꾹질을 해서, 숨 근육과 관련된 오래된 반사로 보는 연구가 많아요.
+
+🔍 어떻게 멈출까?
+대부분은 몇 분 안에 저절로 멈춰요. 이틀(48시간) 넘게 계속되면 진료를 받아 보는 게 좋아요.
+
+🔄 반전: 1922년부터 1990년까지 68년 동안 딸꾹질을 한 사람도 있어요.
+
+그림은 단순화한 일반 원리 설명이에요.
 
 WHY DO WE HICCUP? 😮
-Where does the "hic" actually come from? 😮
-👉 Your breathing muscle, the diaphragm, suddenly jerks
-👉 The lungs expand and air rushes in
-👉 But about 35 milliseconds later, the vocal cords slam shut. That is faster than a blink
-👉 The incoming air gets cut off, and that makes the "hic"
-Eating fast or fizzy drinks can set it off, and even unborn babies do it.
-The longest case on record lasted 68 years, from 1922 to 1990 🤯
-(Speed labels assume the scene takes half a second.)
+Where does the "hic" come from? 😮 Below your lungs sits the diaphragm, a dome-shaped breathing muscle steered by nerves running down from your neck. When those signals glitch, the diaphragm jerks on its own and air rushes in, but about 35 ms later your vocal cords slam shut (faster than a blink). The blocked air makes the "hic." Eating fast, fizzy drinks or swallowed air can bloat the stomach right under the diaphragm and set it off. Why we have this reflex is still unclear; even unborn babies do it. Most bouts stop on their own; see a doctor if they last over 48 hours. Plot twist: one man hiccupped for 68 years.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hiccup, Blinking, Thoracic diaphragm)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 딸꾹질은 횡격막이 저절로 수축하는 것으로 1분에 여러 번 되풀이될 수 있다. 이 반사로 성대 사이 공간(성문)이 약 35밀리초 만에 닫히고, 그 닫힘이 '힉' 소리를 만든다. 빨리 먹기, 탄산음료, 공기 삼키기 등이 원인이 될 수 있다. 딸꾹질은 모든 나이에서 나타나며 태아에게서도 관찰된다. 찰스 오즈번은 1922년부터 1990년까지 68년 동안 딸꾹질을 했다: Wikipedia, Hiccup
-• 눈 깜빡임 한 번은 평균 100~150밀리초다: Wikipedia, Blinking
-
-#딸꾹질 #횡격막 #인체 #생활과학 #과학상식 #hiccups #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#딸꾹질 #횡격막 #반사 #몸의원리 #과학상식 #hiccups #diaphragm #humanbody #sciencefacts #잡학사전 #8bitcurious
