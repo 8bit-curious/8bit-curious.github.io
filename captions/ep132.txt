@@ -1,29 +1,27 @@
-소화도 안 되는 섬유질은 왜 먹어야 할까요? 🥦
-1) 통과: 식이섬유는 사람의 소화 효소가 끊지 못해서 소장을 그대로 지나갑니다.
-2) 부피: 물을 머금고 부풀어 내용물의 부피를 늘리고 잘 지나가게 해 줍니다.
-3) 발효: 대장에 닿으면 그곳에 사는 세균들이 섬유질 일부를 먹고 발효합니다.
-4) 연료: 세균은 그 과정에서 짧은사슬지방산을 만들어 내놓습니다.
-식이섬유에는 물에 녹는 것과 안 녹는 것 두 가지가 있고, 식물성 음식에만 들어 있습니다. 성인은 하루 25g쯤이 알맞다고 봅니다(유럽식품안전청 기준).
-그리고 세균이 만든 짧은사슬지방산 가운데 뷰티르산은 대장 세포의 주된 에너지원입니다. 내가 못 쓰는 것을 세균이 바꿔서 돌려주는 셈입니다.
-장 속을 단순하게 그린 그림이며 일반적인 원리 설명입니다.
+소화도 안 되는 섬유질, 왜 먹으라고 할까요? 🥦
 
-WHAT FIBER DOES IN YOUR GUT 🥦
-Why eat fiber if you can't even digest it? 🥦
-👉 Your digestive enzymes can't cut fiber, so it passes through the small intestine intact
-👉 It soaks up water and swells, adding bulk and keeping things moving
-👉 In the colon, the bacteria living there ferment part of it
-👉 As they do, they release short-chain fatty acids
-There are two kinds, soluble and insoluble, and fiber only comes from plant foods. About 25 g a day is considered adequate for adults (EFSA).
-Plot twist: one of those fatty acids, butyrate, is the main energy source for your colon cells. Your bacteria turn what you can't use into fuel for you.
-(Simplified diagram. General science, not medical advice.)
+1) 같은 구슬: 밥의 녹말도, 채소의 셀룰로스도 사실 둘 다 포도당 구슬이 이어진 줄이에요.
+2) 다른 연결: 녹말은 구슬이 굽게 이어져 있고, 셀룰로스는 구슬이 번갈아 뒤집히며 곧게 이어져 있어요.
+3) 안 맞는 가위: 사람의 소화 효소(아밀라아제)는 녹말의 연결만 자를 수 있어요. 셀룰로스는 그대로 지나가요.
+4) 두 종류: 섬유질에는 물에 녹는 수용성과 녹지 않는 불용성이 있어요.
+5) 녹는 섬유: 귀리, 콩, 사과 같은 데 많은 수용성 섬유는 물에 녹아 끈끈한 젤이 돼요. 젤 속에서 당이 천천히 흡수돼요.
+6) 안 녹는 섬유: 통곡물 껍질이나 채소 줄기의 불용성 섬유는 물을 머금고 부피를 키워 장을 잘 지나가게 해요.
+7) 대장 세균: 대장에서는 세균이 섬유질을 먹고 발효시켜 짧은 사슬 지방산을 만들어요. 이건 대장 벽 세포의 연료가 돼요.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+🔍 얼마나 먹으면 될까?
+유럽식품안전청(EFSA)은 성인에게 하루 약 25g이 알맞다고 봐요.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+⚠️ 천천히: 평소보다 갑자기 많이 먹으면 발효 가스 때문에 배가 더부룩할 수 있어요. 양을 조금씩 늘리고 물도 함께 충분히 마시는 게 좋아요.
 
-Sources
-• 식이섬유는 식물성 식품 가운데 사람의 소화 효소로 완전히 분해되지 않는 부분이다. 수용성 섬유는 물에 녹아 소화 중에 끈끈한 젤을 만들고, 대장에서 장내 세균에 의해 발효되어 짧은사슬지방산이 만들어진다. 불용성 섬유는 물에 녹지 않으며 물을 머금어 부피를 늘리고 음식물이 소화관을 지나가는 것을 빠르게 한다. 사람의 주요 짧은사슬지방산은 뷰티르산, 프로피온산, 아세트산이고 뷰티르산은 대장 세포의 주된 에너지원이다. 유럽식품안전청은 성인에게 하루 25g의 섭취가 알맞다고 본다: Wikipedia, Dietary fiber
+🔄 반전: 풀만 먹고 사는 소도 사실 셀룰로스를 직접 자르지 못해요. 소의 위(반추위) 속에 사는 미생물이 대신 잘라 준대요.
 
-#식이섬유 #장건강 #장내세균 #소화 #몸의원리 #과학상식 #fiber #guthealth #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+그림은 단순화한 일반 원리 설명이에요.
+
+WHY WE EAT FIBER 🥦
+Why eat fiber if we can't digest it? 🥦 Starch and cellulose are both chains of glucose beads, but cellulose's beads flip back and forth in a straight chain. Our enzymes only cut starch links, so fiber passes through. Soluble fiber (oats, beans, apples) forms a gel that slows sugar uptake; insoluble fiber (whole-grain husks, stalks) holds water and adds bulk to keep things moving. In the colon, bacteria ferment it into short-chain fatty acids that fuel colon cells. EFSA suggests about 25 g a day for adults; ramp up slowly or expect gas. Plot twist: cows can't cut cellulose either, their gut microbes do.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Cellulose, Dietary fiber)
+
+#식이섬유 #섬유질 #장건강 #셀룰로스 #몸의원리 #과학상식 #fiber #cellulose #digestion #sciencefacts #잡학사전 #8bitcurious
