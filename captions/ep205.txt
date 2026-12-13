@@ -1,30 +1,29 @@
 배에서는 왜 꼬르륵 소리가 날까요? 🫃
-1) 비움: 위와 장이 비고 두 시간쯤 지나면
-2) 조임: 위와 장의 근육이 물결처럼 꾹꾹 조이기 시작합니다.
-3) 밀림: 안에 남아 있던 공기와 액체가 좁은 길로 밀려갑니다.
-4) 울림: 그때 나는 소리가 빈 속에서 크게 울립니다. 속이 차 있을 때는 음식이 소리를 덮어 줍니다.
-이 물결은 한 번에 10~20분쯤 이어지고 한두 시간마다 반복되는데, 남은 찌꺼기를 아래로 쓸어내는 장의 청소 시간으로 여겨집니다.
-그리고 밥을 먹으면 청소가 멈추면서 소리도 그칩니다.
-영상은 위를 단순하게 그린 것이고, 움직임은 보기 쉽게 실제보다 훨씬 빠르게 그렸습니다.
+
+위는 여러 겹의 근육으로 된 주머니예요. 밥을 먹으면 음식을 섞어 죽처럼 만든 뒤, 몇 시간에 걸쳐 조금씩 장으로 내려보내요.
+
+1) 약 2시간: 위와 소장이 다 비고 약 2시간이 지나면 '청소 물결'이 시작돼요.
+2) 조임: 위와 장의 근육이 물결처럼 꾹꾹 조여요.
+3) 밀림: 안에 남아 있던 공기와 액체가 좁은 길로 밀려가요.
+4) 울림: 그때 나는 소리가 빈 속에서 크게 울려요. 속이 차 있으면 음식이 소리를 덮어 주지만, 빈 속은 울림통이 돼요.
+
+🔍 왜 빈 속에 굳이 움직일까?
+남은 음식 찌꺼기와 세균을 아래로 쓸어내는 청소 시간이에요. 한 번에 10~20분쯤 이어지고, 다음 식사 전까지 1~2시간마다 되풀이돼요.
+
+🔍 꼬르륵과 배고픔은 무슨 사이일까?
+빈 위에서는 '그렐린'이라는 배고픔 호르몬이 늘어 뇌에 '배고파' 신호를 보내요. 그래서 꼬르륵 소리와 배고픈 느낌이 같이 오는 경우가 많아요.
+
+🍚 밥을 먹은 뒤에도 장이 소화하며 움직이면 꾸르륵 소리가 날 수 있어요. 대부분 정상이지만, 심한 복통이나 설사가 함께 있으면 진료를 받아 보는 게 좋아요.
+
+🔄 반전: 밥을 먹으면 청소 물결은 다음 공복까지 쉬고, 소리도 그쳐요.
+
+위를 단순하게 그린 일반 원리 설명이에요.
 
 WHY YOUR STOMACH GROWLS 🫃
-Why does your stomach growl? 🫃
-👉 About two hours after your stomach and small intestine empty out
-👉 Their muscles start squeezing in waves
-👉 Leftover gas and fluid get pushed through the narrow path
-👉 That noise echoes in the empty gut. When you're full, food muffles it
-Each round lasts about 10 to 20 minutes and repeats every hour or two. It's thought to be housekeeping: sweeping leftovers down the line.
-Plot twist: eat something and the sweep stops, so the growling stops too 🤫
-(Simplified stomach. The motion is drawn much faster than real life.)
+Why does your stomach growl? 🫃 Your stomach is a muscular bag that mixes food and sends it on to the gut over a few hours. About two hours after the stomach and small intestine are empty, a "housekeeping" wave begins: muscles squeeze, pushing leftover gas and fluid through narrow passages, and the empty gut echoes like a drum. Each round lasts 10-20 minutes and repeats every 1-2 hours, sweeping leftovers and bacteria along. Meanwhile your stomach releases ghrelin, the hunger hormone. Digesting guts can gurgle too; see a doctor if it comes with severe pain or diarrhea. Plot twist: eat something and the sweep stops, so the growling stops too.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Ghrelin), Scientific American, Why does your stomach growl when you are hungry?, Colorado State University, The Migrating Motor Complex
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 꼬르륵 소리는 위와 소장의 근육 수축(연동 운동)이 가스와 액체를 밀어낼 때 난다. 속이 비어 있으면 내용물이 소리를 덮지 못해 더 크게 들린다. 위와 소장이 빈 지 약 2시간이 지나면 배고픔 수축이 늘고, 한 번에 10~20분씩 1~2시간마다 다음 식사 때까지 반복된다: Scientific American, Why does your stomach growl when you are hungry?
-• 공복기의 이동성 운동 복합체는 소화되지 않은 찌꺼기를 쓸어내는 '청소' 역할로 여겨지고, 1.5~2시간마다 되풀이되며, 꼬르륵 소리의 원인이다. 음식을 먹으면 보통 멈춘다: Colorado State University, The Migrating Motor Complex
-
-#꼬르륵 #배고픔 #소화 #몸의원리 #인체의신비 #과학상식 #stomach #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#꼬르륵 #배고픔 #소화 #위장 #몸의원리 #과학상식 #stomach #digestion #humanbody #sciencefacts #잡학사전 #8bitcurious
