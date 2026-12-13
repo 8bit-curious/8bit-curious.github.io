@@ -1,17 +1,23 @@
 에어백은 충돌 후 얼마 만에 다 부풀까요? 💥
-1) 감지: 가속도 센서가 충돌 시작 후 0.015~0.03초 안에 터뜨릴지 판단합니다.
-2) 점화: 신호를 받은 가스 발생제에 불이 붙습니다.
-3) 팽창: 타면서 나온 가스가 약 0.02~0.03초 만에 에어백을 채웁니다.
-4) 받기: 충돌부터 0.06~0.08초면 완전히 부풀어, 몸이 앞으로 쏠릴 때쯤엔 이미 준비돼 있습니다.
-다 부풀면 곧바로 천의 구멍으로 가스가 빠지기 시작합니다. 영상은 충돌 후 0.08초를 반복해서 보여 주고, 배속은 이 길이로 계산했습니다. 에어백은 안전벨트와 함께 쓰는 장치입니다.
+1) 감지: 차 안의 가속도 센서 속에는 스프링에 매달린 아주 작은 추가 있어요. 차가 갑자기 멈추면 추가 앞으로 쏠리고, 제어 장치가 0.015~0.03초 안에 '진짜 충돌'인지 판단합니다.
+2) 점화: 신호를 받은 운전대 속 가스 발생제에 불이 붙습니다.
+3) 팽창: 타면서 나온 가스가 약 0.02~0.03초 만에 접혀 있던 천을 펼쳐 채웁니다.
+4) 받기: 충돌부터 0.06~0.08초면 다 부풀어, 관성으로 앞으로 쏠린 머리가 닿을 때쯤엔 이미 준비돼 있어요.
+
+🔍 왜 다 부풀자마자 바람이 빠질까?
+빵빵한 풍선은 부딪힌 머리를 도로 튕겨 냅니다. 그래서 천 뒤쪽의 배기 구멍으로 가스가 곧바로 빠지면서, 머리를 천천히 받아 멈추게 해요. 부딪히는 시간을 늘려 충격을 줄이는 쿠션인 셈이에요.
+
+👀 눈 한 번 깜빡이는 데 0.1초가 넘게 걸리니, 에어백은 눈 깜빡할 새보다 빨리 부푸는 거예요.
+영상은 충돌 후 0.08초를 반복해서 보여 주고, 배속은 이 길이로 계산했습니다. 에어백은 안전벨트와 함께 쓰는 장치예요.
 
 HOW AIRBAGS WORK 💥
-How fast does an airbag fill? Faster than a blink 👀
-👉 A tiny sensor decides whether to fire within 15 to 30 ms of the crash
-👉 The gas generator ignites and fills the bag in roughly 20 to 30 ms
-👉 Both front airbags are fully inflated within about 60 to 80 ms
-👉 Then it starts deflating right away, as gas escapes through vents in the fabric
-This video loops just the first 80 ms of a crash 💥
+How fast does an airbag fill? 💥
+👉 Inside the car's sensor, a tiny weight hangs on springs. When the car stops hard, it lurches forward, and the controller decides within 15-30 ms
+👉 The gas generator in the steering wheel ignites
+👉 The gas unfolds the packed bag in about 20-30 ms
+👉 By 60-80 ms it's full, before your head even gets there
+Plot twist: it starts deflating right away through vents, so it catches you like a cushion instead of bouncing you back 🤯
+A blink takes over 100 ms, so this is literally faster than a blink. Always wear your seatbelt too.
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
 Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
@@ -20,6 +26,8 @@ Picture and music are generated entirely by code. 그림과 음악은 모두 코
 🔎 Search every curious fact 👉 link in bio
 
 Sources
-• 전개 여부 판단은 충돌 시작 후 15~30ms, 추진제가 타며 나온 가스가 약 20~30ms에 에어백을 부풀리고, 60~80ms 안에 완전히 부푼다. 센서는 MEMS 가속도계, 전개 직후부터 천의 배기구로 가스가 빠진다: Wikipedia, Airbag
+• 전개 여부 판단은 충돌 시작 후 15~30ms, 추진제가 타며 나온 가스가 약 20~30ms에 에어백을 부풀리고, 앞좌석 에어백은 60~80ms 안에 완전히 부푼다. 센서는 MEMS 가속도계이고, 전개 직후부터 천의 배기구로 가스가 빠진다: Wikipedia, Airbag
+• MEMS 가속도계는 스프링에 매달린 작은 추(proof mass)가 가속도에 따라 움직이는 것을 정전 용량 변화로 읽는다: Wikipedia, Accelerometer
+• 사람의 눈 깜빡임은 보통 100~150ms 정도 걸린다: Wikipedia, Blinking
 
-#에어백 #에어백원리 #자동차 #작동원리 #airbag #car #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#에어백 #에어백원리 #자동차 #안전벨트 #작동원리 #과학상식 #airbag #carsafety #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
