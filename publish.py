@@ -34,6 +34,27 @@ def call(method, path, params=None):
         sys.exit(f"API error {e.code} on {method} {path}: {body}")
 
 
+SITE = "https://8bit-curious.github.io"
+
+
+def cover_url(item):
+    """Cover image for the reel: queue item's cover_url, else covers/epNNN.jpg if
+    that file is in the repo (served by GitHub Pages). None means no cover."""
+    if item.get("cover_url"):
+        return item["cover_url"]
+    path = f"covers/ep{int(item['no']):03d}.jpg"
+    if not os.path.exists(path):
+        return None
+    url = f"{SITE}/{path}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            if r.status == 200:
+                return url
+    except Exception as e:
+        print(f"Cover not reachable yet ({e}); publishing without a cover.")
+    return None
+
+
 def main():
     queue = json.load(open("queue.json", encoding="utf-8"))
     posted = json.load(open("posted.json", encoding="utf-8")) if os.path.exists("posted.json") else {}
@@ -62,15 +83,20 @@ def main():
             print("Video URL OK:", r.status, r.headers.get("Content-Type"), r.headers.get("Content-Length"))
     except Exception as e:
         sys.exit(f"Video URL is not reachable yet: {e}")
+    cover = cover_url(item)
+    print("Cover:", cover or "none (Instagram picks a frame)")
     if DRY:
         me = call("GET", IG_USER_ID, {"fields": "username"})
         print(f"Dry run OK. Token works for @{me.get('username')}. Caption length {len(caption)}.")
         return
     if not TOKEN:
         sys.exit("IG_TOKEN secret is missing.")
-    box = call("POST", f"{IG_USER_ID}/media", {
-        "media_type": "REELS", "video_url": item["video_url"],
-        "caption": caption, "share_to_feed": "true"})
+    params = {"media_type": "REELS", "video_url": item["video_url"],
+              "caption": caption, "share_to_feed": "true"}
+    cover = cover_url(item)
+    if cover:
+        params["cover_url"] = cover
+    box = call("POST", f"{IG_USER_ID}/media", params)
     cid = box["id"]
     for _ in range(20):
         time.sleep(30)
