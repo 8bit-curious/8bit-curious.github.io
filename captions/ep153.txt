@@ -1,29 +1,29 @@
-발표 전에 왜 심장이 쿵쾅댈까요? 💓
-1) 감지: 뇌 속의 경보 장치(편도체)가 '위험해!' 하고 알아챕니다. 발표처럼 긴장되는 일도 몸은 위험으로 받아들입니다.
-2) 신호: 뇌(시상하부)가 신경을 타고 온몸에 비상 신호를 보냅니다.
-3) 분비: 거의 동시에 콩팥 위에 있는 부신에서 아드레날린이 나와 피를 타고 퍼집니다.
-4) 쿵쾅: 아드레날린이 심장을 더 빨리, 더 세게 뛰게 합니다.
-심장이 빨라지는 까닭은 피를 근육으로 빨리 보내 바로 움직일 수 있게 하려는 것입니다. 숨이 가빠지는 것은 산소를 더 들이기 위해서이고, 눈동자가 커지는 것은 빛을 더 받기 위해서입니다. 몸이 싸우거나 도망칠 준비를 하는 것으로, 1914년 월터 캐넌이 처음 설명했습니다.
-그리고 긴장하면 입맛이 없어지는 이유도 여기에 있습니다. 소화 기관으로 가는 피가 줄어들기 때문입니다.
-영상의 배속은 한 장면을 1초로 가정해 계산했고, 심박수 숫자는 예시이며 그림은 단순하게 그렸습니다.
+발표 전에 왜 심장이 쿵쾅거릴까요? 💓
 
-WHY YOUR HEART RACES 💓
-Why does your heart pound before a big presentation? 💓
-👉 Your brain's alarm (the amygdala) spots a threat. Yes, a presentation counts
-👉 The brain (hypothalamus) sends an alert through your nerves
-👉 Almost at once, the adrenal glands on top of your kidneys release adrenaline
-👉 Adrenaline makes your heart beat faster and harder
-Why? To rush blood to your muscles so you can move right away. You breathe faster for more oxygen and your pupils widen for more light. It's the fight-or-flight response, first described by Walter Cannon in 1914.
-Plot twist: that's also why you lose your appetite. Blood flow to your digestive system drops 🤯
-(Speed labels assume the scene takes one second. Heart rates shown are examples. Simplified drawing.)
+1) 경보기: 뇌 속 경보기(편도체)가 '위험해!' 하고 울려요. 발표처럼 긴장되는 일도 몸은 위험으로 받아들여요.
+2) 비상 방송: 지휘실(시상하부)이 교감신경이라는 방송선을 타고 온몸에 비상 신호를 보내요.
+3) 아드레날린: 거의 동시에 콩팥 위의 작은 기관(부신)에서 아드레날린이 나와 피를 타고 퍼져요.
+4) 쿵쾅: 아드레날린이 심장을 더 빨리, 더 세게 뛰게 하고 혈압도 올라가요.
+5) 근육으로: 피를 팔다리 근육으로 몰아 바로 움직일 수 있게 해요.
+6) 숨과 눈: 산소를 더 들이려고 숨이 가빠지고, 빛을 더 받으려고 눈동자가 커져요.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+🔍 긴장하면 왜 입맛이 없을까?
+지금 당장 급하지 않은 소화 기관은 피를 덜 받아요. 그래서 긴장하면 밥맛이 없거나 속이 불편해지기도 해요.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+🔍 왜 이런 반응이 있을까?
+싸우거나 도망쳐야 하는 순간에 몸의 힘을 한꺼번에 끌어 쓰려는 장치예요. 1914년 월터 캐넌이 처음 설명했고 '투쟁-도피 반응'이라고 불러요.
 
-Sources
-• 투쟁 도피 반응은 1914년 월터 브래드퍼드 캐넌이 처음 기술했다. 반응은 편도체에서 시작되어 시상하부의 신경 반응을 일으키고, 거의 동시에 부신이 활성화되어 에피네프린(아드레날린) 호르몬을 내보낸다. 혈압과 심박수가 올라 몸에 더 많은 에너지를 공급하고, 빠르게 움직이기 쉽도록 다른 부위의 혈류를 돌린다. 소화계로 가는 혈류가 줄어 식욕과 소화 능력이 떨어진다. 동공은 더 많은 빛을 받아들이도록 커지고, 호흡수는 필요한 산소를 공급하려고 늘어난다: Wikipedia, Fight-or-flight response
+🛑 브레이크: 위험이 지나가면 부교감신경이라는 브레이크가 심장을 다시 늦추고 소화를 되살려요.
 
-#긴장 #심장 #아드레날린 #과학상식 #몸의원리 #adrenaline #fightorflight #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+🔄 반전: 몸은 진짜 위험과 '위험하다는 느낌'을 잘 구분하지 못해요. 사자를 만나지 않아도, 발표를 떠올리기만 해도 같은 반응이 켜져요.
+
+몸속 과정을 단순하게 그린 일반 원리 설명이에요.
+
+WHY NERVES RACE YOUR HEART 💓
+Why does your heart pound before a speech? 💓 Your brain's alarm (amygdala) flags danger, the hypothalamus broadcasts an alert through sympathetic nerves, and your adrenal glands release adrenaline. Your heart beats faster and harder, blood rushes to your muscles, breathing speeds up and pupils widen, while digestion is put on hold (hello, lost appetite). Walter Cannon described this fight-or-flight response in 1914. When the danger passes, the parasympathetic "brakes" calm you down. Plot twist: your body can't tell real danger from the feeling of danger; just imagining the speech is enough.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Fight-or-flight response)
+
+#긴장 #심장 #아드레날린 #스트레스 #몸의원리 #과학상식 #fightorflight #adrenaline #humanbody #sciencefacts #잡학사전 #8bitcurious
