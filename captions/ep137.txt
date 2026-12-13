@@ -1,30 +1,29 @@
-건강검진표의 중성지방은 대체 뭘까요? 🧈
-1) 모양: 글리세롤이라는 뼈대 하나에 지방산 세 개가 붙은 분자입니다. 그래서 영어 이름에도 '셋(tri)'이 들어갑니다.
-2) 저장: 몸이 에너지를 쌓아 두는 기본 모양입니다.
-3) 이동: 필요한 곳으로 피를 타고 옮겨 다닙니다.
-4) 검사: 검진에서 재는 것은 바로 이 피 속에 떠다니는 양입니다.
-미국 기준으로 150 mg/dL 아래가 정상 범위, 200 이상이면 높음, 500 이상이면 매우 높음으로 봅니다. 먹고 나면 한동안 오르기 때문에 8~12시간 굶고 잽니다. 과식, 술, 단 음료가 수치를 올리는 생활 요인으로 꼽힙니다.
-그리고 몸에 붙은 지방도 대부분 바로 이 분자입니다.
-기준은 나라와 기관마다 조금씩 다를 수 있으니, 결과 해석과 건강 상담은 전문가에게 받으세요.
+건강검진표의 '중성지방' 한 줄, 대체 뭘 재는 걸까요? 🧈
+
+1) 모양: 글리세롤이라는 뼈대 하나에 지방산 꼬리 세 개가 붙은 분자예요. 영어 이름의 tri(셋)가 여기서 왔어요.
+2) 출발지 둘: 먹은 기름은 장에서 흡수돼 다시 묶이고, 간은 쓰고 남은 당으로 중성지방을 만들어요.
+3) 기름 트럭: 기름은 물(피)에 녹지 않아서 단백질 껍질로 포장된 '지단백'이라는 트럭에 실려 다녀요.
+4) 가위: 근육과 지방 조직의 혈관 벽에는 LPL이라는 가위가 있어요. 트럭 속 중성지방의 꼬리를 잘라 세포에 넘겨 줍니다.
+5) 지방 창고: 지방 세포는 받은 꼬리를 다시 묶어 기름 방울로 쌓아 둬요.
+6) 꺼내 쓰기: 굶는 동안에는 지방 세포가 창고를 풀어 지방산을 피로 내보내고, 근육이 이를 태워요.
+
+🔍 왜 굶고 잴까?
+먹고 나면 몇 시간 동안 트럭이 피에 몰려 수치가 잠시 올라가요. 그래서 8~12시간 공복 뒤에 잽니다.
+
+📏 눈금(미국 NCEP 기준): 150 mg/dL 미만 정상 범위, 150~199 약간 높음, 200~499 높음, 500 이상 매우 높음.
+
+🔍 왜 수치가 오를까?
+트럭이 너무 많이 출발하거나(과식, 단 음식과 음료, 술이 간의 생산을 늘려요) 가위가 느려져 트럭이 피에 오래 머물면 쌓여요. 아주 높으면 췌장에 염증이 생길 위험이 커지는 것으로 알려져 있어요.
+
+🔄 반전: 배와 허벅지에 붙은 체지방도 대부분 바로 이 분자예요.
+
+일반적인 원리 설명이에요. 기준은 나라마다 조금 다르고, 결과 해석과 건강 상담은 전문가에게 받으세요.
 
 WHAT TRIGLYCERIDES ARE 🧈
-What is the "triglycerides" line on your blood test? 🧈
-👉 It's a molecule: one glycerol backbone with three fatty acids attached (that's the "tri")
-👉 It's the main form your body uses to store energy
-👉 It rides through your blood to wherever it's needed
-👉 The test measures how much is floating in your blood
-By the US NCEP scale, under 150 mg/dL is normal, 200+ is high and 500+ is very high. It's measured after 8 to 12 hours of fasting because it jumps after you eat. Overeating, alcohol and sugary drinks push it up.
-Plot twist: most of your body fat is made of this exact molecule.
-(Cutoffs vary by country. Not medical advice.)
+What does the "triglycerides" line on a blood test measure? 🧈 A triglyceride is a glycerol backbone with three fatty-acid tails. It comes from food fat and from the liver (made from leftover sugar). Oil won't mix with blood, so it rides in protein-wrapped trucks (lipoproteins). Enzyme "scissors" (LPL) on vessel walls cut the tails free for muscle to burn or fat cells to re-pack. Meals flood the blood with trucks, so the test is done after 8-12 h fasting; under 150 mg/dL is normal (US scale). Plot twist: your body fat is mostly this same molecule. Not medical advice.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Triglyceride, Lipoprotein lipase, Hypertriglyceridemia)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 중성지방은 글리세롤과 세 개의 지방산으로 된 에스터이며, 사람과 다른 척추동물의 체지방, 식물성 지방의 주성분이다. 지방 조직의 지방과 간의 혈당이 서로 오갈 수 있도록 피 속에도 들어 있다: Wikipedia, Triglyceride
-• 미국 콜레스테롤 교육 프로그램 기준으로 혈중 중성지방은 150 mg/dL 미만이 정상 범위, 150~199가 약간 높음, 200~499가 높음, 500 이상이 매우 높음이다. 8~12시간 공복 뒤에 재며, 먹은 뒤에는 한동안 높게 유지된다. 과식, 비만, 과한 음주, 과당과 단 음료 같은 지나친 당이 수치를 높이는 생활 요인이다: Wikipedia, Hypertriglyceridemia
-
-#중성지방 #건강검진 #지방 #혈액검사 #몸의원리 #과학상식 #triglycerides #bloodtest #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#중성지방 #건강검진 #지방 #혈액검사 #몸의원리 #과학상식 #triglycerides #bloodtest #humanbody #sciencefacts #잡학사전 #8bitcurious
