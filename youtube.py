@@ -155,6 +155,26 @@ def upload(tok, item, meta, path):
     return j["id"]
 
 
+def set_thumbnail(tok, vid, no):
+    """Attach covers/epNNN.jpg as the custom thumbnail if it exists. Never fails the run."""
+    path = f"covers/ep{int(no):03d}.jpg"
+    if not os.path.exists(path):
+        print("  thumbnail: no", path)
+        return
+    req = urllib.request.Request(
+        f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+        data=open(path, "rb").read(), method="POST")
+    req.add_header("Authorization", f"Bearer {tok}")
+    req.add_header("Content-Type", "image/jpeg")
+    try:
+        with urllib.request.urlopen(req, timeout=120):
+            print("  thumbnail set:", path)
+    except urllib.error.HTTPError as e:
+        print(f"  thumbnail failed (upload kept): HTTP {e.code} {scrub(e.read().decode('utf-8', 'replace'))[:300]}")
+    except Exception as e:
+        print("  thumbnail failed (upload kept):", e)
+
+
 def main():
     queue = json.load(open("queue.json", encoding="utf-8"))
     posted = json.load(open("posted.json", encoding="utf-8")) if os.path.exists("posted.json") else {}
@@ -208,6 +228,7 @@ def main():
                   "uploaded_at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
         json.dump(yt, open("yt_posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print("  Uploaded:", url)
+        set_thumbnail(tok, vid, no)
 
 
 if __name__ == "__main__":
