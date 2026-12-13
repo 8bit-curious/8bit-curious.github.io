@@ -1,30 +1,32 @@
 심장은 한 번 뛸 때 무슨 일을 할까요? ❤️
-1) 채움: 위쪽 방(심방)에서 아래쪽 방(심실)으로 피가 흘러듭니다.
-2) 밀기: 심방이 꾹 조여서 남은 피를 마저 밀어 넣습니다.
-3) 닫힘: 심실이 조이기 시작하면 심방과 심실 사이의 문(판막)이 탁 닫힙니다. 이때 나는 소리가 '두'입니다.
-4) 뿜기: 출구 문이 열리고 심실이 피를 힘껏 뿜어냅니다. 다 뿜고 출구 문이 닫힐 때 나는 소리가 '근'입니다.
-이 모든 일이 약 0.8초 만에 끝나고, 분당 75회로 치면 하루에 약 10만 번(108,000번) 반복됩니다. 박자는 심장 속 천연 박동기인 동방결절이 정합니다.
-'두근' 소리는 근육이 뛰는 소리가 아니라 판막이 닫히는 소리입니다.
-그림은 이해를 돕기 위해 단순하게 그렸습니다.
+
+심장은 방 4개짜리 펌프예요. 위쪽 방이 심방, 아래쪽 방이 심실이에요. 오른쪽 절반은 온몸을 돌고 온 피를 폐로 보내고, 왼쪽 절반은 폐에서 산소를 받아 온 피를 온몸으로 보내요. (그림에서는 마주 보고 그려서 왼쪽이 몸의 오른쪽이에요.)
+
+1) 박동기: 오른쪽 심방 위의 동방결절이 전기 신호를 만들어 박자를 정해요.
+2) 채움: 정맥으로 돌아온 피가 심방을 지나 심실로 흘러들어요.
+3) 밀기: 신호가 위쪽 방부터 퍼져 심방이 꾹 조이고, 남은 피를 심실로 마저 밀어 넣어요.
+4) 첫 번째 쿵: 심실이 조이기 시작하면 심방과 심실 사이의 문(방실판막)이 탁 닫혀요. 이 소리가 '두'예요.
+5) 뿜기: 출구 문(반달판막)이 열리고 피가 폐동맥과 대동맥으로 뿜어져 나가요.
+6) 두 번째 쿵: 다 뿜고 나면 출구 문이 닫혀 피가 거꾸로 못 돌아와요. 이 소리가 '근'이에요.
+
+🔍 왜 문이 꼭 필요할까?
+펌프가 조일 때 문이 없으면 피가 앞뒤로 출렁이기만 해요. 판막은 한쪽으로만 열리는 문이라 피를 한 방향으로만 보내요. 방실판막은 힘줄 끈(건삭)이 붙잡고 있어서 세게 조여도 뒤집히지 않아요.
+
+🔍 얼마나 자주 뛸까?
+분당 75회로 치면 한 번에 0.8초, 하루에 약 10만 번(108,000번)이에요.
+
+🩺 의사는 왜 청진기를 댈까?
+문이 꼭 닫히지 않거나 좁아지면 피가 새거나 세차게 지나가며 '쉬익' 하는 잡음(심잡음)이 나요. 그래서 소리로 문 상태를 짐작해요. 다만 해가 없는 잡음도 흔해서 판단은 진료로 해요.
+
+🔄 반전: '두근' 소리는 근육이 뛰는 소리가 아니라 문(판막)이 닫히는 소리예요.
+
+그림은 단순화한 일반 원리 설명이에요.
 
 INSIDE ONE HEARTBEAT ❤️
-What actually happens in one heartbeat? ❤️
-👉 Blood flows from the upper rooms (atria) down into the lower rooms (ventricles)
-👉 The atria squeeze to push the last bit in
-👉 The ventricles start to squeeze and the valves between the rooms snap shut. That is the "lub"
-👉 The exit valves open and the ventricles pump blood out. When those valves close, that is the "dub"
-All of this takes about 0.8 seconds. At 75 beats a minute, that is about 100,000 beats a day, timed by a built-in pacemaker called the SA node.
-So "lub-dub" is not the muscle. It is the sound of valves closing 🤯
-(Simplified drawing.)
+What happens in one heartbeat? ❤️ Your heart is a four-room pump: the right side sends blood to the lungs, the left side sends it to the body. A built-in pacemaker (the SA node) fires, blood fills the lower rooms, and the upper rooms squeeze in the rest. As the ventricles squeeze, the valves between the rooms snap shut: LUB. Exit valves open, blood is pumped out, then they close so nothing flows back: DUB. About 0.8 s per beat, roughly 100,000 beats a day. Leaky valves make a whooshing murmur, which is why doctors listen with a stethoscope. Plot twist: lub-dub is doors closing, not muscle.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Cardiac cycle, Heart sounds / Heart murmur, Heart)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 분당 70~75회로 뛸 때 심장 주기 한 번은 약 0.8초다. 채워지는 시기의 끝에 심방이 수축하고, 심실이 수축을 시작하면 방실판막이 닫히며, 이어 대동맥판막과 폐동맥판막이 열린다. 동방결절은 심장의 박동기로 불린다: Wikipedia, Cardiac cycle
-• 첫째 심장 소리는 방실판막(삼첨판, 승모판)이 닫히면서, 둘째 소리는 반달판막(대동맥판막, 폐동맥판막)이 닫히면서 난다: Wikipedia, Heart sounds
-
-#심장 #심장박동 #두근두근 #인체 #과학상식 #heart #heartbeat #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#심장 #심장박동 #두근두근 #판막 #몸의원리 #과학상식 #heart #heartbeat #humanbody #sciencefacts #잡학사전 #8bitcurious
