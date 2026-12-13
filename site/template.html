@@ -161,7 +161,7 @@ const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.get
 const today = ymd(td), yest = ymd(new Date(td - 864e5));
 const isNew = i => !!i.u && (i.d === today || i.d === yest);
 const stat = (n, l) => '<div class="stat"><b>' + n.toLocaleString('ko-KR') + '</b><span>' + l + '</span></div>';
-document.getElementById('prog').innerHTML = stat(pub.length, '공개된 원리<small class="tr">Explained</small>') + stat(items.filter(isNew).length, '새로 공개<small class="tr">New</small>') + stat(items.length - pub.length, '공개 예정<small class="tr">Coming soon</small>');
+document.getElementById('prog').innerHTML = stat(pub.length, '공개된 원리<small class="tr">Explained</small>') + stat(items.filter(isNew).length, '새로 공개<small class="tr">New</small>') + stat(DATA.soon != null ? DATA.soon : items.length - pub.length, '준비 중<small class="tr">In the works</small>');
 const cats = ['전체', ...new Set(items.map(i => i.c).filter(Boolean))];
 let cat = '전체', onlyPub = false;
 const chips = document.getElementById('chips');
@@ -195,7 +195,7 @@ function prod(i) {
 }
 function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
-  const no = i.dn ? 'No.' + i.dn : '준비 중 · Planned';
+  const no = i.u ? (i.dn ? 'No.' + i.dn : '') : '다음 편 예고 · Next up';
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')

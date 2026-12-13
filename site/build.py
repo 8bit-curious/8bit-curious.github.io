@@ -20,11 +20,19 @@ PUBLIC = [
 ]
 
 
+SOON_TOTAL = [0]
+TEASE = 3  # 공개 전 편은 발행 대기열 앞의 몇 편만 "다음 편 예고"로 보여 준다(나머지는 개수만)
+
+
 def load(path):
     if path.endswith(".json"):
         data = json.load(open(path, encoding="utf-8"))
         if "content" in data:
             data = data["content"]
+        try:
+            SOON_TOTAL[0] = max(0, int(data.get("soon_total", 0)))
+        except (TypeError, ValueError):
+            SOON_TOTAL[0] = 0
         return data["values"]
     return list(csv.reader(open(path, encoding="utf-8-sig")))
 
@@ -111,6 +119,11 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
             if not hf:
                 del it["hf"]
         items.append(it)
+    # 공개 전 편: 대기열 앞의 TEASE 편만 남기고 나머지는 개수로만
+    pending = sorted((i for i in items if not i["u"]), key=lambda i: (i.get("o") is None, i.get("o") or 0))
+    tease = {id(i) for i in pending[:TEASE] if i.get("o") is not None}
+    soon = SOON_TOTAL[0] + len(pending)
+    items = [i for i in items if i["u"] or id(i) in tease]
     published = sum(1 for i in items if i["u"])
     today = datetime.date.today().isoformat()
     reqs = []
@@ -118,7 +131,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         for r in json.load(open(reqs_path, encoding="utf-8")):
             if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정") and str(r.get("q", "")).strip():
                 reqs.append({"q": str(r["q"]).strip()[:80], "s": r["s"]})
-    payload = json.dumps({"items": items, "updated": today, "reqs": reqs[:100]}, ensure_ascii=False)
+    payload = json.dumps({"items": items, "updated": today, "reqs": reqs[:100], "soon": soon}, ensure_ascii=False)
     payload = payload.replace("</", "<\\/")
     cfgs = json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/")
     html = open(tpl, encoding="utf-8").read().replace("/*DATA*/null", payload).replace("/*CFG*/null", cfgs)
