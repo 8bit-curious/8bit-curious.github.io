@@ -1,28 +1,32 @@
 밥은 몸속에서 어떻게 에너지가 될까요? ⚡
+음식에서 얻은 힘은 마지막에 세포 속 아주 작은 회전 모터(ATP 합성효소)를 돌리는 데 쓰입니다.
+1) 흐름: 수소 이온이 막을 지나가면서 모터를 돌립니다.
+2) 담기: 모터 머리의 빈자리에 재료 두 개(ADP와 인산)가 들어갑니다.
+3) 조임: 회전이 그 자리를 꽉 조여 둘을 붙입니다. 이것이 ATP입니다.
+4) 방출: 자리가 다시 열리면서 완성된 ATP가 나옵니다.
+ATP는 세포의 에너지 화폐로 불립니다. 우리 몸은 같은 ATP를 하루에 1,000번 넘게 재활용해서, 하루에 만들고 쓰는 양을 다 합치면 약 50kg이나 됩니다.
+이 모터의 원리를 밝힌 과학자들은 1997년 노벨 화학상을 받았습니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
 
-1) 큰돈과 잔돈: 음식의 에너지는 한 번에 쓰기엔 너무 큰 '큰돈'이에요. 세포는 이걸 ATP라는 '잔돈'으로 바꿔 써요.
-2) 잔돈 모양: ATP는 머리(아데노신)에 인산 꼬리가 셋 달린 분자예요.
-3) 쓰기: 꼬리 하나를 떼어 ADP가 될 때 에너지가 나와요. 근육이 당기고, 신경이 신호를 보내고, 세포가 물질을 퍼 나르는 데 이 잔돈을 써요.
-4) 발전소: 다 쓴 ADP를 다시 ATP로 충전하는 곳은 세포 속 발전소, 미토콘드리아예요.
-5) 댐 채우기: 당과 지방을 태워 뽑은 전자가 펌프를 돌려 수소 이온을 막 너머로 퍼 올려요. 댐에 물을 채우는 것과 비슷해요.
-6) 모터: 수소 이온이 돌아오며 'ATP 합성효소'라는 아주 작은 모터를 돌리고, 그 회전이 ADP에 인산을 붙여요. 이 모터를 밝힌 과학자들은 1997년 노벨 화학상을 받았어요.
-7) 산소의 일: 일을 마친 전자는 마지막에 산소가 받아 물이 돼요. 우리가 숨을 쉬어야 하는 이유예요.
+THE MOTOR INSIDE YOUR CELLS ⚡
+How does food actually become energy? ⚡
+In the end, the energy from food drives a tiny rotary motor in your cells called ATP synthase.
+👉 Protons flow through a membrane and spin the motor
+👉 Two parts (ADP and phosphate) load into a slot in the motor's head
+👉 The turning squeezes the slot shut and joins them. That is ATP
+👉 The slot opens again and the finished ATP pops out
+ATP is called the cell's energy currency. Each one gets recycled over 1,000 times a day, so in total you make and use about 50 kg of it daily 🤯
+Working this out won a Nobel Prize in 1997.
+(Speed labels assume the scene takes half a second. Simplified drawing.)
 
-🔍 왜 계속 먹고 숨 쉬어야 할까?
-몸속에 있는 ATP는 아주 조금뿐이라 쓰자마자 다시 충전해야 해요. ATP 한 분자는 하루에 1,000~1,500번이나 재충전돼요.
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
-🔍 숨이 차면 어떻게 될까?
-산소가 모자라면 근육은 산소 없이 급하게 만드는 길을 써요. 포도당 하나로 ATP를 2개쯤밖에 못 만들어서, 산소를 쓸 때(약 30개)보다 훨씬 적어요.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
 
-🔄 반전: 하루 동안 만들고 쓰는 ATP를 모두 모으면 약 50kg, 어른 몸무게쯤이에요.
+Sources
+• ATP 합성효소에서는 수소 이온(양성자)이 막을 지날 때 FO 부분의 일부가 회전한다. 활성 자리는 '느슨한' 상태에서 ADP와 인산을 받아들이고, '꽉 조인' 상태에서 새로 만든 ATP를 강하게 붙잡았다가, '열린' 상태로 돌아가 ATP를 내놓는다. 이를 밝힌 보이어와 워커는 1997년 노벨 화학상의 절반을 나눠 받았다: Wikipedia, ATP synthase
+• ATP는 세포 안 에너지 전달의 '분자 화폐 단위'로 불린다. 보통의 어른은 하루에 합성과 분해를 통해 약 50kg(약 100몰)의 ATP를 재활용하며, ATP 하나는 하루에 1,000~1,500번 재활용된다: Wikipedia, Adenosine triphosphate
 
-그림은 단순화한 일반 원리 설명이에요.
-
-ATP: YOUR BODY'S COINS ⚡
-How does food become energy? ⚡ Food energy is a big bill; cells break it into coins called ATP, a molecule with three phosphate tails. Snapping one off releases energy for muscles, nerves and pumps. Mitochondria recharge the coins: fuel-derived electrons pump protons uphill like filling a dam, and as they flow back they spin a tiny motor (ATP synthase, Nobel Prize 1997) that reattaches the phosphate. Oxygen catches the spent electrons, making water. Each ATP is recharged 1,000-1,500 times a day; without oxygen you make only a trickle. Plot twist: you cycle about 50 kg of ATP daily, roughly your body weight.
-
-그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Adenosine triphosphate, Cellular respiration)
-
-#ATP #미토콘드리아 #에너지 #세포 #몸의원리 #과학상식 #ATP #mitochondria #biology #sciencefacts #잡학사전 #8bitcurious
+#ATP #에너지 #세포 #미토콘드리아 #과학상식 #biology #cellenergy #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
