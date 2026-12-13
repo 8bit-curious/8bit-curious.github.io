@@ -1,31 +1,30 @@
 생선 기름은 왜 찬 바다에서도 굳지 않을까요? 🐟
-1) 곧음: 버터 같은 지방의 사슬(포화 지방산)은 곧은 막대 모양입니다. 그래서 빽빽이 쌓여 굳습니다.
-2) 꺾임: 생선 기름의 지방 사슬(EPA, DHA)은 군데군데 꺾여 있습니다. DHA는 여섯 군데, EPA는 다섯 군데입니다.
-3) 틈: 꺾인 사슬끼리는 빽빽이 쌓이지 못해 틈이 생깁니다.
-4) 액체: 그래서 차가워도 굳지 않고 흐릅니다. 찬물에 사는 물고기는 몸의 막이 굳지 않도록 이런 지방을 더 늘립니다.
-사람 몸은 이 지방을 5%도 못 만들어서 음식으로 얻습니다.
-그리고 사실 물고기도 스스로 만들지 못합니다. 바다의 조류와 식물 플랑크톤이 만든 것을 먹어서 얻습니다.
-영상의 분자 모양은 단순하게 그린 것입니다.
+비밀은 기름 분자의 '꼬리 모양'에 있어요.
+
+1) 기름의 꼬리: 기름 분자(중성지방)에는 지방산이라는 긴 꼬리가 셋 달려 있어요.
+2) 곧은 꼬리: 버터 같은 지방의 꼬리(포화 지방산)는 곧은 막대 모양이라 연필처럼 빽빽이 쌓여 굳어요.
+3) 꺾인 꼬리: 생선 기름의 꼬리는 '이중 결합'이라는 자리에서 군데군데 꺾여 있어요.
+4) 틈: 꺾인 꼬리끼리는 맞물려 쌓이지 못하고 틈이 생겨 계속 흘러 다녀요.
+5) 차가워지면: 식으면 분자들이 느려져 곧은 꼬리는 서로 붙어 굳지만, 꺾인 꼬리는 틈 때문에 여전히 흘러요.
+6) 몇 번 꺾일까: DHA는 탄소 22개에 여섯 번, EPA는 탄소 20개에 다섯 번 꺾여 있어요.
+
+🔍 물고기는 왜 이런 지방을 가질까?
+세포를 감싼 막도 기름으로 된 벽이에요. 찬물에서 막이 굳으면 세포가 제대로 일하기 어려워서, 찬물에 사는 생물은 꺾인 지방의 비율을 높여 막을 부드럽게 유지해요.
+
+🔍 사람은?
+사람 몸은 짧은 오메가-3를 EPA, DHA로 바꾸긴 하지만 그 효율이 5%도 안 돼요. 그래서 대부분 음식으로 얻어요.
+
+⚠️ 약점: 꺾인 자리는 산소와 잘 반응해서 쉽게 상하고 비린내가 나요. 생선 기름을 서늘하고 어두운 곳에 두는 이유예요.
+
+🔄 반전: 사실 물고기도 이 지방을 스스로 만들지 못해요. 바다의 조류와 식물 플랑크톤이 만든 것이 먹이사슬을 타고 물고기 몸에 쌓인 거예요.
+
+분자 모양은 단순하게 그린 일반 원리 설명이에요.
 
 WHY FISH OIL STAYS LIQUID 🐟
-Why does fish oil stay liquid even in freezing seas? 🐟
-👉 Butter-type fat chains (saturated) are straight rods, so they stack tight and go solid
-👉 Fish oil chains (EPA and DHA) are bent in several places. DHA has six of those bends, EPA has five
-👉 Bent chains can't pack closely, so there are gaps
-👉 That's why it stays runny in the cold. Cold-water fish actually add more of these fats to keep their cell membranes flexible
-Our bodies make less than 5% of what we'd need from other fats, so we get them from food.
-Plot twist: fish can't make them either. Marine algae and phytoplankton do, and fish get them by eating.
-(Molecule shapes simplified.)
+Why does fish oil stay liquid in icy seas? 🐟 Fat molecules have three fatty-acid tails. Butter's tails are straight, so they stack like pencils and set solid. Fish oil tails are bent at double bonds (DHA: 6 bends, EPA: 5), so they can't pack and keep flowing even in the cold. Cold-water fish use them to keep cell membranes soft. Humans convert under 5% from shorter omega-3s. Downside: the bends react with oxygen, so the oil goes rancid easily. Plot twist: fish can't make it either, algae do and it climbs the food chain.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Fatty acid, Omega-3 fatty acid, Unsaturated fat)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 시스형 이중 결합은 지방산 사슬을 구부러지게 한다. 이중 결합이 하나인 올레산에는 꺾임이 하나 있고, 셋인 알파 리놀렌산은 갈고리 모양이 된다. 시스 결합은 지방산이 빽빽하게 쌓이는 것을 막아 지방이나 세포막의 녹는 온도에 영향을 준다. 포화 지방산은 불포화 지방산보다 녹는점이 높다: Wikipedia, Fatty acid
-• EPA는 탄소 20개에 이중 결합 5개, DHA는 탄소 22개에 이중 결합 6개다. 물고기는 오메가-3 지방산을 스스로 만들지 못하고 조류나 플랑크톤 같은 먹이에서 얻으며, EPA와 DHA는 자연에서 바다 조류와 식물 플랑크톤만 만든다. 사람이 짧은 오메가-3를 EPA, DHA로 바꾸는 효율은 5% 미만이라 음식으로 얻어야 한다: Wikipedia, Omega-3 fatty acid
-• 물고기는 찬물에서 낮은 온도에도 세포막이 유동성을 유지하도록 불포화 지방의 비율을 높인다: Wikipedia, Unsaturated fat
-
-#생선기름 #불포화지방 #오메가3 #지방산 #몸의원리 #과학상식 #fishoil #omega3 #chemistry #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#생선기름 #오메가3 #DHA #지방산 #몸의원리 #과학상식 #fishoil #omega3 #chemistry #sciencefacts #잡학사전 #8bitcurious
