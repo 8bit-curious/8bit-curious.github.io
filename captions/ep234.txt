@@ -1,24 +1,34 @@
-밥 먹고 늘어난 당은 어떻게 세포 안으로 들어갈까요? 🔑
+인슐린, 이름은 많이 들어 봤는데 정확히 무슨 일을 할까요? 🔑
 세포를 창고, 인슐린을 열쇠라고 생각하면 쉬워요.
-1) 당: 밥을 먹으면 소화된 당(포도당)이 피 속으로 들어와 혈당이 올라갑니다.
-2) 열쇠: 혈당이 오르면 췌장이 인슐린을 피로 내보냅니다. 인슐린이 바로 '열쇠'입니다.
-3) 문: 인슐린이 근육 세포 겉의 자물쇠(인슐린 수용체)에 꽂히면, 평소 세포 안에 숨어 있던 당 전용 문(GLUT4)이 세포 벽으로 올라옵니다.
-4) 입장: 열린 문으로 당이 들어가 에너지로 쓰이거나 저장됩니다.
-인슐린이 줄어들면 문은 다시 안으로 숨습니다. 그래서 밥을 먹고 나서 오른 혈당이 다시 내려옵니다.
-그런데 뇌세포는 다른 문을 써서 열쇠(인슐린) 없이도 당을 받아들입니다.
-다음 이야기: 다 쓰지 못하고 남은 당은 어디로 갈까요?
-일반적인 원리 설명이며 과정을 단순하게 그렸습니다.
+1) 당이 피로: 밥의 탄수화물은 소화되어 포도당이 되고, 피 속으로 들어와 혈당이 올라갑니다.
+2) 췌장 센서: 췌장의 베타 세포가 혈당을 재다가, 오르면 인슐린을 피로 내보냅니다.
+3) 근육의 문: 인슐린이 근육 세포의 자물쇠(인슐린 수용체)에 꽂히면, 세포 안에 숨어 있던 당 전용 문(GLUT4)이 벽으로 올라와 당이 들어갑니다. 지방 세포도 같은 방식입니다.
+4) 간 창고: 간에게는 남는 당을 글리코겐이라는 '상자'로 묶어 저장하라고 신호합니다.
+5) 제자리로: 당이 세포로 들어가면 혈당이 내려오고, 인슐린도 줄어 문은 다시 숨습니다.
+그럼 인슐린이 모자라면요?
+6) 열쇠 부족: 문이 열리지 않아 당이 피에 남고 혈당이 높은 채로 머뭅니다.
+7) 배고픈 세포: 피에는 당이 넘치는데 정작 세포는 당을 못 받아 배가 고픈 상태가 됩니다.
+8) 녹슨 자물쇠: 열쇠가 있어도 세포가 인슐린에 잘 반응하지 않는 상태를 '인슐린 저항성'이라고 합니다.
+9) 췌장 야근: 그러면 췌장이 인슐린을 더 많이 만들어 버팁니다.
+인슐린이 부족하거나 잘 듣지 않아 혈당이 계속 높게 유지되는 상태를 당뇨병이라고 하며, 인슐린 저항성은 2형 당뇨병의 주요 원인으로 꼽힙니다.
+반전: 근육이 수축하면 인슐린과 상관없이 문(GLUT4)이 올라옵니다. 이 길은 인슐린 저항성이 있어도 작동합니다.
+일반적인 원리를 단순하게 그린 것이며, 건강 상태에 대한 판단과 상담은 전문가에게 받으세요.
 
-INSULIN IS A KEY 🔑
-How does the sugar from your meal actually get INTO your cells? 🔑
-Think of a cell as a storehouse and insulin as the key.
-👉 You eat, digested sugar (glucose) enters your blood
-👉 Your pancreas releases insulin: the key
-👉 The key fits a lock on muscle cells (the insulin receptor), and doors that were hidden inside (GLUT4) move up to the cell wall
-👉 Sugar walks through the doors and is used for energy or stored
-When insulin drops, the doors hide again. That's why blood sugar comes back down after a meal.
-Plot twist: brain cells use different doors and take in sugar without the key at all.
-Next up: where does leftover sugar go?
+WHAT INSULIN REALLY DOES 🔑
+Everyone's heard of insulin. But what does it actually DO? 🔑
+Think of your cells as storehouses and insulin as the key.
+👉 Carbs from your meal become glucose and enter your blood
+👉 Your pancreas senses the rise and releases insulin
+👉 The key fits a lock on muscle cells, and hidden doors (GLUT4) move up to the wall so sugar can enter
+👉 It tells the liver to pack extra sugar into "boxes" called glycogen
+👉 Sugar moves into cells, blood sugar settles, and the doors hide again
+What if the keys run short?
+👉 Doors stay shut, sugar stays in the blood
+👉 The blood is full of sugar while the cells go hungry
+👉 Sometimes keys are there but the lock is stiff: that's insulin resistance
+👉 The pancreas works overtime making more keys
+When blood sugar stays high because insulin is lacking or not working, that's diabetes. Insulin resistance is a major cause of type 2.
+Plot twist: contracting muscles pull those doors up WITHOUT insulin, and it still works with insulin resistance.
 (Simplified. General science, not medical advice.)
 
 Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
@@ -28,8 +38,8 @@ Picture and music are generated entirely by code. 그림과 음악은 모두 코
 🔎 Search every curious fact 👉 link in bio
 
 Sources
-• 인슐린은 혈당이 높을 때 췌장 이자섬의 베타 세포에서 나와 피로 들어가고, 간, 지방, 골격근 세포의 포도당 흡수를 늘린다. 근육과 지방에서는 GLUT4 포도당 수송체를 세포막으로 데려와 흡수를 늘린다: Wikipedia, Insulin
-• GLUT4는 주로 지방 조직과 근육(골격근, 심장근)에 있다. 인슐린이 낮을 때는 대부분 세포 안 소포에 숨어 있다가, 인슐린이 세포막의 수용체에 붙으면 빠르게 세포막으로 옮겨진다: Wikipedia, GLUT4
-• 뇌는 인슐린과 상관없이 포도당을 받아들인다(신경 세포는 주로 GLUT3, 혈관 장벽은 GLUT1): Virginia Tech, Introduction to Neuroscience, Neuron and astrocyte metabolism
+• 인슐린은 혈당이 높을 때 췌장 이자섬의 베타 세포에서 나와 피로 들어가고, 간, 지방, 골격근 세포의 포도당 흡수를 늘린다. 근육과 지방에서는 GLUT4를 세포막으로 데려온다. 간과 근육에서는 포도당을 글리코겐으로 저장하게 한다: Wikipedia, Insulin
+• GLUT4는 주로 지방 조직과 근육에 있고, 인슐린이 낮을 때는 대부분 세포 안 소포에 숨어 있다가 인슐린이 수용체에 붙으면 세포막으로 옮겨진다. 근육 수축도 인슐린과 따로 GLUT4를 세포막으로 옮기며, 이 길은 인슐린 저항성 상태에서도 작동한다: Wikipedia, GLUT4
+• 인슐린 저항성은 인슐린에 반응해야 할 조직의 세포가 인슐린에 정상적으로 반응하지 못하는 상태다. 이때 췌장의 베타 세포는 인슐린을 더 많이 만든다. 인슐린 저항성은 2형 당뇨병의 주요 원인이다: Wikipedia, Insulin resistance
 
-#인슐린 #혈당 #포도당 #세포 #몸의원리 #과학상식 #insulin #bloodsugar #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#인슐린 #혈당 #포도당 #인슐린저항성 #몸의원리 #과학상식 #insulin #bloodsugar #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
