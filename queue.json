@@ -43,7 +43,7 @@
   {
     "no": 33,
     "title": "형광등",
-    "video_url": "https://8bit-curious.github.io/videos/ep033_fluorescent_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep033_fluorescent_v7.mp4",
     "caption_file": "captions/ep033.txt",
     "approved": true,
     "detail": 3
@@ -51,7 +51,7 @@
   {
     "no": 40,
     "title": "마이크",
-    "video_url": "https://8bit-curious.github.io/videos/ep040_mic_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep040_mic_v7.mp4",
     "caption_file": "captions/ep040.txt",
     "approved": true,
     "detail": 3
@@ -59,7 +59,7 @@
   {
     "no": 8,
     "title": "스피커",
-    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep008_speaker_v7.mp4",
     "caption_file": "captions/ep008.txt",
     "approved": true,
     "detail": 3
@@ -67,7 +67,7 @@
   {
     "no": 82,
     "title": "재채기",
-    "video_url": "https://8bit-curious.github.io/videos/ep082_sneeze_v5.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep082_sneeze_v6.mp4",
     "caption_file": "captions/ep082.txt",
     "approved": true,
     "detail": 5
@@ -75,7 +75,7 @@
   {
     "no": 3,
     "title": "재봉틀",
-    "video_url": "https://8bit-curious.github.io/videos/ep003_sewing_v7.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep003_sewing_v8.mp4",
     "caption_file": "captions/ep003.txt",
     "approved": true,
     "detail": 3
@@ -83,7 +83,7 @@
   {
     "no": 5,
     "title": "에어백",
-    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep005_airbag_v7.mp4",
     "caption_file": "captions/ep005.txt",
     "approved": true,
     "detail": 3
@@ -91,7 +91,7 @@
   {
     "no": 6,
     "title": "카메라 셔터",
-    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v7.mp4",
     "caption_file": "captions/ep006.txt",
     "approved": true,
     "detail": 3
@@ -99,7 +99,7 @@
   {
     "no": 83,
     "title": "눈 깜빡임",
-    "video_url": "https://8bit-curious.github.io/videos/ep083_blink_v4.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep083_blink_v5.mp4",
     "caption_file": "captions/ep083.txt",
     "approved": true,
     "detail": 5
@@ -107,7 +107,7 @@
   {
     "no": 7,
     "title": "잉크젯 프린터",
-    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v7.mp4",
     "caption_file": "captions/ep007.txt",
     "approved": true,
     "detail": 3
@@ -115,7 +115,7 @@
   {
     "no": 12,
     "title": "하드디스크",
-    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v7.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v8.mp4",
     "caption_file": "captions/ep012.txt",
     "approved": true,
     "detail": 3
@@ -123,7 +123,7 @@
   {
     "no": 13,
     "title": "로터리 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v7.mp4",
     "caption_file": "captions/ep013.txt",
     "approved": true,
     "detail": 3
@@ -131,7 +131,7 @@
   {
     "no": 84,
     "title": "딸꾹질",
-    "video_url": "https://8bit-curious.github.io/videos/ep084_hiccup_v5.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep084_hiccup_v6.mp4",
     "caption_file": "captions/ep084.txt",
     "approved": false,
     "detail": 5
@@ -139,7 +139,7 @@
   {
     "no": 14,
     "title": "디젤 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v7.mp4",
     "caption_file": "captions/ep014.txt",
     "approved": true,
     "detail": 3
@@ -147,7 +147,7 @@
   {
     "no": 24,
     "title": "세탁기 탈수",
-    "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v7.mp4",
     "caption_file": "captions/ep024.txt",
     "approved": true,
     "detail": 3
@@ -155,7 +155,7 @@
   {
     "no": 49,
     "title": "전자레인지",
-    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v6.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v7.mp4",
     "caption_file": "captions/ep049.txt",
     "approved": true,
     "detail": 3
