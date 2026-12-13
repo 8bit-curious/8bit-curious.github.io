@@ -6,6 +6,7 @@
 조종사는 페달로 꼬리 날개의 힘을 바꿔 좌우로 방향을 틉니다. 엔진 힘의 약 10%가 꼬리 날개로 갑니다. 꼬리가 긴 것도 적은 힘으로 버티기 위해서입니다.
 그리고 큰 날개 둘을 서로 반대로 돌리면 힘이 상쇄돼 꼬리 날개가 필요 없습니다.
 영상은 위에서 내려다본 그림입니다.
+꼬리 프로펠러가 없으면 헬리콥터 몸통은 날개와 반대로 빙글빙글 돌아요. 작은 꼬리가 큰일을 하죠. 🚁
 
 WHY HELICOPTERS HAVE TAILS 🚁
 The rotor spins like crazy, so why doesn't the helicopter's body spin too? 🚁

@@ -17,6 +17,8 @@ ALDH2 유전자에 한 글자 차이(ALDH2*2)가 있는 사람은 두 번째 기
 
 몸속 과정을 공장처럼 단순하게 그린 일반 원리 설명이에요.
 
+술 마시면 얼굴이 빨개지는 반응은 동아시아 사람에게 특히 흔해서 영어로 'Asian glow'라는 별명까지 있어요. 🍷
+
 WHY ALCOHOL FLUSHES 🍺
 Why do some people turn red after one drink? 🍺 The liver handles alcohol with two machines: enzyme 1 (ADH) turns alcohol into acetaldehyde, a harmful middle product, and enzyme 2 (ALDH2) turns that into mild acetate. The factory has a fixed speed. About 30-50% of Chinese, Japanese and Koreans inherit a slow enzyme 2 (ALDH2*2), so acetaldehyde piles up: red face, fast heartbeat, sometimes nausea. Pushing through doesn't train the enzyme, and studies link drinking with this trait to higher esophageal cancer risk. Plot twist: the red face is a warning light.
 

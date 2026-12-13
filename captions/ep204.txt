@@ -23,6 +23,8 @@
 
 구조는 단순하게 그린 일반 원리 설명이에요.
 
+ATP 합성 효소는 세상에서 가장 작은 회전 모터 중 하나예요. 우리 몸속엔 이런 모터가 셀 수 없이 돌고 있죠. ⚙️
+
 THE MOTOR IN YOUR CELLS ⚙️
 There's a motor in your cells spinning about 150 times a second ⚙️ ATP synthase sits in the inner membrane of mitochondria: a ring in the membrane, a bent central axle, and a head with 3 pockets held still by a side arm. Protons piled below can only cross through the motor, like water through a waterwheel, turning the ring and axle. The bent axle squeezes each pocket in turn: open (take in parts), loose (hold), tight (join), and out pops ATP. That's 3 ATP per turn, roughly 450 per second per motor. If protons leak past the motor you get heat instead; brown fat does this on purpose. Plot twist: in 1997 scientists stuck a glowing rod on the axle and watched it spin.
 

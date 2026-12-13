@@ -10,6 +10,8 @@
 👀 눈 한 번 깜빡이는 데 0.1초가 넘게 걸리니, 에어백은 눈 깜빡할 새보다 빨리 부푸는 거예요.
 영상은 충돌 후 0.08초를 반복해서 보여 주고, 배속은 이 길이로 계산했습니다. 에어백은 안전벨트와 함께 쓰는 장치예요.
 
+에어백이 다 부푸는 시간은 눈 한 번 깜빡이는 시간보다도 짧아요. 우리가 '어?' 하기도 전에 일은 이미 끝나 있죠. 💨
+
 HOW AIRBAGS WORK 💥
 How fast does an airbag fill? 💥
 👉 Inside the car's sensor, a tiny weight hangs on springs. When the car stops hard, it lurches forward, and the controller decides within 15-30 ms

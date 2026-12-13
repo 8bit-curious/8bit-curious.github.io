@@ -17,6 +17,8 @@
 
 그림은 단순화한 일반 원리 설명이에요.
 
+근육은 밀지 못하고 오직 당기기만 해요. 그래서 팔을 굽히는 근육과 펴는 근육이 늘 짝꿍으로 일하죠. 💪
+
 HOW MUSCLES PULL 💪
 How do muscles make force? 💪 It's a tiny tug-of-war. Zoom into a muscle and you find rows of units (sarcomeres) with thick threads (myosin) interlocked with thin ones (actin). A nerve signal releases calcium, uncovering grip spots. Myosin's little hands grab actin, pull it toward the middle, then need ATP to let go and reach again. Repeat across thousands of units and the whole muscle shortens, while the threads themselves keep their length. Muscles can only pull, so they work in pairs. Plot twist: rigor mortis happens because without ATP the hands can't let go.
 

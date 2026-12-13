@@ -19,6 +19,8 @@
 
 그림은 단순화한 일반 원리 설명이에요.
 
+'앗 뜨거!' 하고 손을 떼는 건 뇌보다 척수가 먼저 정해요. 뇌는 한발 늦게 보고를 받죠. 🔥
+
 HOW FAST NERVES FIRE ⚡
 Touch something hot. How fast does your body know? ⚡ Nerves are living wires, some nearly a meter long, kept charged like batteries (about -70 mV inside). Heat opens gates in the nerve, sodium rushes in, and an electrical signal fires. Fast nerves are wrapped in fatty insulation (myelin), so the signal hops from gap to gap like stepping stones, at about 100 m/s (360 km/h): fingertip to spine in 0.01 s. Bare nerves crawl at 0.5-2 m/s, which is why the dull ache arrives after the sharp "ouch." Damaged insulation can slow or block signals. Plot twist: your spinal cord pulls your hand away before your brain even feels the heat.
 
