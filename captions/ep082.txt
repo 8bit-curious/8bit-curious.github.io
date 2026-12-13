@@ -1,29 +1,29 @@
 재채기할 때 몸에서는 무슨 일이 생길까요? 🤧
-
-1) 문지기: 코는 털과 끈끈한 막(점막)으로 들어오는 먼지를 먼저 걸러요.
-2) 센서: 먼지나 꽃가루가 점막에 닿으면 감각 신경이 뇌줄기의 재채기 본부로 '간지러워!' 신호를 보내요.
-3) 들숨: 본부의 명령으로 숨을 크게 들이마셔요. 그래서 재채기 직전에 "하... 하..." 하게 돼요.
-4) 압력 모으기: 목 안쪽 문(성문)이 잠깐 닫히고 가슴과 배 근육이 폐를 세게 눌러 압력을 모아요.
-5) 에취: 문이 열리면서 공기가 코와 입으로 한꺼번에 터져 나와요. 걸린 먼지를 밖으로 날려 보내는 청소예요.
-
-🔍 왜 눈이 감길까?
-재채기 반사에 눈꺼풀 근육도 함께 묶여 있어서 저절로 감겨요. 눈을 뜨면 눈알이 튀어나온다는 말은 속설이에요.
-
-🔍 얼마나 세게 나갈까?
-한 번에 침방울이 최대 4만 개, 측정된 최고 속도는 초속 4.5m(시속 약 16km)예요. 2020년에는 작은 방울 구름이 8m까지 퍼진 기록도 있어요. 그래서 소매나 휴지로 가리는 게 좋아요.
-
-🔍 참으면 안 될까?
-코와 입을 다 막고 억지로 참으면 모아 둔 압력이 갈 곳이 없어져요. 막아 버리기보다 소매나 휴지에 대고 하는 편이 좋아요.
-
-🔄 반전: 밝은 햇빛을 보기만 해도 재채기가 나는 사람이 18~35%나 돼요. '빛 재채기 반사'라고 하고, 집안 내력인 경우가 많아요.
-
-그림은 단순화한 일반 원리 설명이에요.
+1) 자극: 코 안에 먼지 같은 것이 닿으면 신경이 뇌로 신호를 보냅니다.
+2) 들숨: 뇌의 명령으로 숨을 크게 들이마십니다.
+3) 압축: 가슴과 배 근육이 폐를 세게 누릅니다.
+4) 에취: 눈이 저절로 감기면서 공기가 한꺼번에 터져 나옵니다.
+한 번에 침방울이 최대 4만 개까지 나올 수 있고, 측정된 최고 속도는 초속 4.5m(시속 약 16km)입니다. 8m까지 퍼진 기록도 있으니 소매로 가리는 것이 좋습니다.
+그리고 햇빛만 봐도 재채기가 나는 사람이 있는데, 인구의 18~35%가 그렇다고 합니다.
+영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
 
 WHAT IS A SNEEZE? 🤧
-What happens when you sneeze? 🤧 Nose hairs and mucus filter the air first. When dust or pollen touches the lining, a sensory nerve alerts the sneeze center in your brainstem. You take a big breath in, the throat briefly shuts while your chest and belly squeeze the lungs, then it opens and air blasts out of your nose and mouth. Your eyes close by reflex (no, they won't pop out). One sneeze can launch up to 40,000 droplets at up to 4.5 m/s, and clouds have reached 8 m, so use a sleeve or tissue rather than clamping it shut. Plot twist: 18-35% of people sneeze just from bright sunlight.
+What actually happens when you sneeze? 🤧
+👉 Something tickles the inside of your nose and a nerve signals the brain
+👉 The brain orders a big breath in
+👉 Chest and belly muscles squeeze the lungs hard
+👉 Your eyes shut by reflex and the air blasts out
+One sneeze can launch up to 40,000 droplets. The top measured speed is 4.5 m/s (about 10 mph), and clouds have been recorded reaching 8 m, so cover up.
+And if sunlight makes you sneeze, you are not alone: 18 to 35% of people do it 🤯
+(Speed labels assume the scene takes half a second.)
 
-그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Sneeze, Glottis / Nasal hair, Photic sneeze reflex)
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
 
-#재채기 #에취 #코 #반사 #몸의원리 #과학상식 #sneeze #reflex #humanbody #sciencefacts #잡학사전 #8bitcurious
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 재채기는 코 점막의 감각 신경이 자극되면 신호가 삼차신경을 따라 뇌줄기로 전해지면서 시작된다. 들숨 단계에서 가로막과 갈비 사이 근육이 수축해 많은 공기를 폐로 들이고, 이어 배와 가슴 근육이 강하게 수축해 폐를 압축한다. 이때 눈꺼풀 근육도 저절로 수축해 눈이 감긴다. 재채기 한 번에 침방울 4만 개가 나올 수 있고, 측정에서 얻은 최고 속도는 초속 4.5m였으며, 2020년에는 8m까지 퍼지는 구름이 기록되었다. 빛을 보면 재채기가 나는 반사는 인구의 18~35%에게 있다: Wikipedia, Sneeze
+
+#재채기 #에취 #인체 #생활과학 #과학상식 #sneeze #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
