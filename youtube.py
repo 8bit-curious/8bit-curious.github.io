@@ -160,7 +160,7 @@ def set_thumbnail(tok, vid, no):
     path = f"covers/ep{int(no):03d}.jpg"
     if not os.path.exists(path):
         print("  thumbnail: no", path)
-        return
+        return False
     req = urllib.request.Request(
         f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
         data=open(path, "rb").read(), method="POST")
@@ -169,6 +169,7 @@ def set_thumbnail(tok, vid, no):
     try:
         with urllib.request.urlopen(req, timeout=120):
             print("  thumbnail set:", path)
+            return True
     except urllib.error.HTTPError as e:
         print(f"  thumbnail failed (upload kept): HTTP {e.code} {scrub(e.read().decode('utf-8', 'replace'))[:300]}")
     except Exception as e:
@@ -192,7 +193,9 @@ def main():
         order = sorted(posted, key=lambda n: posted[n].get("published_at") or posted[n].get("date") or "")
         todo = [n for n in order if n not in yt and n in byno]
     todo = todo[:MAX]
-    if not todo:
+    backfill = [n for n, v in yt.items() if not v.get("thumb")
+                and os.path.exists(f"covers/ep{int(n):03d}.jpg")][:10]
+    if not todo and not backfill:
         print("Nothing new for YouTube.")
         return
 
@@ -228,7 +231,17 @@ def main():
                   "uploaded_at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
         json.dump(yt, open("yt_posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print("  Uploaded:", url)
-        set_thumbnail(tok, vid, no)
+        if set_thumbnail(tok, vid, no):
+            yt[no]["thumb"] = True
+        json.dump(yt, open("yt_posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+    # covers that arrived after the video was uploaded
+    if not DRY:
+        for n in backfill:
+            print(f"\n#{n} thumbnail backfill ({yt[n]['url']})")
+            if set_thumbnail(tok, yt[n]["id"], n):
+                yt[n]["thumb"] = True
+                json.dump(yt, open("yt_posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
