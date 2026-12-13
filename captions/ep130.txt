@@ -1,29 +1,28 @@
 햇빛을 쬐면 피부에서 무슨 일이 생길까요? ☀️
-1) 햇빛: 햇빛 속 자외선B가 피부 속으로 들어옵니다.
-2) 변신: 피부 속에 있던 재료(7-디하이드로콜레스테롤)가 변해 비타민 D3가 됩니다.
-3) 가공: 비타민 D3는 간과 콩팥을 차례로 거치며 실제로 일하는 형태로 바뀝니다.
-4) 흡수: 그렇게 만들어진 활성형은 장에서 칼슘을 더 잘 흡수하게 돕습니다.
-자외선B의 파장은 290~315nm입니다. 겨울이 긴 고위도 지역에서는 겨울 끝에 혈중 수치가 여름 끝보다 낮아질 수 있습니다. 비타민 D는 뼈의 형성과 유지에 필요합니다.
-그리고 유리창은 자외선B를 거의 다 막습니다. 창가에서 쬐는 햇빛으로는 이 과정이 거의 일어나지 않습니다.
-몸속 경로를 단순하게 그린 그림이며, 일반적인 원리 설명입니다.
 
-HOW SKIN MAKES VITAMIN D ☀️
-What actually happens in your skin when the sun hits it? ☀️
-👉 UVB in sunlight sinks into your skin
-👉 A molecule already sitting there (7-dehydrocholesterol) turns into vitamin D3
-👉 The liver, then the kidneys, convert it into its active form
-👉 That active form helps your gut absorb more calcium
-UVB means wavelengths of 290 to 315 nm. In high-latitude places, blood levels can be lower at the end of winter than at the end of summer. Vitamin D is needed to build and maintain bones.
-Plot twist: window glass blocks almost all UVB, so sunlight through a window barely runs this process.
-(Simplified diagram. General science, not medical advice.)
+1) 재료 대기: 피부 속에는 비타민 D의 재료(7-디하이드로콜레스테롤)가 미리 들어 있어요.
+2) 자외선B: 햇빛 속 자외선B(290~315nm)가 이 재료의 고리 하나를 열어요.
+3) 저절로 변신: 열린 재료(프리비타민 D3)는 체온에서 저절로 모양이 바뀌어 비타민 D3가 돼요.
+4) 간 공장: 피를 타고 간에 가서 첫 번째 가공을 받아요. 건강검진에서 비타민 D를 잴 때 재는 게 바로 이 형태예요.
+5) 콩팥 공장: 콩팥에서 두 번째 가공을 받아 실제로 일하는 활성형(칼시트리올)이 돼요.
+6) 장의 문: 활성형은 장에서 칼슘이 더 잘 흡수되도록 도와요.
+7) 뼈: 흡수된 칼슘은 뼈를 만들고 유지하는 데 쓰여요. 비타민 D는 칼슘과 인의 흡수·이용, 뼈의 형성과 유지에 필요해요.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+🔍 창가에 앉아 있으면 될까?
+유리는 자외선B를 거의 막아서, 창문 너머 햇빛으로는 비타민 D가 거의 만들어지지 않아요.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+🔍 왜 겨울엔 모자랄까?
+겨울에는 해가 낮게 떠서 자외선B가 약해져요. 위도가 높은 곳에서는 겨울 끝 혈중 농도가 여름 끝보다 3분의 1에서 절반까지 낮을 수 있어요. 다만 자외선은 화상도 일으키니 오래 쬐는 건 금물이에요.
 
-Sources
-• 피부의 7-디하이드로콜레스테롤이 파장 290~315nm의 자외선B와 반응해 프리비타민 D3가 되고, 이것이 저절로 비타민 D3(콜레칼시페롤)로 바뀐다. 콜레칼시페롤은 간에서 칼시페디올로, 다시 콩팥에서 생물학적 활성형인 칼시트리올로 바뀐다. 비타민 D는 장의 칼슘 흡수를 늘리는 일을 맡는다. 유리가 자외선B를 거의 완전히 막기 때문에 창문을 통과한 빛으로는 부족하다. 고위도 지역에서는 겨울 끝 혈중 농도가 여름 끝보다 3분의 1에서 절반까지 낮을 수 있다: Wikipedia, Vitamin D
+🔄 반전: 햇빛을 오래 쬐도 비타민 D가 끝없이 쌓이지 않아요. 남는 재료는 쓸모없는 모양으로 바뀌어서, 피부가 알아서 브레이크를 거는 셈이에요.
 
-#비타민D #햇빛 #자외선 #뼈 #몸의원리 #과학상식 #vitamind #sunlight #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+그림은 단순화한 일반 원리 설명이에요.
+
+SUNLIGHT AND VITAMIN D ☀️
+What does sunlight do inside your skin? ☀️ Skin stores a vitamin D raw material (7-DHC). UVB (290-315 nm) snaps open one of its rings, and body heat finishes turning it into vitamin D3. The liver processes it first (the form blood tests measure), then the kidneys make the active form, which helps your gut absorb calcium for building and keeping bones. Window glass blocks UVB, and winter sun is too weak at high latitudes. UV also burns, so don't overdo it. Plot twist: skin has a brake: extra material turns into inactive forms, so sun alone can't overload you.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Vitamin D), 식품의약품안전처 건강기능식품 기준 및 규격
+
+#비타민D #햇빛 #칼슘 #뼈건강 #몸의원리 #과학상식 #vitaminD #sunlight #humanbody #sciencefacts #잡학사전 #8bitcurious
