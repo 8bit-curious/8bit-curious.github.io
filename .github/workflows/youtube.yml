@@ -1,0 +1,71 @@
+name: YouTube Shorts
+
+# 인스타에 발행된 릴스(posted.json)를 유튜브 쇼츠로도 올린다(yt_posted.json에 기록).
+# "Publish reel"이 끝날 때마다 돌고, 놓친 것은 하루 두 번 예비 실행이 따라잡는다.
+# publish.yml은 건드리지 않는다. 시크릿: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+on:
+  workflow_run:
+    workflows: ["Publish reel"]
+    types: [completed]
+  schedule:
+    - cron: "47 2 * * *"    # 11:47 KST 예비
+    - cron: "47 14 * * *"   # 23:47 KST 예비
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = 올리지 않고 토큰과 올릴 목록만 확인"
+        type: boolean
+        default: true
+      only_no:
+        description: "특정 번호만 올리기 (비우면 인스타에 나간 순서대로)"
+        required: false
+      max:
+        description: "이번에 올릴 최대 편 수"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # 영상(1GB+)은 받지 않고, 올릴 편만 Pages 주소에서 내려받는다
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+      - name: Upload new Shorts
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          ONLY_NO: ${{ inputs.only_no }}
+          YT_MAX: ${{ inputs.max || '2' }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "YouTube secrets not set yet. Skipping."; exit 0; fi
+          python3 -I youtube.py
+      - name: Save result
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain yt_posted.json)" ]; then
+            git config user.name "8bit-curious-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add yt_posted.json
+            git commit -m "Record YouTube Shorts upload"
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              sleep $((i * 10))
+            done
+            echo "yt_posted.json push failed"; exit 1
+          fi
