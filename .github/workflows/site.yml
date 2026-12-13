@@ -31,6 +31,7 @@ jobs:
           mkdir -p _site
           python3 -I site/build.py site/topics.json site/template.html _site/index.html posted.json queue.json site/requests.json
           if [ -d videos ]; then cp -r videos _site/videos; fi
+          cp site/privacy.html _site/privacy.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
