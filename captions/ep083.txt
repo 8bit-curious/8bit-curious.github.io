@@ -1,29 +1,29 @@
 눈은 왜 자꾸 깜빡일까요? 👁️
-1) 닫힘: 눈 둘레를 감싼 근육(눈둘레근)이 조이면서 눈꺼풀이 내려옵니다.
-2) 눈물: 내려오는 눈꺼풀이 눈물을 눈 표면에 고르게 펴 바릅니다.
-3) 닦기: 먼지 같은 자극물도 함께 쓸어 냅니다.
-4) 열림: 다른 근육(눈꺼풀올림근)이 눈꺼풀을 다시 들어 올립니다.
-이 모든 일이 0.1~0.15초 만에 끝납니다. 어른은 보통 1분에 약 17번 깜빡이는데, 글을 읽을 때는 4~5번으로 줄어듭니다. 화면을 오래 볼 때 일부러 깜빡여 주면 좋은 이유입니다.
-그리고 아기는 1분에 한두 번밖에 깜빡이지 않습니다.
-영상의 배속은 깜빡임 한 번을 0.15초로 잡아 계산했습니다.
+
+눈 표면은 아주 얇은 눈물 막으로 덮여 있어요. 바깥은 기름, 가운데는 물, 안쪽은 점액, 세 겹이에요. 눈을 뜨고 있는 동안 이 막은 조금씩 날아가 얇아지고, 마르면 따끔한 신호가 와요.
+
+1) 닫힘: 눈 둘레의 둥근 근육(눈둘레근)이 조이며 눈꺼풀이 내려와요.
+2) 펴 바르기: 내려오는 눈꺼풀이 와이퍼처럼 새 눈물을 고르게 펴 발라요.
+3) 닦기: 먼지 같은 자극물은 쓸려서 눈 안쪽 구석으로 모여요. 눈물은 그 구석의 작은 구멍(눈물점)으로 들어가 코로 빠져요. 울면 콧물이 나는 이유예요.
+4) 열림: 다른 근육(눈꺼풀올림근)이 눈꺼풀을 다시 들어 올려요.
+
+한 번에 0.1~0.15초, 어른은 보통 1분에 약 17번 깜빡여요. 깨어 있는 16시간으로 치면 하루 약 1만 6천 번이에요.
+
+🔍 깜빡이는 동안 왜 세상이 안 꺼질까?
+깜빡이는 순간 뇌가 시각 정보를 잠깐 꺼 두고 앞뒤 장면을 이어 붙여요. 그래서 하루 1만 번 넘게 눈을 감아도 어두워지는 걸 거의 못 느껴요.
+
+🔍 화면을 오래 보면 왜 눈이 뻑뻑할까?
+집중해서 읽거나 화면을 볼 때는 1분에 4~5번으로 줄어요. 눈물 막을 새로 바르는 횟수가 줄어드니 더 말라요. 가끔 일부러 깜빡여 주면 좋아요.
+
+🔄 반전: 아기는 1분에 한두 번만 깜빡여요. 왜 그렇게 적은지는 아직 연구 중이에요.
+
+그림은 단순화한 일반 원리 설명이에요.
 
 WHY DO WE BLINK? 👁️
-Why do we keep blinking? 👁️
-👉 A ring-shaped muscle around the eye tightens and the lid comes down
-👉 On the way, the lid spreads a fresh layer of tears across the eye
-👉 It sweeps away dust and other irritants too
-👉 Then a different muscle lifts the lid back up
-The whole thing takes 0.1 to 0.15 seconds. Adults blink about 17 times a minute, but only 4 to 5 times a minute while reading.
-And babies? Just once or twice a minute 🤯
-(Speed labels assume one blink takes 0.15 s.)
+Why do we keep blinking? 👁️ Your eye is coated in a thin three-layer tear film (oil, water, mucus) that slowly evaporates while your eyes are open. A ring muscle closes the lid, which spreads fresh tears like a wiper and sweeps dust to the inner corner, where tears drain into your nose. Another muscle lifts the lid back. Each blink takes 0.1-0.15 s, about 17 times a minute. Why doesn't the world go dark? Your brain briefly suppresses vision and stitches the moments together. Focused reading drops you to 4-5 blinks a minute, so eyes dry out. Plot twist: babies blink only once or twice a minute.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Blinking, Tears, Nasolacrimal duct)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 깜빡임은 눈물을 각막과 결막 표면에 펴 바르고 자극물을 없애는 눈의 필수 기능이다. 눈둘레근이 눈을 닫고 눈꺼풀올림근이 수축해 눈을 연다. 한 번의 깜빡임은 평균 100~150밀리초다. 어른은 실험실 환경에서 평균 1분에 약 17번 깜빡이고, 읽을 때는 1분에 4~5번으로 줄며, 아기는 평균 1분에 한두 번만 깜빡인다: Wikipedia, Blinking
-
-#눈깜빡임 #눈 #눈물 #인체 #과학상식 #blink #eyes #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#눈깜빡임 #눈 #눈물 #뇌 #몸의원리 #과학상식 #blink #eyes #humanbody #sciencefacts #잡학사전 #8bitcurious
