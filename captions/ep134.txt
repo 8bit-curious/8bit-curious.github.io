@@ -1,30 +1,26 @@
-밥을 먹으면 혈당은 왜 오르내릴까요? 🎢
-1) 흡수: 먹은 탄수화물이 소화되어 당(포도당)이 되고 피 속으로 들어옵니다.
-2) 상승: 그래서 혈당이 오르고, 식사 시작 한 시간쯤 뒤에 가장 높아집니다.
-3) 신호: 췌장이 이를 알아채고 인슐린을 내보냅니다.
-4) 저장: 인슐린 신호를 받은 근육과 지방 세포가 문을 열어 당을 받아들이고, 간은 남는 당을 글리코겐으로 쌓아 둡니다. 그래서 혈당이 다시 내려갑니다.
-건강한 몸에서는 보통 140 mg/dL을 잘 넘지 않고 두세 시간이면 제자리로 돌아옵니다.
-반대로 혈당이 너무 낮아지면 글루카곤이라는 호르몬이 간에 쌓아 둔 당을 꺼내 다시 올려 줍니다. 몸은 이렇게 양쪽에서 혈당을 맞춥니다.
-영상은 건강한 몸을 기준으로 단순하게 그린 것이며, 건강 상담은 전문가에게 받으세요.
+밥을 먹으면 혈당은 어떻게 움직일까요? 🎢
+피를 물탱크, 혈당을 물 높이라고 생각하면 쉬워요.
 
-THE BLOOD SUGAR RIDE 🎢
-Why does your blood sugar go up and down after a meal? 🎢
-👉 Carbs get digested into glucose, which enters your blood
-👉 Blood sugar climbs and peaks about an hour after you start eating
-👉 Your pancreas notices and releases insulin
-👉 Muscle and fat cells open their doors and take the glucose in, and the liver stores the extra as glycogen
-In a healthy body it rarely goes above 140 mg/dL and is back to baseline in 2 to 3 hours.
-Plot twist: if it drops too low, another hormone, glucagon, tells the liver to release sugar again. Your body steers from both sides.
-(Simplified, healthy body. Not medical advice.)
+1) 오르막: 먹은 탄수화물이 소화되어 포도당이 되고 피로 들어와 물 높이가 올라갑니다.
+2) 꼭대기: 당뇨가 없는 사람은 식사 시작 1시간쯤 뒤에 가장 높고, 보통 140 mg/dL을 잘 넘지 않습니다.
+3) 배수구 열기: 췌장이 인슐린을 내보내면 근육과 지방 세포가 문을 열어 당을 받아들입니다.
+4) 내리막: 간은 남는 당을 글리코겐이라는 '상자'로 쌓아 둡니다. 그래서 2~3시간이면 식사 전 높이로 돌아옵니다.
+5) 바닥 지킴이: 반대로 너무 내려가면 췌장의 다른 세포가 글루카곤을 내보내고, 간이 상자를 풀어 당을 다시 채웁니다. 몸은 양쪽 밸브로 높이를 맞춰요.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+💡 혈당 스파이크는 뭘까?
+단 음료나 흰 빵처럼 소화가 빨리 되는 음식은 당이 한꺼번에 쏟아져 들어와 곡선이 가파르게 치솟습니다. 크게 오르면 인슐린도 많이 나와 출렁임이 커지는데, 이런 뾰족한 모양을 흔히 '혈당 스파이크'라고 불러요.
+🔍 왜 음식마다 다를까?
+당이 얼마나 빨리 풀려나느냐의 차이예요. 이를 숫자로 나타낸 것이 '혈당지수(GI)'입니다. 함께 먹은 지방이나 수용성 식이섬유는 위가 비는 속도를 늦춰 곡선을 완만하게 만듭니다.
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
+🔄 반전: 같은 양의 당이라도 천천히 들어오면 언덕은 낮고 순해집니다. 높이만큼 '속도'도 중요하다는 뜻이에요.
 
-Sources
-• 식사 뒤 혈당이 오르면 췌장 랑게르한스섬의 베타 세포에서 인슐린이 나오고, 인슐린은 간이 포도당을 글리코겐으로 바꾸게 하며 몸 세포의 약 3분의 2(주로 근육과 지방)가 GLUT4 수송체로 포도당을 받아들이게 해 혈당을 낮춘다. 혈당이 너무 낮아지면 알파 세포가 글루카곤을 내보내 간이 글리코겐을 포도당으로 분해하게 한다: Wikipedia, Blood sugar regulation
-• 당뇨가 없는 사람의 식후 혈당은 식사 시작 약 한 시간 뒤에 가장 높고, 140 mg/dL을 넘는 일이 드물며, 2~3시간 안에 식사 전 수준으로 돌아온다: Wikipedia, Postprandial glucose test
+건강한 몸을 기준으로 모양을 단순하게 그린 그림입니다. 건강 상태는 전문가와 상담하세요.
 
-#혈당 #인슐린 #췌장 #몸의원리 #인체 #과학상식 #bloodsugar #insulin #humanbody #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+YOUR BLOOD SUGAR RIDE 🎢
+What does your blood sugar do after a meal? 🎢 Think of your blood as a water tank. Glucose fills it, peaking about an hour in (rarely above 140 mg/dL if you don't have diabetes). Insulin opens the drains into muscle, fat and liver, so it's back to baseline in 2-3 hours, and glucagon refills it from the liver if it dips. Fast-digesting sugar makes a steep spike; fat and soluble fiber slow stomach emptying for a gentler hill. (Simplified. Not medical advice.)
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Blood sugar regulation, Postprandial glucose test, Glycemic index)
+
+#혈당 #혈당스파이크 #인슐린 #글루카곤 #몸의원리 #과학상식 #bloodsugar #glucose #humanbody #sciencefacts #잡학사전 #8bitcurious
