@@ -1,31 +1,27 @@
 근육은 어떻게 힘을 낼까요? 💪
-쉽게 말하면 아주 작은 줄다리기입니다.
-1) 붙음: 근육 속의 작은 손들(미오신)이 옆에 있는 줄(액틴)을 꽉 잡습니다.
-2) 당김: 손목을 꺾듯이 줄을 안쪽으로 당깁니다.
-3) 놓음: 손을 놓고 잠깐 떨어집니다.
-4) 뻗음: 더 앞쪽을 다시 잡습니다.
-수많은 손이 번갈아 당기면 줄이 서로 겹쳐 들어가면서 근육 전체가 짧아집니다. 줄 자체의 길이는 그대로입니다. 손을 움직이는 연료는 ATP입니다.
-그리고 이 원리는 1954년 두 연구팀이 각각 따로 밝혔는데, 두 팀 모두에 헉슬리라는 과학자가 있었습니다(앤드루 헉슬리와 휴 헉슬리).
-영상의 배속은 한 번 당기는 데 0.05초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+한마디로 아주 작은 줄다리기예요.
+
+1) 확대: 근육 속을 계속 확대하면 '근절'이라는 작은 마디가 기차처럼 줄줄이 이어져 있어요.
+2) 두 줄: 마디 안에는 굵은 줄(미오신)과 가는 줄(액틴)이 빗살처럼 엇갈려 끼워져 있어요.
+3) 출발 신호: 뇌에서 신경 신호가 오면 칼슘이 풀려 나와 가는 줄의 덮개를 치워요. 이제 잡을 자리가 열려요.
+4) 잡기: 굵은 줄에 달린 작은 손(미오신 머리)이 가는 줄을 꽉 잡아요.
+5) 당기기: 손목을 꺾듯 가는 줄을 가운데로 당겨요.
+6) 놓기: 세포의 에너지 동전인 ATP가 와서 붙어야 손을 놓고, 다시 팔을 뻗어요.
+7) 되풀이: 잡고, 당기고, 놓기를 수많은 손이 번갈아 되풀이해요. 줄의 길이는 그대로이고 겹치는 부분만 늘어나요.
+8) 다 같이: 수천 개의 마디가 동시에 짧아지면서 근육 전체가 당겨져요. 이 원리는 1954년 두 연구팀이 각각 밝혀냈어요.
+
+🔍 팔을 펼 때는 어떻게 할까?
+근육은 당길 수만 있고 밀 수는 없어요. 그래서 팔을 굽히는 근육(이두근)과 펴는 근육(삼두근)처럼 짝을 지어 번갈아 일해요.
+
+🔄 반전: 생명이 다하면 몸이 굳는 '사후경직'도 이 원리예요. ATP가 바닥나면 손을 놓지 못해서 근육이 잡은 채로 굳어 버려요.
+
+그림은 단순화한 일반 원리 설명이에요.
 
 HOW MUSCLES PULL 💪
-How do your muscles actually pull? 💪
-Think of it as a microscopic tug of war.
-👉 Tiny hands (myosin) grab a rope next to them (actin)
-👉 They bend at the wrist and pull the rope inward
-👉 They let go for a moment
-👉 They grab again, a little further along
-With countless hands taking turns, the ropes slide over each other and the whole muscle shortens. The ropes themselves don't shrink. The fuel for every pull is ATP.
-Plot twist: two separate teams worked this out in 1954, and each one had a scientist named Huxley (Andrew Huxley and Hugh Huxley) 🤯
-(Speed labels assume one pull takes 0.05 s. Simplified drawing.)
+How do muscles make force? 💪 It's a tiny tug-of-war. Zoom into a muscle and you find rows of units (sarcomeres) with thick threads (myosin) interlocked with thin ones (actin). A nerve signal releases calcium, uncovering grip spots. Myosin's little hands grab actin, pull it toward the middle, then need ATP to let go and reach again. Repeat across thousands of units and the whole muscle shortens, while the threads themselves keep their length. Muscles can only pull, so they work in pairs. Plot twist: rigor mortis happens because without ATP the hands can't let go.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Sliding filament theory, Muscle contraction)
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 미끄럼 필라멘트 이론은 근육 단백질이 서로 미끄러져 움직임을 만든다는, 널리 받아들여진 근육 수축 설명이다. 수축할 때 미오신(굵은 필라멘트)이 액틴(가는 필라멘트)을 지나 미끄러지며 두 필라멘트의 길이는 거의 그대로다. 미오신이 액틴에 붙었다 떨어지기를 되풀이하며 액틴 필라멘트를 가운데 쪽으로 당기고, 이 결합은 미오신의 ATP 분해에 의존한다. 1954년 앤드루 헉슬리와 롤프 니더게르케 팀, 휴 헉슬리와 진 핸슨 팀이 각각 따로 발표했다: Wikipedia, Sliding filament theory
-
-#근육 #운동 #몸의원리 #과학상식 #액틴미오신 #muscle #biology #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#근육 #근육수축 #ATP #운동 #몸의원리 #과학상식 #muscle #actin #myosin #sciencefacts #잡학사전 #8bitcurious
