@@ -513,6 +513,7 @@
   "t": 3.6,
   "kr": "골프공은\n왜 울퉁불퉁할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 280
  }
 }
