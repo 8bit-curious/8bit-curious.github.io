@@ -137,5 +137,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "311": {
+  "t": 1.6,
+  "kr": "내가 나를 간지럽히면\n왜 안 간지러울까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
