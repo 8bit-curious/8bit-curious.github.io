@@ -1530,5 +1530,13 @@
     "caption_file": "captions/ep346.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 206,
+    "title": "물속에서 손가락은 왜 쭈글해질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep206_prune_v1.mp4",
+    "caption_file": "captions/ep206.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
