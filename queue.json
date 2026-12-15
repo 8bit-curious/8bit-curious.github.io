@@ -1834,5 +1834,13 @@
     "caption_file": "captions/ep301.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 287,
+    "title": "사과에 레몬즙을 뿌리면 왜 색이 안 변할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep287_applelemon_v1.mp4",
+    "caption_file": "captions/ep287.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
