@@ -1442,5 +1442,13 @@
     "caption_file": "captions/ep290.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 277,
+    "title": "양파를 썰면 왜 눈물이 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep277_onion_v1.mp4",
+    "caption_file": "captions/ep277.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
