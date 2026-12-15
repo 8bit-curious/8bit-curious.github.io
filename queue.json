@@ -1570,5 +1570,13 @@
     "caption_file": "captions/ep318.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 128,
+    "title": "제로 콜라는 설탕이 없는데 왜 달까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep128_zero_v1.mp4",
+    "caption_file": "captions/ep128.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

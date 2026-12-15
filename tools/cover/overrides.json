@@ -487,5 +487,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 290
+ },
+ "128": {
+  "t": 3.6,
+  "kr": "제로 콜라는 설탕이\n없는데 왜 달까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
