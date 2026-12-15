@@ -81,5 +81,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 190
+ },
+ "22": {
+  "t": 3.9,
+  "kr": "에스컬레이터 계단은\n어디로 사라질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
