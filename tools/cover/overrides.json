@@ -242,5 +242,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "104": {
+  "t": 1.2,
+  "kr": "마스크는 왜\n빨아 쓰면 안 될까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
