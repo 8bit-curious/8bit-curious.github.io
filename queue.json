@@ -1642,5 +1642,13 @@
     "caption_file": "captions/ep182.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 324,
+    "title": "차를 타고 책을 보면 왜 멀미가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep324_carsick_v1.mp4",
+    "caption_file": "captions/ep324.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
