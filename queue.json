@@ -1778,5 +1778,13 @@
     "caption_file": "captions/ep276.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 183,
+    "title": "햇볕에 왜 피부가 탈까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep183_suntan_v1.mp4",
+    "caption_file": "captions/ep183.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
