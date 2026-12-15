@@ -1175,5 +1175,13 @@
     "caption_file": "captions/ep109.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 110,
+    "title": "식기세척기의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep110_dishwasher_v1.mp4",
+    "caption_file": "captions/ep110.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
