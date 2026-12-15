@@ -1714,5 +1714,13 @@
     "caption_file": "captions/ep273.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 306,
+    "title": "달은 왜 나를 따라올까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep306_moonfollow_v1.mp4",
+    "caption_file": "captions/ep306.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
