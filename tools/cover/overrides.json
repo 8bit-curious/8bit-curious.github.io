@@ -541,6 +541,7 @@
   "t": 3.6,
   "kr": "오래 앉아 있으면\n왜 발이 저릴까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 310
  }
 }
