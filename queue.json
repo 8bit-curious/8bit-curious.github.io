@@ -1698,5 +1698,13 @@
     "caption_file": "captions/ep254.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 161,
+    "title": "살이 빠지면 지방은 어디로 사라질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep161_fatgone_v1.mp4",
+    "caption_file": "captions/ep161.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

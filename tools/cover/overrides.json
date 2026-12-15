@@ -599,5 +599,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 260
+ },
+ "161": {
+  "t": 3.6,
+  "kr": "살이 빠지면 그 살은\n어디로 사라질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
