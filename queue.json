@@ -1482,5 +1482,13 @@
     "caption_file": "captions/ep312.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 335,
+    "title": "조개껍데기를 귀에 대면 왜 바다 소리가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep335_shell_v1.mp4",
+    "caption_file": "captions/ep335.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
