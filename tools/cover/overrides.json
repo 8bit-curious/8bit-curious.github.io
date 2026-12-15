@@ -403,5 +403,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "300": {
+  "t": 3.6,
+  "kr": "거미는 왜 자기\n거미줄에 안 걸릴까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

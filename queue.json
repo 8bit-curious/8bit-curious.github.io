@@ -1490,5 +1490,13 @@
     "caption_file": "captions/ep335.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 300,
+    "title": "거미는 왜 자기 거미줄에 안 걸릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep300_spider_v1.mp4",
+    "caption_file": "captions/ep300.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
