@@ -1650,5 +1650,13 @@
     "caption_file": "captions/ep324.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 316,
+    "title": "오줌은 왜 노랄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep316_yellowpee_v1.mp4",
+    "caption_file": "captions/ep316.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
