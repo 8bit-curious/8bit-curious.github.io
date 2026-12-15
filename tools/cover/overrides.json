@@ -130,5 +130,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 260
+ },
+ "49": {
+  "t": 3.9,
+  "kr": "전자레인지는 불 없이\n어떻게 데울까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

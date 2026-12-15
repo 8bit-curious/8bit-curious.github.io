@@ -1,26 +1,19 @@
-전자레인지는 불도 없이 무엇으로 음식을 데울까요? 🍲
-1) 마이크로파는 방향이 계속 뒤집히는 전기장입니다.
-2) 물 분자는 한쪽이 +, 반대쪽이 -라서 전기장 방향으로 몸을 돌립니다.
-3) 전기장이 뒤집히면 물 분자도 따라 뒤집힙니다.
-4) 이렇게 돌면서 서로 부딪치는 움직임이 곧 열입니다.
-이 전기장은 1초에 24억 5천만 번(2.45GHz) 진동합니다. 영상의 배속은 이 값으로 계산했습니다. 그리고 '속부터 익는다'는 말은 오해입니다. 마이크로파는 겉에서 약 1cm까지만 파고들고 그 안쪽은 열이 전해져 익습니다.
+전자레인지는 불도 없이 어떻게 음식을 데울까요? 🍲
+🔍 눈에 안 보이는 전파
+전자레인지 안에서는 눈에 안 보이는 전파가 나옵니다. 와이파이와 비슷한 종류이고, 이름은 '마이크로파'입니다.
+🔍 물 알갱이가 돌아요
+음식 속에는 아주 작은 물 알갱이가 가득합니다. 물 알갱이는 전파를 받으면 이리저리 몸을 돌리는데, 1초에 24억 번이 넘습니다. 손을 비비면 따뜻해지듯, 알갱이가 움직이면 열이 납니다. 그래서 불이 데우는 게 아니라 음식이 스스로 뜨거워집니다.
+🔍 그릇, 쇠, 문
+전파는 전자레인지용 그릇을 그냥 지나가서 주로 음식만 뜨거워집니다. 쇠는 전파를 튕겨 내고, 뾰족하거나 구겨진 쇠는 불꽃이 튈 수 있어 넣으면 안 됩니다. 문의 촘촘한 구멍 망은 전파가 밖으로 못 나가게 막아 줍니다.
+전파가 고르게 닿지 않아서 접시가 빙글빙글 돕니다.
+영상의 물 알갱이와 전파는 보기 쉽게 그린 그림입니다.
 전자레인지는 음식 속 물 분자를 흔들어요. 물이 스스로 비비며 열을 내는 셈이라, 그릇보다 음식이 먼저 뜨거워지죠. ♨️
 
-HOW MICROWAVES HEAT FOOD 🍲
-No flame. So what's heating your food? 🍲
-👉 Microwaves are an electric field that keeps flipping direction
-👉 Water molecules have a positive end and a negative end
-👉 So they keep turning to line up with the field
-👉 All that turning and jostling is heat
-The field cycles 2.45 billion times a second. And "microwaves cook from the inside out" is a myth: they only get about 1 cm deep, and the rest heats by conduction.
+HOW DOES A MICROWAVE HEAT FOOD? 🍲
+How does a microwave heat food with no flame? Inside, it makes invisible waves called microwaves, close cousins of Wi-Fi signals. Food is full of tiny water molecules, and the waves make them twist back and forth more than 2.4 billion times a second. Just like rubbing your hands warms them up, all that motion turns into heat. So nothing hot touches the food: the food heats itself. The waves pass straight through microwave-safe dishes, so mostly the food gets hot. Metal reflects the waves, and sharp or crumpled metal can spark, so keep it out. The mesh in the door has holes far smaller than the waves, which keeps them inside while letting light through. And because the waves land unevenly, the plate spins. (Molecules and waves drawn for clarity.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Microwave oven), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 가정용 전자레인지는 약 2.45GHz. 물과 지방 분자는 전기 쌍극자라 교류 전기장에 맞춰 계속 회전하려 하고 이것이 열이 된다. 음식 속으로는 약 1cm만 침투하며 '속부터 익는다'는 흔한 오해: Wikipedia, Microwave oven
-
-#전자레인지 #전자레인지원리 #생활과학 #microwave #physics #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #전자레인지 #주방 #생활과학 #과학상식 #microwave #kitchen #howitworks #잡학사전 #8bitcurious
