@@ -1346,5 +1346,13 @@
     "caption_file": "captions/ep295.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 268,
+    "title": "연필심은 정말 납일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep268_pencil_v1.mp4",
+    "caption_file": "captions/ep268.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
