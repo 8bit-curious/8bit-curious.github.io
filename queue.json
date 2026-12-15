@@ -1810,5 +1810,13 @@
     "caption_file": "captions/ep325.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 339,
+    "title": "동전 테두리에는 왜 톱니가 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep339_coinedge_v1.mp4",
+    "caption_file": "captions/ep339.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
