@@ -1818,5 +1818,13 @@
     "caption_file": "captions/ep339.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 249,
+    "title": "선풍기 바람은 왜 시원할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep249_fan_v1.mp4",
+    "caption_file": "captions/ep249.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
