@@ -1546,5 +1546,13 @@
     "caption_file": "captions/ep146.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 217,
+    "title": "흰머리는 왜 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep217_grayhair_v1.mp4",
+    "caption_file": "captions/ep217.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
