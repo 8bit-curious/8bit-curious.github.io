@@ -1,32 +1,21 @@
-고양이는 어떻게 늘 발로 착지할까요? 🐈
-1) 감지: 눈과 귓속 평형기관으로 어디가 아래인지 알아챕니다.
-2) 앞몸: 허리를 꺾고 앞다리를 접은 채 앞몸부터 돌립니다. 앞몸이 최대 90도 도는 동안 다리를 편 뒷몸은 반대로 10도쯤만 돕니다.
-3) 뒷몸: 이번엔 앞다리를 펴고 뒷다리를 접어 뒷몸을 마저 돌립니다. 필요하면 반복해 180도를 채웁니다.
-4) 착지: 네 다리를 펴고 발부터 내려앉습니다.
-비결은 유난히 유연한 등뼈와 제 구실을 하지 않는 빗장뼈입니다.
-이 반사는 타고나는 것이 아니라 생후 3~4주에 나타나 6~9주에 완성됩니다.
-그래도 높은 곳에서 떨어지면 다칠 수 있으니 창문과 베란다는 꼭 조심해 주세요.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+고양이는 공중에서 어떻게 몸을 돌릴까요? 🐈
+공중에는 발로 밀 벽도 바닥도 없는데, 거꾸로 떨어져도 발로 내려앉습니다.
+🔍 어디가 아래지?
+먼저 귀 속의 균형 감각(과 눈)으로 어느 쪽이 아래인지 알아챕니다.
+🔍 빙글빙글의 비밀
+피겨 선수는 팔을 펴면 천천히, 오므리면 빨리 돕니다. 고양이도 이 원리를 씁니다.
+🔍 앞몸 먼저, 다음은 뒷몸
+고양이는 허리를 꺾어 몸을 앞뒤 둘로 나눕니다. 앞다리를 오므리고 뒷다리를 쭉 펴면 앞몸이 크게 돌고, 뒷몸은 반대로 아주 조금만 돕니다. 이번엔 반대로 앞다리를 펴고 뒷다리를 오므려 뒷몸을 돌립니다. 네 발이 모두 아래를 향하면 다리를 펴고 내려앉습니다. 이 재주를 '정위 반사'라고 합니다.
+🔍 유연한 등뼈
+유난히 유연한 등뼈 덕분에 가능한 묘기입니다. 태어난 지 3~4주면 나타나고 6~9주면 완성됩니다.
+그래도 높은 곳은 고양이에게도 위험합니다. 한 조사에서는 7층 이상에서 떨어진 고양이가 더 크게 다쳤습니다. 창문과 베란다는 꼭 닫아 주세요.
 고양이는 공중에서 앞몸과 뒷몸을 따로 돌려요. 다만 너무 낮은 곳에서는 돌 시간이 모자라니 고양이도 조심해야 하죠. 🐈
 
-HOW CATS LAND ON FEET 🐈
-How do cats always land on their feet? 🐈
-👉 Eyes and the inner ear tell the cat which way is down
-👉 It bends in the middle, tucks its front legs and twists the front half first. The front turns up to 90° while the rear turns back only about 10°
-👉 Then it stretches the front legs, tucks the rear legs and twists the rear half
-👉 Legs out, feet first
-The secret: an unusually flexible backbone and no working collarbone.
-Kittens are not born with it. The reflex shows up at 3 to 4 weeks and is perfected at 6 to 9 weeks 🤯
-Cats can still get hurt in falls, so keep windows and balconies safe.
-(Speed labels assume the scene takes half a second.)
+HOW DO CATS TWIST IN MID-AIR? 🐈
+How do cats twist in mid-air with nothing to push against? First the inner ear (and eyes) tell the cat which way is down. Then it bends at the waist so the front and back halves can turn separately. With front legs tucked and back legs stretched, the front half spins a lot while the back barely counter-turns, just like a skater who spins faster with arms pulled in. Then it swaps: back legs tucked, and the rear follows. This righting reflex relies on a very flexible spine, appears at 3-4 weeks of age and is perfected by 6-9 weeks. High falls still injure cats badly, so keep windows closed.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Cat righting reflex), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 고양이는 눈이나 속귀의 평형기관으로 아래쪽을 알아낸다. 먼저 몸 가운데를 꺾어 앞몸과 뒷몸이 다른 축으로 돌게 하고, 앞다리를 접고 뒷다리를 펴서 앞몸을 최대 90도 돌리는 동안 뒷몸은 반대로 최대 10도만 돈다. 이어서 앞다리를 펴고 뒷다리를 접어 뒷몸을 돌리며, 180도가 될 때까지 필요하면 반복한다. 유난히 유연한 등뼈와 제 기능을 하지 않는 빗장뼈 덕분이다. 이 반사는 생후 3~4주에 나타나 6~9주에 완성된다: Wikipedia, Cat righting reflex
-
-#고양이 #고양이착지 #냥이 #동물상식 #과학상식 #cats #catfacts #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #고양이 #고양이착지 #냥이 #동물상식 #과학상식 #cats #catfacts #howitworks #잡학사전 #8bitcurious
