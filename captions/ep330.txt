@@ -1,0 +1,17 @@
+높은 산에서는 왜 밥이 설익을까요? 🏔️
+🔍 물은 100도에서 끓어요
+끓는 물은 불을 세게 해도 더 뜨거워지지 않습니다. 더 세게 끓기만 합니다.
+🔍 공기가 누르는 힘
+공기는 위에서 물을 누르고 있습니다(기압). 높은 산은 공기가 옅어서 누르는 힘이 약하고, 물이 100도가 되기 전에 끓어 버립니다. 높이 약 3천 미터에서는 89.8도쯤에서 끓습니다. 끓고는 있지만 덜 뜨거운 물이라 쌀이 잘 익지 않습니다.
+🔍 압력밥솥
+압력밥솥은 김을 가둬 누르는 힘을 키웁니다. 그래서 물이 100도보다 뜨거워져 밥이 잘 익습니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+WHY IS RICE UNDERCOOKED ON MOUNTAINS? 🏔️
+Why does rice come out undercooked on high mountains? Water boils at 100 degrees C at sea level, and boiling water does not get any hotter no matter how high the flame. But air presses down on the water, and on a mountain the thin air presses less, so water boils early: at about 89.8 degrees C at 3,000 m. It is boiling, but cooler, so the rice cooks poorly. A pressure cooker does the opposite: it traps steam, raises the pressure and pushes water above 100 degrees.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (High-altitude cooking, Boiling), 안내
+
+#왜그럴까 #산 #밥 #끓는점 #압력밥솥 #과학상식 #캠핑 #boiling #altitude #howitworks #잡학사전 #8bitcurious
