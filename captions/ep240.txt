@@ -1,0 +1,17 @@
+롤러코스터는 거꾸로 돌아도 왜 안 떨어질까요? 🎢
+🔍 물 양동이 실험
+물이 든 양동이를 크게 원을 그리며 빠르게 돌리면, 머리 위에서 거꾸로 되어도 물이 쏟아지지 않습니다. 움직이는 물은 가던 쪽으로 곧장 나아가려고 하는데(관성), 양동이 바닥이 길을 막아서 물이 바닥에 꾹 눌리기 때문입니다.
+🔍 롤러코스터도 같아요
+롤러코스터에서는 사람이 물이고 의자가 양동이입니다. 그래서 고리 꼭대기에서도 몸이 의자 쪽으로 눌립니다. 하지만 천천히 돌면 물이 쏟아지듯, 빠르기가 중요합니다. 그래서 가장 높은 첫 언덕에서 내려오며 빠르기를 얻습니다.
+🔍 물방울 모양 고리
+고리가 동그라미가 아니라 물방울 모양인 것은 몸이 덜 힘들게 하려는 것입니다. 그리고 만일을 대비해 안전 바가 몸을 잡아 줍니다.
+물 양동이 실험은 주변에 사람이 없는 밖에서 조심해서 하세요.
+
+WHY DON'T WE FALL OUT UPSIDE DOWN? 🎢
+Why don't you fall out of a roller coaster upside down? Try swinging a bucket of water in a big, fast circle: even overhead, the water stays in. Moving water wants to keep going straight (inertia), but the bucket's bottom blocks its path, so the water is pressed against it. On a coaster, you are the water and the seat is the bucket, so at the top of the loop you're pressed into your seat. Swing too slowly and the water spills, which is why coasters get their speed from the tallest first hill. Loops are teardrop-shaped to be gentler on the body, and a safety bar holds you just in case.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Physics of roller coasters, Vertical loop), 안내
+
+#왜그럴까 #롤러코스터 #놀이공원 #관성 #생활과학 #과학상식 #잡학 #rollercoaster #physics #howitworks #잡학사전 #8bitcurious
