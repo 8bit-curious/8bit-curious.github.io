@@ -62,9 +62,10 @@
   "title_mid": 730
  },
  "56": {
-  "t": 3.9,
+  "t": 59.0,
   "kr": "콜라는 흔들면\n왜 넘칠까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 300
  }
 }
