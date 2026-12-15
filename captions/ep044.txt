@@ -1,30 +1,22 @@
-무거운 비행기는 어떻게 하늘에 뜰까요? ✈️
-1) 날개: 날개는 앞쪽을 살짝 든 채로 공기를 가릅니다.
-2) 꺾임: 공기는 날개 모양을 따라 흐르다가 아래쪽으로 꺾여 내려갑니다.
-3) 밀기: 날개가 공기를 아래로 민 만큼 공기는 날개를 위로 밉니다(작용과 반작용).
-4) 압력: 이때 날개 위쪽은 압력이 낮고 아래쪽은 높습니다. 같은 일을 압력으로 본 설명입니다.
-날개를 더 세우면 공기가 더 크게 꺾여 뜨는 힘이 커지지만, 너무 세우면 윗면의 공기가 떨어져 나가 힘을 잃습니다(실속).
-그리고 "위아래 공기가 뒤 끝에 동시에 도착해야 해서 위가 빨라진다"는 흔한 설명은 틀렸습니다. 실제로는 윗공기가 훨씬 빨라서 먼저 도착합니다.
-영상은 날개를 옆에서 자른 단면이며 각도는 보기 쉽게 잡은 예시입니다.
+수백 톤짜리 비행기는 어떻게 하늘에 뜰까요? ✈️
+큰 여객기는 약 400톤, 코끼리 수십 마리만큼 무겁습니다.
+🔍 연을 떠올려 봐요
+연은 바람을 비스듬히 받습니다. 비스듬한 연에 부딪힌 바람은 아래쪽으로 꺾여 내려갑니다. 연이 바람을 아래로 민 만큼, 바람도 연을 위로 밀어 올립니다. 벽을 밀면 내가 뒤로 밀리는 것과 같습니다.
+🔍 날개도 똑같아요
+비행기 날개도 앞쪽을 살짝 들고 있습니다. 빠르게 달리면 날개가 많은 공기를 아래로 밀어 내리고, 공기는 날개를 위로 밀어 올립니다. 이 힘을 '양력'이라고 합니다.
+🔍 빨라야 떠요
+느리면 밀리는 공기가 적어서 무거운 비행기는 뜨지 못합니다. 그래서 큰 여객기는 약 3km의 활주로를 달려 아주 빨라진 다음에야 떠오릅니다.
+🔍 엔진이 하는 일
+엔진은 비행기를 들어 올리는 게 아니라 앞으로 빨리 달리게 합니다. 들어 올리는 건 날개와 공기입니다.
+바람 없는 날 연을 들고 달려야 뜨는 것과 똑같습니다.
+영상의 날개와 공기 흐름은 단순하게 그린 것입니다.
 날개는 공기를 아래로 밀어내고 그 반작용으로 떠요. 거대한 비행기도 결국 공기를 열심히 밀어 내리는 중이죠. ✈️
 
-HOW WINGS MAKE LIFT ✈️
-How does a heavy plane stay up? ✈️
-👉 The wing meets the air with its front edge tilted slightly up
-👉 Air follows the wing's shape and gets turned downward
-👉 The wing pushes air down, so the air pushes the wing up (action and reaction)
-👉 Seen another way: pressure is lower above the wing and higher below it
-Tilt the wing more and you get more lift, but tilt too far and the airflow peels off the top. That's a stall.
-Plot twist: the classic "air on top must catch up with air below" story is wrong. The air on top is much faster and reaches the back edge first.
-(Cross-section of a wing. Angles are illustrative.)
+HOW DOES A HUGE PLANE FLY? ✈️
+How does a plane weighing hundreds of tonnes fly? Think of a kite: it sits tilted in the wind, the wind hitting it gets bent downward, and as the kite pushes air down, the air pushes the kite up. A wing works the same way. Tilted slightly nose-up and moving fast, it shoves a lot of air downward, and the air pushes back up on the wing. That upward force is called lift. Go too slowly and there isn't enough push, which is why a big jet (about 400 tonnes) needs roughly 3 km of runway to get fast enough. The engines don't lift the plane; they drive it forward so the wings can do the lifting. (Simplified drawing.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Lift (force), Boeing 747-400), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 날개는 공기에 아래쪽 힘을 주고 공기는 날개에 위쪽 힘을 준다. 날개 윗면의 평균 압력은 아랫면의 평균 압력보다 낮다. 받음각이 커지면 공기가 더 큰 각도로 꺾여 양력이 대체로 커지고, 임계 받음각을 넘으면 윗면의 흐름이 떨어져 나가 양력이 줄어든다(실속). 양력을 내는 물체에 '같은 시간에 지난다'는 가정은 틀렸으며, 위로 지나는 공기 입자가 아래로 지나는 입자보다 뒷전에 먼저 도착한다: Wikipedia, Lift (force)
-
-#비행기 #날개 #양력 #항공 #기계의원리 #과학상식 #airplane #lift #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #비행기 #날개 #양력 #과학상식 #airplane #lift #howitworks #잡학사전 #8bitcurious
