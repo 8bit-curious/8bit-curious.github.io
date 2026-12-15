@@ -1,30 +1,18 @@
-돈의 가치는 왜 점점 줄어들까요? 🛒
-(가정: 물가가 해마다 2%씩 오르는 경우. 원리를 보여 주는 예시입니다.)
-1) 물가: 물건과 서비스 값이 전반적으로 오르는 것을 인플레이션이라고 합니다.
-2) 측정: 늘 같은 물건을 담은 장바구니의 값을 해마다 비교해서 잽니다. 소비자물가지수입니다.
-3) 원인: 시중에 돈이 늘어나거나, 수요가 몰리거나, 에너지 같은 재료값이 뛰면 물가가 오릅니다.
-4) 가치: 지폐에 적힌 숫자는 그대로인데 그 돈으로 살 수 있는 양이 줄어듭니다.
-해마다 2%씩만 올라도 35년 뒤에는 물가가 약 2배, 돈의 힘은 절반이 됩니다. 만 원으로 빵 10개를 사던 것이 5개가 되는 셈입니다. 그리고 많은 나라 중앙은행의 목표가 바로 이 2% 안팎입니다.
-물가가 내려가는 디플레이션도 경제에는 부담이라, 낮고 꾸준한 상승을 더 낫다고 보는 경제학자가 많습니다.
+짜장면 값은 왜 해마다 오를까요? 🍜
+🔍 값 속에 든 것
+짜장면 값에는 밀가루값, 가게 월세, 일하는 분들의 월급 같은 비용이 들어 있습니다. 이 중 하나만 올라도 값이 오릅니다.
+🔍 서로 밀어 올려요
+물건값이 오르면 사람들은 월급을 더 받아야 하고, 월급이 오르면 가게는 값을 또 올려야 합니다. 이렇게 값이 전반적으로 오르는 것을 물가가 오른다(인플레이션)고 합니다.
+🔍 돈의 힘
+서울 짜장면 평균은 2014년 10월 4,500원, 2025년 1월 7,500원이었습니다(참가격). 같은 만 원으로 두 그릇을 사던 것이 한 그릇이 됩니다. 짜장면이 귀해진 것이 아니라 돈의 힘이 약해진 것입니다.
+원리를 보여 주는 설명이며 투자 권유가 아닙니다.
 어릴 때 천 원이면 사던 과자가 지금 더 비싼 건, 과자가 귀해져서가 아니라 돈이 흔해져서예요. 🍪
 
-HOW INFLATION WORKS 🛒
-Why does money slowly lose value? 🛒
-(Assumption: prices rising 2% every year. An example to show the idea.)
-👉 Inflation is a general rise in the prices of goods and services
-👉 It's measured by pricing the same basket of goods year after year (the consumer price index)
-👉 More money in circulation, surging demand or supply shocks like energy costs push prices up
-👉 The number on the banknote stays the same, but it buys less
-At just 2% a year, prices roughly double in 35 years, so the same cash buys half as much: 10 loaves become 5. And about 2% is exactly what most OECD central banks aim for.
-Plot twist: falling prices are a problem too, so most economists prefer low, steady inflation.
+WHY DO PRICES KEEP RISING? 🍜
+Why does the price of a bowl of jjajangmyeon keep rising? The price contains costs like flour, rent and wages, so when one rises the price follows. When prices rise people need higher pay, and higher pay pushes prices up again. Prices rising together is called inflation. In Seoul the average bowl went from 4,500 won (Oct 2014) to 7,500 won (Jan 2025). The noodles did not get rarer: each bill just buys less. Educational only, not financial advice.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Inflation), 아시아경제 2025-02-18, 서울 짜장면 7500원, 경향신문 2023-12-07, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 인플레이션은 재화와 서비스의 평균 가격이 오르는 것으로, 화폐 한 단위로 살 수 있는 양이 줄어 구매력이 떨어진다. 보통 소비자물가지수(CPI)의 연간 변화율로 잰다. 통화량 증가, 수요 충격(수요 견인), 에너지 위기 같은 공급 충격(비용 인상) 등이 원인으로 꼽힌다. 대부분의 OECD 나라에서 물가 상승률 목표는 약 2%다. 대부분의 경제학자는 0이나 마이너스 물가보다 낮고 꾸준한 물가 상승을 선호하며, 디플레이션에도 나름의 비효율이 있다: Wikipedia, Inflation
-
-#인플레이션 #물가 #돈의가치 #경제상식 #돈의원리 #소비자물가 #inflation #cpi #economics #moneyfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #짜장면 #물가 #돈 #경제상식 #인플레이션 #용돈 #inflation #money #howitworks #잡학사전 #8bitcurious
