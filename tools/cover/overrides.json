@@ -695,6 +695,7 @@
   "t": 3.6,
   "kr": "상한 음식은 냄새로\n어떻게 알까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 260
  }
 }
