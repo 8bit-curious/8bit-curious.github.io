@@ -1674,5 +1674,13 @@
     "caption_file": "captions/ep199.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 169,
+    "title": "뽀빠이는 시금치를 먹고 정말 힘이 세졌을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep169_spinach_v1.mp4",
+    "caption_file": "captions/ep169.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
