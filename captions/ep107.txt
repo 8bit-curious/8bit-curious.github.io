@@ -1,30 +1,17 @@
-피, 달걀, 밥풀, 기름. 세제는 이 얼룩들을 어떻게 골라서 지울까요? 🧺
-1) 얼룩: 잘 안 지는 얼룩은 긴 사슬 모양의 큰 분자입니다. 옷감에 엉겨 붙어 물만으로는 잘 떨어지지 않습니다.
-2) 효소: 세제 속 효소는 이 사슬을 잘게 자르는 가위 같은 물질입니다.
-3) 짝: 가위마다 자를 수 있는 사슬이 정해져 있습니다. 단백질 분해 효소(프로테아제)는 피나 달걀 같은 단백질 얼룩을, 녹말 분해 효소(아밀라아제)는 밥풀이나 밀가루 얼룩을, 지방 분해 효소(리파아제)는 기름때를 자릅니다.
-4) 헹굼: 잘게 잘린 조각은 물에 쉽게 씻겨 나갑니다.
-얼룩 종류마다 맞는 효소가 달라서 세제에는 여러 효소를 섞어 넣습니다.
-반전: 세탁에 효소를 처음 쓴 것은 1913년입니다. 그때는 도축한 동물의 췌장에서 얻었습니다. 지금처럼 널리 쓰이게 된 것은 열에 강한 세균 효소가 나온 뒤입니다.
-그림의 분자는 실제보다 훨씬 크게 그렸습니다.
-우리가 빨래를 돌리는 동안 세탁기 안에서는 가위질 대회가 한창인 셈이죠. ✂️
+피 묻은 옷은 왜 찬물로 빨아야 할까요? 👕
+🔍 기름때와는 달라요
+기름때는 물이 뜨거울수록 세제가 더 빨리 떼어 냅니다. 그런데 피에는 달걀흰자와 비슷한 재료(단백질)가 들어 있습니다.
+🔍 뜨거우면 익어요
+달걀흰자가 뜨거워지면 하얗게 굳듯이, 피도 뜨거운 물을 만나면 익어서 굳습니다. 굳은 피는 옷의 실 사이에 꽉 달라붙어서 잘 안 빠집니다. 찬물에서는 굳지 않아서 물에 풀려 씻겨 나갑니다.
+🔍 세제 속 작은 가위
+남은 얼룩은 세제 속 '효소'라는 아주 작은 가위가 잘게 자릅니다. 이 가위도 너무 뜨거우면 망가집니다. 그래서 먼저 찬물로 헹구고, 그다음에 세제로 빱니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 
-HOW LAUNDRY ENZYMES WORK 🧺
-Blood, egg, rice, grease. How does detergent pick each stain apart? 🧺
-👉 Stubborn stains are long chain-like molecules tangled into the fabric. Water alone can't pull them off
-👉 Enzymes in detergent work like scissors that snip those chains
-👉 Each pair of scissors only cuts one kind of chain: protease handles protein stains like blood and egg, amylase handles starch like rice and flour, lipase handles grease
-👉 The snipped pieces are small enough to rinse away
-That's why detergents contain a mix of enzymes.
-Plot twist: enzymes were first used for laundry back in 1913, and they came from the pancreas of slaughtered animals. They only went mainstream once heat-tough bacterial enzymes arrived.
-(Molecules drawn much larger than real.)
+WHY WASH BLOOD STAINS IN COLD WATER? 👕
+Why wash blood stains in cold water? Grease comes off faster in hot water, but blood contains protein, the same kind of stuff as egg white. Heat turns egg white solid, and hot water does the same to blood: it cooks, sets, and grips the threads of the fabric. In cold water it stays loose and rinses away. What is left gets snipped apart by enzymes, the tiny scissors in detergent, and those are ruined by too much heat as well. So rinse cold first, then wash with detergent.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Laundry detergent), Homes & Gardens, Is hot or cold water better for stain removal?, McGill University Office for Science and Society, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 얼룩 종류마다 다른 효소가 필요하다. 단백질(피, 달걀 등)에는 프로테아제, 기름에는 리파아제, 녹말 같은 탄수화물(밀가루, 감자 얼룩 등)에는 알파 아밀라아제, 셀룰로스에는 셀룰라아제를 쓴다. 세탁에 효소를 쓰는 방법은 1913년 오토 룀이 도입했고, 첫 제제는 도축한 동물의 췌장 추출물이었으며 알칼리와 표백제에 불안정했다. 열에 강한 세균 효소가 나온 뒤에야 널리 쓰이게 되었다: Wikipedia, Laundry detergent
-
-#세제 #효소 #빨래 #얼룩 #세탁 #생활과학 #잡학 #enzymes #laundry #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #빨래 #얼룩 #찬물 #세탁 #생활꿀팁 #생활과학 #laundry #stains #howitworks #잡학사전 #8bitcurious
