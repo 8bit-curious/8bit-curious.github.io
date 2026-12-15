@@ -1562,5 +1562,13 @@
     "caption_file": "captions/ep349.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 318,
+    "title": "귤을 많이 먹으면 정말 손이 노래질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep318_tangerine_v1.mp4",
+    "caption_file": "captions/ep318.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
