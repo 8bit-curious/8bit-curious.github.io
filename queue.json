@@ -1426,5 +1426,13 @@
     "caption_file": "captions/ep320.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 334,
+    "title": "헬륨 풍선을 마시면 왜 목소리가 변할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep334_helium_v1.mp4",
+    "caption_file": "captions/ep334.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

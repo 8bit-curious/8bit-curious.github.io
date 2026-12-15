@@ -1,0 +1,17 @@
+헬륨 풍선을 마시면 왜 목소리가 변할까요? 🎈
+🔍 목소리가 만들어지는 길
+목소리는 목 속의 얇은 떨림판(성대)이 떨려서 시작됩니다. 그 소리가 목과 입 안에서 울리면서 내 목소리가 됩니다. 빈 병을 불면 병마다 다른 소리가 울리는 것과 같습니다.
+🔍 헬륨이 들어가면
+헬륨은 공기보다 훨씬 가벼워서, 그 속에서 소리는 세 배 가까이 빨리 달립니다(공기 약 343 m/s, 헬륨 약 1007 m/s). 떨림판은 평소와 똑같이 떨리지만, 입 안에서는 높은 소리가 더 크게 울립니다. 그래서 깽깽한 소리가 납니다. 목이 변한 게 아니라 입 안의 공기가 바뀐 것입니다.
+⚠️ 조심하세요
+헬륨에는 산소가 없습니다. 계속 마시면 숨이 막혀 위험하고, 가스통에서 바로 마시면 절대 안 됩니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+WHY DOES HELIUM CHANGE YOUR VOICE? 🎈
+Why does helium change your voice? Your voice starts at the vocal folds and then rings in your throat and mouth, like air in a bottle. Helium is much lighter than air, so sound travels almost three times faster in it (about 343 m/s in air, about 1007 m/s in helium). Your vocal folds vibrate at the same rate, but the resonances of your mouth shift higher, so the tone turns squeaky. Helium has no oxygen: never breathe it repeatedly and never from a cylinder.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: UNSW Physics, Speech and helium speech, 교과서 값(코드에서 비율 확인), 안내
+
+#왜그럴까 #헬륨 #풍선 #목소리 #소리 #과학상식 #우리몸 #helium #voice #howitworks #잡학사전 #8bitcurious
