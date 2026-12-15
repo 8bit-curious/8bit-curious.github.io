@@ -1586,5 +1586,13 @@
     "caption_file": "captions/ep330.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 288,
+    "title": "오래된 과자는 왜 쩐내가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep288_rancid_v1.mp4",
+    "caption_file": "captions/ep288.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
