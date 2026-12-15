@@ -347,5 +347,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "220": {
+  "t": 1.4,
+  "kr": "매미는 어떻게\n그렇게 크게 울까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

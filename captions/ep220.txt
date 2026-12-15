@@ -1,30 +1,17 @@
 매미는 그 작은 몸으로 어떻게 그렇게 크게 울까요? 🌳
-1) 당김: 근육이 배 옆에 있는 얇은 발음막을 안쪽으로 당깁니다.
-2) 딸깍: 갈빗살이 있는 막이 안으로 꺾이면서 '딸깍' 소리가 납니다.
-3) 풀림: 근육이 풀리면 막이 탁 하고 제자리로 되돌아옵니다.
-4) 울림: 텅 빈 배가 울림통이 되어 소리를 키웁니다.
-매미는 이 동작을 1초에 300~400번 반복하고, 딸깍 소리가 이어져 '맴~' 하는 한 음처럼 들립니다. 큰 매미의 소리는 120데시벨에 이르기도 합니다.
-재미있는 건, 우는 수컷은 그동안 자기 귀(고막)는 잠깐 꺼 둔다는 거예요. 제 귀는 지키고, 시끄러움은 고스란히 우리 귀 몫인 셈이죠. 😅
-영상은 1초에 350번으로 가정해 그렸고, 몸속 구조는 단순하게 그렸습니다.
+🔍 입이 아니라 배
+매미는 입으로 울지 않습니다. 배 양옆에 주름진 얇은 판(발음막)이 있습니다.
+🔍 딸깍, 탁
+근육이 이 판을 당기면 딸깍 하고 찌그러지고, 놓으면 탁 하고 다시 펴집니다. 빈 페트병을 누르면 딱 소리가 나는 것과 같습니다. 매미는 이걸 1초에 300~400번이나 해서, 딸깍 소리가 이어진 '맴' 소리로 들립니다.
+🔍 북 같은 배
+수컷의 배 속은 거의 텅 비어 있어 북처럼 소리를 키웁니다. 120데시벨까지 내는 매미도 있습니다. 우는 건 수컷뿐이고, 우는 동안 자기 귀는 잠시 꺼 둡니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 
-HOW CICADAS GET LOUD 🌳
-How does such a tiny bug get SO loud? 🌳
-👉 A muscle pulls on a thin ribbed drum (the tymbal) on the side of the belly
-👉 The drum buckles inward with a click
-👉 The muscle lets go and it snaps right back
-👉 The mostly hollow belly works like a speaker box and boosts the sound
-A cicada does this 300 to 400 times a second, so the clicks blur into one long note. Some species hit 120 decibels.
-Plot twist: singing males switch off their own eardrums so they don't hurt their hearing 🤯
-(Drawn at an assumed 350 snaps per second. Anatomy is simplified.)
+HOW ARE CICADAS SO LOUD? 🌳
+How are cicadas so loud? They don't sing with their mouths. Each side of a male's belly has a ribbed plate called a tymbal. A muscle buckles it inward with a click and it pops back with another, like squeezing an empty plastic bottle. It does this 300 to 400 times a second, and the nearly hollow belly amplifies the sound like a drum, up to 120 decibels in some species. Only males sing, and they switch off their own ears while doing it.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Cicada), Physics Today, How cicadas make so much noise, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 매미는 배 양옆에 발음막이 하나씩 있고, 발음막은 아주 작은 갈빗살들이 막으로 이어진 구조다. 갈빗살을 당겼다가 튕겨 놓기를 1초에 300~400번 하며, 소리는 텅 빈 배에서 커진다. 어떤 매미는 120데시벨까지 낸다: Physics Today, How cicadas make so much noise
-• 수컷 매미의 울음은 발음막에서 난다. 발음막은 근육의 힘으로 꺾이고 근육이 풀리면 빠르게 되돌아온다. 막을 빠르게 떨어 딸깍 소리들을 이어진 음처럼 만든다. 수컷의 배는 일부 종에서 거의 비어 있어 울림통 구실을 한다. 수컷은 우는 동안 자기 고막의 기능을 꺼서 청각 손상을 막는다: Wikipedia, Cicada
-
-#매미 #여름 #소리의원리 #과학상식 #곤충 #cicada #insects #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #매미 #여름 #곤충 #소리 #과학상식 #자연 #cicada #insects #howitworks #잡학사전 #8bitcurious
