@@ -1191,5 +1191,13 @@
     "caption_file": "captions/ep112.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 114,
+    "title": "린스의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep114_conditioner_v1.mp4",
+    "caption_file": "captions/ep114.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
