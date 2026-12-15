@@ -1826,5 +1826,13 @@
     "caption_file": "captions/ep249.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 301,
+    "title": "고양이는 왜 골골 소리를 낼까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep301_purr_v1.mp4",
+    "caption_file": "captions/ep301.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
