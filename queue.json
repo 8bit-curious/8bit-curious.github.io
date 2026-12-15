@@ -1610,5 +1610,13 @@
     "caption_file": "captions/ep168.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 333,
+    "title": "풍선을 머리에 문지르면 왜 머리카락이 설까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep333_balloon_v1.mp4",
+    "caption_file": "captions/ep333.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
