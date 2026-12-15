@@ -109,5 +109,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 310
+ },
+ "26": {
+  "t": 2.2,
+  "kr": "장갑을 끼면 화면이\n왜 안 눌릴까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
