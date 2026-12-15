@@ -1,29 +1,22 @@
 하늘은 왜 파랗고 노을은 왜 붉을까요? 🌤️
-1) 햇빛: 햇빛은 하얗게 보이지만 모든 색이 섞여 있습니다.
-2) 충돌: 이 빛이 공기 분자에 부딪힙니다.
-3) 산란: 이때 파장이 짧은 파란빛이 사방으로 훨씬 잘 흩어집니다. 흩어지는 정도는 파장의 네제곱에 반비례해서, 파란빛(450nm로 계산)은 빨간빛(650nm)보다 약 4배 더 흩어집니다.
-4) 하늘: 그래서 흩어진 파란빛이 온 하늘에서 눈으로 들어와 하늘이 파랗게 보입니다.
-해가 질 때는 햇빛이 공기를 훨씬 길게 지나옵니다. 파란빛은 오는 길에 흩어져 빠지고, 남은 붉은빛이 노을이 됩니다.
-영상의 공기 분자는 크게 과장해 단순하게 그린 것입니다.
+햇빛은 하얗고 우주는 까만데, 하늘은 파랗습니다.
+🔍 햇빛의 비밀
+햇빛은 하얗게 보여도 무지개색이 모두 섞여 있습니다.
+🔍 공기 알갱이에 통!
+공기는 눈에 안 보이는 아주 작은 알갱이로 가득합니다. 빛이 이 알갱이에 부딪히면 사방으로 튕겨 나갑니다. 그런데 파란빛은 빨간빛보다 네 배쯤 더 잘 튕깁니다.
+🔍 그래서 파란 하늘
+튕기고 또 튕긴 파란빛이 하늘 가득 퍼집니다. 그래서 해가 없는 쪽을 올려다봐도 파란빛이 눈에 들어옵니다. 이렇게 빛이 튕겨 흩어지는 것을 '산란'이라고 합니다.
+🔍 그럼 노을은?
+저녁에는 해가 낮아져서 햇빛이 공기를 비스듬히, 훨씬 길게 지나옵니다. 오는 동안 파란빛은 다 튕겨 나가 버리고, 잘 안 튕기는 붉은빛만 우리 눈까지 도착합니다. 그게 노을입니다.
+튕겨 줄 공기가 없는 달에서는 해가 떠 있어도 하늘이 까맣습니다.
+영상의 공기 알갱이는 아주 크게 과장해 그린 것입니다.
 화성의 노을은 지구와 반대로 푸르스름해요. 같은 해인데 하늘마다 취향이 다르죠. 🪐
 
-WHY THE SKY IS BLUE 🌤️
-Why is the sky blue, and why are sunsets red? 🌤️
-👉 Sunlight looks white but it's every color mixed together
-👉 That light runs into air molecules
-👉 Short-wavelength blue gets scattered in all directions way more than red (about 4x, comparing 450 nm with 650 nm)
-👉 So blue light reaches your eyes from all over the sky
-At sunset, sunlight takes a much longer path through the air. The blue gets scattered out along the way.
-Plot twist: the sunset is just what's left over, the reds and oranges.
-(Air molecules drawn hugely oversized.)
+WHY IS THE SKY BLUE AND SUNSET RED? 🌤️
+Why is the sky blue and the sunset red? Sunlight looks white but holds every color. Air is full of tiny molecules, and light bounces off them in all directions. Blue bounces about four times more than red, so bounced blue light fills the whole sky and reaches your eyes from everywhere. That bouncing is called scattering. At sunset the light crosses far more air, the blue gets bounced away on the trip, and mostly red arrives. On the Moon, with no air to bounce light, the sky stays black even in daytime. (Air molecules drawn hugely oversized.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Diffuse sky radiation, Extraterrestrial sky), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 하늘빛은 레일리 산란 때문이며 산란 정도는 파장의 네제곱에 반비례한다. 그래서 파란빛이 파장이 긴 빨간빛이나 초록빛보다 더 강하게 산란한다. 해가 뜨고 질 때는 햇빛이 대기를 지나는 길이 길어져 파란빛과 초록빛이 많이 산란되어 빠지고, 햇빛은 주황에서 빨강이 많아진다: Wikipedia, Diffuse sky radiation
-
-#하늘 #노을 #빛 #산란 #날씨 #과학상식 #bluesky #sunset #rayleighscattering #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #하늘 #노을 #빛 #과학상식 #bluesky #sunset #howitworks #잡학사전 #8bitcurious
