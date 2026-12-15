@@ -1402,5 +1402,13 @@
     "caption_file": "captions/ep293.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 148,
+    "title": "부러진 뼈는 어떻게 다시 붙을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep148_bone_v1.mp4",
+    "caption_file": "captions/ep148.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
