@@ -1,0 +1,17 @@
+맨홀 뚜껑은 왜 동그랄까요? 🕳️
+🔍 턱에 걸쳐 있어요
+뚜껑은 구멍보다 살짝 커서 턱에 걸쳐져 있습니다.
+🔍 네모라면
+네모는 모서리에서 모서리까지(대각선)가 옆 변보다 약 1.4배 깁니다. 그래서 네모 뚜껑을 세워서 돌리면 구멍 속으로 빠질 수 있습니다. 쇠 뚜껑은 45킬로그램이 넘어서, 아래에서 일하는 사람에게 떨어지면 큰일입니다.
+🔍 동그라미는
+동그라미는 어느 쪽으로 재도 폭(지름)이 똑같습니다. 그래서 어떻게 돌려도 구멍에 빠지지 않습니다. 게다가 굴려서 옮길 수 있고, 방향을 맞출 필요 없이 덮으면 됩니다. 나라마다 달라서 영국에는 네모난 뚜껑이 많습니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+WHY ARE MANHOLE COVERS ROUND? 🕳️
+Why are manhole covers round? A cover is slightly bigger than its hole and rests on a lip. A square is about 1.4 times longer corner to corner than along its side, so a square cover turned on edge can slip through the diagonal of its own hole, and cast iron covers weigh 45 kg or more, with people sometimes working below. A circle is the same width in every direction, so a round cover can never fall in. It can also be rolled, and it fits no matter how you drop it. Not everywhere agrees: in the UK most covers are square.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Manhole cover), 계산, 안내
+
+#왜그럴까 #맨홀 #맨홀뚜껑 #도형 #수학 #생활과학 #과학상식 #manhole #geometry #howitworks #잡학사전 #8bitcurious

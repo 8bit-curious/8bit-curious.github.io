@@ -1386,5 +1386,13 @@
     "caption_file": "captions/ep309.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 282,
+    "title": "맨홀 뚜껑은 왜 동그랄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep282_manhole_v1.mp4",
+    "caption_file": "captions/ep282.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
