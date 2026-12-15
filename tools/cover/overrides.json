@@ -576,6 +576,7 @@
   "t": 3.6,
   "kr": "때는 밀어도 밀어도\n왜 또 나올까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
