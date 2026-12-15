@@ -1,0 +1,17 @@
+잠수함은 어떻게 가라앉았다 떠오를까요? 🌊
+🔍 빈 병과 찬 병
+빈 페트병은 뜨고 물을 채운 병은 가라앉습니다. 크기는 같은데 무게가 다르기 때문입니다.
+🔍 잠수함의 통
+잠수함에는 밸러스트 탱크라는 큰 통이 있습니다. 여기에 바닷물을 채우면 무거워져 가라앉고, 통 안의 공기는 위로 빠져나갑니다.
+🔍 눌러 담은 공기
+떠오를 때는 눌러 담아 둔 공기를 통에 불어 넣어 물을 밀어냅니다. 다시 가벼워져 떠오릅니다. 물과 공기를 딱 맞추면 물속 중간에 머뭅니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+HOW DO SUBMARINES SINK AND RISE? 🌊
+How do submarines sink and rise? An empty bottle floats and a full one sinks: same size, different weight. A submarine has ballast tanks that work the same way. Flood them with seawater, venting the air, and the sub gets heavy enough to sink. To surface, compressed air is blown into the tanks to push the water out. Balance air and water and it hovers at a set depth.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: HowStuffWorks, How submarines work: diving and surfacing, 안내
+
+#왜그럴까 #잠수함 #부력 #바다 #과학상식 #탈것 #원리 #submarine #buoyancy #howitworks #잡학사전 #8bitcurious

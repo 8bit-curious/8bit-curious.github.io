@@ -1690,5 +1690,13 @@
     "caption_file": "captions/ep322.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 254,
+    "title": "잠수함은 어떻게 가라앉았다 떠오를까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep254_submarine_v1.mp4",
+    "caption_file": "captions/ep254.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
