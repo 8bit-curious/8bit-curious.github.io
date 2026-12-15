@@ -93,7 +93,7 @@
     "title": "카메라 셔터",
     "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v8.mp4",
     "caption_file": "captions/ep006.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -101,7 +101,7 @@
     "title": "눈 깜빡임",
     "video_url": "https://8bit-curious.github.io/videos/ep083_blink_v6.mp4",
     "caption_file": "captions/ep083.txt",
-    "approved": true,
+    "approved": false,
     "detail": 5
   },
   {
@@ -109,7 +109,7 @@
     "title": "잉크젯 프린터",
     "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v8.mp4",
     "caption_file": "captions/ep007.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -141,7 +141,7 @@
     "title": "디젤 엔진",
     "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v8.mp4",
     "caption_file": "captions/ep014.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -149,7 +149,7 @@
     "title": "세탁기 탈수",
     "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v8.mp4",
     "caption_file": "captions/ep024.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -157,7 +157,7 @@
     "title": "전자레인지",
     "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v8.mp4",
     "caption_file": "captions/ep049.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -173,7 +173,7 @@
     "title": "번개",
     "video_url": "https://8bit-curious.github.io/videos/ep062_lightning_v8.mp4",
     "caption_file": "captions/ep062.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -181,7 +181,7 @@
     "title": "벌새",
     "video_url": "https://8bit-curious.github.io/videos/ep073_hummingbird_v8.mp4",
     "caption_file": "captions/ep073.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -189,7 +189,7 @@
     "title": "2행정 엔진",
     "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v8.mp4",
     "caption_file": "captions/ep184.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -197,7 +197,7 @@
     "title": "백혈구",
     "video_url": "https://8bit-curious.github.io/videos/ep174_phago_v7.mp4",
     "caption_file": "captions/ep174.txt",
-    "approved": true,
+    "approved": false,
     "detail": 5
   },
   {
@@ -205,7 +205,7 @@
     "title": "피아노",
     "video_url": "https://8bit-curious.github.io/videos/ep009_piano_v8.mp4",
     "caption_file": "captions/ep009.txt",
-    "approved": true,
+    "approved": false,
     "detail": 3
   },
   {
@@ -213,7 +213,7 @@
     "title": "볼펜 딸깍 장치",
     "video_url": "https://8bit-curious.github.io/videos/ep010_pen_v6.mp4",
     "caption_file": "captions/ep010.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -221,7 +221,7 @@
     "title": "스테이플러",
     "video_url": "https://8bit-curious.github.io/videos/ep011_stapler_v6.mp4",
     "caption_file": "captions/ep011.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -237,7 +237,7 @@
     "title": "라이터",
     "video_url": "https://8bit-curious.github.io/videos/ep052_lighter_v6.mp4",
     "caption_file": "captions/ep052.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -245,7 +245,7 @@
     "title": "성냥",
     "video_url": "https://8bit-curious.github.io/videos/ep053_match_v6.mp4",
     "caption_file": "captions/ep053.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -253,7 +253,7 @@
     "title": "팝콘",
     "video_url": "https://8bit-curious.github.io/videos/ep054_popcorn_v6.mp4",
     "caption_file": "captions/ep054.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -269,7 +269,7 @@
     "title": "탄산음료",
     "video_url": "https://8bit-curious.github.io/videos/ep056_soda_v6.mp4",
     "caption_file": "captions/ep056.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -277,7 +277,7 @@
     "title": "정전기",
     "video_url": "https://8bit-curious.github.io/videos/ep059_static_v6.mp4",
     "caption_file": "captions/ep059.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -285,7 +285,7 @@
     "title": "지진",
     "video_url": "https://8bit-curious.github.io/videos/ep067_quake_v6.mp4",
     "caption_file": "captions/ep067.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -301,7 +301,7 @@
     "title": "고양이 착지",
     "video_url": "https://8bit-curious.github.io/videos/ep077_cat_v6.mp4",
     "caption_file": "captions/ep077.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
@@ -405,7 +405,7 @@
     "title": "딱따구리의 머리",
     "video_url": "https://8bit-curious.github.io/videos/ep221_woodpecker_v6.mp4",
     "caption_file": "captions/ep221.txt",
-    "approved": true,
+    "approved": false,
     "detail": 4
   },
   {
