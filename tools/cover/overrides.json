@@ -506,6 +506,7 @@
   "t": 3.6,
   "kr": "오래된 과자는\n왜 쩐내가 날까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 270
  }
 }
