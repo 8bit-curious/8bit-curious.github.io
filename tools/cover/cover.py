@@ -60,8 +60,16 @@ def make(video, t, title, en, out, text_top=0, text_bottom=600, mid=960, stage_b
     shade = Image.new("RGB", im.size, BG)
     im = Image.blend(im, shade, 0.30)
     # title band behind the text
-    s1 = fit_scale(title, "Galmuri11-Bold.ttf", 12, 1000, 16)
-    big = pixel_text(title, "Galmuri11-Bold.ttf", 12, s1, GOLD)
+    # long question titles wrap onto two lines (split at the space nearest the middle, or at "\n")
+    lines = title.split("\n") if "\n" in title else [title]
+    if len(lines) == 1 and len(title) > 13 and " " in title:
+        sp = [i for i, ch in enumerate(title) if ch == " "]; cut = min(sp, key=lambda i: abs(i - len(title) / 2))
+        lines = [title[:cut], title[cut + 1:]]
+    s1 = min(fit_scale(ln, "Galmuri11-Bold.ttf", 12, 1000, 16) for ln in lines)
+    parts = [pixel_text(ln, "Galmuri11-Bold.ttf", 12, s1, GOLD if i == len(lines) - 1 else (255, 255, 255)) for i, ln in enumerate(lines)]
+    big = Image.new("RGBA", (max(p_.width for p_ in parts), sum(p_.height for p_ in parts) + 12 * (len(parts) - 1)), (0, 0, 0, 0))
+    yy_ = 0
+    for p_ in parts: big.paste(p_, ((big.width - p_.width) // 2, yy_), p_); yy_ += p_.height + 12
     s2 = fit_scale(en, "Galmuri9.ttf", 10, 900, 5)
     small = pixel_text(en, "Galmuri9.ttf", 10, s2, (235, 240, 255))
     gap = 28

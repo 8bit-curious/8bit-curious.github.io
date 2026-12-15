@@ -1,30 +1,23 @@
-쇠로 만든 배는 왜 가라앉지 않을까요? 🚢
-1) 밀기: 배가 물에 들어가면 잠긴 부피만큼 물을 밀어냅니다.
-2) 부력: 물은 밀려난 물의 무게와 똑같은 힘으로 배를 위로 밉니다(아르키메데스의 원리).
-3) 균형: 배는 그 힘이 자기 무게와 같아지는 깊이에서 멈춥니다.
-4) 공기: 배 속은 대부분 공기라서 배 전체로 보면 물보다 가볍습니다(평균 밀도가 낮음).
-같은 쇠라도 속이 꽉 찬 덩어리는 밀어내는 물이 적어서 바로 가라앉습니다. 짐을 실을수록 배는 더 깊이 잠기고, 바닷물은 온도와 짠 정도에 따라 밀도가 달라집니다.
-그래서 배 옆에는 "여기까지만 잠기게 실어라" 하는 한계선(만재흘수선)이 그려져 있습니다.
-영상은 배를 자른 단면을 단순하게 그린 것입니다.
+쇠로 만든 배는 왜 안 가라앉을까요? 🚢
+작은 쇠못 하나도 물에 넣으면 퐁당 가라앉는데, 산만 한 쇠배는 둥둥 떠다닙니다.
+🔍 쇠구슬과 쇠그릇
+쇠는 같은 크기의 물보다 약 8배 무겁습니다. 그래서 쇠구슬은 곧장 가라앉습니다. 그런데 같은 쇠를 얇게 펴서 그릇 모양으로 만들면 뜹니다. 무게는 그대로인데 차지하는 자리가 커졌기 때문입니다.
+🔍 물이 되밀어 주는 힘
+물에 들어간 물체는 그만큼 물을 옆으로 밀어냅니다. 그러면 물은 밀려난 물의 무게와 똑같은 힘으로 물체를 위로 떠받칩니다(아르키메데스의 원리).
+1) 쇠구슬: 덩치가 작아 물을 조금만 밀어냅니다. 뜨는 힘이 무게를 못 이깁니다.
+2) 쇠그릇: 덩치가 커서 물을 많이 밀어냅니다. 뜨는 힘이 무게와 같아지는 깊이에서 멈춥니다.
+🔍 배는 커다란 쇠그릇
+배 속은 거의 빈 공간이라, 통째로 보면 물보다 가볍습니다. 짐을 실으면 무거워진 만큼 더 깊이 잠겨 물을 더 밀어냅니다. 반대로 구멍이 나서 공기 자리에 물이 차면 쇠배도 가라앉습니다.
+🔍 반전
+배 옆구리의 동그라미 표시는 "여기까지만 잠기게 실어라" 하는 한계선입니다. 1876년 영국에서 의무가 됐습니다.
+결국 배를 띄우는 건 쇠가 아니라 쇠가 품은 공기입니다. 배 값의 절반은 빈 공간 값인 셈이죠.
 쇠배가 뜨는 건 속에 커다란 빈 공간을 품어서 '쇠+공기' 전체가 같은 부피의 물보다 가벼워지기 때문이에요. ⚓
 
-WHY STEEL SHIPS FLOAT 🚢
-Why doesn't a ship made of steel sink? 🚢
-👉 When a ship settles into water, it pushes aside water equal to its sunken volume
-👉 The water pushes back up with a force equal to the weight of that displaced water (Archimedes' principle)
-👉 The ship stops sinking at the depth where that force matches its own weight
-👉 A ship is mostly air inside, so as a whole it's less dense than water
-A solid lump of the same steel displaces far less water, so it sinks. More cargo means the ship rides deeper, and seawater density changes with temperature and salt.
-Plot twist: that mark painted on a ship's side is the legal limit for how deep it may be loaded (the Plimsoll line).
-(Cross-section, simplified.)
+WHY DON'T STEEL SHIPS SINK? 🚢
+Why doesn't a steel ship sink? Steel is about 8 times denser than water, so a steel ball sinks at once. Shape the same steel into a bowl and it floats: same weight, far bigger volume. Anything in water is pushed up by a force equal to the weight of the water it displaces (Archimedes' principle). The ball displaces little and loses; the bowl displaces a lot and settles where the push matches its weight. A ship is a giant steel bowl full of air, so overall it is less dense than water. Load it and it rides deeper; flood it and it sinks. That circle on the hull is the legal load limit, compulsory in Britain since 1876.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Buoyancy, Steel, Load line (watercraft)), 풀이
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 유체에 잠긴 물체는 그 물체가 밀어낸 유체의 무게와 같은 힘으로 떠받쳐진다(아르키메데스의 원리). 유체보다 밀도가 큰 물체는 가라앉고 작은 물체는 뜨며, 뜨는 물체는 자기 무게와 같은 무게의 유체를 밀어내는 높이에서 자리를 잡는다. 배는 물보다 훨씬 밀도가 큰 강철로 만들어도 뜨는데, 공기를 담은 부피를 감싸고 있어 전체 평균 밀도가 물보다 작기 때문이다. 바닷물의 밀도는 온도와 염분에 따라 달라진다. 플림솔 선(만재흘수선)은 상선에 짐을 실을 수 있는 법적 한계를 나타낸다: Wikipedia, Buoyancy
-
-#배 #부력 #아르키메데스 #밀도 #기계의원리 #과학상식 #ship #buoyancy #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#잡학사전 #왜그럴까 #배 #부력 #과학상식 #ship #buoyancy #howitworks #잡학사전 #8bitcurious
