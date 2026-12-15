@@ -1,31 +1,20 @@
 모기는 왜 '앵~' 소리가 날까요? 🦟
-1) 내림: 가슴 근육이 떨어서 날개를 아래로 칩니다.
-2) 밀림: 밀려난 공기가 물결처럼 퍼져 나갑니다.
-3) 올림: 날개가 다시 위로 올라갑니다.
-4) 앵~: 이 떨림이 귀에 닿으면 '앵' 소리로 들립니다.
-암컷 모기는 1초에 약 400번 날개를 치고, 귓가에서 들리는 소리가 바로 이 암컷의 날개 소리입니다. 수컷은 더 빨리(1초에 450~600번) 치고, 민감한 더듬이로 암컷의 소리를 듣습니다.
-그래서 400Hz 근처의 소리를 틀어 주면 수컷이 자석처럼 몰려온다고 합니다.
-영상의 날개 움직임은 단순하게 그렸습니다.
+🔍 범인은 날개
+'앵' 소리는 입으로 내는 소리가 아니라 날개 소리입니다. 부채를 빠르게 흔들면 공기가 떨려 소리가 나는 것과 같습니다. 그리고 빨리 흔들수록 소리는 높아집니다.
+🔍 나비, 벌, 모기
+나비는 1초에 10번쯤 날갯짓해서 너무 느려 들리지 않습니다. 벌은 1초에 250번쯤이라 낮은 '붕' 소리가 납니다. 모기는 1초에 400번쯤이라 높은 '앵' 소리가 납니다.
+🔍 귓가의 모기는 암컷
+사람을 무는 건 암컷뿐입니다. 알을 만들 때 피가 필요하기 때문입니다. 수컷은 날개를 더 빨리 쳐서 더 높은 소리를 내고, 더듬이로 암컷의 '앵' 소리를 듣고 짝을 찾아갑니다.
+🔍 왜 하필 귀 옆일까
+모기는 우리가 내쉬는 숨의 냄새를 맡고 찾아옵니다. 그래서 숨이 나오는 얼굴 근처로 오기 쉽습니다.
+영상의 물결 그림은 떨림의 빠르기를 보기 쉽게 나타낸 것입니다.
 모기의 '앵~'은 날갯소리예요. 그리고 피를 빠는 건 알 낳을 준비를 하는 암컷뿐이랍니다. 🦟
 
-WHY MOSQUITOES WHINE 🦟
-Why do mosquitoes make that whine? 🦟
-👉 Chest muscles vibrate and drive the wing down
-👉 The pushed air spreads out in waves
-👉 The wing swings back up
-👉 When those waves reach your ear, you hear the whine
-A female beats her wings at around 400 times a second, and the buzz in your ear is a female's wings. Males beat even faster (450 to 600 times a second) and listen for her with super-sensitive antennae.
-Plot twist: play a tone near 400 Hz and males come rushing in like it's a magnet 🤯
-(Wing motion is simplified.)
+WHY DO MOSQUITOES WHINE? 🦟
+Why do mosquitoes whine? It isn't a voice: it's the wings. Wave a fan quickly and the air hums, and the faster you wave, the higher the note. A butterfly flaps about 10 times a second, too slow for us to hear. A honeybee manages about 250, a low buzz. A mosquito does about 400, which gives that thin, high whine. The one at your ear is a female: only females bite, because they need blood to make eggs. Males beat their wings even faster and sound higher, and they use their feathery antennae to hear a female's whine and find her. Why right by your ear? Mosquitoes track the smell of the breath we exhale, so they tend to end up near your face. (Wave drawings are illustrative.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Insect flight, Hearing range, Mosquito), KQED Deep Look, Why Mosquitoes Buzz in Your Ear, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 귓가에서 들리는 소리는 암컷 모기의 날개 소리다. 암컷은 날개를 수컷보다 느리게 치며 가장 큰 진동수는 약 400헤르츠다. 수컷의 더듬이는 매우 민감한 청각 기관이고, 수컷은 자기 소리와 암컷 소리의 차이를 듣는다. 헤드폰으로 400헤르츠 근처의 소리를 틀면 수컷이 자석처럼 끌려온다: KQED Deep Look, Why Mosquitoes Buzz in Your Ear
-• 수컷 모기는 1초에 450~600번 날개를 친다. 날개는 가슴 근육의 떨림으로 간접적으로 움직인다. 수컷은 당분이 든 즙만 먹는다: Wikipedia, Mosquito
-
-#모기 #여름 #소리의원리 #과학상식 #곤충 #mosquito #insects #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #모기 #여름 #곤충 #과학상식 #mosquito #sound #howitworks #잡학사전 #8bitcurious
