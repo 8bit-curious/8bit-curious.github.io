@@ -29,5 +29,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 150
+ },
+ "2": {
+  "t": 2.2,
+  "kr": "엘리베이터 줄이\n끊어지면 추락할까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

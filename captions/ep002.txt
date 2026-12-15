@@ -1,31 +1,21 @@
-엘리베이터 줄이 끊기면 정말 추락할까요? 🛗
-1) 여럿: 줄은 보통 2~6가닥이고, 한 가닥만으로도 정원 무게에 25%를 더한 무게를 버팁니다.
-2) 끊김: 그래도 만약 전부 끊겨 너무 빨리 내려가면
-3) 감지: 속도 감시 장치(조속기)가 바로 알아챕니다.
-4) 제동: 브레이크가 양쪽 레일을 꽉 물어 칸을 세웁니다.
-바닥에는 충격을 줄이는 완충기도 있습니다. 줄, 감시 장치, 브레이크, 완충기까지 안전장치가 겹겹이 있는 셈입니다.
-그리고 줄이 끊어져도 떨어지지 않게 하는 이 안전장치는 1853년 엘리샤 오티스가 발명했습니다.
+엘리베이터 줄이 끊어지면 정말 추락할까요? 🛗
+영화에서는 줄이 뚝 끊어지면 그대로 떨어지지만, 실제는 다릅니다.
+🔍 줄은 여러 가닥
+엘리베이터 줄은 보통 2~6가닥의 굵은 쇠줄입니다. 한 가닥만 남아도 사람이 꽉 찬 무게에 25%를 더한 무게까지 혼자 버팁니다.
+🔍 그래도 다 끊어지면?
+엘리베이터에는 속도를 지켜보는 바퀴가 달려 있습니다. 칸과 가는 줄로 이어져 함께 돌다가, 칸이 너무 빨리 내려가면 딱 걸려 멈춥니다. 이 바퀴를 '조속기'라고 합니다.
+🔍 쇠 집게가 꽉!
+그 순간 칸에 달린 쇠 집게(브레이크)가 양쪽 쇠 레일을 꽉 물어 칸을 세웁니다. 맨 아래 바닥에는 충격을 줄여 주는 스프링도 있습니다. 쇠줄, 지켜보는 바퀴, 쇠 집게, 스프링까지 안전장치가 겹겹이 있는 셈입니다.
+🔍 170년 전의 발명
+줄이 끊어지면 저절로 멈추는 이 브레이크는 170년쯤 전 엘리샤 오티스가 만들었고, 1854년 뉴욕에서 사람들 앞에 직접 보여 주었습니다. 안전한 엘리베이터가 있었기에 높은 건물도 생길 수 있었습니다.
 영상은 안전장치를 단순하게 그린 것입니다.
 엘리베이터 줄은 보통 여러 가닥이고, 한 가닥으로도 버틸 만큼 튼튼해요. 영화처럼 뚝 떨어지기는 정말 어렵죠. 🛗
 
-WHY ELEVATORS DON'T FALL 🛗
-If an elevator cable snaps, do you actually fall? 🛗
-👉 There are usually 2 to 6 cables, and each one alone can hold the full rated load plus 25%
-👉 But say they all fail and the car drops too fast
-👉 A speed governor notices right away
-👉 Brakes clamp onto the guide rails and stop the car
-There are buffers at the bottom of the shaft too. Cables, governor, brakes, buffers: layer after layer of safety.
-Plot twist: the safety brake was invented by Elisha Otis back in 1853 🎩
-(Simplified drawing of the safety system.)
+IF THE CABLE SNAPS, DO YOU FALL? 🛗
+If an elevator cable snaps, do you really fall? Not like in the movies. A car hangs from several steel cables (usually 2 to 6), and each one alone can hold a full car plus 25%. Even if every cable failed, a speed-watching wheel called a governor notices the car dropping too fast and locks. That makes steel jaws on the car clamp the guide rails and stop it. Springs or other buffers wait at the bottom as well. The safety brake was created by Elisha Otis about 170 years ago and shown to the public in New York in 1854. Safe elevators are what made tall buildings possible. (Simplified drawing.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Elevator, Elisha Otis, Skyscraper), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 엘리베이터 칸은 보통 2~6가닥(고층은 12가닥 이상)의 줄이나 벨트에 매달리고, 한 가닥이 혼자서 정격 하중에 25%를 더한 무게를 버틸 수 있다. 조속기가 설계 최고 속도보다 빠른 하강을 감지하면 브레이크 슈가 수직 레일을 물게 한다. 승강로 바닥에는 유압·스프링·폴리우레탄 완충기가 있다: Wikipedia, Elevator
-• 엘리샤 오티스는 1853년에 줄이 끊어져도 엘리베이터가 떨어지지 않게 하는 안전장치를 발명했고, 1854년 뉴욕 수정궁에서 공개 시연을 했다: Wikipedia, Elisha Otis
-
-#엘리베이터 #안전장치 #생활과학 #기계의원리 #과학상식 #elevator #engineering #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #엘리베이터 #안전장치 #과학상식 #생활과학 #elevator #engineering #howitworks #잡학사전 #8bitcurious
