@@ -716,6 +716,7 @@
   "t": 3.6,
   "kr": "고양이는 왜\n골골 소리를 낼까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 290
  }
 }
