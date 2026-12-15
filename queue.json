@@ -1738,5 +1738,13 @@
     "caption_file": "captions/ep246.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 142,
+    "title": "책을 읽을 때 눈은 왜 계속 움직일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep142_readeye_v1.mp4",
+    "caption_file": "captions/ep142.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

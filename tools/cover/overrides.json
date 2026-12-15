@@ -634,5 +634,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "142": {
+  "t": 3.6,
+  "kr": "책을 읽을 때 눈은\n왜 계속 움직일까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
