@@ -1498,5 +1498,13 @@
     "caption_file": "captions/ep300.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 173,
+    "title": "아프면 왜 열이 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep173_fever_v1.mp4",
+    "caption_file": "captions/ep173.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
