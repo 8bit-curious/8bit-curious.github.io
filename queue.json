@@ -1290,5 +1290,13 @@
     "caption_file": "captions/ep328.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 308,
+    "title": "아이스크림을 급하게 먹으면 왜 머리가 띵할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep308_brainfreeze_v1.mp4",
+    "caption_file": "captions/ep308.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
