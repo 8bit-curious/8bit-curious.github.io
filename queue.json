@@ -1554,5 +1554,13 @@
     "caption_file": "captions/ep217.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 349,
+    "title": "삼겹살 기름은 굳는데 참기름은 왜 안 굳을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep349_fat_v1.mp4",
+    "caption_file": "captions/ep349.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
