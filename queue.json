@@ -1722,5 +1722,13 @@
     "caption_file": "captions/ep306.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 172,
+    "title": "봄만 되면 왜 재채기와 콧물이 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep172_pollen_v1.mp4",
+    "caption_file": "captions/ep172.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
