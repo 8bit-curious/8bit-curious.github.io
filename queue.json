@@ -1658,5 +1658,13 @@
     "caption_file": "captions/ep316.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 319,
+    "title": "자는 동안 정말 키가 클까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep319_sleeptall_v1.mp4",
+    "caption_file": "captions/ep319.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
