@@ -1258,5 +1258,13 @@
     "caption_file": "captions/ep144.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 294,
+    "title": "얼음은 왜 물에 뜰까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep294_ice_v1.mp4",
+    "caption_file": "captions/ep294.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
