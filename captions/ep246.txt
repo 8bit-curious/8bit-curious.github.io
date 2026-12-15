@@ -1,0 +1,18 @@
+청소기는 먼지를 어떻게 빨아들일까요? 🧹
+🔍 빨대와 같아요
+빨대로 주스를 마실 때 빨대 속 공기를 빼면 바깥 공기가 주스를 눌러 밀어 올립니다.
+🔍 청소기 속 선풍기
+청소기 안의 팬이 공기를 뒤로 내보내면 안쪽 압력이 낮아집니다. 그러면 바깥 공기가 입구로 밀려 들어오고, 먼지도 그 공기에 실려 옵니다.
+🔍 먼지만 남겨요
+촘촘한 먼지 봉투(필터)가 먼지만 붙잡고 공기는 뒤로 내보냅니다.
+청소기가 당기는 것이 아니라 바깥 공기가 밀어 주는 것입니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+HOW DOES A VACUUM SUCK UP DUST? 🧹
+How does a vacuum cleaner suck up dust? Just like sipping through a straw. A fan inside pushes air out the back, so pressure inside drops below the pressure outside. Outside air then pushes in through the nozzle, and dust rides along like leaves on a stream. A porous bag traps the dust while the air passes through and out. The vacuum does not really pull: the outside air pushes.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: HowStuffWorks, How vacuum cleaners work, 안내
+
+#왜그럴까 #청소기 #공기 #기압 #먼지 #과학상식 #원리 #vacuum #airpressure #howitworks #잡학사전 #8bitcurious

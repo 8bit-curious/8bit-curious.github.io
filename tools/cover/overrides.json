@@ -627,5 +627,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 270
+ },
+ "246": {
+  "t": 3.6,
+  "kr": "청소기는 먼지를\n어떻게 빨아들일까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
