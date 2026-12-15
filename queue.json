@@ -1183,5 +1183,13 @@
     "caption_file": "captions/ep110.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 112,
+    "title": "치약의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep112_toothpaste_v1.mp4",
+    "caption_file": "captions/ep112.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
