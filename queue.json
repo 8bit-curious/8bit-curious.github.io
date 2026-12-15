@@ -1298,5 +1298,13 @@
     "caption_file": "captions/ep308.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 299,
+    "title": "펭귄 발은 얼음 위에서 왜 안 얼까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep299_penguin_v1.mp4",
+    "caption_file": "captions/ep299.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
