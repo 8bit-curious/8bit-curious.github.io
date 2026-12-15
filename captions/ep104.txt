@@ -1,0 +1,31 @@
+마스크에 적힌 KF94, 94는 무슨 뜻일까요? 😷
+1) 이름: KF는 Korea Filter(코리아 필터)의 약자입니다. 뒤의 숫자는 입자를 걸러내는 비율입니다.
+2) 시험: KF94는 평균 0.4마이크로미터 크기의 아주 작은 입자를 94% 이상 걸러야 받는 등급입니다. 100개 중 94개 이상을 잡는다는 뜻입니다.
+3) 전기: 비결은 마스크 속 필터입니다. 아주 가는 섬유에 정전기를 입혀 두었습니다.
+4) 끌림: 섬유 사이 틈으로 지나가려던 입자가 정전기에 끌려 섬유에 달라붙습니다. 촘촘하게 막지 않고도 잘 걸러내는 이유입니다.
+KF80은 평균 0.6마이크로미터 입자를 80% 이상, KF99는 0.4마이크로미터 입자를 99% 이상 거릅니다. 숫자가 클수록 잘 거르지만 숨쉬기는 더 힘들 수 있습니다.
+반전: 핵심이 정전기라서 물이나 알코올로 빨면 안 됩니다. 정전기가 사라지면 거르는 힘도 크게 떨어집니다.
+그림의 입자와 섬유는 실제보다 훨씬 크게 그렸습니다.
+풍선을 머리에 문질러 붙이던 그 정전기가, 마스크 안에서는 꽤 진지하게 일하고 있었네요. 🎈
+
+WHAT KF94 REALLY MEANS 😷
+What does the 94 in KF94 actually mean? 😷
+👉 KF stands for Korea Filter. The number is how much it filters
+👉 KF94 must stop at least 94% of tiny particles averaging 0.4 microns. That's 94 out of 100
+👉 The secret is the filter layer: ultra-fine fibers carrying a static charge
+👉 Particles trying to slip through the gaps get pulled onto the fibers. That's how it filters well without being packed solid
+KF80 stops 80%+ of 0.6-micron particles, KF99 stops 99%+ of 0.4-micron ones. Higher numbers filter more but can be harder to breathe through.
+Plot twist: since static is the key, washing with water or alcohol ruins it. No charge, far less filtering.
+(Particles and fibers drawn much larger than real.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• KF는 Korea Filter의 약자다. KF80은 평균 0.6㎛ 크기의 미세입자를 80% 이상, KF94와 KF99는 평균 0.4㎛ 크기의 입자를 각각 94%, 99% 이상 걸러낼 수 있다. 숫자가 클수록 차단 효과가 크지만 숨쉬기가 어렵거나 불편할 수 있다: 대한민국 정책브리핑(식품의약품안전처 자료)
+• 필터 섬유는 뿜어져 나올 때 전기를 띠게 만들어(일렉트릿) 입자를 정전기로 끌어당기거나 밀어 섬유 표면에 더 잘 부딪히게 한다. 이 정전기는 일부 세척 방법으로 사라지며, 비눗물에 담그거나 70% 아이소프로필 알코올로 처리하면 거르는 능력이 망가진다: Wikipedia, Mechanical filter (respirator)
+
+#마스크 #KF94 #정전기 #필터 #미세먼지 #생활과학 #잡학 #mask #kf94 #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
