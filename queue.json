@@ -1506,5 +1506,13 @@
     "caption_file": "captions/ep173.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 275,
+    "title": "라면 면발은 왜 꼬불꼬불할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep275_ramen_v1.mp4",
+    "caption_file": "captions/ep275.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
