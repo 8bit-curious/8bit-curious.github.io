@@ -1,26 +1,21 @@
-번개는 왜 한 번에 번쩍하지 않고 파르르 깜빡일까요? ⚡
-1) 구름에서 '선도'라는 방전이 약 45m씩 끊어 가며 내려옵니다.
-2) 땅의 높은 곳에서는 마중 나오는 방전이 올라갑니다.
-3) 둘이 만나 길이 이어지면 큰 전류가 한꺼번에 흐릅니다. 이것이 우리가 보는 번쩍임입니다.
-4) 그 길 속의 온도는 2만 7천 도를 넘기도 합니다.
-번개 한 번은 사실 보통 3~4번의 방전이고, 그 간격이 0.04~0.05초라서 깜빡여 보입니다. 번쩍임이 퍼지는 속도는 빛의 3분의 1에 이릅니다. 영상의 배속은 방전 간격 0.04초로 계산했습니다.
+번개는 위에서 칠까요, 아래에서 칠까요? ⚡
+🔍 구름 속에서
+먹구름 속에서는 얼음 알갱이들이 서로 마구 부딪힙니다. 부딪힐 때마다 전기가 쌓입니다. 풍선을 머리에 문지르면 전기가 생기는 것과 비슷합니다.
+🔍 길이 먼저 내려와요
+전기가 잔뜩 쌓이면 가느다란 길이 약 45m씩 끊어 가며 지그재그로 내려옵니다. 그러면 땅의 나무나 건물에서도 마중 나오는 길이 위로 올라갑니다.
+🔍 빛은 아래에서 위로
+두 길이 만나 구름과 땅이 이어지는 순간, 밝은 빛이 그 길을 따라 땅에서 하늘 쪽으로 번져 올라갑니다. 우리가 보는 '번쩍'이 바로 이 빛입니다. 1초에 약 10만 km를 갈 만큼 빨라서 내려치는 것처럼 보일 뿐입니다.
+🔍 천둥과 깜빡임
+번개가 지나간 길은 약 27,800도, 태양 겉면보다 5배쯤 뜨겁습니다. 그래서 공기가 갑자기 부풀며 터지는 소리가 천둥입니다. 번개가 깜빡이는 건 같은 길로 서너 번 연달아 치기 때문입니다.
+그러니까 길은 위에서 내려오고, 빛은 아래에서 올라갑니다.
+영상의 크기와 빠르기는 보기 쉽게 바꾼 것입니다.
 번개는 위에서만 내리치는 게 아니라 땅에서도 마중을 나가요. 두 길이 만나는 순간 '번쩍!' 하는 거죠. ⚡
 
-HOW LIGHTNING WORKS ⚡
-Why does lightning flicker instead of flashing just once? ⚡
-👉 A leader works its way down from the cloud in steps of about 45 m
-👉 An upward streamer rises from the ground to meet it
-👉 They connect, and a huge current surges through the channel: the bright return stroke
-👉 It spreads at up to a third of the speed of light and heats the channel past 27,800 °C
-One flash is usually 3 or 4 strokes, 40 to 50 ms apart. That's the flicker you see 🤯
+DOES LIGHTNING GO DOWN OR UP? ⚡
+Does lightning go down or up? Inside a storm cloud, bits of ice smash into each other, and every collision builds up electric charge, a bit like rubbing a balloon on your hair. When enough builds up, a thin path zigzags down from the cloud in steps of about 45 m. The ground answers: tall things like trees and buildings send short paths upward. The moment the two meet, the bright flash races up the channel from the ground toward the cloud at about 100,000 km per second, far too fast for our eyes to tell. The channel is about 27,800 °C, roughly five times hotter than the Sun's surface, so the air bursts outward: that's thunder. And the flicker? Three or four strokes down the same path. (Sizes and speeds not to scale.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Lightning), US National Weather Service, Lightning Science: The Return Stroke, US National Weather Service, How Hot Is Lightning?, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 음전하 선도는 끊어 가며 내려오고 마디 길이는 대부분 약 45m. 땅의 물체에서 위로 향하는 스트리머가 자란다. 귀환 뇌격은 빛의 속도의 최대 3분의 1(약 10만km/s)로 퍼지고 중심 온도는 27,800도를 넘을 수 있다. 한 번의 번개는 대개 3~4번의 뇌격이며 간격은 보통 40~50ms: Wikipedia, Lightning
-
-#번개 #번개의원리 #자연의원리 #날씨 #lightning #weather #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #번개 #천둥 #날씨 #과학상식 #lightning #thunder #howitworks #잡학사전 #8bitcurious
