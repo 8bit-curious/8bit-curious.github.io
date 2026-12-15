@@ -1754,5 +1754,13 @@
     "caption_file": "captions/ep336.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 298,
+    "title": "물고기는 물속에서 어떻게 숨을 쉴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep298_gills_v1.mp4",
+    "caption_file": "captions/ep298.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
