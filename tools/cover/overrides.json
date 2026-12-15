@@ -583,6 +583,7 @@
   "t": 3.6,
   "kr": "시금치를 먹으면\n정말 힘이 세질까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
