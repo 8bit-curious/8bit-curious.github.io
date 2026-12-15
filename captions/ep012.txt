@@ -1,27 +1,26 @@
 하드디스크 속 원판은 1초에 몇 바퀴나 돌까요? 💽
-1) 반짝이는 원판이 레코드판처럼 쉬지 않고 돕니다.
-2) 바늘 같은 팔이 원하는 자리로 움직입니다.
-3) 원판에는 아주 작은 자석이 가득합니다. 그 방향이 만드는 무늬를 0과 1로 읽습니다.
-4) 저장할 때는 팔 끝이 자석의 방향을 바꿔 적습니다. 전기가 꺼져도 자석은 그대로 남습니다.
-7,200rpm 디스크는 1초에 120바퀴를 돕니다. 그런데 팔 끝은 원판에 닿지 않고 수십 나노미터 위를 떠서 날고 있습니다. 영상의 배속은 7,200rpm으로 계산했습니다.
+🔍 뚜껑을 열면 보이는 것
+1) 도는 원판: 거울처럼 반짝이는 원판이 레코드판처럼 쉬지 않고 돕니다.
+2) 작은 자석: 원판 겉에는 아주 작은 자석이 줄지어 있습니다. 자석의 방향이 만드는 무늬가 0과 1, 곧 사진과 글이 됩니다.
+3) 찾기: 레코드 바늘 같은 팔이 원하는 줄 위로 움직입니다.
+4) 기다리기: 원판이 계속 도니까 잠깐 기다리면 읽고 싶은 자리가 팔 끝 아래로 옵니다.
+5) 읽기: 팔 끝이 지나가는 자석의 방향을 느껴 0과 1로 읽습니다.
+6) 쓰기: 저장할 때는 팔 끝이 자석의 방향을 바꿔 적습니다.
+🔍 왜 전기가 꺼져도 안 지워질까?
+자석은 전기가 없어도 방향을 그대로 지킵니다. 그래서 컴퓨터를 꺼도 사진이 남아 있습니다.
+🔍 얼마나 빠를까?
+7,200rpm 디스크는 1분에 7,200바퀴, 1초에 120바퀴를 돕니다. 눈 한 번 깜빡이는 0.1초 사이에 12바퀴입니다.
+🔍 반전
+이렇게 빨리 도는데도 팔 끝은 원판에 닿지 않습니다. 원판 위 공기에 받쳐져 수십 나노미터, 머리카락 굵기보다 훨씬 얇은 틈을 두고 떠서 납니다.
+하드디스크가 충격을 싫어하는 이유가 여기 있습니다. 세상에서 가장 낮게 나는 비행기를 품고 있는 셈이니까요.
+영상 속 움직임은 보기 쉽게 아주 느리게 그렸습니다.
 헤드와 원판 사이 틈은 머리카락보다 훨씬 좁아요. 비행기가 땅에 닿을 듯 말 듯 낮게 나는 것에 자주 비유되죠. ✈️
 
 HOW A HARD DRIVE WORKS 💽
-How fast is the disk inside a hard drive spinning? 💽
-👉 A shiny disk spins nonstop, like a record
-👉 An arm swings over to the right spot
-👉 The disk is covered in tiny magnets, and their pattern is read as 0s and 1s
-👉 To save something, the arm's tip flips those magnets. They stay put even with the power off
-A 7,200 rpm drive turns 120 times a second, and the arm never touches the disk. It flies just tens of nanometres above it 🤯
+How fast does the disk spin? A platter coated with a thin magnetic film spins nonstop. A head on the tip of an arm swings to the right track, waits for the spot to come round, reads changes in the direction of magnetization as bits, and writes by flipping that direction. Magnets keep their direction without power, so your files stay. A 7,200 rpm drive turns 120 times a second, about 12 turns in one blink, and the head never touches the platter: it flies just tens of nanometres above it.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hard disk drive, Hard disk drive, Blinking), 7,200 ÷ 60
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 소비자용 하드디스크 원판은 대부분 5,400 또는 7,200rpm. 얇은 강자성 막을 자화해 기록하고 자화 방향이 바뀌는 곳을 비트로 읽는다. 헤드는 수십 나노미터 높이로 떠 있다: Wikipedia, Hard disk drive
-• 1초 120바퀴: 7,200 ÷ 60
-
-#하드디스크 #HDD #컴퓨터원리 #작동원리 #harddrive #computer #howitworks #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#하드디스크 #HDD #컴퓨터원리 #작동원리 #harddrive #computer #howitworks #잡학사전 #8bitcurious
