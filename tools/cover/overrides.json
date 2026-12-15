@@ -429,6 +429,7 @@
   "t": 3.6,
   "kr": "달리면\n왜 숨이 찰까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 300
  }
 }
