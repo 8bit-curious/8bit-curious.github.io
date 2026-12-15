@@ -702,6 +702,7 @@
   "t": 3.6,
   "kr": "동전 테두리에는\n왜 톱니가 있을까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 270
  }
 }
