@@ -1095,5 +1095,13 @@
     "caption_file": "captions/ep234.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 100,
+    "title": "1미터의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep100_meter_v1.mp4",
+    "caption_file": "captions/ep100.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
