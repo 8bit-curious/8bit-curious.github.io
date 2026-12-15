@@ -1538,5 +1538,13 @@
     "caption_file": "captions/ep206.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 146,
+    "title": "아침에 키를 재면 왜 더 클까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep146_height_v1.mp4",
+    "caption_file": "captions/ep146.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
