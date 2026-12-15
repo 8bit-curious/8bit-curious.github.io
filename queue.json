@@ -1418,5 +1418,13 @@
     "caption_file": "captions/ep280.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 320,
+    "title": "라면 먹고 자면 왜 얼굴이 부을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep320_puffy_v1.mp4",
+    "caption_file": "captions/ep320.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
