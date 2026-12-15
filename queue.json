@@ -1306,5 +1306,13 @@
     "caption_file": "captions/ep299.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 344,
+    "title": "껌은 왜 씹어도 안 없어질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep344_gum_v1.mp4",
+    "caption_file": "captions/ep344.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
