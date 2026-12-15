@@ -1,31 +1,20 @@
-흔든 탄산음료는 왜 따는 순간 터질까요? 🥤
-1) 흔듦: 흔들면 음료 속에 작은 기포가 잔뜩 생깁니다.
-2) 따기: 뚜껑을 따면 캔 속 압력이 갑자기 떨어지고, 녹아 있던 가스가 빠져나오려 합니다.
-3) 커짐: 원래 가스가 기포를 '새로' 만드는 것은 아주 어려운 일입니다. 그런데 흔든 캔에는 이미 기포가 가득해서, 가스가 그 기포로 몰려들어 순식간에 키웁니다.
-4) 분출: 커진 기포가 한꺼번에 거품이 되어 솟구칩니다.
-가만히 둔 캔이 얌전한 이유는 가스가 들어갈 기포가 거의 없기 때문입니다.
-참고로 캔을 톡톡 두드리는 방법은 캔 1,031개로 한 실험(맥주)에서 효과가 확인되지 않았습니다. 몇 분 세워 두거나 천천히 여는 편이 낫습니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+콜라는 흔들면 왜 넘칠까요? 🥤
+🔍 콜라 속의 가스
+콜라에는 톡 쏘는 가스(이산화탄소)가 꾹꾹 눌려 녹아 있습니다. 뚜껑이 막고 있는 동안은 얌전히 숨어 있습니다.
+🔍 그냥 열면 '칙'
+가스가 빠져나오려면 방울이 되어야 합니다. 그런데 가스는 혼자 힘으로 새 방울을 잘 만들지 못합니다. 그래서 가만히 둔 콜라는 열어도 가스가 조금씩 천천히 나옵니다.
+🔍 흔들면
+콜라 속에 아주 작은 방울이 수없이 생깁니다. 뚜껑을 여는 순간, 가스는 이미 있는 이 방울들로 우르르 몰려듭니다. 방울이 한꺼번에 커지면서 콜라를 밀고 올라와 분수처럼 솟구칩니다.
+🔍 톡톡 두드리면?
+캔 1,031개로 한 실험(맥주)에서는 두드려도 차이가 없었습니다. 몇 분 세워 두어 방울이 사라지기를 기다리거나, 천천히 조금만 여는 편이 낫습니다.
+영상의 가스 알갱이와 방울은 보기 쉽게 크게 그린 것입니다.
 흔든 캔을 손가락으로 톡톡 두드려도 별 효과가 없다는 실험 결과가 있어요. 제일 확실한 방법은 그냥 기다리기예요. ⏳
 
-WHY SHAKEN SODA ERUPTS 🥤
-Why does a shaken soda erupt the second you open it? 🥤
-👉 Shaking fills the drink with tons of tiny bubbles
-👉 Crack it open and the pressure inside drops. The dissolved gas wants out
-👉 Normally, starting a brand-new bubble is the hardest part. But a shaken can is already full of them, so the gas rushes into those bubbles and they grow fast
-👉 All those growing bubbles shoot out together as foam
-An unshaken can stays calm because the gas has almost no bubbles to escape into.
-And tapping the can? A test with 1,031 cans (of beer) found no real difference. Just let it sit a few minutes, or open it slowly 🤯
-(Speed labels assume the scene takes half a second.)
+WHY DOES SHAKEN COLA GUSH? 🥤
+Why does shaken cola gush? Cola has carbon dioxide gas squeezed into it, and the cap keeps it there. To escape, the gas has to form bubbles, but starting a brand-new bubble is hard, so a calm bottle just hisses and lets gas out slowly. Shaking fills the drink with countless tiny bubbles. The moment you open it, the dissolved gas rushes into those ready-made bubbles, they all swell at once, and they push the cola out like a fountain. Tapping the can? In a test with 1,031 cans (of beer) it made no difference. Waiting a few minutes for the bubbles to disappear, or opening it slowly, works better. (Gas and bubbles drawn oversized.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Carbonated drink), Scientific American, Why does a shaken soda fizz more than an unshaken one?, Live Science, Does tapping on a soda can really stop it from exploding?, 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 캔을 흔들면 액체 속에 작은 기포가 많이 생긴다. 녹아 있던 가스는 새 기포를 만드는 대신 이미 있는 기포로 들어갈 수 있다. 기포를 새로 만드는 것이 가장 어려운 단계라서, 그 단계를 건너뛰면 가스가 훨씬 빨리 빠져나온다. 가만히 둔 음료에서는 표면장력 때문에 가스가 천천히 빠진다: Scientific American, Why does a shaken soda fizz more than an unshaken one?
-• 탄산음료는 이산화탄소가 과하게 녹아 있는 불안정한 상태다. 기포가 떠 있을 때 캔을 따면 압력이 갑자기 떨어져 기포가 커지고 거품이 넘친다. 캔을 두드리는 방법은 캔 1,031개로 한 실험(맥주)에서 차이가 없었다. 몇 분 세워 두거나 천천히 여는 것이 낫다: Live Science, Does tapping on a soda can really stop it from exploding?
-
-#탄산음료 #콜라 #탄산 #생활과학 #과학상식 #soda #carbonation #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #콜라 #탄산 #생활과학 #과학상식 #soda #carbonation #howitworks #잡학사전 #8bitcurious
