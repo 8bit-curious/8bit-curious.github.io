@@ -1282,5 +1282,13 @@
     "caption_file": "captions/ep297.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 328,
+    "title": "콜라에 멘토스를 넣으면 왜 솟구칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep328_mentos_v1.mp4",
+    "caption_file": "captions/ep328.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
