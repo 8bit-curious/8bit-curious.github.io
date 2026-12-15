@@ -1594,5 +1594,13 @@
     "caption_file": "captions/ep288.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 270,
+    "title": "골프공은 왜 울퉁불퉁할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep270_golf_v1.mp4",
+    "caption_file": "captions/ep270.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

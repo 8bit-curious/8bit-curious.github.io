@@ -1,0 +1,17 @@
+골프공은 왜 울퉁불퉁할까요? ⛳
+🔍 공 뒤의 빈 자리
+공이 날아가면 바로 뒤에 공기가 휑한 자리가 생기고, 이것이 공을 뒤에서 잡아당깁니다(공기 저항).
+🔍 홈이 하는 일
+작은 홈(딤플)은 공 겉의 공기를 살짝 휘저어, 공기가 공에 더 오래 붙어 뒤쪽까지 따라가게 합니다. 빈 자리가 작아져 저항이 매끈한 공의 절반쯤으로 줄고, 약 2배 멀리 날아갑니다. 공 하나에 홈이 300~500개쯤 있습니다.
+🔍 헌 공의 비밀
+옛 스코틀랜드 골퍼들이 흠집 난 헌 공이 더 멀리 간다는 것을 알아챈 것이 시작이었고, 1905년 무렵에는 홈을 판 공이 만들어지고 있었습니다.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
+
+WHY DO GOLF BALLS HAVE DIMPLES? ⛳
+Why do golf balls have dimples? A flying ball leaves a low-pressure wake behind it that drags it back. Dimples stir a thin turbulent layer of air that clings to the surface longer, so the flow follows the ball farther around the back and the wake shrinks. Drag is about half that of a smooth ball, and the ball flies about twice as far. Most balls have 300 to 500 dimples. Early Scottish golfers noticed that old scuffed balls flew farther, and by 1905 balls were made with dimples.
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Scientific American, How do dimples in golf balls affect their flight?, Penn State (phys.org), How do dimples make golf balls travel farther?, 안내
+
+#왜그럴까 #골프공 #딤플 #공기저항 #운동 #과학상식 #스포츠 #golf #dimples #howitworks #잡학사전 #8bitcurious
