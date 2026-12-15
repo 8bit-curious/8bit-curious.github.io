@@ -123,10 +123,10 @@
   {
     "no": 13,
     "title": "로터리 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v8.mp4",
+    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v9.mp4",
     "caption_file": "captions/ep013.txt",
-    "approved": true,
-    "detail": 3
+    "approved": false,
+    "detail": 4
   },
   {
     "no": 84,
