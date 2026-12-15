@@ -1,0 +1,32 @@
+염색약 상자를 열면 꼭 두 가지가 들어 있습니다. 왜 섞어 써야 할까요? 🎨
+1) 열림: 먼저 알칼리 성분(보통 암모니아)이 머리카락 겉의 틈을 벌립니다.
+2) 침투: 그 틈으로 작고 색이 없는 재료들이 머리카락 속으로 들어갑니다.
+3) 결합: 산화제(보통 과산화수소)가 이 재료들을 서로 이어 붙입니다. 이어진 큰 분자가 비로소 색을 냅니다.
+4) 갇힘: 분자가 커졌기 때문에 다시 빠져나오지 못합니다. 그래서 머리를 감아도 색이 잘 안 빠집니다.
+1제에는 색 재료가, 2제에는 산화제가 들어 있습니다. 둘이 만나야 색이 생기기 때문에 섞어 쓰는 것입니다. 산화제는 머리카락의 원래 색소인 멜라닌도 분해합니다.
+임시 염색은 다릅니다. 색소가 겉의 비늘 층을 뚫지 못하고 겉에만 묻습니다.
+반전: 첫 합성 염색약은 1907년 프랑스의 외젠 슈엘러가 만든 것으로 알려져 있습니다.
+그림은 머리카락 속을 아주 크게 본 모습으로, 단순하게 그렸습니다.
+들어갈 땐 마음대로였지만 나갈 땐 아니랍니다. 분자 세계의 병 속 배 같네요. 🚢
+
+HOW HAIR DYE WORKS 🎨
+A box of hair dye always has two parts. Why do you have to mix them? 🎨
+👉 First an alkali (usually ammonia) opens up the hair's surface
+👉 Tiny colorless precursor molecules slip inside the hair
+👉 The oxidizer (usually hydrogen peroxide) links them together. The larger molecules are the ones with color
+👉 Now too big to get back out, they are trapped, so the color survives washing
+Part 1 holds the dye precursors and part 2 the oxidizer. Color only forms when they meet. The oxidizer also breaks down melanin, the hair's natural pigment.
+Temporary dyes are different: their pigments cannot get past the cuticle and only coat the surface.
+Plot twist: the first synthetic hair dye is credited to Eugène Schueller of France, in 1907.
+(Inside of one hair, hugely magnified and simplified.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 합성 영구 염색에는 세 가지 성분(염료 전구체, 짝을 이루는 커플러, 산화제)이 필요하다. 산화제는 보통 과산화수소이고 알칼리 환경은 보통 암모니아가 만든다. 암모니아는 머리카락의 틈을 열어 염료가 섬유 안으로 퍼져 들어가게 한다. 전구체는 색이 없는 형태이며, 안에서 반응해 분자량이 큰 물질이 되어 머리카락 속에 갇히고 감아도 쉽게 빠지지 않는다. 머리카락을 어둡게 하는 멜라닌 색소는 산화로 분해할 수 있다. 영구 염색약은 산화제(디벨로퍼)와 섞어야 한다. 임시 염색의 색소는 큐티클 층을 뚫지 못한다. 외젠 슈엘러는 1907년 첫 합성 염색약을 만든 사람으로 알려져 있다: Wikipedia, Hair coloring
+
+#염색약 #염색 #머리카락 #화학 #원리 #생활과학 #잡학 #hairdye #chemistry #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
