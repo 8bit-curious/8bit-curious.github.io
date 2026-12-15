@@ -1626,5 +1626,13 @@
     "caption_file": "captions/ep321.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 313,
+    "title": "오래 앉아 있으면 왜 발이 저릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep313_footasleep_v1.mp4",
+    "caption_file": "captions/ep313.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
