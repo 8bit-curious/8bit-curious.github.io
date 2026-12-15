@@ -1434,5 +1434,13 @@
     "caption_file": "captions/ep334.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 290,
+    "title": "상처에 소독약을 바르면 왜 거품이 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep290_peroxide_v1.mp4",
+    "caption_file": "captions/ep290.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

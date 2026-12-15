@@ -354,5 +354,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "290": {
+  "t": 3.6,
+  "kr": "상처에 소독약을 바르면\n왜 거품이 날까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
