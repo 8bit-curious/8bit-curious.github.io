@@ -1,0 +1,18 @@
+전깃줄에 앉은 새는 왜 감전되지 않을까요? 🐦
+🔍 전기는 차이가 있어야 흘러요
+전기는 물처럼 흐릅니다. 물이 높은 곳에서 낮은 곳으로 흐르듯, 전기도 높낮이 차이가 있어야 흐릅니다. 이 높낮이를 '전압'이라고 합니다. 양쪽 높이가 같으면 흐르지 않습니다.
+🔍 새는 줄 하나에만
+새는 줄 하나 위에만 앉아 있습니다. 두 발이 같은 줄에 있으니 두 발 사이에는 차이가 없습니다. 그래서 전기는 새 몸으로 들어가지 않고 줄을 따라 그냥 지나갑니다.
+🔍 이럴 땐 위험해요
+날개가 다른 줄에 한꺼번에 닿으면 위험합니다. 줄마다 전기의 높이가 다르기 때문입니다. 사람은 늘 땅을 딛고 서 있어서, 줄에 닿으면 전기가 몸을 지나 땅으로 흐릅니다.
+끊어져 늘어진 전깃줄은 절대 만지지 말고, 멀리 떨어져서 어른에게 알리세요.
+영상의 전기 알갱이는 보기 쉽게 그린 그림입니다.
+
+WHY DON'T BIRDS ON WIRES GET SHOCKED? 🐦
+Why don't birds on power lines get shocked? Electricity flows like water, and water only runs from a high place to a low one. Electricity is the same: it needs a difference in level, called voltage. If both sides are level, nothing flows. A bird sits on just one wire, so both of its feet are at the same level. With no difference between them, the current has no reason to enter the bird and simply keeps running along the wire. Trouble starts if a wing touches a second wire at a different level. And people stand on the ground, the lowest level of all, so touching a wire lets current run through the body to the ground. Never go near a fallen power line: stay far away and tell an adult. (Charges drawn for clarity.)
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: MIT School of Engineering, Ask an Engineer, 안내
+
+#왜그럴까 #전깃줄 #새 #전기 #생활과학 #과학상식 #birds #electricity #howitworks #잡학사전 #8bitcurious

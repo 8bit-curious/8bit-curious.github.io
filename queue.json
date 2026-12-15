@@ -1274,5 +1274,13 @@
     "caption_file": "captions/ep311.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 297,
+    "title": "전깃줄에 앉은 새는 왜 감전되지 않을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep297_birdwire_v1.mp4",
+    "caption_file": "captions/ep297.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
