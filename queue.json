@@ -1618,5 +1618,13 @@
     "caption_file": "captions/ep333.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 321,
+    "title": "자고 일어나면 왜 눈곱이 낄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep321_eyecrust_v1.mp4",
+    "caption_file": "captions/ep321.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
