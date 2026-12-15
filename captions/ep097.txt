@@ -1,30 +1,18 @@
-자판은 왜 ABC 순서가 아닐까요? ⌨️
-1) 순서: 1870년대 크리스토퍼 숄스가 만든 첫 타자기는 글자가 알파벳 순서로 두 줄에 놓여 있었습니다.
-2) 엉킴: 글자를 찍는 막대들이 서로 부딪쳐 엉켰고, 그래서 배열을 바꿨다는 이야기가 널리 알려져 있습니다. 다만 이 설명은 확실하지 않다는 지적도 있습니다.
-3) 섞기: 분명한 것은 숄스가 여러 해 동안 글쇠 위치를 계속 옮겼다는 점입니다.
-4) 표준: 1878년 레밍턴 2호 타자기가 널리 팔리면서 이 배열이 굳어졌습니다.
-흔한 오해와 달리 일부러 느리게 치도록 만든 것은 아닙니다. 모스 부호를 받아 적던 전신 기사들의 의견을 반영하다 지금 모양이 됐다는 주장도 있습니다. 이름은 윗줄 첫 여섯 글자 Q, W, E, R, T, Y에서 왔습니다.
-약 150년이 지난 지금도 진짜 이유는 논쟁 중입니다.
-영상은 초기 타자기를 단순하게 그린 것입니다.
+키보드 자판은 왜 ABC 순서가 아닐까요? ⌨️
+🔍 150년 전의 타자기
+약 150년 전에는 타자기라는 기계로 글을 썼습니다. 처음 만든 타자기는 글자가 ABC 순서였습니다. 글자를 누르면 쇠막대가 튀어나와 종이를 때리는 방식이었습니다.
+🔍 글자 자리를 옮겼어요
+빨리 치면 막대끼리 서로 부딪쳐 엉켰다는 이야기가 널리 전해집니다(확실하지 않다는 지적도 있습니다). 타자기를 만든 숄스는 여러 해 동안 글자 자리를 이리저리 옮겼고, 그렇게 나온 것이 지금의 배열입니다. 윗줄 여섯 글자를 따서 '쿼티(QWERTY)'라고 부릅니다. 일부러 느리게 치도록 만들었다는 말은 오해입니다.
+🔍 그래도 그대로
+이 타자기가 많이 팔리면서 모두가 이 배열에 익숙해졌습니다. 지금 컴퓨터에는 엉킬 막대가 없지만, 다들 손에 익어서 그대로 씁니다. 휴대폰 자판도 같은 배열입니다.
+영상의 타자기는 단순하게 그린 그림입니다.
 지금 쓰는 자판 배열은 약 150년 전 타자기에서 왔어요. 기계는 사라졌는데 배열만 살아남았죠. ⌨️
 
-WHY KEYBOARDS ARE QWERTY ⌨️
-Why aren't keyboards in ABC order? ⌨️
-👉 Christopher Sholes' first typewriter in the 1870s had two rows of letters in alphabetical order
-👉 The popular story says the typebars kept clashing, so the layout was changed. That explanation is widely repeated but possibly wrong
-👉 What's certain: Sholes kept moving keys around for years
-👉 The 1878 Remington No. 2 sold widely and locked the layout in
-Contrary to popular belief, it wasn't designed to slow typists down. Another theory says feedback from Morse telegraph operators shaped it. The name is just the first six keys of the top row.
-Plot twist: about 150 years later, the real reason is still debated.
-(Early typewriter, simplified.)
+WHY AREN'T KEYBOARDS IN ABC ORDER? ⌨️
+Why isn't the keyboard in ABC order? About 150 years ago, people wrote with typewriters. The very first model had its letters in alphabetical order. Pressing a key swung a metal bar up to strike the paper, and the popular story is that fast typing made neighboring bars collide and jam (historians aren't sure that's the real reason). Its inventor, Christopher Sholes, spent years moving the letters around, and the result was the layout we still use, named QWERTY after the first six keys of the top row. Contrary to the myth, it wasn't designed to slow typists down. The machine sold well from 1874, spread widely by 1878, and everyone learned it. Computers have no bars to jam, but the habit stuck, even on your phone. (Typewriter simplified.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (QWERTY), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• QWERTY는 1870년대 초 크리스토퍼 레이섬 숄스가 고안했다. 첫 모델은 글자를 알파벳 순서로 두 줄에 늘어놓은 피아노식 자판이었고, 숄스는 이후 여러 해에 걸쳐 글쇠를 옮겼다. 레밍턴이 1874년부터 판매했고 1878년 레밍턴 2호로 널리 퍼졌다. 글쇠 막대(타이프바)의 충돌을 줄이려 했다는 설명은 널리 알려졌지만 지어낸 것이거나 틀렸을 수도 있다고 한다. 통념과 달리 타자를 느리게 하려고 설계된 것은 아니다. 미국 모스 전신 기사들의 의견에서 배열이 발전했다는 주장도 있다. 이름은 글자 윗줄의 첫 여섯 글쇠에서 왔다: Wikipedia, QWERTY
-
-#쿼티 #자판 #타자기 #역사 #잡학 #키보드 #qwerty #keyboard #typewriter #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #키보드 #자판 #타자기 #생활과학 #상식 #qwerty #keyboard #howitworks #잡학사전 #8bitcurious
