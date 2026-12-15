@@ -1682,5 +1682,13 @@
     "caption_file": "captions/ep169.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 322,
+    "title": "배꼽은 왜 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep322_navel_v1.mp4",
+    "caption_file": "captions/ep322.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
