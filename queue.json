@@ -1794,5 +1794,13 @@
     "caption_file": "captions/ep347.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 178,
+    "title": "길에 떨어진 은행은 왜 냄새가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep178_ginkgo_v1.mp4",
+    "caption_file": "captions/ep178.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
