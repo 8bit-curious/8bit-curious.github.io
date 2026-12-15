@@ -1,0 +1,30 @@
+공기청정기 속 헤파 필터는 틈보다 작은 먼지를 어떻게 잡을까요? 🌬️
+1) 섬유: 헤파 필터는 구멍 크기로 거르는 체가 아닙니다. 가는 섬유가 마구 엉킨 뭉치이고, 섬유 사이 틈은 먼지보다 훨씬 넓습니다.
+2) 충돌: 큰 먼지는 무겁습니다. 바람이 섬유를 피해 휘어도 따라가지 못하고 직진하다 섬유에 부딪힙니다.
+3) 스침: 중간 크기 먼지는 바람을 잘 따라가지만, 섬유 옆을 지나다 몸이 닿아 붙습니다.
+4) 확산: 아주 작은 먼지는 공기 분자에 이리저리 치여 갈팡질팡 움직입니다. 그러다 섬유에 닿아 붙습니다.
+그래서 가장 잡기 어려운 것은 그 중간인 0.2~0.3마이크로미터쯤의 먼지입니다. 헤파 등급은 바로 이 0.3마이크로미터 먼지를 99.97% 이상(미국 기준) 잡아야 받습니다. 1만 개 중 3개만 지나가는 셈입니다. 이보다 크거나 작은 먼지는 대체로 더 잘 잡힙니다.
+반전: 냄새를 내는 기체 분자는 헤파 필터를 그대로 지나갑니다. 그래서 공기청정기에는 숯(활성탄) 필터가 함께 들어갑니다.
+그림의 먼지와 섬유는 실제보다 훨씬 크게 그렸습니다.
+작다고 방심한 먼지가 제일 먼저 잡히는 셈이니, 필터 세계도 만만치 않네요. 😄
+
+HOW HEPA FILTERS WORK 🌬️
+How does a HEPA filter catch dust smaller than its gaps? 🌬️
+👉 It's not a sieve. It's a tangled mat of fine fibers, and the gaps are much wider than the dust
+👉 Big particles are heavy: when the air bends around a fiber, they keep going straight and slam into it
+👉 Mid-sized particles follow the air, but brush against a fiber on the way past and stick
+👉 Tiny particles get knocked around by air molecules, zigzag, and bump into a fiber
+So the hardest size to catch is in between, around 0.2–0.3 microns. To be called HEPA, a filter must stop at least 99.97% of 0.3-micron particles (US standard). That's 3 in 10,000 getting through. Bigger or smaller ones are generally caught even better.
+Plot twist: smelly gas molecules pass right through HEPA. That's why purifiers add an activated carbon filter.
+(Dust and fibers drawn much larger than real.)
+
+Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
+Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
+🔎 Search every curious fact 👉 link in bio
+
+Sources
+• 헤파 필터는 0.3㎛ 입자를 미국 기준 99.97% 이상(유럽·ISO 기준 99.95% 이상) 걸러야 한다. 필터는 지름 약 0.5~2.0㎛의 섬유가 무작위로 엉킨 매트이고, 섬유 사이 틈은 대체로 0.3㎛보다 훨씬 크다. 체와 달리 확산(약 0.1㎛ 아래에서 우세, 브라운 운동), 차단(공기 흐름을 따라가다 섬유에 닿음), 관성 충돌(약 0.4㎛ 위, 휘는 흐름을 따라가지 못함)로 입자를 잡는다. 가장 잘 빠져나가는 크기는 약 0.21㎛이고, 0.3㎛보다 크거나 작으면 대체로 효율이 올라간다. 헤파 필터는 기체와 냄새 분자를 없애지 못해 활성탄 등이 필요하다: Wikipedia, HEPA
+
+#공기청정기 #헤파필터 #미세먼지 #필터 #생활과학 #잡학 #HEPA #airpurifier #dust #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
