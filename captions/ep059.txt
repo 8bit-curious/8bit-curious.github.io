@@ -1,30 +1,19 @@
-문고리를 잡으면 왜 찌릿할까요? ⚡
-1) 걷기: 걸을 때 신발과 바닥이 닿았다 떨어지면서 전자가 옮겨 옵니다.
-2) 쌓임: 건조한 날(습도 15%)에는 비닐 바닥을 6m만 걸어도 몸에 최대 12,000V가 쌓일 수 있습니다.
-3) 접근: 쌓인 전하는 빠져나갈 길을 기다립니다.
-4) 찌릿: 금속 문고리에 닿는 순간 전하가 한꺼번에 빠져나가며 번쩍합니다. 이 방전은 100만분의 1초도 걸리지 않습니다.
-전압은 높지만 에너지가 아주 작아서 따끔하고 끝납니다. 그리고 3,000V보다 낮으면 사람은 느끼지도 못합니다.
-습도 80%에서는 같은 거리를 걸어도 약 1,500V밖에 쌓이지 않습니다. 건조할수록 더 찌릿한 이유입니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+겨울에 문고리를 잡으면 왜 찌릿할까요? ⚡
+🔍 걸을 때마다 쌓여요
+걸을 때마다 신발과 바닥이 스치고, 스칠 때마다 아주 작은 전기 알갱이(전자)가 몸으로 옮겨 옵니다. 갈 곳이 없는 전기는 몸에 차곡차곡 쌓입니다. 고여 있는 전기라서 '정전기'라고 부릅니다.
+🔍 쇠를 만나면
+쇠는 전기가 잘 지나가는 길입니다. 손이 쇠 문고리에 가까워지는 순간, 쌓였던 전기가 한꺼번에 건너뜁니다. 이것이 '찌릿'이고, 아주 작은 번개인 셈입니다. 100만분의 1초 만에 끝납니다.
+🔍 여름엔 왜 괜찮을까
+여름 공기에는 물기가 많아서 전기가 쌓이기 전에 조금씩 빠져나갑니다. 겨울 공기는 바싹 말라서 전기가 빠져나가지 못합니다.
+비닐 바닥을 6m 걸었을 때, 마른 날에는 축축한 날보다 전기가 8배 많이 쌓였다고 합니다.
+영상의 전기 알갱이는 보기 쉽게 크게 그린 것입니다.
 겨울에 문고리가 무서운 건 공기가 건조해서예요. 습한 여름엔 쌓인 전기가 공기 중으로 슬쩍 빠져나가거든요. ⚡
 
-WHY DOORKNOBS ZAP YOU ⚡
-Why does a doorknob zap you? ⚡
-👉 Every step, your shoes touch and leave the floor, and electrons transfer over
-👉 On a dry day (15% humidity), just 6 m of walking on a vinyl floor can build up to 12,000 volts on your body
-👉 That charge sits there, waiting for a way out
-👉 Touch a metal doorknob and it all jumps at once. The spark is over in less than a millionth of a second
-The voltage is high but the energy is tiny, so it only stings. Below about 3,000 V you would not even feel it.
-At 80% humidity the same walk builds only about 1,500 V. That is why dry days zap harder 🤯
-(Speed labels assume the scene takes half a second.)
+WHY DO DOORKNOBS ZAP IN WINTER? ⚡
+Why do doorknobs zap you in winter? Every step you take, your shoes rub the floor, and each rub moves tiny charges (electrons) onto your body. With nowhere to go, they pile up: that's static electricity. Metal is an easy road for charge, so the moment your hand gets close to a metal doorknob, everything you've collected jumps across at once. That jump is the zap, a tiny bolt of lightning that's over in under a millionth of a second. In summer the air is damp, and moist air lets the charge leak away before it builds. Winter air is dry, so it stays on you. Walking 6 m across a vinyl floor builds about 8 times more voltage on a dry day than on a humid one. (Charges drawn oversized.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Static electricity), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 두 물질이 닿으면 전자가 한쪽에서 다른 쪽으로 옮겨 갈 수 있다. 비닐 바닥 위를 6m(20피트) 걸으면 상대습도 15%에서는 최대 12kV, 80%에서는 약 1.5kV가 쌓인다. 3,000V 아래의 전위는 보통 사람이 느끼지 못한다. 정전기 충격은 쌓인 전하가 주변으로 흘러 중화되는 방전이며, 사람 몸의 방전 에너지는 밀리줄 수준이고 100만분의 1초 안에 끝난다: Wikipedia, Static electricity
-
-#정전기 #찌릿 #겨울 #생활과학 #과학상식 #staticelectricity #sciencefacts #physics #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #정전기 #겨울 #생활과학 #과학상식 #staticelectricity #winter #howitworks #잡학사전 #8bitcurious
