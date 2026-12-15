@@ -1314,5 +1314,13 @@
     "caption_file": "captions/ep344.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 303,
+    "title": "바나나는 왜 휘었을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep303_banana_v1.mp4",
+    "caption_file": "captions/ep303.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
