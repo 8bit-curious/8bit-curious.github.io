@@ -1394,5 +1394,13 @@
     "caption_file": "captions/ep282.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 293,
+    "title": "비행기는 왜 거의 다 하얀색일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep293_whiteplane_v1.mp4",
+    "caption_file": "captions/ep293.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
