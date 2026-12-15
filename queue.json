@@ -1706,5 +1706,13 @@
     "caption_file": "captions/ep161.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 273,
+    "title": "비행기에서 과자 봉지는 왜 빵빵해질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep273_chipbag_v1.mp4",
+    "caption_file": "captions/ep273.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
