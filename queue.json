@@ -1143,5 +1143,13 @@
     "caption_file": "captions/ep105.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 106,
+    "title": "수돗물 염소의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep106_chlorine_v1.mp4",
+    "caption_file": "captions/ep106.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
