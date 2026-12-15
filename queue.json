@@ -1802,5 +1802,13 @@
     "caption_file": "captions/ep178.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 325,
+    "title": "상한 음식은 냄새로 어떻게 알까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep325_spoiled_v1.mp4",
+    "caption_file": "captions/ep325.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
