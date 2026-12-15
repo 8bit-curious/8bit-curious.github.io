@@ -263,5 +263,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 270
+ },
+ "80": {
+  "t": 1.2,
+  "kr": "카멜레온은 어떻게\n몸 색깔을 바꿀까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
