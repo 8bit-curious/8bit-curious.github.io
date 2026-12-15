@@ -457,6 +457,7 @@
   "t": 3.6,
   "kr": "아침에 키를 재면\n왜 더 클까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 305
  }
 }
