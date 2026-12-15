@@ -1522,5 +1522,13 @@
     "caption_file": "captions/ep285.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 346,
+    "title": "토마토는 익으면 왜 빨개질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep346_tomato_v1.mp4",
+    "caption_file": "captions/ep346.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
