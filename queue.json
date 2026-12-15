@@ -1378,5 +1378,13 @@
     "caption_file": "captions/ep317.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 309,
+    "title": "매운 걸 먹으면 왜 땀이 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep309_spicy_v1.mp4",
+    "caption_file": "captions/ep309.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
