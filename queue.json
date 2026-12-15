@@ -1746,5 +1746,13 @@
     "caption_file": "captions/ep142.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 336,
+    "title": "설탕은 왜 뜨거운 물에 더 잘 녹을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep336_sugar_v1.mp4",
+    "caption_file": "captions/ep336.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
