@@ -282,6 +282,7 @@
   "t": 3.4,
   "kr": "얼음 위는\n왜 미끄러울까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 200
  }
 }
