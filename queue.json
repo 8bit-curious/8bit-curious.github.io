@@ -1634,5 +1634,13 @@
     "caption_file": "captions/ep313.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 182,
+    "title": "단 걸 먹으면 왜 이가 썩을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep182_cavity_v1.mp4",
+    "caption_file": "captions/ep182.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
