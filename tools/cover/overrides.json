@@ -27,6 +27,7 @@
   "t": 2.3,
   "kr": "고구마를 먹으면\n왜 방귀가 나올까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 150
  }
 }
