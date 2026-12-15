@@ -310,6 +310,7 @@
   "t": 3.4,
   "kr": "비행기는 왜\n거의 다 하얄까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 300
  }
 }
