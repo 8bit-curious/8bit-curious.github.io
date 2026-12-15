@@ -1,32 +1,18 @@
-100만 원을 30년 동안 그대로 두면 얼마가 될까요? 💰
-(가정: 연 10%, 1년에 한 번 이자, 세금 제외. 원리를 보여 주기 위한 예시이며 실제 금리는 다릅니다.)
-1) 원금: 100만 원에서 시작합니다.
-2) 이자: 1년 뒤 이자 10만 원이 붙어 110만 원이 됩니다.
-3) 다시: 다음 해에는 110만 원 전체에 이자가 붙어 121만 원이 됩니다. 이자에도 이자가 붙는 것이 복리입니다.
-4) 가속: 해마다 늘어나는 폭이 커져 30년 뒤에는 1,745만 원, 원금의 약 17배가 됩니다.
-이자를 매년 빼서 쓰면(단리) 30년 뒤 400만 원입니다. 그리고 앞 20년 동안 573만 원이 늘지만 마지막 10년 동안에는 1,072만 원이 늡니다.
-72를 이율(%)로 나누면 2배가 되는 햇수가 대략 나옵니다. 연 10%라면 약 7년입니다.
-투자 권유가 아니라 계산 원리를 설명하는 영상입니다.
+세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까요? 💰
+🔍 은행이 주는 덤
+은행은 돈을 맡기면 덤(이자)을 얹어 줍니다. 1년에 100원당 5원을 준다면 1년 뒤에는 105만 원입니다.
+🔍 덤에도 덤이
+덤을 해마다 꺼내 쓰면 해마다 5만 원씩입니다. 그런데 안 꺼내면 다음 해에는 105만 원에 덤이 붙습니다. 덤에도 덤이 붙는 것, 이걸 '복리'라고 합니다. 눈덩이가 커질수록 눈이 더 많이 붙는 것과 같습니다.
+🔍 30년 뒤
+10년 뒤 약 163만 원, 20년 뒤 약 265만 원, 30년 뒤 약 432만 원이 됩니다. 덤을 꺼내 썼다면 250만 원이니, 그냥 둔 것만으로 182만 원이 더 많습니다.
+이자율 5%는 계산을 위한 예시이고, 실제 이자율과 세금은 다릅니다.
 아인슈타인이 복리를 '세계 8대 불가사의'라 했다는 말이 유명하지만, 실제로 그가 말했다는 증거는 없어요. 😄
 
-HOW COMPOUNDING WORKS 💰
-What happens to $1,000 left alone for 30 years? 💰
-(Assumption: 10% a year, compounded yearly, no taxes. An example to show the math, not a real rate.)
-👉 Start with 100
-👉 Year 1 adds 10, so you have 110
-👉 Year 2 adds 10% of 110, so 121. Interest earning interest is compounding
-👉 The yearly gain keeps growing: after 30 years it's 1,745, about 17 times the start
-Take the interest out every year and you end at just 400. And the last 10 years add more (1,072) than the first 20 (573).
-Plot twist: divide 72 by the rate and you get roughly the years to double. At 10% that's about 7 years.
-(Educational math, not investment advice.)
+100 FOR 30 YEARS: HOW MUCH? 💰
+Put 100 in a bank at 5% a year and forget it for 30 years. How much is there? After one year, 105. If you spend the interest each year, you only ever earn 5 a year, for 250 in total. But if you leave it, next year's interest is paid on 105, then on more, and so on: interest on interest, called compound interest. It grows like a snowball: about 163 after 10 years, 265 after 20, and 432 after 30. That is 182 more than spending the interest. The 5% rate is just an example; real rates and taxes differ.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Compound interest), 계산(코드에서 검증), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 72의 법칙은 투자금이 2배가 되는 데 걸리는 기간을 어림하는 방법으로, 72를 기간당 이율(%)로 나누면 2배가 되는 데 필요한 기간 수가 대략 나온다. 지수 성장에 적용되므로 단리가 아니라 복리 계산에 쓰인다: Wikipedia, Rule of 72
-
-#복리 #이자 #72의법칙 #돈의원리 #경제상식 #수학 #compoundinterest #ruleof72 #money #mathfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #세뱃돈 #저금 #이자 #복리 #경제상식 #생활수학 #savings #compoundinterest #howitworks #잡학사전 #8bitcurious
