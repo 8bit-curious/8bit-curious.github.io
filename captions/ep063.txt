@@ -1,30 +1,19 @@
-무지개는 어떻게 생길까요? 🌈
-1) 꺾임: 햇빛이 공중의 물방울에 들어가면서 꺾입니다.
-2) 반사: 물방울 뒷벽에 부딪혀 되돌아옵니다.
-3) 분리: 물방울을 나오면서 한 번 더 꺾이는데, 색마다 꺾이는 정도가 달라 색이 갈라집니다.
-4) 색띠: 빨강은 약 42.5도, 파랑은 약 40.6도 방향으로 나옵니다. 그래서 빨강이 바깥쪽, 파랑이 안쪽에 보입니다.
-무지개는 언제나 해 반대편 하늘에 뜹니다. 쌍무지개는 빛이 방울 안에서 두 번 반사한 것이라 색 순서가 거꾸로입니다.
-그리고 사실 무지개는 둥근 원입니다. 땅에서는 위쪽 반만 보일 뿐이고, 비행기처럼 높은 곳에서는 원 전체가 보이기도 합니다.
-영상은 물방울 하나를 확대해 그렸고 각도는 알아보기 쉽게 과장했습니다.
+무지개는 왜 항상 둥글까요? 🌈
+🔍 햇빛과 물방울
+하얗게 보이는 햇빛에는 여러 색이 섞여 있습니다. 비가 그친 하늘에는 작은 물방울이 아주 많이 떠 있습니다. 햇빛은 물방울에 들어가 뒷벽에 튕겨 다시 나오는데, 이때 색마다 조금씩 다르게 꺾여서(굴절) 색이 갈라집니다.
+🔍 정해진 기울기
+색은 아무 데로나 가지 않고 딱 정해진 기울기로만 나옵니다. 빨강은 약 42도입니다. 그래서 해를 등지고 서면, 그 기울기에 있는 물방울만 내 눈으로 색을 보냅니다.
+🔍 그래서 동그라미
+그 기울기인 자리는 위에도, 왼쪽에도, 오른쪽에도 있습니다. 모두 이으면 동그라미가 됩니다. 컴퍼스로 원을 그리는 것과 같습니다.
+아래쪽 반은 땅에 가려서 다리 모양으로 보입니다. 비행기처럼 높은 곳에서는 동그란 무지개를 볼 수 있습니다. 그리고 옆 친구는 나와 조금 다른 무지개를 보고 있습니다.
+영상의 물방울과 빛의 길은 보기 쉽게 과장한 그림입니다.
 무지개는 사실 동그란 원이에요. 땅이 아래쪽을 가려 반원으로 보일 뿐, 비행기에서는 둥근 무지개를 보기도 하죠. 🌈
 
-HOW RAINBOWS FORM 🌈
-How does a rainbow actually form? 🌈
-👉 Sunlight bends as it enters a raindrop
-👉 It bounces off the back wall of the drop
-👉 It bends again on the way out, and each color bends by a slightly different amount
-👉 Red leaves at about 42.5 degrees and blue at about 40.6, so red ends up on the outside
-A rainbow always shows up opposite the sun. A double rainbow is light that bounced twice, which is why its colors are flipped.
-Plot twist: every rainbow is really a full circle. From the ground you just see the top half. From a plane you can catch the whole ring.
-(One droplet, magnified. Angles exaggerated.)
+WHY ARE RAINBOWS ALWAYS ROUND? 🌈
+Why are rainbows always round? Sunlight looks white, but it's many colors mixed together. After rain, countless tiny drops hang in the air. Light enters a drop, bounces off the back, and comes out again, and each color bends a little differently, so the colors split. They don't leave in every direction, though: they come out at one set angle, about 42 degrees for red. So when you stand with the sun behind you, only the drops sitting at that angle send color to your eyes. That angle exists above you, to the left and to the right, and joining all those spots draws a circle, like a compass. The ground hides the bottom half, which is why we see an arch. From a plane you can see the whole circle. And the person next to you is seeing a slightly different rainbow. (Drops and light paths exaggerated.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Rainbow), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 1차 무지개는 빛이 물방울에 들어갈 때 굴절하고, 방울 뒤쪽 안에서 반사한 뒤, 나올 때 다시 굴절해 생긴다. 빨간빛의 각도는 42.5도, 파란빛은 40.6도이며, 이 때문에 파랑은 호의 안쪽, 빨강은 바깥쪽에 보인다. 햇빛이 만든 무지개는 언제나 해 정반대 하늘에 나타난다. 이론상 모든 무지개는 원이지만 땅에서는 보통 위쪽 절반만 보이고, 비행기나 높은 곳에서는 원 전체를 볼 수 있다. 2차 무지개는 방울 안에서 두 번 반사해 생기며 약 50~53도에 나타나고 색 순서가 반대다: Wikipedia, Rainbow
-
-#무지개 #빛 #굴절 #물방울 #날씨 #과학상식 #rainbow #refraction #optics #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#왜그럴까 #무지개 #비 #하늘 #생활과학 #과학상식 #rainbow #howitworks #잡학사전 #8bitcurious
