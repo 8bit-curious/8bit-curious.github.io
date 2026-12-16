@@ -87,5 +87,17 @@
       "id": "18053804366827529",
       "kind": "video"
     }
+  },
+  "64": {
+    "title": "하늘은 왜 파랗고 노을은 왜 붉을까?",
+    "permalink": "https://www.instagram.com/reel/DhAmShHMZvv/",
+    "date": "2026-12-16",
+    "published_at": "2026-12-16T21:26:08+09:00",
+    "story": {
+      "at": "2026-12-16T21:26:36+09:00",
+      "video_error": "Upload error 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "id": "18138959785859428",
+      "kind": "image"
+    }
   }
 }
