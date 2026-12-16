@@ -1,12 +1,14 @@
 name: Publish reel
 
 # 정시 실행은 외부 크론(cron-job.org)이 workflow_dispatch(source=cron)로 호출한다.
-# 아래 GitHub schedule은 예비용. 어느 쪽이 먼저 돌든 slot_guard가 시간대(7·13·19시 KST)당 1편만 올린다.
+# 아래 GitHub schedule은 예비용. 어느 쪽이 먼저 돌든 slot_guard가 시간대(7·10·13·17·21시 KST)당 1편만 올린다.
 on:
   schedule:
-    - cron: "17 22 * * *"   # 07:17 KST 시작(+0~20분 지연). 하루 3회
+    - cron: "17 22 * * *"   # 07:17 KST 시작(+0~20분 지연). 하루 5회
+    - cron: "17 1 * * *"    # 10:17 KST
     - cron: "17 4 * * *"    # 13:17 KST
-    - cron: "17 10 * * *"   # 19:17 KST
+    - cron: "17 8 * * *"    # 17:17 KST
+    - cron: "17 12 * * *"   # 21:17 KST
   workflow_dispatch:
     inputs:
       dry_run:
@@ -47,12 +49,24 @@ jobs:
         if: github.event_name == 'schedule' || inputs.source == 'cron'
         run: python3 -I .github/scripts/slot_guard.py guard
       - name: Publish next reel
+        id: pub
         if: steps.guard.outputs.skip != 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
           ONLY_NO: ${{ inputs.only_no }}
         run: python3 publish.py
+      # 방금 올린 릴스를 스토리에도 올린다. 실패해도 릴스와 기록에는 영향 없음
+      - name: Share to Story (best effort)
+        if: steps.pub.outputs.published_no != ''
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          STORY_NO: ${{ steps.pub.outputs.published_no }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 -I story.py
       - name: Save result
         if: always() && steps.guard.outputs.skip != 'true'
         run: |
