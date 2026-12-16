@@ -15,7 +15,7 @@ PUBLIC = [
     ("번호", "n"), ("분류", "c"), ("주제", "t"), ("English Title", "e"),
     ("핵심 질문", "q"), ("발행일", "d"), ("한줄 설명", "x"),
     ("Short Explanation", "xe"), ("릴스 링크", "u"),
-    ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"),
+    ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"), ("제품 버튼 문구", "pb"),
     ("연동 구분", "pk"),  # 건강기능식품 여부 판별에만 쓰고 페이지에는 넣지 않음
 ]
 
@@ -111,9 +111,12 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         hf = "건강기능식품" in it.pop("pk")
         if not it["pl"].startswith("https://") or cfg["products"] != "link":
             it["pl"] = ""
+        if not it["pl"]:
+            it["pb"] = ""
+        it["pb"] = it["pb"][:30]
         # 제품은 공개된 원리에만, 설정이 켜져 있을 때만. 건강기능식품은 공식 문구가 있어야 노출
         if cfg["products"] == "off" or not it["u"] or not it["pn"] or (hf and not it["pw"]):
-            it["pn"] = it["pw"] = it["pl"] = ""
+            it["pn"] = it["pw"] = it["pl"] = it["pb"] = ""
         if it["pn"]:
             it["hf"] = 1
             if not hf:

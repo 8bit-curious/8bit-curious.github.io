@@ -50,6 +50,7 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .card .q{margin:4px 0 0;color:var(--or)}
 .card .x{margin:0;font-size:15px}
 .card .xe{margin:0;font-size:13px;color:var(--dim)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.btns .go{margin-top:8px}.card .go.pb{background:#ff004d;color:#fff1e8}.card .go.pb .lb{display:inline-block;background:#fff1e8;color:#0b1026;font-size:11px;padding:0 5px;margin-inline-end:6px;vertical-align:1px}
 .card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
 .card.soon{background:#141c3d;border-style:dashed;border-color:#2c3a6b;box-shadow:none}
 .card.soon h2{color:#c9cde4}
@@ -190,8 +191,13 @@ function prod(i) {
   return '<div class="ad"><span class="lb">광고 · 관련 제품</span><b>' + esc(i.pn) + '</b>'
     + (i.pw ? '<p>' + esc(i.pw) + '</p>' : '')
     + (i.hf ? '<p>이 제품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>' : '')
-    + (i.pl ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기 · Product info</a>' : '')
+    + (i.pl && !i.pb ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기 · Product info</a>' : '')
     + '</div>';
+}
+// 영상 속 표현을 살린 제품 버튼(예: 내 몸의 소방수 보러가기). 링크와 버튼 문구가 둘 다 있을 때만, 광고 표시와 함께
+function pbtn(i) {
+  if (!i.pn || !i.pl || !i.pb) return '';
+  return '<a class="go pb" href="' + esc(i.pl) + '" rel="sponsored noopener"><span class="lb">광고</span>' + esc(i.pb) + '<small>' + esc(i.pn) + '</small></a>';
 }
 function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
@@ -199,7 +205,7 @@ function card(i) {
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
-    + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기<small>Watch the 30s reel</small></a>' + prod(i) + '</article>';
+    + '<div class="btns"><a class="go" href="' + esc(i.u) + '">▶ 릴스 보기<small>Watch the reel</small></a>' + pbtn(i) + '</div>' + prod(i) + '</article>';
   return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + '</span></div>'
     + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
     + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';
