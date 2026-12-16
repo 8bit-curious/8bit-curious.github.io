@@ -116,6 +116,69 @@
     "yt_title": "변기 물은 왜 한 번에 쏟아져 내려갈까? #Shorts"
   },
   {
+    "no": 64,
+    "title": "하늘은 왜 파랗고 노을은 왜 붉을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep064_sky_v6.mp4",
+    "caption_file": "captions/ep064.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "하늘은 왜 파랗고 노을은 왜 붉을까? #Shorts"
+  },
+  {
+    "no": 2,
+    "title": "엘리베이터 줄이 끊어지면 정말 추락할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep002_elevator_v6.mp4",
+    "caption_file": "captions/ep002.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "엘리베이터 줄이 끊어지면 정말 추락할까? #Shorts"
+  },
+  {
+    "no": 54,
+    "title": "팝콘은 왜 '펑' 하고 터질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep054_popcorn_v7.mp4",
+    "caption_file": "captions/ep054.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "팝콘은 왜 '펑' 하고 터질까? #Shorts"
+  },
+  {
+    "no": 77,
+    "title": "고양이는 공중에서 어떻게 몸을 돌릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep077_cat_v7.mp4",
+    "caption_file": "captions/ep077.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "고양이는 공중에서 어떻게 몸을 돌릴까? #Shorts"
+  },
+  {
+    "no": 88,
+    "title": "손가락을 꺾으면 왜 '뚝' 소리가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep088_knuckle_v8.mp4",
+    "caption_file": "captions/ep088.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "손가락을 꺾으면 왜 '뚝' 소리가 날까? #Shorts"
+  },
+  {
+    "no": 44,
+    "title": "수백 톤짜리 비행기는 어떻게 하늘에 뜰까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep044_wing_v6.mp4",
+    "caption_file": "captions/ep044.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "수백 톤짜리 비행기는 어떻게 하늘에 뜰까? #Shorts"
+  },
+  {
+    "no": 56,
+    "title": "콜라는 흔들면 왜 넘칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep056_soda_v7.mp4",
+    "caption_file": "captions/ep056.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "콜라는 흔들면 왜 넘칠까? #Shorts"
+  },
+  {
     "no": 6,
     "title": "카메라 셔터",
     "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v8.mp4",
@@ -184,14 +247,6 @@
     "title": "전자레인지",
     "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v9.mp4",
     "caption_file": "captions/ep049.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 88,
-    "title": "손가락 관절 소리",
-    "video_url": "https://8bit-curious.github.io/videos/ep088_knuckle_v8.mp4",
-    "caption_file": "captions/ep088.txt",
     "approved": false,
     "detail": 4
   },
@@ -276,28 +331,12 @@
     "detail": 4
   },
   {
-    "no": 54,
-    "title": "팝콘",
-    "video_url": "https://8bit-curious.github.io/videos/ep054_popcorn_v7.mp4",
-    "caption_file": "captions/ep054.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
     "no": 153,
     "title": "긴장과 심장",
     "video_url": "https://8bit-curious.github.io/videos/ep153_nervous_v7.mp4",
     "caption_file": "captions/ep153.txt",
     "approved": false,
     "detail": 5
-  },
-  {
-    "no": 56,
-    "title": "탄산음료",
-    "video_url": "https://8bit-curious.github.io/videos/ep056_soda_v7.mp4",
-    "caption_file": "captions/ep056.txt",
-    "approved": false,
-    "detail": 4
   },
   {
     "no": 59,
@@ -322,14 +361,6 @@
     "caption_file": "captions/ep201.txt",
     "approved": false,
     "detail": 5
-  },
-  {
-    "no": 77,
-    "title": "고양이 착지",
-    "video_url": "https://8bit-curious.github.io/videos/ep077_cat_v7.mp4",
-    "caption_file": "captions/ep077.txt",
-    "approved": false,
-    "detail": 4
   },
   {
     "no": 76,
@@ -520,14 +551,6 @@
     "title": "호루라기",
     "video_url": "https://8bit-curious.github.io/videos/ep230_whistle_v5.mp4",
     "caption_file": "captions/ep230.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 2,
-    "title": "엘리베이터",
-    "video_url": "https://8bit-curious.github.io/videos/ep002_elevator_v6.mp4",
-    "caption_file": "captions/ep002.txt",
     "approved": false,
     "detail": 4
   },
@@ -772,14 +795,6 @@
     "detail": 4
   },
   {
-    "no": 44,
-    "title": "비행기 날개",
-    "video_url": "https://8bit-curious.github.io/videos/ep044_wing_v6.mp4",
-    "caption_file": "captions/ep044.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
     "no": 132,
     "title": "식이섬유",
     "video_url": "https://8bit-curious.github.io/videos/ep132_fiber_v6.mp4",
@@ -880,14 +895,6 @@
     "title": "무지개",
     "video_url": "https://8bit-curious.github.io/videos/ep063_rainbow_v6.mp4",
     "caption_file": "captions/ep063.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 64,
-    "title": "파란 하늘",
-    "video_url": "https://8bit-curious.github.io/videos/ep064_sky_v6.mp4",
-    "caption_file": "captions/ep064.txt",
     "approved": false,
     "detail": 4
   },
