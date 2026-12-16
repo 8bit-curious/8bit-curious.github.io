@@ -114,6 +114,9 @@ def main():
                                "published_at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
     json.dump(posted, open("posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("Published:", link)
+    if os.environ.get("GITHUB_OUTPUT"):  # story.py posts the same reel to the Story next
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"published_no={item['no']}\n")
 
 
 if __name__ == "__main__":
