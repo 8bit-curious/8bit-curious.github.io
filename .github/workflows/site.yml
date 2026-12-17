@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths: ["site/**", "posted.json", "queue.json", "videos/**", "covers/**", ".github/workflows/site.yml"]
   workflow_run:
-    workflows: ["Publish reel"]
+    workflows: ["Publish reel", "Make story cards"]
     types: [completed]
   workflow_dispatch:
 permissions:
