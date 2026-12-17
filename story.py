@@ -86,6 +86,19 @@ def fit_video(src, dst):
     return dst, duration(dst)
 
 
+def hosted_story(item):
+    """Pre-made card version (tools/story/make_story.py, story-prep.yml) served by Pages."""
+    url = f"{SITE}/videos/stories/ep{int(item['no']):03d}.mp4"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            if r.status != 200:
+                raise Fail(f"Story card not on Pages yet: {r.status}")
+    except urllib.error.URLError as e:
+        raise Fail(f"Story card not on Pages yet: {e}")
+    cid = call("POST", f"{IG_USER_ID}/media", {"media_type": "STORIES", "video_url": url})["id"]
+    return wait_and_publish(cid)
+
+
 def video_story(item):
     tmp = tempfile.mkdtemp()
     src = os.path.join(tmp, "reel.mp4")
@@ -127,10 +140,17 @@ def main():
         return
     result = {"at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
     try:
-        result.update(id=video_story(item), kind="video")
+        result.update(id=hosted_story(item), kind="card")
     except Exception as e:
-        print(f"Video story failed: {e}\nTrying the cover image as a story.")
-        result["video_error"] = str(e)[:300]
+        print(f"Card story failed: {e}\nTrying a direct video upload.")
+        result["card_error"] = str(e)[:300]
+    if "id" not in result:
+        try:
+            result.update(id=video_story(item), kind="video")
+        except Exception as e:
+            print(f"Video story failed: {e}\nTrying the cover image as a story.")
+            result["video_error"] = str(e)[:300]
+    if "id" not in result:
         try:
             result.update(id=image_story(item), kind="image")
         except Exception as e2:
