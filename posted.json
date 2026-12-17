@@ -111,5 +111,17 @@
       "id": "18094064216259476",
       "kind": "image"
     }
+  },
+  "54": {
+    "title": "팝콘은 왜 '펑' 하고 터질까?",
+    "permalink": "https://www.instagram.com/reel/DhB_ncst7OE/",
+    "date": "2026-12-17",
+    "published_at": "2026-12-17T10:27:01+09:00",
+    "story": {
+      "at": "2026-12-17T10:27:14+09:00",
+      "video_error": "Upload error 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "id": "17898807567435009",
+      "kind": "image"
+    }
   }
 }
