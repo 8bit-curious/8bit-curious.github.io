@@ -67,6 +67,15 @@ jobs:
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           python3 -I story.py
+      # 방금 올린 릴스에 채널 첫 댓글(팔로우 안내)을 단다. 실패해도 릴스와 기록에는 영향 없음
+      - name: First comment (best effort)
+        if: steps.pub.outputs.published_no != ''
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          COMMENT_NO: ${{ steps.pub.outputs.published_no }}
+        run: python3 -I comment.py
       - name: Save result
         if: always() && steps.guard.outputs.skip != 'true'
         run: |
