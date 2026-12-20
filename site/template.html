@@ -258,9 +258,43 @@ function parseCsv(t) {
 showReqs(DATA.reqs || []);
 // 시트에서 '공개·제작 예정'으로 고른 신청만 모은 탭(웹 게시 CSV)을 바로 읽어 최신으로 바꾼다
 if (CFG.req_csv) fetch(CFG.req_csv, {cache: 'no-store'}).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
-  const rows = parseCsv(t).slice(1);
+  const all = parseCsv(t), rows = all.slice(1);
   showReqs(rows.map(r => ({q: r[0], s: r[1]})));
+  applySlots(all);
 }).catch(() => {});
+// 편별 제품 구좌: 검수 탭에서 '구좌 여부'를 체크한 편만 같은 공개 탭(slot_* 열)에 모인다.
+// 체크하면 켜지고 풀면 꺼진다(구글 웹 게시 반영까지 몇 분). 광고주·기간의 날짜가 지나면 저절로 꺼진다.
+function slotOpen(period) {
+  // '암웨이 2026-12-20~2027-01-31', '~2027-01-31', '2026-12-20~', 날짜 하나(=종료일), 비어 있으면 늘 켜짐
+  const D = /(\d{4})[-./](\d{1,2})[-./](\d{1,2})/;
+  const iso = x => { const m = String(x || '').match(D); return m ? m[1] + '-' + m[2].padStart(2, '0') + '-' + m[3].padStart(2, '0') : ''; };
+  const p = String(period || ''), today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const [start, end] = p.includes('~') ? p.split('~').map(iso) : ['', iso(p)];
+  if (p.includes('~') && !start && !end) return false;  // '~'를 썼는데 날짜를 못 읽으면 끈다
+  return (!start || start <= today) && (!end || today <= end);
+}
+function applySlots(all) {
+  const h = (all[0] || []).map(x => String(x).trim()), col = k => h.indexOf('slot_' + k);
+  const [cn, cu, cp, cw, ck, cd] = ['no', 'url', 'pn', 'pw', 'kind', 'period'].map(col);
+  if (cn < 0 || cu < 0) return;
+  const byNo = {};
+  all.slice(1).forEach(r => {
+    const no = String(r[cn] || '').trim(), url = String(r[cu] || '').trim();
+    if (!no || !/^https:\/\//.test(url)) return;
+    const pn = cp < 0 ? '' : String(r[cp] || '').trim(), pw = cw < 0 ? '' : String(r[cw] || '').trim();
+    const hf = ck >= 0 && String(r[ck] || '').includes('건강기능식품');
+    if (hf && !(pn && pw)) return;  // 건강기능식품은 제품명·공식 문구가 있어야 노출
+    if (cd >= 0 && !slotOpen(r[cd])) return;
+    byNo[no] = {pl: url, pn, pw: pn ? pw : '', hf: hf ? 1 : 0};
+  });
+  let changed = false;
+  items.forEach(i => {
+    const s = i.u ? byNo[i.n] : null;
+    if (!s && !i.pl && !i.pn) return;
+    i.pl = s ? s.pl : ''; i.pn = s ? s.pn : ''; i.pw = s ? s.pw : ''; i.hf = s ? s.hf : 0; changed = true;
+  });
+  if (changed) filter();
+}
 const askf = document.getElementById('askf');
 if (CFG.form_action && CFG.form_entry) {
   askf.hidden = false;

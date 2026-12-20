@@ -5,7 +5,7 @@ Reads queue.json, skips anything already in posted.json, and publishes the
 first item that is approved and whose date (KST) is today or earlier.
 The access token comes from the IG_TOKEN environment variable only.
 """
-import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import csv, datetime, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = os.environ.get("IG_API", "https://graph.facebook.com/v23.0")
 IG_USER_ID = os.environ.get("IG_USER_ID", "17841438948005940")
@@ -81,43 +81,43 @@ def build_caption(raw, limit=CAPTION_MAX):
 
 
 def slot_open(period, today):
-    """구좌 기간 'YYYY-MM-DD~YYYY-MM-DD'(한쪽은 비어도 됨) 안이면 True, 비어 있으면 늘 켜짐. site/build.py 와 같은 규칙."""
-    period = (period or "").strip()
-    if not period:
-        return True
-    if "~" not in period:
+    """'광고주·기간' 칸: '암웨이 2026-12-20~2027-01-31', '~2027-01-31', 날짜 하나(=종료일), 비면 늘 켜짐. 사이트 slotOpen 과 같은 규칙."""
+    iso = lambda x: (lambda m: f"{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}" if m else "")(re.search(r"(\d{4})[-./](\d{1,2})[-./](\d{1,2})", x or ""))
+    p = (period or "").strip()
+    start, end = (iso(x) for x in p.split("~", 1)) if "~" in p else ("", iso(p))
+    if "~" in p and not start and not end:
         return False
-    start, end = (x.strip() for x in period.split("~", 1))
     return (not start or start <= today) and (not end or today <= end)
 
 
-def slot_line(no, today, topics_path="site/topics.json", cfg_path="site/config.json"):
-    """편별 제품 구좌의 '본문 첫 줄'. 사이트에 그 편 관련 제품 버튼이 실제로 보일 때(구좌 켜기 체크·링크·기간)만 돌려준다.
-    인스타 본문엔 링크를 넣지 않는다: 주소가 들어간 줄은 버린다."""
+def slot_line(no, today, cfg_path="site/config.json"):
+    """편별 제품 구좌의 '본문 첫 줄'. 검수 탭에서 '구좌 여부'를 체크한 편만 모이는 시트 공개 탭(slot_* 열)을 읽어,
+    사이트에 그 편 관련 제품 버튼이 보일 때만 돌려준다. 인스타 본문엔 링크를 넣지 않는다: 주소가 든 줄은 버린다."""
     try:
-        cfg = json.load(open(cfg_path, encoding="utf-8"))
-        rows = json.load(open(topics_path, encoding="utf-8"))["values"]
-    except (OSError, ValueError, KeyError):
+        url = json.load(open(cfg_path, encoding="utf-8")).get("req_csv", "")
+        if not url.startswith("https://docs.google.com/spreadsheets/d/e/"):
+            return ""
+        with urllib.request.urlopen(url, timeout=30) as r:
+            rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))
+    except Exception as e:
+        print("구좌 목록을 못 읽어 본문 첫 줄 없이 올려요:", e)
         return ""
-    if cfg.get("products") != "link" or not rows:
+    if not rows:
         return ""
     head = [h.strip() for h in rows[0]]
-    col = lambda name: next((i for i, h in enumerate(head) if h.startswith(name)), None)
-    ni, li, fi, pi = col("번호"), col("제품 링크"), col("본문 첫 줄"), col("구좌 기간")
-    ki, nmi, wi, oi = col("연동 구분"), col("제품 노출명"), col("제품 공식 문구"), col("구좌 켜기")
-    if None in (ni, li, fi):
+    col = lambda k: head.index("slot_" + k) if "slot_" + k in head else None
+    ni, ui, pi, wi, ki, fi, di = (col(k) for k in ("no", "url", "pn", "pw", "kind", "first", "period"))
+    if None in (ni, ui, fi):
         return ""
     for r in rows[1:]:
         cell = lambda i: (r[i].strip() if i is not None and i < len(r) else "")
         if cell(ni) != str(no):
             continue
         line = " ".join(cell(fi).split())[:150]
-        if oi is not None and cell(oi).upper() != "TRUE":
-            return ""  # 시트 '구좌 켜기' 체크가 꺼져 있음
-        if not line or not cell(li).startswith("https://") or not slot_open(cell(pi), today):
+        if not line or not cell(ui).startswith("https://") or not slot_open(cell(di), today):
             return ""
-        if "건강기능식품" in cell(ki) and not (cell(nmi) and cell(wi)):
-            return ""  # 사이트도 건기식은 노출명·공식 문구가 있어야 버튼을 보여 준다
+        if "건강기능식품" in cell(ki) and not (cell(pi) and cell(wi)):
+            return ""
         if re.search(r"https?://|www\.|\.com|\.kr", line, re.I):
             print("본문 첫 줄에 주소가 있어 넣지 않았어요:", line)
             return ""
