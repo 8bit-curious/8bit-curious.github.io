@@ -16,7 +16,7 @@ PUBLIC = [
     ("핵심 질문", "q"), ("발행일", "d"), ("한줄 설명", "x"),
     ("Short Explanation", "xe"), ("릴스 링크", "u"),
     ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"),
-    ("구좌 기간", "pp"),  # 편별 제품 구좌 노출 기간
+    ("구좌 켜기", "po"), ("구좌 기간", "pp"),  # 편별 제품 구좌: 시트 체크박스와 노출 기간
     ("연동 구분", "pk"),  # 건강기능식품 여부 판별에만 쓰고 페이지에는 넣지 않음
 ]
 
@@ -123,8 +123,9 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
             # 공개 전 항목은 설명을 숨기고 질문만 보여준다
             it["x"] = it["xe"] = ""
         hf = "건강기능식품" in it.pop("pk")
-        # 구좌 기간이 지났거나 아직이면 제품 칸 전체를 끈다(기간이 끝나면 저절로 빠짐)
-        if not slot_open(it.pop("pp"), now):
+        # 시트 '구좌 켜기'가 체크돼 있지 않거나, 구좌 기간이 지났거나 아직이면 제품 칸 전체를 끈다(기간이 끝나면 저절로 빠짐)
+        on, period = it.pop("po").upper() == "TRUE", it.pop("pp")
+        if not on or not slot_open(period, now):
             it["pn"] = it["pw"] = it["pl"] = ""
         if not it["pl"].startswith("https://") or cfg["products"] != "link":
             it["pl"] = ""
