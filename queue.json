@@ -242,12 +242,12 @@
     "yt_title": "무지개는 왜 항상 둥글까? #Shorts"
   },
   {
-    "no": 132,
-    "title": "식이섬유",
-    "video_url": "https://8bit-curious.github.io/videos/ep132_fiber_v6.mp4",
-    "caption_file": "captions/ep132.txt",
-    "approved": false,
-    "detail": 5
+    "no": 293,
+    "title": "비행기는 왜 거의 다 하얀색일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep293_whiteplane_v1.mp4",
+    "caption_file": "captions/ep293.txt",
+    "approved": true,
+    "detail": 4
   },
   {
     "no": 49,
@@ -257,14 +257,6 @@
     "approved": true,
     "detail": 4,
     "yt_title": "전자레인지는 불도 없이 어떻게 음식을 데울까? #Shorts"
-  },
-  {
-    "no": 136,
-    "title": "남은 당의 행방",
-    "video_url": "https://8bit-curious.github.io/videos/ep136_sugarfate_v6.mp4",
-    "caption_file": "captions/ep136.txt",
-    "approved": false,
-    "detail": 5
   },
   {
     "no": 97,
@@ -285,14 +277,6 @@
     "yt_title": "딱따구리는 그렇게 쪼는데 왜 머리가 안 아플까? #Shorts"
   },
   {
-    "no": 133,
-    "title": "식곤증",
-    "video_url": "https://8bit-curious.github.io/videos/ep133_sleepy_v6.mp4",
-    "caption_file": "captions/ep133.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
     "no": 96,
     "title": "신호등은 왜 하필 빨강, 노랑, 초록일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep096_signal_v6.mp4",
@@ -309,14 +293,6 @@
     "approved": true,
     "detail": 4,
     "yt_title": "마스크는 왜 빨아 쓰면 안 될까? #Shorts"
-  },
-  {
-    "no": 205,
-    "title": "꼬르륵 소리",
-    "video_url": "https://8bit-curious.github.io/videos/ep205_growl_v6.mp4",
-    "caption_file": "captions/ep205.txt",
-    "approved": false,
-    "detail": 5
   },
   {
     "no": 107,
@@ -337,6 +313,168 @@
     "yt_title": "카멜레온은 어떻게 몸 색깔을 바꿀까? #Shorts"
   },
   {
+    "no": 91,
+    "title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep091_compound_v6.mp4",
+    "caption_file": "captions/ep091.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까? #Shorts"
+  },
+  {
+    "no": 220,
+    "title": "매미는 어떻게 그렇게 크게 울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep220_cicada_v7.mp4",
+    "caption_file": "captions/ep220.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "매미는 어떻게 그렇게 크게 울까? #Shorts"
+  },
+  {
+    "no": 106,
+    "title": "수돗물 염소의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep106_chlorine_v2.mp4",
+    "caption_file": "captions/ep106.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 84,
+    "title": "딸꾹질",
+    "video_url": "https://8bit-curious.github.io/videos/ep084_hiccup_v7.mp4",
+    "caption_file": "captions/ep084.txt",
+    "approved": true,
+    "detail": 5
+  },
+  {
+    "no": 87,
+    "title": "귀가 먹먹한 이유",
+    "video_url": "https://8bit-curious.github.io/videos/ep087_earpop_v6.mp4",
+    "caption_file": "captions/ep087.txt",
+    "approved": true,
+    "detail": 5
+  },
+  {
+    "no": 139,
+    "title": "술과 빨간 얼굴",
+    "video_url": "https://8bit-curious.github.io/videos/ep139_flush_v6.mp4",
+    "caption_file": "captions/ep139.txt",
+    "approved": true,
+    "detail": 5
+  },
+  {
+    "no": 90,
+    "title": "멍",
+    "video_url": "https://8bit-curious.github.io/videos/ep090_bruise_v6.mp4",
+    "caption_file": "captions/ep090.txt",
+    "approved": true,
+    "detail": 5
+  },
+  {
+    "no": 224,
+    "title": "전기면도기의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep224_shaver_v5.mp4",
+    "caption_file": "captions/ep224.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 25,
+    "title": "자동문",
+    "video_url": "https://8bit-curious.github.io/videos/ep025_autodoor_v5.mp4",
+    "caption_file": "captions/ep025.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 184,
+    "title": "2행정 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v8.mp4",
+    "caption_file": "captions/ep184.txt",
+    "approved": true,
+    "detail": 3
+  },
+  {
+    "no": 150,
+    "title": "고구마를 먹으면 왜 방귀가 나올까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep150_gas_v1.mp4",
+    "caption_file": "captions/ep150.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 144,
+    "title": "달걀노른자는 왜 노랄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep144_yolk_v1.mp4",
+    "caption_file": "captions/ep144.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 294,
+    "title": "얼음은 왜 물에 뜰까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep294_ice_v1.mp4",
+    "caption_file": "captions/ep294.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 311,
+    "title": "왜 내가 나를 간지럽히면 안 간지러울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep311_tickle_v1.mp4",
+    "caption_file": "captions/ep311.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 297,
+    "title": "전깃줄에 앉은 새는 왜 감전되지 않을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep297_birdwire_v1.mp4",
+    "caption_file": "captions/ep297.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 328,
+    "title": "콜라에 멘토스를 넣으면 왜 솟구칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep328_mentos_v1.mp4",
+    "caption_file": "captions/ep328.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 132,
+    "title": "식이섬유",
+    "video_url": "https://8bit-curious.github.io/videos/ep132_fiber_v6.mp4",
+    "caption_file": "captions/ep132.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 136,
+    "title": "남은 당의 행방",
+    "video_url": "https://8bit-curious.github.io/videos/ep136_sugarfate_v6.mp4",
+    "caption_file": "captions/ep136.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 133,
+    "title": "식곤증",
+    "video_url": "https://8bit-curious.github.io/videos/ep133_sleepy_v6.mp4",
+    "caption_file": "captions/ep133.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 205,
+    "title": "꼬르륵 소리",
+    "video_url": "https://8bit-curious.github.io/videos/ep205_growl_v6.mp4",
+    "caption_file": "captions/ep205.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
     "no": 58,
     "title": "얼음 위는 왜 미끄러울까?",
     "video_url": "https://8bit-curious.github.io/videos/ep058_ice_v6.mp4",
@@ -353,24 +491,6 @@
     "approved": false,
     "detail": 4,
     "yt_title": "개는 어떻게 몇 초 만에 물을 털까? #Shorts"
-  },
-  {
-    "no": 91,
-    "title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep091_compound_v6.mp4",
-    "caption_file": "captions/ep091.txt",
-    "approved": false,
-    "detail": 4,
-    "yt_title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까? #Shorts"
-  },
-  {
-    "no": 220,
-    "title": "매미는 어떻게 그렇게 크게 울까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep220_cicada_v7.mp4",
-    "caption_file": "captions/ep220.txt",
-    "approved": false,
-    "detail": 4,
-    "yt_title": "매미는 어떻게 그렇게 크게 울까? #Shorts"
   },
   {
     "no": 129,
@@ -397,14 +517,6 @@
     "detail": 4
   },
   {
-    "no": 106,
-    "title": "수돗물 염소의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep106_chlorine_v2.mp4",
-    "caption_file": "captions/ep106.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
     "no": 86,
     "title": "소름",
     "video_url": "https://8bit-curious.github.io/videos/ep086_goosebumps_v6.mp4",
@@ -421,50 +533,10 @@
     "detail": 5
   },
   {
-    "no": 84,
-    "title": "딸꾹질",
-    "video_url": "https://8bit-curious.github.io/videos/ep084_hiccup_v7.mp4",
-    "caption_file": "captions/ep084.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 87,
-    "title": "귀가 먹먹한 이유",
-    "video_url": "https://8bit-curious.github.io/videos/ep087_earpop_v6.mp4",
-    "caption_file": "captions/ep087.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 139,
-    "title": "술과 빨간 얼굴",
-    "video_url": "https://8bit-curious.github.io/videos/ep139_flush_v6.mp4",
-    "caption_file": "captions/ep139.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 90,
-    "title": "멍",
-    "video_url": "https://8bit-curious.github.io/videos/ep090_bruise_v6.mp4",
-    "caption_file": "captions/ep090.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
     "no": 71,
     "title": "오로라",
     "video_url": "https://8bit-curious.github.io/videos/ep071_aurora_v5.mp4",
     "caption_file": "captions/ep071.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 224,
-    "title": "전기면도기의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep224_shaver_v5.mp4",
-    "caption_file": "captions/ep224.txt",
     "approved": false,
     "detail": 4
   },
@@ -483,14 +555,6 @@
     "caption_file": "captions/ep074.txt",
     "approved": false,
     "detail": 3
-  },
-  {
-    "no": 25,
-    "title": "자동문",
-    "video_url": "https://8bit-curious.github.io/videos/ep025_autodoor_v5.mp4",
-    "caption_file": "captions/ep025.txt",
-    "approved": false,
-    "detail": 4
   },
   {
     "no": 36,
@@ -1125,14 +1189,6 @@
     "detail": 4
   },
   {
-    "no": 184,
-    "title": "2행정 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v8.mp4",
-    "caption_file": "captions/ep184.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
     "no": 201,
     "title": "근육의 원리",
     "video_url": "https://8bit-curious.github.io/videos/ep201_muscle_v7.mp4",
@@ -1269,54 +1325,6 @@
     "detail": 3
   },
   {
-    "no": 150,
-    "title": "고구마를 먹으면 왜 방귀가 나올까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep150_gas_v1.mp4",
-    "caption_file": "captions/ep150.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 144,
-    "title": "달걀노른자는 왜 노랄까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep144_yolk_v1.mp4",
-    "caption_file": "captions/ep144.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 294,
-    "title": "얼음은 왜 물에 뜰까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep294_ice_v1.mp4",
-    "caption_file": "captions/ep294.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 311,
-    "title": "왜 내가 나를 간지럽히면 안 간지러울까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep311_tickle_v1.mp4",
-    "caption_file": "captions/ep311.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 297,
-    "title": "전깃줄에 앉은 새는 왜 감전되지 않을까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep297_birdwire_v1.mp4",
-    "caption_file": "captions/ep297.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 328,
-    "title": "콜라에 멘토스를 넣으면 왜 솟구칠까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep328_mentos_v1.mp4",
-    "caption_file": "captions/ep328.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
     "no": 308,
     "title": "아이스크림을 급하게 먹으면 왜 머리가 띵할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep308_brainfreeze_v1.mp4",
@@ -1417,14 +1425,6 @@
     "title": "맨홀 뚜껑은 왜 동그랄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep282_manhole_v1.mp4",
     "caption_file": "captions/ep282.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 293,
-    "title": "비행기는 왜 거의 다 하얀색일까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep293_whiteplane_v1.mp4",
-    "caption_file": "captions/ep293.txt",
     "approved": false,
     "detail": 4
   },
