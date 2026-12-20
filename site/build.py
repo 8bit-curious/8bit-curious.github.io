@@ -16,11 +16,24 @@ PUBLIC = [
     ("핵심 질문", "q"), ("발행일", "d"), ("한줄 설명", "x"),
     ("Short Explanation", "xe"), ("릴스 링크", "u"),
     ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"),
+    ("제품 버튼 문구", "pb"), ("구좌 기간", "pp"),  # 편별 제품 구좌: 버튼 문구와 노출 기간
     ("연동 구분", "pk"),  # 건강기능식품 여부 판별에만 쓰고 페이지에는 넣지 않음
 ]
 
 
 SOON_TOTAL = [0]
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def slot_open(period, today):
+    """구좌 기간 'YYYY-MM-DD~YYYY-MM-DD'(한쪽은 비어도 됨) 안이면 True. 비어 있으면 늘 켜짐. publish.py 와 같은 규칙."""
+    period = (period or "").strip()
+    if not period:
+        return True
+    if "~" not in period:
+        return False  # '기간 오류' 등
+    start, end = (x.strip() for x in period.split("~", 1))
+    return (not start or start <= today) and (not end or today <= end)
 TEASE = 3  # 공개 전 편은 발행 대기열 앞의 몇 편만 "다음 편 예고"로 보여 준다(나머지는 개수만)
 
 
@@ -79,6 +92,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
            "req_csv": raw.get("req_csv", "") if str(raw.get("req_csv", "")).startswith("https://docs.google.com/spreadsheets/d/e/") else "",
            "form_entry": raw.get("form_entry", "") if re.fullmatch(r"entry\.\d+", str(raw.get("form_entry", ""))) else ""}
     rows = load(src)
+    now = datetime.datetime.now(KST).date().isoformat()
     head = [h.strip() for h in rows[0]]
     idx = {}
     for prefix, key in PUBLIC:
@@ -109,11 +123,21 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
             # 공개 전 항목은 설명을 숨기고 질문만 보여준다
             it["x"] = it["xe"] = ""
         hf = "건강기능식품" in it.pop("pk")
+        # 구좌 기간이 지났거나 아직이면 제품 칸 전체를 끈다(기간이 끝나면 저절로 빠짐)
+        if not slot_open(it.pop("pp"), now):
+            it["pn"] = it["pw"] = it["pl"] = it["pb"] = ""
         if not it["pl"].startswith("https://") or cfg["products"] != "link":
             it["pl"] = ""
+        if not it["pl"]:
+            it["pb"] = ""
+        it["pb"] = it["pb"][:30]
         # 제품은 공개된 원리에만, 설정이 켜져 있을 때만. 건강기능식품은 공식 문구가 있어야 노출
-        if cfg["products"] == "off" or not it["u"] or not it["pn"] or (hf and not it["pw"]):
-            it["pn"] = it["pw"] = it["pl"] = ""
+        if cfg["products"] == "off" or not it["u"] or (hf and not (it["pw"] and it["pn"])):
+            it["pn"] = it["pw"] = it["pl"] = it["pb"] = ""
+        if not it["pn"]:
+            it["pw"] = ""
+            if not it["pb"]:
+                it["pl"] = ""
         if it["pn"]:
             it["hf"] = 1
             if not hf:

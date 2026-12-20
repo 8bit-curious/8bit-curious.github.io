@@ -5,7 +5,7 @@ Reads queue.json, skips anything already in posted.json, and publishes the
 first item that is approved and whose date (KST) is today or earlier.
 The access token comes from the IG_TOKEN environment variable only.
 """
-import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = os.environ.get("IG_API", "https://graph.facebook.com/v23.0")
 IG_USER_ID = os.environ.get("IG_USER_ID", "17841438948005940")
@@ -45,7 +45,7 @@ CTA = ("🔎 궁금한 지식이 생기면 프로필 링크의 잡학사전에�
 OLD_CTA_KEYS = ("프로필 링크", "link in bio")
 
 
-def build_caption(raw):
+def build_caption(raw, limit=CAPTION_MAX):
     """Swap the old link-in-bio lines for CTA (or put CTA before the hashtags) and keep it under 2200 chars."""
     lines = raw.strip().splitlines()
     out, placed = [], False
@@ -62,15 +62,15 @@ def build_caption(raw):
     cap = "\n".join(out).strip()
     # 너무 길면 덜 중요한 줄부터 뺀다: 출처 줄 → "코드로 만들었어요" 줄 → 영어 문단 끝 문장
     for key in ("Sources:", "코드로 만들었어요"):
-        if len(cap) > CAPTION_MAX:
+        if len(cap) > limit:
             cap = "\n".join(l for l in cap.splitlines() if key not in l)
-    while len(cap) > CAPTION_MAX:
+    while len(cap) > limit:
         ls = cap.splitlines()
         eng = [j for j, l in enumerate(ls) if len(l) > 80 and l.isascii()]
         if not eng or ". " not in ls[eng[-1]]:
             bul = [j for j, l in enumerate(ls) if l.lstrip().startswith("•")]
             if not bul:  # 마지막 수단: 해시태그를 뒤에서부터 덜어 낸다
-                cap = cap[:CAPTION_MAX].rsplit(" ", 1)[0]
+                cap = cap[:limit].rsplit(" ", 1)[0]
                 break
             del ls[bul[-1]]  # 출처 목록(•) 줄을 끝에서부터 뺀다
             cap = "\n".join(ls)
@@ -78,6 +78,49 @@ def build_caption(raw):
         ls[eng[-1]] = ls[eng[-1]].rsplit(". ", 1)[0] + "."
         cap = "\n".join(ls)
     return cap
+
+
+def slot_open(period, today):
+    """구좌 기간 'YYYY-MM-DD~YYYY-MM-DD'(한쪽은 비어도 됨) 안이면 True, 비어 있으면 늘 켜짐. site/build.py 와 같은 규칙."""
+    period = (period or "").strip()
+    if not period:
+        return True
+    if "~" not in period:
+        return False
+    start, end = (x.strip() for x in period.split("~", 1))
+    return (not start or start <= today) and (not end or today <= end)
+
+
+def slot_line(no, today, topics_path="site/topics.json", cfg_path="site/config.json"):
+    """편별 제품 구좌의 '본문 첫 줄'. 사이트에 그 편 광고 버튼이 실제로 보일 때(링크·버튼 문구·기간)만 돌려준다.
+    인스타 본문엔 링크를 넣지 않는다: 주소가 들어간 줄은 버린다."""
+    try:
+        cfg = json.load(open(cfg_path, encoding="utf-8"))
+        rows = json.load(open(topics_path, encoding="utf-8"))["values"]
+    except (OSError, ValueError, KeyError):
+        return ""
+    if cfg.get("products") != "link" or not rows:
+        return ""
+    head = [h.strip() for h in rows[0]]
+    col = lambda name: next((i for i, h in enumerate(head) if h.startswith(name)), None)
+    ni, li, bi, fi, pi = col("번호"), col("제품 링크"), col("제품 버튼 문구"), col("본문 첫 줄"), col("구좌 기간")
+    ki, nmi, wi = col("연동 구분"), col("제품 노출명"), col("제품 공식 문구")
+    if None in (ni, li, bi, fi):
+        return ""
+    for r in rows[1:]:
+        cell = lambda i: (r[i].strip() if i is not None and i < len(r) else "")
+        if cell(ni) != str(no):
+            continue
+        line = " ".join(cell(fi).split())[:150]
+        if not line or not cell(li).startswith("https://") or not cell(bi) or not slot_open(cell(pi), today):
+            return ""
+        if "건강기능식품" in cell(ki) and not (cell(nmi) and cell(wi)):
+            return ""  # 사이트도 건기식은 노출명·공식 문구가 있어야 버튼을 보여 준다
+        if re.search(r"https?://|www\.|\.com|\.kr", line, re.I):
+            print("본문 첫 줄에 주소가 있어 넣지 않았어요:", line)
+            return ""
+        return line
+    return ""
 
 
 def cover_url(item):
@@ -118,7 +161,13 @@ def main():
     if not item:
         print("Nothing to publish.")
         return
-    caption = build_caption(open(item["caption_file"], encoding="utf-8").read())
+    raw = open(item["caption_file"], encoding="utf-8").read()
+    first = slot_line(item["no"], today)
+    if first:  # 편별 제품 구좌(시트 '본문 첫 줄'): 본문 맨 위 한 줄, 기간이 끝나면 저절로 빠짐
+        caption = first + "\n\n" + build_caption(raw, CAPTION_MAX - len(first) - 2)
+        print("Slot first line:", first)
+    else:
+        caption = build_caption(raw)
     print(f"Next: #{item['no']} {item['title']} -> {item['video_url']}")
     try:
         head = urllib.request.Request(item["video_url"], method="HEAD")
