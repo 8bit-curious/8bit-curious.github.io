@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>8비트 잡학사전</title>
-<meta name="claude:search" content="8비트 잡학사전의 원리 검색 페이지. 방문자가 궁금한 원리를 한글이나 영어로 검색하고 분류별로 둘러본 뒤 30초 픽셀아트 릴스로 이동한다. 짙은 밤하늘색 바탕에 주황과 하늘색 픽셀 글꼴을 쓴 레트로 게임 화면 같은 모습이며, 매일 새 항목이 채워지는 백과사전형 링크 페이지다. 결과는 60개씩 더 보기로 이어진다.">
+<meta name="claude:search" content="8비트 잡학사전의 원리 검색 페이지. 방문자가 궁금한 원리를 한글이나 영어로 검색하고 분류별로 둘러본 뒤 픽셀아트 릴스로 이동한다. 짙은 밤하늘색 바탕에 주황과 하늘색 픽셀 글꼴을 쓴 레트로 게임 화면 같은 모습이며, 매일 새 항목이 채워지는 백과사전형 링크 페이지다. 카드 제목은 궁금한 질문, 아래에 쉬운 설명 2~3줄이 있다. 결과는 60개씩 더 보기로 이어진다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
 <style>
 :root{color-scheme:dark;--bg:#0b1026;--panel:#1d2b53;--ink:#fff1e8;--dim:#9aa3c7;--or:#ffa300;--bl:#29adff;--pk:#ff77a8;--px:'Galmuri11','Galmuri9',ui-monospace,monospace}
@@ -45,10 +45,10 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .card:target{border-color:var(--or)}
 .meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
 .meta .tag{color:var(--bl)}
-.card h2{margin:0;font-size:20px;line-height:1.3}
+.card h2{margin:0;font-size:21px;line-height:1.35;word-break:keep-all}
 .card .e{font-size:13px;color:var(--dim)}
 .card .q{margin:4px 0 0;color:var(--or)}
-.card .x{margin:0;font-size:15px}
+.card .x{margin:2px 0 0;font-size:15px;line-height:1.6;word-break:keep-all}
 .card .xe{margin:0;font-size:13px;color:var(--dim)}
 .btns{display:flex;flex-wrap:nowrap;align-items:stretch;gap:8px;margin-top:auto}.btns .go{margin-top:8px;white-space:nowrap;padding:8px 10px}.card .go.pb{font-size:13px;background:transparent;color:#fff1e8;border:2px solid #5a6aa8;box-shadow:3px 3px 0 #000}.card .go.pb .lb{color:var(--dim);font-size:11px;margin-inline-end:3px}
 .card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
@@ -98,7 +98,7 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
     <div class="en"><span id="enn"></span>매일 늘어나는 원리 백과사전<small class="tr">How things work, explained in pixels</small></div>
    </div>
   </div>
-  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 30초 픽셀 릴스로 볼 수 있어요.<small class="tr">Ever wondered how something works? Search in Korean or English and watch the answer in a 30-second pixel-art reel.</small></p>
+  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 짧은 픽셀 릴스로 볼 수 있어요.<small class="tr">Ever wondered how something works? Search in Korean or English and watch the answer in a short pixel-art reel.</small></p>
   <div class="prog" id="prog"></div>
  </div>
 </header>
@@ -136,7 +136,7 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
 
 <div class="follow">
  <div class="wrap">
-  <p><b>매일 새 원리 3개+</b><br>3+ new reels daily</p>
+  <p><b>매일 새 원리 5개+</b><br>5+ new reels daily</p>
   <a id="fl" href="https://www.instagram.com/">팔로우</a>
  </div>
 </div>
@@ -202,11 +202,11 @@ function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
   const no = i.u ? (i.dn ? 'No.' + i.dn : '') : '다음 편 예고 · Next up';
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
-    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
-    + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
+    + '<h2>' + esc(i.q || i.t) + '</h2>'
+    + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '')
     + '<div class="btns"><a class="go" href="' + esc(i.u) + '">▶ 릴스 보기<small>Watch the reel</small></a>' + pbtn(i) + '</div>' + prod(i) + '</article>';
   return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + '</span></div>'
-    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
+    + '<h2>' + esc(i.q || i.t) + '</h2>'
     + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';
 }
 
