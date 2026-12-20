@@ -103,7 +103,8 @@ def make_description(caption):
         body.append(l)
     body = "\n".join(body).strip()
     head = (f"🔎 세상의 모든 잡학 지식 검색 👉 {SITE}\n"
-            f"🔎 Search every curious fact 👉 {SITE}\n")
+            f"🔎 Search every curious fact 👉 {SITE}\n"
+            "📮 찾는 지식이 없으면 사이트에서 신청해 주세요. 신청한 궁금증은 영상으로 만들어 드려요!\n")
     desc = head + "\n" + body
     if "#Shorts" not in desc and "#shorts" not in desc:
         desc += " #Shorts"

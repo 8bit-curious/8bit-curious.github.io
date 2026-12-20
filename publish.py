@@ -35,6 +35,49 @@ def call(method, path, params=None):
 
 
 SITE = "https://8bit-curious.github.io"
+CAPTION_MAX = 2200  # Instagram caption limit
+
+# 모든 본문에 붙는 안내 문구(2026-12-20 사용자 요청). 캡션 파일의 예전 "프로필 링크" 줄은 이걸로 바뀐다.
+# "프로필 링크"·"link in bio"가 들어 있어 youtube.py 설명에서는 빠지고, 유튜브엔 사이트 주소 안내가 대신 붙는다.
+CTA = ("🔎 궁금한 지식이 생기면 프로필 링크의 잡학사전에서 검색해 보세요. "
+       "찾는 내용이 없으면 신청해 주세요. 신청한 궁금증은 영상으로 만들어 드려요!\n"
+       "🔎 Search any curious fact, or request a new one 👉 link in bio")
+OLD_CTA_KEYS = ("프로필 링크", "link in bio")
+
+
+def build_caption(raw):
+    """Swap the old link-in-bio lines for CTA (or put CTA before the hashtags) and keep it under 2200 chars."""
+    lines = raw.strip().splitlines()
+    out, placed = [], False
+    for l in lines:
+        if any(k in l for k in OLD_CTA_KEYS):
+            if not placed:
+                out.append(CTA)
+                placed = True
+            continue
+        out.append(l)
+    if not placed:
+        i = next((j for j in range(len(out) - 1, -1, -1) if out[j].lstrip().startswith("#")), len(out))
+        out[i:i] = [CTA, ""] if i < len(out) else ["", CTA]
+    cap = "\n".join(out).strip()
+    # 너무 길면 덜 중요한 줄부터 뺀다: 출처 줄 → "코드로 만들었어요" 줄 → 영어 문단 끝 문장
+    for key in ("Sources:", "코드로 만들었어요"):
+        if len(cap) > CAPTION_MAX:
+            cap = "\n".join(l for l in cap.splitlines() if key not in l)
+    while len(cap) > CAPTION_MAX:
+        ls = cap.splitlines()
+        eng = [j for j, l in enumerate(ls) if len(l) > 80 and l.isascii()]
+        if not eng or ". " not in ls[eng[-1]]:
+            bul = [j for j, l in enumerate(ls) if l.lstrip().startswith("•")]
+            if not bul:  # 마지막 수단: 해시태그를 뒤에서부터 덜어 낸다
+                cap = cap[:CAPTION_MAX].rsplit(" ", 1)[0]
+                break
+            del ls[bul[-1]]  # 출처 목록(•) 줄을 끝에서부터 뺀다
+            cap = "\n".join(ls)
+            continue
+        ls[eng[-1]] = ls[eng[-1]].rsplit(". ", 1)[0] + "."
+        cap = "\n".join(ls)
+    return cap
 
 
 def cover_url(item):
@@ -75,7 +118,7 @@ def main():
     if not item:
         print("Nothing to publish.")
         return
-    caption = open(item["caption_file"], encoding="utf-8").read().strip()
+    caption = build_caption(open(item["caption_file"], encoding="utf-8").read())
     print(f"Next: #{item['no']} {item['title']} -> {item['video_url']}")
     try:
         head = urllib.request.Request(item["video_url"], method="HEAD")
@@ -88,6 +131,13 @@ def main():
     if DRY:
         me = call("GET", IG_USER_ID, {"fields": "username"})
         print(f"Dry run OK. Token works for @{me.get('username')}. Caption length {len(caption)}.")
+        print("--- caption ---\n" + caption + "\n---------------")
+        try:  # 자동 댓글(comment.py)에 필요한 권한이 있는지 확인
+            perms = call("GET", "me/permissions").get("data", [])
+            ok = {p["permission"] for p in perms if p.get("status") == "granted"}
+            print("instagram_manage_comments:", "granted" if "instagram_manage_comments" in ok else "MISSING", sorted(ok))
+        except SystemExit as e:
+            print("Could not read permissions:", e)
         return
     if not TOKEN:
         sys.exit("IG_TOKEN secret is missing.")
@@ -110,7 +160,7 @@ def main():
         sys.exit("Timed out waiting for the video to process.")
     media = call("POST", f"{IG_USER_ID}/media_publish", {"creation_id": cid})
     link = call("GET", media["id"], {"fields": "permalink"}).get("permalink", "")
-    posted[str(item["no"])] = {"title": item["title"], "permalink": link, "date": today,
+    posted[str(item["no"])] = {"title": item["title"], "permalink": link, "date": today, "media_id": media["id"],
                                "published_at": datetime.datetime.now(KST).isoformat(timespec="seconds")}
     json.dump(posted, open("posted.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("Published:", link)
