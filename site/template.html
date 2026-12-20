@@ -73,6 +73,7 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 #reqs li{background:#000;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;font-size:15px}
 #reqs li span{flex:none;font-size:12px;color:#0b1026;background:var(--bl);padding:2px 8px;align-self:center}
 #reqs li span.mk{background:var(--or)}
+#reqs li span.dn{background:#7bd88f}
 footer{padding:22px 0;color:var(--dim);font-size:13px}
 .follow{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--or);color:#0b1026;border-top:3px solid #000}
 .follow .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
@@ -221,7 +222,7 @@ function filter() {
   more.hidden = rows.length <= shown;
   // 검색어가 있으면 공개된 신청(접수·제작 예정)도 함께 보여 준다
   const rq = t && cat === '전체' && !onlyPub ? reqList.filter(r => norm(r.q).includes(t)) : [];
-  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증 · Requested</span><span>' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
+  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증 · Requested</span><span>' + reqLabel(r.s) + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 완료' ? '영상이 완성됐어요 · 곧 공개돼요, 팔로우하면 바로 볼 수 있어요' : r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
   if (rq.length) count.textContent += ' · 신청 ' + rq.length + '개';
   list.innerHTML = rows.length || rq.length ? (() => { const v = rows.slice(0, shown), k = v.filter(i => i.u).length; return v.slice(0, k).map(card).join('') + rqHtml + v.slice(k).map(card).join(''); })()
     : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.<small class="tr">Not in the encyclopedia yet.</small></p><p>한 줄로 신청하면 다음 편 후보에 올려요.<small class="tr">Ask for it and it may become a reel.</small></p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기 · Ask below</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
@@ -234,10 +235,12 @@ chips.addEventListener('click', e => {
 });
 document.getElementById('op').addEventListener('change', e => { onlyPub = e.target.checked; render(); });
 q.addEventListener('input', render);
+// 신청 상태 표시: 발행 완료는 목록에 오지 않음(시트·빌더에서 뺌)
+function reqLabel(s) { return s === '제작 완료' ? '제작 완료' : s === '제작 예정' ? '제작 예정' : '접수'; }
 function showReqs(list) {
-  list = list.filter(r => r && (r.s === '공개' || r.s === '제작 예정') && String(r.q || '').trim()).slice(0, 100);
+  list = list.filter(r => r && ['공개', '제작 예정', '제작 완료'].includes(r.s) && String(r.q || '').trim()).slice(0, 100);
   reqList = list; if (q.value) filter();
-  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증 <small class="tr">Requested by viewers</small></h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
+  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증 <small class="tr">Requested by viewers</small></h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 완료' ? 'dn' : r.s === '제작 예정' ? 'mk' : '') + '">' + reqLabel(r.s) + '</span></li>').join('') + '</ul>' : '';
 }
 function parseCsv(t) {
   const rows = []; let row = [], f = '', q = false;

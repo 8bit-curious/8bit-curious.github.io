@@ -149,7 +149,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
     reqs = []
     if reqs_path and os.path.exists(reqs_path):
         for r in json.load(open(reqs_path, encoding="utf-8")):
-            if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정") and str(r.get("q", "")).strip():
+            if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정", "제작 완료") and str(r.get("q", "")).strip():
                 reqs.append({"q": str(r["q"]).strip()[:80], "s": r["s"]})
     payload = json.dumps({"items": items, "updated": today, "reqs": reqs[:100], "soon": soon}, ensure_ascii=False)
     payload = payload.replace("</", "<\\/")
