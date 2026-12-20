@@ -40,7 +40,7 @@ CAPTION_MAX = 2200  # Instagram caption limit
 # 모든 본문에 붙는 안내 문구(2026-12-20 사용자 요청). 캡션 파일의 예전 "프로필 링크" 줄은 이걸로 바뀐다.
 # "프로필 링크"·"link in bio"가 들어 있어 youtube.py 설명에서는 빠지고, 유튜브엔 사이트 주소 안내가 대신 붙는다.
 CTA = ("🔎 궁금한 지식이 생기면 프로필 링크의 잡학사전에서 검색해 보세요. "
-       "찾는 내용이 없으면 신청해 주세요. 신청한 궁금증은 영상으로 만들어 드려요!\n"
+       "찾는 내용이 없으면 사이트에서 신청해 주세요. 신청한 궁금증부터 먼저 만들어 드려요!\n"
        "🔎 Search any curious fact, or request a new one 👉 link in bio")
 OLD_CTA_KEYS = ("프로필 링크", "link in bio")
 
