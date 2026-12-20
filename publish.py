@@ -92,7 +92,7 @@ def slot_open(period, today):
 
 
 def slot_line(no, today, topics_path="site/topics.json", cfg_path="site/config.json"):
-    """편별 제품 구좌의 '본문 첫 줄'. 사이트에 그 편 광고 버튼이 실제로 보일 때(링크·버튼 문구·기간)만 돌려준다.
+    """편별 제품 구좌의 '본문 첫 줄'. 사이트에 그 편 관련 제품 버튼이 실제로 보일 때(링크·기간)만 돌려준다.
     인스타 본문엔 링크를 넣지 않는다: 주소가 들어간 줄은 버린다."""
     try:
         cfg = json.load(open(cfg_path, encoding="utf-8"))
@@ -103,16 +103,16 @@ def slot_line(no, today, topics_path="site/topics.json", cfg_path="site/config.j
         return ""
     head = [h.strip() for h in rows[0]]
     col = lambda name: next((i for i, h in enumerate(head) if h.startswith(name)), None)
-    ni, li, bi, fi, pi = col("번호"), col("제품 링크"), col("제품 버튼 문구"), col("본문 첫 줄"), col("구좌 기간")
+    ni, li, fi, pi = col("번호"), col("제품 링크"), col("본문 첫 줄"), col("구좌 기간")
     ki, nmi, wi = col("연동 구분"), col("제품 노출명"), col("제품 공식 문구")
-    if None in (ni, li, bi, fi):
+    if None in (ni, li, fi):
         return ""
     for r in rows[1:]:
         cell = lambda i: (r[i].strip() if i is not None and i < len(r) else "")
         if cell(ni) != str(no):
             continue
         line = " ".join(cell(fi).split())[:150]
-        if not line or not cell(li).startswith("https://") or not cell(bi) or not slot_open(cell(pi), today):
+        if not line or not cell(li).startswith("https://") or not slot_open(cell(pi), today):
             return ""
         if "건강기능식품" in cell(ki) and not (cell(nmi) and cell(wi)):
             return ""  # 사이트도 건기식은 노출명·공식 문구가 있어야 버튼을 보여 준다

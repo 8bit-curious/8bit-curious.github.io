@@ -50,7 +50,7 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .card .q{margin:4px 0 0;color:var(--or)}
 .card .x{margin:0;font-size:15px}
 .card .xe{margin:0;font-size:13px;color:var(--dim)}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.btns .go{margin-top:8px}.card .go.pb{background:#ff004d;color:#fff1e8}.card .go.pb .lb{display:inline-block;background:#fff1e8;color:#0b1026;font-size:11px;padding:0 5px;margin-inline-end:6px;vertical-align:1px}
+.btns{display:flex;flex-wrap:nowrap;align-items:stretch;gap:8px;margin-top:auto}.btns .go{margin-top:8px;white-space:nowrap;padding:8px 10px}.card .go.pb{font-size:13px;background:transparent;color:#fff1e8;border:2px solid #5a6aa8;box-shadow:3px 3px 0 #000}.card .go.pb .lb{color:var(--dim);font-size:11px;margin-inline-end:3px}
 .card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
 .card.soon{background:#141c3d;border-style:dashed;border-color:#2c3a6b;box-shadow:none}
 .card.soon h2{color:#c9cde4}
@@ -188,16 +188,15 @@ items.sort(order);
 
 function prod(i) {
   if (!i.pn) return '';
-  return '<div class="ad"><span class="lb">광고 · 관련 제품</span><b>' + esc(i.pn) + '</b>'
+  return '<div class="ad"><span class="lb">' + (i.pl ? '관련 제품' : '광고 · 관련 제품') + '</span><b>' + esc(i.pn) + '</b>'
     + (i.pw ? '<p>' + esc(i.pw) + '</p>' : '')
     + (i.hf ? '<p>이 제품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>' : '')
-    + (i.pl && !i.pb ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기 · Product info</a>' : '')
     + '</div>';
 }
-// 편별 제품 구좌 버튼(예: 내 눈에 맞는 루테인 보러가기). 링크와 버튼 문구가 둘 다 있고 구좌 기간 안일 때만(build.py가 거름), 광고 표시와 함께
+// 편별 제품 구좌: 릴스 보기 바로 오른쪽, 같은 크기의 차분한 버튼. "(광고)" 고지는 유지(링크가 있고 구좌 기간 안일 때만, build.py가 거름)
 function pbtn(i) {
-  if (!i.pl || !i.pb) return '';
-  return '<a class="go pb" href="' + esc(i.pl) + '" rel="sponsored noopener"><span class="lb">광고</span>' + esc(i.pb) + (i.pn ? '<small>' + esc(i.pn) + '</small>' : '') + '</a>';
+  if (!i.pl) return '';
+  return '<a class="go pb" href="' + esc(i.pl) + '" rel="sponsored noopener"><span class="lb">(광고)</span>관련 제품 보러가기<small>Related product</small></a>';
 }
 function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
