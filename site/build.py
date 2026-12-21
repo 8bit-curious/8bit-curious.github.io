@@ -22,6 +22,36 @@ PUBLIC = [
 
 
 SOON_TOTAL = [0]
+# 시트 '한줄 설명'(M열)이 빈 채로 발행된 편은 캡션 파일(captions/epNNN.txt)에서 설명을 뽑아 채운다.
+CAPTIONS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "captions")
+SKIP = ("영상의 그림", "그림과 음악", "이해를 돕기", "🔎", "Sources", "#")
+
+
+def caption_summary(no, limit=110):
+    """캡션 첫 줄(질문) 다음의 한국어 설명에서 앞 문장 2~3개(최대 limit자)를 뽑는다."""
+    try:
+        lines = open(os.path.join(CAPTIONS, f"ep{int(no):03d}.txt"), encoding="utf-8").read().splitlines()[1:]
+    except (OSError, ValueError):
+        return ""
+    sents = []
+    for ln in lines:
+        ln = ln.strip()
+        if not ln:
+            continue
+        if re.match(r"[A-Z0-9 '?!,.\-]{6,}", ln) and not re.search(r"[가-힣]", ln):
+            break  # 영어 문단 시작
+        if ln.startswith(SKIP) or not re.search(r"[가-힣]", ln) or re.match(r"^[^\w가-힣(]", ln):
+            continue  # 🔍 소제목, 안내 줄
+        ln = re.sub(r"^\d+\)\s*", "", ln)
+        sents += [x.strip() for x in re.split(r"(?<=[.!?])\s+", ln) if x.strip()]
+    out = ""
+    for x in sents:
+        if out and len(out) + 1 + len(x) > limit:
+            break
+        out = (out + " " + x).strip()
+        if len(out) >= 60:
+            break
+    return out[:limit]
 TEASE = 3  # 공개 전 편은 발행 대기열 앞의 몇 편만 "다음 편 예고"로 보여 준다(나머지는 개수만)
 
 
@@ -107,6 +137,10 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         # 인스타그램 릴스/게시물 링크만 허용
         if u and not u.startswith(("https://www.instagram.com/", "https://instagram.com/")):
             it["u"] = ""
+        if it["u"] and not it["x"]:
+            it["x"] = caption_summary(it["n"])
+            if it["x"]:
+                print(f"경고: {it['n']}번 한줄 설명(M열)이 비어 캡션에서 채움", file=sys.stderr)
         if not it["u"]:
             # 공개 전 항목은 설명을 숨기고 질문만 보여준다
             it["x"] = it["xe"] = ""
