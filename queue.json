@@ -1337,7 +1337,7 @@
     "title": "펭귄 발은 얼음 위에서 왜 안 얼까?",
     "video_url": "https://8bit-curious.github.io/videos/ep299_penguin_v1.mp4",
     "caption_file": "captions/ep299.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1353,7 +1353,7 @@
     "title": "바나나는 왜 휘었을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep303_banana_v1.mp4",
     "caption_file": "captions/ep303.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1385,7 +1385,7 @@
     "title": "연필심은 정말 납일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep268_pencil_v1.mp4",
     "caption_file": "captions/ep268.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1393,7 +1393,7 @@
     "title": "달은 왜 매일 모양이 바뀔까?",
     "video_url": "https://8bit-curious.github.io/videos/ep279_moon_v1.mp4",
     "caption_file": "captions/ep279.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1409,7 +1409,7 @@
     "title": "피는 빨간데 손등 핏줄은 왜 파랗게 보일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep317_vein_v1.mp4",
     "caption_file": "captions/ep317.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1417,7 +1417,7 @@
     "title": "매운 걸 먹으면 왜 땀이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep309_spicy_v1.mp4",
     "caption_file": "captions/ep309.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1425,7 +1425,7 @@
     "title": "맨홀 뚜껑은 왜 동그랄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep282_manhole_v1.mp4",
     "caption_file": "captions/ep282.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1433,7 +1433,7 @@
     "title": "부러진 뼈는 어떻게 다시 붙을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep148_bone_v1.mp4",
     "caption_file": "captions/ep148.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
