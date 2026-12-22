@@ -2035,5 +2035,13 @@
     "caption_file": "captions/ep305.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 157,
+    "title": "개는 비타민 C를 안 먹어도 된다고?",
+    "video_url": "https://8bit-curious.github.io/videos/ep157_vitc_v1.mp4",
+    "caption_file": "captions/ep157.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
