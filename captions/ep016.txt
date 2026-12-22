@@ -1,31 +1,24 @@
-작은 엔진 차에 '터보'가 붙으면 왜 힘이 세질까요? 🌀
-요즘은 작은 승용차부터 트럭, 경주용 차까지 터보를 단 차가 많습니다. 비밀은 그냥 버려지던 배기가스에 있습니다.
-1) 배기: 엔진에서 뜨거운 배기가스가 나옵니다.
-2) 터빈: 그 가스가 나가는 길에 터빈 바퀴를 돌립니다.
-3) 압축: 같은 축으로 이어진 반대쪽 바퀴(압축기)가 새 공기를 꾹 눌러 줍니다.
-4) 흡기: 엔진에 더 많은 공기가 들어가 같은 크기의 엔진에서 더 큰 힘이 나옵니다.
-터빈은 1분에 최대 25만 번이나 돕니다. 눌려서 뜨거워진 공기는 인터쿨러가 식혀 주고, 페달을 밟은 뒤 터빈이 속도를 낼 때까지 잠깐 늦는 현상을 터보 랙이라고 합니다.
-그리고 이 아이디어의 특허는 1905년, 스위스 기술자 알프레트 뷔히가 냈습니다.
-영상은 공기의 길을 단순하게 그린 것입니다.
+자동차에 '터보'가 붙으면 왜 힘이 세질까요? 🚗
+먼저, 모닥불에 부채질을 하면 불이 확 세져요. 불은 공기가 많이 들어올수록 더 세게 타기 때문이에요.
+자동차 엔진도 속에서 연료를 태워 힘을 내요. 그래서 엔진에 공기를 더 많이 밀어 넣으면 힘이 세져요.
+그런데 부채질할 힘은 어디서 날까요? 엔진이 내보내는 배기가스예요. 배기가스가 빠져나가면서 바람개비(터빈)를 세게 돌리고, 같은 막대에 달린 반대쪽 바람개비가 함께 돌면서 새 공기를 엔진에 꾹꾹 밀어 넣어요.
+이렇게 버리는 가스로 공기를 밀어 넣는 장치를 '터보차저', 줄여서 '터보'라고 해요. 이 바람개비는 1분에 최대 25만 번이나 돌아요.
+그래서 엔진이 작아도 큰 엔진처럼 힘을 낼 수 있어요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 터보차저는 버려질 배기가스로 바람개비를 돌려요. 엔진이 자기 날숨으로 다시 숨을 불어넣는 셈이죠. 🌬️
 
-HOW A TURBO WORKS 🌀
-Why does a small car get so much punch once it has a turbo? 🌀 The secret is exhaust it was throwing away anyway.
-👉 Hot exhaust gas leaves the engine
-👉 On its way out, it spins a turbine wheel
-👉 A second wheel on the same shaft (the compressor) squeezes fresh air
-👉 More air goes into the engine, so the same size engine makes more power
-That turbine can spin at up to 250,000 rpm. An intercooler cools the squeezed air, and the short wait while the turbine spools up is the famous turbo lag.
-Plot twist: the patent goes back to 1905, by Swiss engineer Alfred Büchi 🤯
-(Simplified air path.)
+WHY DOES A TURBO ADD POWER? 🚗
+Why does a "TURBO" badge mean more power? 🚗
+👉 Fan a campfire and it flares up: fire burns harder with more air
+👉 A car engine also makes power by burning fuel
+👉 So pushing more air into the engine means more power
+👉 The "fan" is driven by exhaust gas: on its way out, it spins a turbine
+👉 A twin wheel on the same shaft spins too, packing fresh air into the engine
+👉 That's a turbocharger. Its turbine can spin up to 250,000 rpm
+That's how a small engine can punch like a bigger one.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Turbocharger), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 터보차저는 흡입 공기를 압축해 엔진에 더 많은 공기를 밀어 넣어 같은 배기량에서 더 큰 힘을 낸다. 터빈은 배기가스로 돌고, 축으로 압축기를 돌린다. 터빈은 1분에 최대 25만 번 돈다. 터보 랙은 가속 페달을 밟은 뒤 배기 흐름이 터빈을 충분히 돌려 압력이 오르기까지의 지연이다. 인터쿨러는 압축된 흡입 공기를 식힌다. 스위스 기술자 알프레트 뷔히의 1905년 특허가 터보차저의 시작으로 여겨진다: Wikipedia, Turbocharger
-
-#터보차저 #터보 #자동차 #엔진 #기계의원리 #과학상식 #turbo #cars #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#터보 #자동차 #왜그럴까 #터보차저 #엔진 #기계의원리 #과학상식 #turbo #cars #howitworks #잡학사전 #8bitcurious
