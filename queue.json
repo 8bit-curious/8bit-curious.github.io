@@ -2011,5 +2011,13 @@
     "caption_file": "captions/ep326.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 345,
+    "title": "달걀은 왜 한쪽이 뾰족할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep345_eggshape_v1.mp4",
+    "caption_file": "captions/ep345.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
