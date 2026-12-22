@@ -1,31 +1,26 @@
-다 못 쓴 당은 몸 어디로 갈까요? 🍚
-1) 연료: 피 속의 당은 먼저 세포의 연료로 쓰입니다.
-2) 저장: 남는 당은 간과 근육에 글리코겐이라는 모양으로 쌓입니다.
-3) 가득: 그런데 이 창고는 작습니다. 성인 기준으로 간에 약 100g, 근육에 약 400g 정도입니다.
-4) 지방: 간과 지방 조직은 당을 지방산으로 바꿀 수 있습니다. 간에서 만든 중성지방은 피를 타고 지방 조직으로 가서 쌓입니다. 식사 뒤에 나오는 인슐린이 이 길을 열어 줍니다.
-지방 창고는 훨씬 커서 젊은 성인 평균 15~20kg쯤입니다.
-그리고 이 길은 일방통행입니다. 사람 몸은 지방산을 다시 당으로 되돌리지 못합니다.
-수치는 성인 평균값이고 사람마다 다릅니다. 건강 상담은 전문가에게 받으세요.
+기름진 것도 안 먹고 밥만 먹었는데 왜 살이 찔까요? 🍚
+먼저, 밥은 배 속에서 잘게 쪼개져 '당'이 돼요. 당은 우리 몸을 움직이는 연료예요.
+그런데 쓰고 남은 당은 간과 근육의 창고에 넣어 둬요. 이렇게 쌓아 둔 당 덩어리를 '글리코겐'이라고 해요.
+하지만 이 창고는 작아요. 어른 기준으로 간에 약 100g, 근육에 약 400g, 다 합쳐도 500g쯤이에요.
+창고가 꽉 찼는데도 당이 계속 들어오면, 몸은 남은 당을 지방으로 바꿔요. 지방은 배와 온몸의 아주 큰 창고에 쌓여요(젊은 어른 평균 15~20kg쯤).
+게다가 한번 지방이 되면 다시 당으로는 못 돌아가요.
+그래서 밥만 먹어도, 쓰는 것보다 많이 먹으면 남는 만큼은 지방이 되어 살이 쪄요.
+수치는 어른 평균이고 사람마다 달라요. 영상의 그림은 설명을 위해 단순하게 그렸습니다.
+다 못 쓴 당은 버려지지 않고 일단 저장돼요. 몸은 남는 걸 절대 그냥 안 버리는 알뜰한 살림꾼이거든요. 🏦
 
-WHERE EXTRA SUGAR GOES 🍚
-Where does the sugar you don't use end up? 🍚
-👉 First, your cells burn glucose as fuel
-👉 Extra gets packed away as glycogen in the liver and muscles
-👉 But that tank is small: roughly 100 g in the liver and 400 g in muscle for an adult
-👉 The liver and fat tissue can turn sugar into fatty acids. The liver ships the fat out through the blood to be stored. Insulin after a meal opens this path
-The fat store is way bigger, around 15 to 20 kg in a young adult.
-Plot twist: it's a one-way street. Your body can't turn fatty acids back into sugar.
-(Average adult values, simplified. Not medical advice.)
+WHY DOES PLAIN RICE MAKE US GAIN? 🍚
+No greasy food, just rice. So why the weight gain? 🍚
+👉 Rice is digested into sugar, the fuel that moves your body
+👉 Leftover sugar is stored in the liver and muscles as glycogen
+👉 That store is small: about 100 g in the liver and 400 g in muscle (adults)
+👉 Once it's full, the body turns extra sugar into fat
+👉 Fat stores are far bigger: about 15 to 20 kg in a young adult
+👉 And it's one-way: fat can't be turned back into sugar
+So when you eat more than you use, even plain rice ends up stored as fat.
+(Adult averages. Everyone is different.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Glycogen, Fatty acid synthesis, Lipogenesis), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 성인의 간은 약 100~120g, 골격근은 약 400g의 글리코겐을 저장한다. 간 글리코겐은 온몸에 쓸 포도당 저장고이고 근육 글리코겐은 그 근육의 에너지원이다: Wikipedia, Glycogen
-• 사람에서 탄수화물로 지방산을 만드는 일은 주로 간과 지방 조직에서 일어난다. 식사 뒤 높아진 인슐린이 아세틸-CoA 카복실화효소를 활성화해 탄수화물이 지방산으로 바뀌는 쪽을 돕는다. 젊은 성인의 지방 저장량은 평균 약 15~20kg이다. 사람은 지방산을 포도당으로 바꿀 수 없다: Wikipedia, Fatty acid synthesis
-• 지방 합성은 주로 간과 지방 조직에서 일어나며, 간에서 만든 중성지방은 초저밀도 지단백질(VLDL)에 실려 말초 조직으로 전달된다. 인슐린은 혈당이 오를 때 분비되어 지방 합성을 포함한 당의 흡수와 저장을 촉진한다: Wikipedia, Lipogenesis
-
-#당 #글리코겐 #지방 #인슐린 #몸의원리 #과학상식 #sugar #glycogen #metabolism #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#밥 #탄수화물 #왜그럴까 #글리코겐 #지방 #우리몸 #과학상식 #glycogen #carbs #howitworks #잡학사전 #8bitcurious
