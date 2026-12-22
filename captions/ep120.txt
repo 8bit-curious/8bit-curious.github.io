@@ -1,18 +1,26 @@
-휴지는 물에 넣으면 풀리는데 물티슈는 왜 멀쩡할까요? 🧻
-휴지는 나무에서 얻은 가는 섬유가 얽힌 것입니다. 섬유끼리는 접착제가 아니라 '수소 결합'이라는 약한 힘으로 서로 손을 잡고 있습니다.
-🔍 물에 넣으면?
-물 분자가 섬유 사이에 끼어들어 그 손을 풀어 버립니다. 그래서 젖은 종이에 남는 힘은 원래의 10%도 안 됩니다. 게다가 휴지는 미용 티슈나 공책 종이보다 섬유가 짧아서 물속에서 금방 흩어집니다. 정화조에서 풀리도록 일부러 그렇게 만든 것입니다.
-🔍 물티슈는?
-물티슈는 흔히 폴리에스터나 폴리프로필렌 같은 플라스틱 실로 만든 천입니다. 애초에 젖은 채로 팔리고 젖은 채로 버텨야 하는 물건이니 물에 풀리지 않습니다. 변기에 버리면 기름때와 뭉쳐 하수관을 막는 덩어리가 됩니다.
-미용 티슈 중에도 물에 잘 풀리지 않게 만든 것이 있습니다. 변기에는 휴지만 버리는 것이 안전합니다.
-반전: 2013년 미국의 한 소비자 시험에서는 '변기에 버려도 된다'던 주요 물티슈가 하나도 통과하지 못했습니다. 물티슈는 1957년 뉴욕의 한 다락방에서 비누 포장 기계를 고쳐 만든 것이 시작이라고 합니다.
-휴지의 장점이 '잘 망가지는 것'이라니, 세상엔 약해서 쓸모 있는 것도 있네요. 🚽
+휴지는 풀리는데 물티슈는 왜 안 풀릴까요? 🧻
+먼저, 휴지는 아주 짧은 실오라기가 얼기설기 얽혀 있는 거예요. 이 실오라기는 나무에서 뽑아낸 거예요.
+그런데 물이 사이사이 스며들면 실오라기끼리 서로 떨어져요.
+그래서 휴지는 실오라기를 일부러 짧게 만들어서 금방 흩어지게 해요.
+하지만 물티슈는 길고 질긴 실을 엉켜 만든 '부직포'예요. 그 실은 흔히 플라스틱으로 만든 실이에요.
+플라스틱 실은 길고 질겨서 물속에서도 풀리지 않아요.
+그런데 이걸 변기에 버리면 관 속 기름때와 엉겨 붙어요. 덩어리가 점점 커지면 하수관이 꽉 막혀 버려요.
+그래서 물티슈는 꼭 휴지통에 버려요.
+지금 같은 휴지는 1857년에 처음 팔렸어요.
 
-TISSUE VS WET WIPES 🧻
-Toilet paper falls apart in water. Wet wipes don't. Why? Paper is a tangle of wood fibers held together by weak hydrogen bonds, not glue. Water slips between the fibers and breaks those bonds, so wet paper keeps under 10% of its strength. Toilet paper also uses shorter fibers so it scatters quickly. Wet wipes are usually made of polyester or polypropylene and are built to stay strong while wet, so they clog sewers. In a 2013 test, none of the leading "flushable" wipes passed.
+WHY DON'T WET WIPES BREAK UP? 🧻
+Why does toilet paper fall apart in water but wet wipes don't? 🧻
+👉 Toilet paper is a mat of very short wood fibers
+👉 Water seeps between them and they let go
+👉 The fibers are kept short on purpose so the paper scatters in drains
+👉 A wet wipe is nonwoven fabric made of long, tough fibers
+👉 Those fibers are often plastic (polyester or polypropylene)
+👉 They don't break up in water
+👉 Flushed wipes tangle with grease and can clog sewers
+So wipes go in the bin. Modern toilet paper was first sold in 1857, and rolls followed around 1890.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Wet strength, Toilet paper, Wet wipe)
+Sources: Wikipedia (Toilet paper, Wet wipe), 안내
 
-#휴지 #물티슈 #화장지 #하수구 #생활과학 #잡학 #toiletpaper #wetwipes #funfacts #잡학사전 #8bitcurious
+#휴지 #물티슈 #왜그럴까 #과학상식 #생활과학 #부직포 #toiletpaper #wetwipes #fibers #howitworks #잡학사전 #8bitcurious
