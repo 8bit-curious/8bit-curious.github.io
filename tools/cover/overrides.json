@@ -1473,6 +1473,7 @@
   "t": 3.9,
   "kr": "단풍은 왜\n빨갛게 물들까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
