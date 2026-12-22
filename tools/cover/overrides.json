@@ -1317,5 +1317,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "42": {
+  "t": 3.9,
+  "kr": "충전한 전기는 배터리\n어디에 담길까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
