@@ -2099,5 +2099,13 @@
     "caption_file": "captions/ep348.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 286,
+    "title": "깎은 사과는 금방 갈색이 되는데, 내 몸은 왜 괜찮을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep286_applebrown_v1.mp4",
+    "caption_file": "captions/ep286.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
