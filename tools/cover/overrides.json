@@ -1118,5 +1118,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "60": {
+  "t": 3.9,
+  "kr": "핫팩은 흔들면\n왜 뜨거워질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
