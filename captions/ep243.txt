@@ -1,0 +1,22 @@
+자동차는 주머니 속 키를 어떻게 알아챌까요? 🔑
+먼저, 문손잡이와 차 안에는 작은 안테나가 숨어 있어요.
+손잡이를 잡으면 차가 전파로 '내 키 거기 있니?' 하고 물어요.
+그러면 주머니 속 키가 이 신호를 받고,
+'나 여기 있어' 하고 자기 번호를 전파로 보내요.
+차의 컴퓨터는 내 키의 번호가 맞는지 확인해요.
+이렇게 맞는 짝인지 확인하는 걸 '인증'이라고 해요.
+그래서 번호가 맞으면 문이 딸깍 열려요.
+
+HOW DOES A CAR SENSE THE KEY? 🔑
+How does a car sense the key in your pocket? 🔑
+👉 Antennas hide in the door handles and cabin
+👉 Touch the handle and the car calls out by radio
+👉 The key answers with its own ID
+👉 The car's computer checks it: authentication
+👉 Match? The door unlocks
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Smart key), 안내
+
+#스마트키 #자동차 #전파 #인증 #왜그럴까 #과학상식 #smartkey #car #science #howitworks #잡학사전 #8bitcurious

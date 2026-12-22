@@ -2267,5 +2267,13 @@
     "caption_file": "captions/ep202.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 243,
+    "title": "자동차는 주머니 속 키를 어떻게 알아챌까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep243_smartkey_v1.mp4",
+    "caption_file": "captions/ep243.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
