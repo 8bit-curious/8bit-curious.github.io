@@ -1,28 +1,28 @@
-세제 한 방울에 기름때는 왜 떨어져 나갈까요? 🫧
-1) 접근: 세제 분자는 머리는 물을 좋아하고 꼬리는 기름을 좋아합니다.
-2) 꽂힘: 그래서 꼬리들이 기름때 속으로 쏙쏙 꽂힙니다.
-3) 감쌈: 분자들이 기름을 빙 둘러싸서 작은 방울로 만듭니다.
-4) 떠남: 바깥을 향한 머리가 물에 끌려, 기름 방울째 물에 실려 나갑니다.
-이렇게 물과 기름의 경계에 자리 잡는 물질을 계면활성제라고 부릅니다. 세계에서 해마다 약 1,500만 톤이 만들어지는데, 그중 절반쯤은 그냥 비누입니다.
-그런데 세제는 그릇의 기름과 손의 기름막을 구별하지 못합니다. 그래서 설거지를 오래 하면 손이 건조해지기 쉽습니다. 고무장갑을 끼거나 설거지 뒤에 보습을 해 주면 좋습니다.
-참고로 '코코넛 유래'라고 해서 모두 순한 것은 아닙니다. 흔히 쓰는 세정 성분(SLS)도 코코넛과 야자 기름으로 만들기 때문입니다. 순한 정도는 원료보다 성분의 종류에 달려 있고, 당에서 만든 성분(알킬 폴리글루코사이드)은 민감한 피부용 제품에도 쓰입니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 분자는 알아보기 쉽게 아주 크게 그렸습니다.
+세제 한 방울에 기름은 왜 흩어질까요? 🫧
+먼저, 물과 기름은 서로 섞이지 않아요. 그래서 물로만 씻으면 미끌미끌해요.
+그런데 세제 알갱이에는 머리와 꼬리가 달려 있어요.
+머리는 물을 좋아하고, 꼬리는 기름을 좋아해요.
+그래서 세제는 물과 기름 사이로 줄지어 끼어들어요.
+이런 알갱이를 '계면활성제'라고 해요.
+꼬리들이 기름때에 콕콕 박히고, 머리는 물 쪽을 향해요.
+그래서 기름이 작은 방울로 떨어져 나와 세제에 둘러싸여요.
+둘러싸인 방울은 물속을 둥둥 떠다니다가, 헹굴 때 물과 함께 씻겨 나가요.
+샴푸와 빨래 세제도 같은 원리예요.
 세제 분자는 한쪽은 물을, 한쪽은 기름을 좋아해요. 이 이중생활 덕분에 기름때를 붙잡아 물에 실어 보내죠. 🫧
 
-HOW SOAP BEATS GREASE 🫧
-How does one drop of dish soap beat grease? 🫧
-👉 A soap molecule has a head that loves water and a tail that loves oil
-👉 So the tails dive into the grease
-👉 The molecules surround the oil and wrap it into a tiny droplet
-👉 The water-loving heads face out, and the whole droplet gets carried away by water
-Stuff that works at the border of oil and water like this is called a surfactant. The world makes about 15 million tons of it a year, and roughly half of that is plain old soap.
-Plot twist: soap can't tell dish grease from the natural oils on your skin, so long dish sessions can leave hands dry 🤯 Gloves or a bit of moisturizer help.
-And "coconut-derived" doesn't automatically mean gentle. Common SLS is made from coconut and palm oils too. Mildness depends on the type of surfactant: sugar-based ones (alkyl polyglucosides) are used in products for sensitive skin.
-(Speed labels assume the scene takes half a second. Molecules drawn hugely oversized.)
+WHY DOES SOAP BREAK UP GREASE? 🫧
+Why does one drop of dish soap break up grease? 🫧
+👉 Water and oil don't mix, so water alone can't wash oil away
+👉 A soap molecule has a water-loving head and an oil-loving tail
+👉 It lines up right where oil meets water
+👉 Molecules like this are called surfactants (a word coined in 1950)
+👉 Tails stick into the grease while heads face the water
+👉 The grease comes off as tiny droplets wrapped in soap
+👉 Those droplets float in water and rinse away
+👉 Shampoo and laundry detergent use the same trick
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
-
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Surfactant, Sodium dodecyl sulfate, Alkyl polyglycoside)
+Sources: Wikipedia (Surfactant), 안내
 
-#주방세제 #설거지 #계면활성제 #생활과학 #과학상식 #dishsoap #surfactant #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#세제 #설거지 #계면활성제 #왜그럴까 #과학상식 #생활과학 #dishsoap #surfactant #chemistry #howitworks #잡학사전 #8bitcurious
