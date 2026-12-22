@@ -1452,6 +1452,7 @@
   "t": 3.9,
   "kr": "여름이 더운 건\n태양이 가까워서?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
