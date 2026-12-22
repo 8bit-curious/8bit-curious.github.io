@@ -5,14 +5,17 @@
 물건값이 오르면 사람들은 월급을 더 받아야 하고, 월급이 오르면 가게는 값을 또 올려야 합니다. 이렇게 값이 전반적으로 오르는 것을 물가가 오른다(인플레이션)고 합니다.
 🔍 돈의 힘
 서울 짜장면 평균은 2014년 10월 4,500원, 2025년 1월 7,500원이었습니다(참가격). 같은 만 원으로 두 그릇을 사던 것이 한 그릇이 됩니다. 짜장면이 귀해진 것이 아니라 돈의 힘이 약해진 것입니다.
+🔍 계속 오르면?
+조금씩 천천히 오르는 건 괜찮아요. 많은 나라가 한 해 2%쯤을 목표로 해요. 하지만 너무 빨리 오르면 돈의 힘이 뚝뚝 떨어져요. 1923년 독일에서는 한 해 전 160마르크쯤이던 빵 하나가 2,000억 마르크가 됐어요.
+그래서 나라마다 '중앙은행'(우리나라는 한국은행)이 값이 너무 빨리 오르지 않게 지켜보고, 필요하면 이자를 올려요.
 원리를 보여 주는 설명이며 투자 권유가 아닙니다.
 어릴 때 천 원이면 사던 과자가 지금 더 비싼 건, 과자가 귀해져서가 아니라 돈이 흔해져서예요. 🍪
 
 WHY DO PRICES KEEP RISING? 🍜
-Why does the price of a bowl of jjajangmyeon keep rising? The price contains costs like flour, rent and wages, so when one rises the price follows. When prices rise people need higher pay, and higher pay pushes prices up again. Prices rising together is called inflation. In Seoul the average bowl went from 4,500 won (Oct 2014) to 7,500 won (Jan 2025). The noodles did not get rarer: each bill just buys less. Educational only, not financial advice.
+Why does the price of a bowl of jjajangmyeon keep rising? The price contains costs like flour, rent and wages, so when one rises the price follows. When prices rise people need higher pay, and higher pay pushes prices up again. Prices rising together is called inflation. In Seoul the average bowl went from 4,500 won (Oct 2014) to 7,500 won (Jan 2025). The noodles did not get rarer: each bill just buys less. A slow rise (about 2% a year) is what many countries aim for, but runaway prices wreck money: in Germany a loaf went from about 160 marks to 200 billion marks within a year (1922 to 1923). That is why central banks watch prices and raise interest rates when needed. Educational only, not financial advice.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Inflation), 아시아경제 2025-02-18, 서울 짜장면 7500원, 경향신문 2023-12-07, 안내
+Sources: Wikipedia (Inflation, Inflation, Hyperinflation in the Weimar Republic, Bank of Korea), 아시아경제 2025-02-18, 서울 짜장면 7500원, 경향신문 2023-12-07, 안내, 안내
 
 #왜그럴까 #짜장면 #물가 #돈 #경제상식 #인플레이션 #용돈 #inflation #money #howitworks #잡학사전 #8bitcurious
