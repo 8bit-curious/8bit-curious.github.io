@@ -1,30 +1,26 @@
-작은 달이 어떻게 커다란 해를 딱 가릴까요? 🌑
-1) 크기: 해는 달보다 지름이 약 400배 큽니다.
-2) 거리: 그런데 해는 달보다 약 400배 멀리 있습니다.
-3) 겹침: 400배 크고 400배 멀어서, 하늘에서는 둘이 거의 같은 크기로 보입니다.
-4) 일식: 그래서 달이 해 앞을 지나가면 딱 맞게 가립니다.
-달이 도는 길이 5도쯤 기울어 있어서 매달 생기지는 않습니다. 개기 일식은 지구 어딘가에서 평균 18개월마다 일어나지만, 같은 곳에서는 360~410년에 한 번꼴입니다. 해가 다 가려지는 시간은 길어야 7분 32초입니다.
-그리고 달은 해마다 3.8cm씩 멀어지고 있습니다. 수억 년 뒤에는 달이 작게 보여서 해를 다 가리지 못하게 됩니다.
-영상의 크기와 거리는 실제 비율이 아닙니다. 일식을 맨눈으로 보면 안 됩니다.
+달은 어떻게 태양을 딱 가릴까요? 🌑
+한낮에 달이 해를 딱 가리면 하늘이 갑자기 캄캄해져요. 그런데 이상하죠? 해는 달보다 400배나 크거든요.
+비밀은 거리예요. 멀리 있는 것은 작아 보이니까요. 해는 달보다 훨씬 크지만 400배쯤 더 멀리 있어요. 그래서 지구에서 올려다보면 해와 달이 거의 같은 크기로 보여요.
+달이 해 앞을 지나며 완전히 가리는 걸 '개기 일식'이라고 해요. 이때 해 둘레에 퍼진 은은한 빛이 잠깐 보여요.
+달이 조금 멀리 있을 때는 다 못 가려서 빛나는 반지 모양이 돼요.
+달이 도는 길이 5도쯤 기울어 있어서 그림자가 지구를 자주 비껴가요. 완전히 가려지는 건 길어야 7분 32초, 그것도 좁은 띠 모양 땅에서만 보여요.
+달은 해마다 3.8cm씩 멀어져서 아주 먼 미래에는 해를 다 가리지 못해요.
+⚠️ 맨눈으로 해를 직접 보면 안 돼요. 영상의 크기와 거리는 실제 비율과 다릅니다.
 해는 달보다 약 400배 크지만 약 400배 멀리 있어서, 하늘에서 둘이 거의 같은 크기로 보여요. 기막힌 우연이죠. 🌑
 
-HOW A SOLAR ECLIPSE WORKS 🌑
-How can the tiny Moon cover the whole Sun? 🌑
+HOW DOES THE MOON COVER THE SUN? 🌑
+How can the little Moon cover the whole Sun? 🌑
 👉 The Sun is about 400 times wider than the Moon
-👉 But it's also about 400 times farther away
-👉 So in our sky the two look almost exactly the same size
-👉 When the Moon passes right in front, it fits like a lid: a total solar eclipse
-It doesn't happen every month because the Moon's orbit is tilted about 5 degrees. There's a total eclipse somewhere roughly every 18 months, but any one spot waits 360 to 410 years. Totality lasts 7 min 32 s at most.
-Plot twist: the Moon drifts 3.8 cm farther away every year. Hundreds of millions of years from now it will look too small to cover the Sun.
-(Not to scale. Never look at an eclipse without proper protection.)
+👉 But things that are far away look small
+👉 The Sun is also about 400 times farther away
+👉 So from Earth, the two look almost exactly the same size
+👉 When the Moon slides right in front: a total solar eclipse, and the Sun's faint outer glow appears
+👉 When the Moon is a bit farther away, a bright ring is left: an annular eclipse
+Totality lasts at most 7 min 32 s. The Moon drifts away 3.8 cm a year, so one day it won't fit.
+⚠️ Never look straight at the Sun.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Solar eclipse), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 해의 지름과 거리는 모두 달의 약 400배라서 둘은 하늘에서 약 0.5도로 거의 같은 크기로 보인다. 달 궤도는 지구 궤도에 대해 약 5도 기울어 있어 달 그림자는 보통 지구를 비켜 간다. 개기 일식의 개기 시간은 7분 32초를 넘을 수 없다. 개기 일식은 지구 어딘가에서 평균 18개월마다 일어나지만 같은 곳에서는 360~410년에 한 번꼴이다. 달은 해마다 약 3.8cm씩 멀어지고 있어 수억 년 뒤에는 해를 완전히 가리지 못해 개기 일식이 일어나지 않게 된다: Wikipedia, Solar eclipse
-
-#일식 #개기일식 #달 #태양 #우주 #과학상식 #solareclipse #moon #astronomy #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#일식 #개기일식 #달 #태양 #왜그럴까 #우주 #과학상식 #solareclipse #moon #howitworks #잡학사전 #8bitcurious
