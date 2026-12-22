@@ -1732,6 +1732,7 @@
   "t": 3.9,
   "kr": "깎은 사과는 왜\n갈색이 될까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
