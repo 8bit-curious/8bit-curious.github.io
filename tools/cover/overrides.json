@@ -1239,5 +1239,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "27": {
+  "t": 3.9,
+  "kr": "바코드 줄무늬에는\n뭐가 적혀 있을까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
