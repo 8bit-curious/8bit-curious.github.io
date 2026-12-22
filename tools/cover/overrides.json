@@ -2068,6 +2068,7 @@
   "t": 3.9,
   "kr": "비타민 이름은 왜\nA, B, C일까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
