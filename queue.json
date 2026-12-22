@@ -1971,5 +1971,13 @@
     "caption_file": "captions/ep323.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 143,
+    "title": "눈 속에도 선글라스가 있다?",
+    "video_url": "https://8bit-curious.github.io/videos/ep143_macula_v1.mp4",
+    "caption_file": "captions/ep143.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
