@@ -1397,5 +1397,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "32": {
+  "t": 3.9,
+  "kr": "LED 전구는 왜\n별로 안 뜨거울까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
