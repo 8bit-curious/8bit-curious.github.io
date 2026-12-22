@@ -2459,5 +2459,13 @@
     "caption_file": "captions/ep239.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 269,
+    "title": "지우개는 연필 자국을 어떻게 지울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep269_eraser_v1.mp4",
+    "caption_file": "captions/ep269.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
