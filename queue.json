@@ -2155,5 +2155,13 @@
     "caption_file": "captions/ep231.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 158,
+    "title": "달걀노른자에는 왜 콜레스테롤이 많을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep158_yolkchol_v1.mp4",
+    "caption_file": "captions/ep158.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
