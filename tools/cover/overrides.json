@@ -1543,6 +1543,7 @@
   "t": 3.9,
   "kr": "눈 속에도\n선글라스가 있다?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
