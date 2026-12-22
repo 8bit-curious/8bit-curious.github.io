@@ -1947,5 +1947,13 @@
     "caption_file": "captions/ep151.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 342,
+    "title": "타이어는 왜 다 검은색일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep342_blacktire_v1.mp4",
+    "caption_file": "captions/ep342.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
