@@ -1900,6 +1900,7 @@
   "t": 3.9,
   "kr": "에스프레소는\n왜 그렇게 진할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
