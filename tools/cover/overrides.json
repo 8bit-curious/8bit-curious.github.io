@@ -1916,5 +1916,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "266": {
+  "t": 3.9,
+  "kr": "과속 카메라는 내 속도를\n어떻게 잴까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

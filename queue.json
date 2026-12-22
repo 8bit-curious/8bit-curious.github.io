@@ -2403,5 +2403,13 @@
     "caption_file": "captions/ep195.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 266,
+    "title": "과속 카메라는 내 속도를 어떻게 잴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep266_speedcam_v1.mp4",
+    "caption_file": "captions/ep266.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
