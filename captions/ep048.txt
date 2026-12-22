@@ -1,30 +1,25 @@
-인덕션은 상판은 안 뜨거운데 왜 냄비만 뜨거울까요? 🍳
-1) 코일: 유리 상판 밑의 구리 코일에 방향이 계속 바뀌는 전기(교류)가 흐릅니다.
-2) 자기: 코일이 만든 출렁이는 자기장이 유리를 그대로 지나 냄비 바닥까지 올라옵니다.
-3) 전류: 그 자기장 때문에 냄비 바닥의 쇠 속에 빙글빙글 맴도는 전류(맴돌이 전류)가 생깁니다.
-4) 발열: 쇠에는 저항이 있어서 그 전류가 열로 바뀌고, 냄비가 스스로 달궈집니다.
-자기장은 1초에 2만 5천~5만 번 출렁입니다. 상판은 직접 가열되지 않고 냄비의 열로만 데워지며, 바닥에 자석이 붙는 냄비여야 쓸 수 있습니다.
-그러니까 인덕션에는 불도 열선도 없습니다. 냄비 자신이 열을 내는 것입니다.
-영상은 옆에서 자른 단면이고, 자기장은 실제로는 눈에 보이지 않습니다. 조리 직후의 상판은 냄비 열로 뜨거울 수 있습니다.
+인덕션은 상판은 안 뜨거운데 냄비만 왜 뜨거울까요? 🍲
+인덕션은 불꽃도 없는데 냄비 속 물이 펄펄 끓어요.
+먼저, 까만 유리판 밑에는 돌돌 감은 전선이 숨어 있어요. 이 전선에 전기를 아주 빠르게 왔다 갔다 흘려요. 그러면 자석의 힘이 출렁출렁 뻗어 나와요.
+이 힘이 냄비의 쇠 바닥에 닿으면 쇠 속에 빙글빙글 도는 전기가 생겨요. 이렇게 쇠 속을 맴도는 전기를 '맴돌이 전류'라고 해요.
+이 전기가 쇠를 달궈서 냄비 바닥이 스스로 뜨거워져요. 유리에는 그런 전기가 안 생겨서 유리판은 스스로 뜨거워지지 않아요.
+그래서 바닥에 자석이 척 붙는 쇠 냄비여야 잘 데워져요. 냄비를 올리지 않으면 저절로 꺼져요.
+냄비에서 옮은 열로 상판도 뜨거울 수 있으니 조리 직후에는 만지지 마세요.
 인덕션은 상판이 아니라 냄비 바닥이 직접 뜨거워져요. 다만 요리 직후엔 냄비 열이 옮아 상판도 뜨거우니 조심! 🍳
 
-HOW INDUCTION COOKTOPS WORK 🍳
-Why does an induction cooktop stay cool while the pot gets hot? 🍳
-👉 A copper coil under the glass carries alternating current
-👉 The coil's pulsing magnetic field passes straight through the glass into the pot's base
-👉 That field makes currents swirl inside the iron (eddy currents)
-👉 Iron resists those currents, so they turn into heat and the pot heats itself
-The field flips 25,000 to 50,000 times a second. The glass is only warmed by the pot sitting on it, and you need a pot a magnet sticks to.
-Plot twist: there's no flame and no heating element. The pot itself is the heater.
-(Cutaway view. The field is invisible in real life. The glass can still be hot from the pot after cooking.)
+WHY DOES ONLY THE POT GET HOT? 🍲
+Why does only the pot get hot on an induction cooktop? 🍲
+👉 Under the glass sits a flat coil of wire
+👉 Current in it flips direction 25,000-50,000 times a second
+👉 That makes a pulsing magnetic field
+👉 In the iron base of the pot, the field stirs up whirling "eddy currents"
+👉 Those currents heat the metal, so the pot heats itself
+👉 Glass gets no such current; it only warms from the pot sitting on it
+👉 That is why you need a pan a magnet sticks to
+About 75% of the energy reaches the food, versus roughly 40% for gas. The surface can still be hot after cooking, so don't touch it.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Induction cooking), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 인덕션 조리기는 조리 위치마다 아래에 구리선 코일이 있고 교류 전류가 흐른다. 보통 약 25~50kHz의 교류를 흘리며, 출렁이는 자기장이 냄비에 큰 맴돌이 전류를 유도하고 이 전류가 냄비 바닥을 흐르며 줄 열을 낸다. 조리 기구는 보통 주철이나 일부 스테인리스강 같은 강자성 금속을 포함해야 하며, 바닥에 자석이 잘 붙으면 쓸 수 있다. 조리기 표면은 냄비에 의해서만 데워져 보통 높은 온도에 이르지 않는다. 상판은 대개 열팽창이 작은 유리 세라믹이다: Wikipedia, Induction cooking
-
-#인덕션 #맴돌이전류 #전자기유도 #주방 #기계의원리 #과학상식 #induction #eddycurrent #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#인덕션 #왜그럴까 #맴돌이전류 #주방 #과학상식 #생활과학 #induction #inductioncooking #kitchen #howitworks #잡학사전 #8bitcurious
