@@ -2131,5 +2131,13 @@
     "caption_file": "captions/ep177.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 351,
+    "title": "뜨거운 프라이팬에 고기를 올리면 왜 '치익' 소리가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep351_sizzle_v1.mp4",
+    "caption_file": "captions/ep351.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
