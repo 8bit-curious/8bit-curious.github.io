@@ -1,29 +1,24 @@
-내 장 속에는 세균이 얼마나 살고 있을까요? 🦠
-
-1) 숫자: 몸속 세균은 약 38조 마리로 추정돼요. 내 몸의 세포(약 30~40조 개)와 비슷한 숫자예요.
-2) 어디에: 위는 산이 강하고 소장은 내용물이 빨리 지나가서 세균이 적어요. 대부분은 대장에 살아요.
-3) 느린 대장: 대장은 내용물이 천천히 지나가서, 세균 밀도가 소장보다 백만 배나 높아요.
-4) 먹이: 사람의 소화 효소로는 자르지 못하는 섬유질이 대장까지 내려와 세균의 먹이가 돼요.
-5) 발효: 세균이 섬유질을 먹고 가스와 '짧은 사슬 지방산'을 내놓아요. 방귀의 일부도 여기서 나와요.
-6) 연료: 짧은 사슬 지방산(예: 부티르산)은 대장 벽 세포가 쓰는 주요 연료예요.
-7) 비타민: 세균은 비타민 K와 일부 비타민 B를 만드는 일도 거들어요.
-
-🔍 왜 종류가 많을수록 좋을까?
-장에는 500~1,000종이 살아요. 여러 종이 먹이와 자리를 꽉 채우고 있으면 해로운 균이 끼어들 틈이 줄어들어요.
-
-⚠️ 균형: 항생제는 나쁜 균과 함께 좋은 균도 줄일 수 있어요. 그래서 꼭 필요할 때, 처방대로 쓰는 게 중요해요.
-
-🔄 반전: 장 속 세균의 유전자를 모두 합치면 약 200만 개로, 사람 유전자(약 2만 개)의 약 100배예요.
-
-숫자는 추정값이고, 장 속을 단순하게 그린 일반 원리 설명이에요.
-
+우유는 고소한데 요구르트는 왜 시큼할까요? 🥛
+먼저, 요구르트는 우유로 만들어요. 따뜻한 우유에 아주 작은 세균을 넣는데, 이 세균을 '유산균'이라고 해요.
+유산균은 우유 속에 든 당을 먹어요. 그런데 당을 먹고 나면 시큼한 산(젖산)을 내놓아요. 그래서 우유에 산이 쌓여 시큼한 맛이 나요.
+게다가 이 산은 우유의 단백질을 서로 엉기게 해요. 그래서 따뜻한 곳(30~45도)에 4~12시간쯤 두면 걸쭉한 요구르트가 돼요.
+이렇게 세균이 음식을 바꾸는 것을 '발효'라고 해요.
+가열하지 않은 요구르트 속에는 유산균이 살아 있기도 해요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 장 속 세균의 수는 우리 몸 세포 수와 비슷한 수준이라고 해요. 우리는 늘 거대한 동거 중인 셈이죠. 🦠
 
-THE BACTERIA IN YOUR GUT 🦠
-How many bacteria live inside you? 🦠 About 38 trillion, roughly as many as your own cells. Few survive the acidic stomach or the fast-moving small intestine; most crowd the slow colon, a million times denser. There they eat the fiber we can't digest and ferment it into gas and short-chain fatty acids, the main fuel for colon wall cells, and they help make vitamin K and some B vitamins. 500-1,000 species fill every seat, leaving little room for harmful germs; antibiotics can thin out the good ones too. Plot twist: their genes add up to about 100x ours.
+WHY IS YOGURT SOUR? 🥛
+Milk is mild, so why is yogurt sour? 🥛
+👉 Yogurt starts as milk
+👉 Tiny bacteria (lactic acid bacteria) are added to warm milk
+👉 They eat the sugar in the milk and give off lactic acid
+👉 That acid is the sour taste
+👉 The acid also makes milk protein clump, so the milk thickens
+👉 Keep it at 30 to 45 °C for 4 to 12 hours and you get yogurt
+Bacteria changing food like this is called fermentation, and yogurt can still contain live cultures.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Human microbiome, Gut microbiota)
+Sources: Wikipedia (Yogurt), 안내
 
-#장내세균 #장건강 #섬유질 #미생물 #몸의원리 #과학상식 #gutbacteria #microbiome #humanbody #sciencefacts #잡학사전 #8bitcurious
+#요구르트 #유산균 #왜그럴까 #발효 #젖산 #우유 #과학상식 #yogurt #fermentation #howitworks #잡학사전 #8bitcurious
