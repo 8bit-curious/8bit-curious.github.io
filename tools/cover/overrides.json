@@ -1196,5 +1196,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "9": {
+  "t": 3.9,
+  "kr": "피아노 건반을 누르면\n속에서 무슨 일이?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
