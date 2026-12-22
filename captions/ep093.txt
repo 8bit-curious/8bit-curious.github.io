@@ -1,30 +1,28 @@
-카드를 긁으면 돈은 어디를 거칠까요? 💳
-(예시: 100을 결제, 수수료 약 2%. 미국 평균 기준이며 나라와 카드에 따라 다릅니다.)
-1) 긁기: 카드 정보와 금액이 가게가 거래하는 은행(매입 은행)으로 갑니다.
-2) 승인: 카드망(비자, 마스터카드 같은 통신망)을 거쳐 내 카드를 발급한 카드사가 결제를 승인합니다.
-3) 정산: 돈은 반대 방향으로 흐릅니다. 카드사가 가게 은행으로 돈을 보냅니다.
-4) 떼기: 카드사가 먼저 정산 수수료를 떼고, 가게 은행도 자기 몫을 뗍니다. 100을 긁으면 가게는 약 98을 받습니다.
-이 수수료율은 카드망이 정합니다. 그래서 유럽연합은 법으로 신용카드 0.3%, 직불카드 0.2%라는 상한을 두었습니다.
-(한국은 카드사가 발급과 매입을 함께 맡는 경우가 많아 구조가 조금 다릅니다.)
+카드를 긁으면 돈은 어디를 거쳐서 갈까요? 💳
+먼저, 카드를 긁어도 내 돈이 가게로 바로 가진 않아요.
+먼저, 내 카드를 만들어 준 은행이 나 대신 돈을 내 줘요.
+그 돈은 가게와 거래하는 다른 은행으로 건너가요.
+두 은행 사이의 길과 규칙은 카드 망 회사가 정해요.
+그런데 돈이 지나갈 때마다 저마다 조금씩 떼어 가요.
+이렇게 중간에서 떼는 돈을 '카드 수수료'라고 해요.
+미국의 예로, 100달러를 긁으면 가게는 약 98달러를 받아요.
+그래서 카드 수수료는 손님이 아니라 가게가 내요.
+(나라와 카드 종류마다 크기와 구조는 달라요.)
 카드를 긁는 몇 초 동안 돈은 가게, 카드사, 은행 사이를 몇 번이나 오가요. 우리 귀엔 '띡' 한 번이지만요. 💳
 
-HOW CARD PAYMENTS WORK 💳
-Where does the money go when you tap a card? 💳
-(Example: a 100 payment with about 2% in fees, the US average. It varies by country and card.)
-👉 Your card details and the amount go to the shop's bank (the acquirer)
-👉 The card network passes the request to your card's bank (the issuer), which approves it
-👉 Money then flows back the other way
-👉 The issuer keeps the interchange fee first, the shop's bank keeps a bit more. Pay 100 and the shop gets about 98
-Card networks set those rates.
-Plot twist: the EU capped interchange by law at 0.3% for credit cards and 0.2% for debit.
+WHERE DOES CARD MONEY GO? 💳
+Swipe a card. Where does the money go? 💳
+👉 It does not go straight to the shop
+👉 Your card's bank (the issuer) pays first
+👉 The money crosses to the shop's bank (the acquirer)
+👉 A card network sets the rules between them
+👉 Each stop keeps a small slice: the card fees
+👉 US example: on $100, the shop gets about $98
+👉 About $1.75 goes to the issuer, $0.18 to the network, $0.07 to the shop's provider
+👉 The shop pays the fee, and rewards are funded from it
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Interchange fee), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 정산 수수료(interchange fee)는 가게의 은행(매입 은행)이 고객의 은행(발급 은행)에 내는 수수료다. 발급 은행은 매입 은행에 줄 금액에서 이 수수료를 떼고, 매입 은행은 거기서 자기 수수료를 더 뗀 금액을 가게에 준다. 수수료율은 카드망이 정한다. 미국에서는 평균이 거래액의 약 2%로, 100달러를 결제하면 가게는 약 98달러를 받는다. EU는 신용카드 0.3%, 직불카드 0.2%로 상한을 두었다: Wikipedia, Interchange fee
-
-#카드결제 #수수료 #돈의원리 #경제상식 #금융 #카드 #cardpayments #interchange #fintech #moneyfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#카드 #카드수수료 #결제 #왜그럴까 #경제상식 #생활경제 #creditcard #interchange #payments #howitworks #잡학사전 #8bitcurious
