@@ -2427,5 +2427,13 @@
     "caption_file": "captions/ep187.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 212,
+    "title": "주근깨는 왜 여름에 진해질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep212_freckle_v1.mp4",
+    "caption_file": "captions/ep212.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
