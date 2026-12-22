@@ -1,28 +1,24 @@
-같은 밥인데 채소를 먼저 먹으면 뭐가 달라질까요? 🥗
-위를 '대기실'이라고 생각하면 쉬워요.
-
-1) 위는 대기실: 먹은 음식은 위에 잠시 머물다가, 출구(유문)를 지나 조금씩 장으로 넘어갑니다.
-2) 밥 먼저: 장에서는 소화 효소가 밥의 녹말을 포도당으로 잘라 피로 보냅니다. 밥부터 먹으면 이 당이 한꺼번에 몰려와 혈당이 빨리 오릅니다.
-3) 채소 먼저: 채소의 끈적한(점성) 식이섬유는 물을 머금어 걸쭉한 젤이 됩니다.
-4) 젤 그물: 이 젤이 위가 비는 속도를 늦추고, 녹말을 효소로부터 가려서 당이 풀려나는 속도를 늦춥니다.
-5) 느린 입장: 같은 양의 당이라도 천천히 들어오니 혈당 곡선이 완만해집니다.
-
-🔍 실제로 해 봤더니?
-2015년 한 연구에서 2형 당뇨가 있는 성인 11명이 같은 식사를 순서만 바꿔 먹었어요. 채소와 단백질을 먼저 먹고 15분 뒤에 밥과 빵을 먹었더니, 탄수화물을 먼저 먹었을 때보다 혈당이 30분에 약 29%, 1시간에 약 37%, 2시간에 약 17% 낮았습니다.
-🔍 왜 고기도 먼저?
-단백질과 지방도 위가 비는 속도를 늦추는 쪽으로 작용한다고 알려져 있어, 연구에서는 채소와 함께 먼저 먹게 했어요.
-
-🔄 반전: 사람 수가 적고 당뇨가 있는 사람들을 대상으로 한 연구라서, 모든 사람에게 같은 효과가 있는지는 더 확인이 필요합니다.
-
-영상의 곡선은 이해를 돕는 예시 그림입니다. 건강 상태는 전문가와 상담하세요.
-
+같은 밥인데 채소를 먼저 먹으면 뭐가 달라질까요? 🥦
+먼저, 밥과 빵 속의 당은 금방 피 속으로 들어와요. 그래서 밥부터 먹으면 피 속의 당이 가파르게 올라요.
+그런데 채소에는 질긴 실 같은 것이 많아요. 이것을 '식이섬유'라고 해요.
+식이섬유는 우리 몸이 잘게 다 부수지 못해요. 그 가운데 어떤 것은 배 속에서 끈적한 젤처럼 퍼져요.
+그래서 뒤따라온 밥의 당이 천천히 조금씩 빠져나가고, 피 속의 당도 완만하게 오르내려요.
+2015년 미국에서 11명이 같은 식사를 순서만 바꿔 먹어 봤더니, 채소와 고기를 먼저 먹었을 때 1시간 뒤 피 속의 당이 약 37% 낮았어요.
+하지만 당뇨가 있는 11명만 살펴본 작은 실험이라 더 많은 연구가 필요해요.
 같은 밥상이라도 먹는 순서만 바꿔도 몸의 반응이 달라질 수 있다니, 젓가락 순서에도 과학이 숨어 있네요. 🥢
 
-VEGGIES FIRST, WHAT CHANGES? 🥗
-Same meal, veggies first. What changes? 🥗 Your stomach is a waiting room that lets food into the gut a little at a time. Viscous fiber from veggies soaks up water into a gel that slows stomach emptying and shields starch from digestive enzymes, so sugar arrives slower and the curve is gentler. In a 2015 study of 11 adults with type 2 diabetes, eating veggies and protein 15 minutes before carbs cut blood sugar about 37% at one hour. Small study, more research needed. (Not medical advice.)
+DOES EATING ORDER MATTER? 🥦
+Same meal, different order: what changes? 🥦
+👉 Sugar from rice and bread enters the blood quickly
+👉 Eat them first and blood sugar climbs steeply
+👉 Vegetables are full of dietary fiber, which we can't fully digest
+👉 Some fiber forms a thick gel in the gut
+👉 Sugar that comes after gets through more slowly
+👉 So blood sugar rises more gently
+In a 2015 study, 11 patients with type 2 diabetes ate the same meal both ways. With vegetables and protein first, glucose was about 37% lower at 60 minutes. It was a small study and the authors called for follow-up work.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Dietary fiber), Shukla et al., Diabetes Care 2015
+Sources: Wikipedia (Dietary fiber), Cornell Chronicle, Food order impacts glucose and insulin levels, 안내
 
-#채소먼저 #식사순서 #혈당 #식이섬유 #몸의원리 #과학상식 #veggiesfirst #bloodsugar #fiber #sciencefacts #잡학사전 #8bitcurious
+#채소 #식이섬유 #식사순서 #왜그럴까 #과학상식 #우리몸 #fiber #vegetables #bloodsugar #howitworks #잡학사전 #8bitcurious
