@@ -1907,6 +1907,7 @@
   "t": 3.9,
   "kr": "운동은 힘든데\n왜 몸에 좋을까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
