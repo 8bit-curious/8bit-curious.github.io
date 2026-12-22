@@ -2283,5 +2283,13 @@
     "caption_file": "captions/ep213.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 265,
+    "title": "엑스레이는 어떻게 몸속 뼈만 찍을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep265_xray_v1.mp4",
+    "caption_file": "captions/ep265.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
