@@ -941,6 +941,7 @@
   "t": 3.9,
   "kr": "눈은 왜 이렇게\n자주 깜빡일까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
