@@ -1,31 +1,27 @@
-마그마는 왜 갑자기 솟구칠까요? 🌋
-1) 상승: 마그마는 주변 바위보다 가벼워서 위로 떠오릅니다.
-2) 기체: 마그마 속에는 수증기 같은 기체가 높은 압력에 눌려 녹아 있습니다.
-3) 거품: 마그마가 올라와 위에서 누르는 압력이 줄면, 녹아 있던 기체가 거품으로 빠져나옵니다.
-4) 분출: 거품이 확 부풀면서 마그마를 밀어 올려 터져 나옵니다. 흔든 탄산음료의 뚜껑을 딴 것과 비슷합니다.
-끈적한 마그마일수록 기체가 빠져나가지 못해 크게 터지고, 분출 기둥은 45km 높이까지 올라가기도 합니다.
-반대로 하와이의 화산처럼 묽고 기체가 적은 마그마는 터지지 않고 조용히 흘러나옵니다.
-영상은 화산을 자른 단면을 단순하게 그린 것입니다.
+화산은 왜 갑자기 터질까요? 🌋
+먼저, 땅속 깊은 곳에는 녹은 돌이 있어요. 이걸 '마그마'라고 해요.
+이 마그마 속에는 콜라의 탄산처럼 가스가 녹아 숨어 있어요.
+그런데 마그마가 좁은 길을 따라 위로 올라오면, 누르는 힘이 약해지면서 숨어 있던 가스가 방울로 나와요. 이 방울들은 올라갈수록 커지고 서로 합쳐져요.
+그래서 부푼 가스가 마그마를 위로 확 밀어 올리며 터져요. 흔든 콜라를 딸 때와 비슷해요.
+마그마가 끈적끈적할수록 가스가 갇혀서 더 세게 터져요. 반대로 묽으면 가스가 잘 빠져서 조용히 흘러요.
+큰 폭발의 연기 기둥은 2~45킬로미터까지 솟아요.
+땅 밖으로 흘러나온 마그마는 '용암'이라고 불러요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 화산 폭발은 흔든 콜라 뚜껑을 딴 것과 닮았어요. 마그마에 녹아 있던 기체가 한꺼번에 빠져나오거든요. 🌋
 
-HOW VOLCANOES ERUPT 🌋
-Why does magma suddenly blast out of a volcano? 🌋
-👉 Magma is less dense than the rock around it, so it floats upward
-👉 It carries gas dissolved under huge pressure
-👉 As it rises and the pressure drops, that gas comes out as bubbles
-👉 The bubbles expand fast and shove the magma out. A lot like opening a shaken soda
-Stickier magma traps its gas and explodes harder. Eruption columns can reach 45 km high.
-Plot twist: runny, gas-poor magma (like in Hawaii) doesn't explode at all. It just flows.
-(Cutaway, simplified.)
+WHY DO VOLCANOES ERUPT? 🌋
+Why do volcanoes erupt? 🌋
+👉 Deep underground is molten rock: magma
+👉 Gas is dissolved in it, like fizz in a sealed cola
+👉 As magma rises up a narrow pipe, the pressure drops
+👉 The gas comes out as bubbles, which grow and merge
+👉 The swelling gas blasts the magma upward
+👉 Sticky magma traps the gas, so the blast is bigger
+👉 Runny magma lets gas escape and simply flows
+The biggest eruption columns reach 2-45 km. Once magma is out, we call it lava.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Types of volcanic eruptions), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 마그마는 근원 암석보다 밀도가 낮아 부력으로 지표 쪽으로 올라온다. 지표에 가까워져 위에서 누르는 압력이 줄면 녹아 있던 기체가 액체에서 거품으로 빠져나오고, 이 거품은 마그마의 밀도를 크게 낮춰 위로 밀어 올리는 데 한몫한다. 상승 중 기체가 빠르게 빠져나오면 분출은 대개 폭발적이다. 규산이 많은 마그마는 매우 끈적하고 현무암질 마그마는 점성이 낮다: Wikipedia, Magma
-• 마그마성 분출은 마그마 속 기체가 감압되며 마그마를 밀어내는 것이다. 하와이식 분출은 기체가 적고 매우 묽은 현무암질 용암이 폭발 없이 흘러나오고, 점성이 큰 마그마는 기체가 빠져나가기 어려워 압력이 쌓인다. 플리니식 분출 기둥은 2~45km 높이에 이른다: Wikipedia, Volcanic eruption
-
-#화산 #마그마 #용암 #지구과학 #자연 #과학상식 #volcano #magma #eruption #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#화산 #왜그럴까 #마그마 #용암 #지구 #과학상식 #volcano #magma #eruption #howitworks #잡학사전 #8bitcurious
