@@ -4,14 +4,14 @@
 🔍 물만 떠나요
 바다에 도착한 물은 햇볕에 김이 되어 하늘로 올라갑니다(증발). 그런데 소금은 못 올라가고 바다에 남습니다. 올라간 물은 다시 비가 되어 소금기를 또 실어 옵니다. 이 일이 아주 오랜 세월 동안 되풀이됐습니다. 바다 밑 뜨거운 구멍에서도 소금기가 나옵니다.
 🔍 지금은
-바닷물 1리터에는 소금기가 35그램쯤 들어 있습니다. 강물은 계속 새 빗물로 바뀌어서 소금기가 쌓이지 않습니다.
+바닷물 1리터에는 소금기가 35그램쯤 들어 있습니다. 그럼 계속 더 짜질까요? 지금은 들어오는 만큼 바다 밑에 가라앉아 쌓여서, 짠 정도가 거의 비슷하게 유지되는 것으로 봅니다.
 영상의 그림은 설명을 위해 단순하게 그렸습니다.
 
 WHY IS THE SEA SALTY? 🌊
-Rivers are fresh, so why is the sea salty? Rain is slightly acidic and dissolves tiny amounts of salt from rocks. Rivers carry it to the sea, too little to taste. At sea, the sun evaporates water, but the salt can't rise with it and stays behind. The water falls again as rain and brings more salt, and this has repeated for ages. Hot vents and volcanoes on the seafloor add more. Today a liter of seawater holds about 35 grams of salt. Rivers stay fresh because they are constantly refilled with new rain.
+Rivers are fresh, so why is the sea salty? Rain is slightly acidic and dissolves tiny amounts of salt from rocks. Rivers carry it to the sea, too little to taste. At sea, the sun evaporates water, but the salt can't rise with it and stays behind. The water falls again as rain and brings more salt, and this has repeated for ages. Hot vents and volcanoes on the seafloor add more. Today a liter of seawater holds about 35 grams of salt. Is it still getting saltier? Probably not: about as much salt settles onto the seafloor as flows in.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: NOAA National Ocean Service, Why is the ocean salty?, 안내
+Sources: NOAA National Ocean Service, Why is the ocean salty?, USGS, Why is the Ocean Salty? (H. Swenson), 안내
 
 #왜그럴까 #바다 #바닷물 #소금 #강 #자연 #과학상식 #ocean #seawater #howitworks #잡학사전 #8bitcurious
