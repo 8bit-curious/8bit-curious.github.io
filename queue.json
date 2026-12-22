@@ -2235,5 +2235,13 @@
     "caption_file": "captions/ep281.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 338,
+    "title": "병뚜껑은 왜 톱니 모양일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep338_crowncap_v1.mp4",
+    "caption_file": "captions/ep338.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
