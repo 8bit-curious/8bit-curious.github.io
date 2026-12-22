@@ -817,5 +817,11 @@
   "title_mid": 730,
   "shift": 250,
   "en": "WHY IS THE LIVER SO SILENT?"
+ },
+ "17": {
+  "t": 3.9,
+  "kr": "커브를 돌 때\n양쪽 바퀴는 똑같이 돌까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
