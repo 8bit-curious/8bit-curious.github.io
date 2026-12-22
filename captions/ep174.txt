@@ -1,30 +1,28 @@
-백혈구는 세균을 어떻게 잡아먹을까요? 🦠
-1) 발견: 백혈구 표면의 수용체가 세균을 알아보고 달라붙습니다.
-2) 감쌈: 세포막이 팔처럼 뻗어 나와 세균을 감쌉니다.
-3) 가둠: 세균은 세포 안의 주머니(식포)에 갇힙니다.
-4) 분해: 소화 효소가 든 주머니(리소좀)가 합쳐지고, 안이 산성으로 변하면서 효소가 세균을 분해합니다.
-이렇게 0.5마이크로미터보다 큰 알갱이를 통째로 삼키는 일을 식세포 작용이라고 하고, 호중구와 대식세포가 주로 맡습니다.
-이 현상은 140여 년 전 메치니코프가 연구해 1883년에 이름을 붙였습니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+상처가 나면 왜 누런 고름이 생길까요? 🩹
+먼저, 상처가 나면 벌어진 틈으로 세균이 몸 안으로 들어와요.
+그러면 상처 자리에서 도와 달라는 신호가 퍼져요.
+그래서 피 속을 돌던 지킴이 세포가 몇 분 만에 상처로 몰려와요.
+이 지킴이 세포를 '백혈구'라고 해요.
+백혈구는 세균을 꿀꺽 삼키고, 세균을 없애는 알갱이도 뿜어요.
+그런데 싸운 백혈구는 오래 못 살고 그 자리에서 죽어요.
+죽은 백혈구가 진물과 함께 쌓인 것, 그게 바로 고름이에요.
+그래서 고름의 누런 색은 잔뜩 쌓인 백혈구의 색이에요.
+그 뒤에는 덩치 큰 청소 세포가 와서 죽은 백혈구를 치워요.
 백혈구는 세균이 남긴 흔적을 따라 혈관 벽 틈새까지 비집고 나가요. 몸속에서 가장 끈질긴 추격자인 셈이죠. 🦠
 
-HOW WHITE CELLS EAT GERMS 🦠
-How does a white blood cell eat a germ? 🦠
-👉 Receptors on its surface recognize the germ and grab on
-👉 The membrane reaches out like arms and wraps around it
-👉 The germ ends up sealed in a pouch inside the cell
-👉 Enzyme-filled pouches (lysosomes) fuse with it, it turns acidic, and the germ is digested
-Swallowing particles bigger than 0.5 micrometers like this is called phagocytosis. Neutrophils and macrophages do most of it.
-It was studied and named by Metchnikoff back in 1883, more than 140 years ago 🤯
-(Speed labels assume the scene takes half a second. Simplified drawing.)
+WHY DO WOUNDS MAKE YELLOW PUS? 🩹
+Why does a wound sometimes fill with yellow pus? 🩹
+👉 A cut lets bacteria into the body
+👉 Chemical signals spread from the wound
+👉 White blood cells follow the signal and arrive within minutes
+👉 They swallow bacteria and release granules that destroy them
+👉 Many of them die in the fight
+👉 Dead white cells plus fluid pile up: that is pus
+👉 Its whitish-yellow colour comes from those cells
+👉 Larger cells called macrophages then clear the dead cells away
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Pus, Neutrophil), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 식세포 작용은 세포가 세포막으로 큰 알갱이(0.5마이크로미터 이상)를 감싸 삼켜 세포 안에 식포라는 칸을 만드는 과정이다. 수용체가 대상을 알아보고, 액틴과 미오신의 수축 장치가 삼키는 일을 돕는다. 식포는 리소좀과 합쳐져 내용물이 분해되며, 점점 산성이 되면서 분해 효소가 활성화된다. 호중구와 대식세포가 대표적인 식세포다. 일리야 메치니코프가 연구하고 이름을 붙였다(1880, 1883): Wikipedia, Phagocytosis
-
-#백혈구 #면역 #식세포작용 #인체 #과학상식 #whitebloodcell #immunesystem #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#고름 #백혈구 #상처 #왜그럴까 #과학상식 #우리몸 #whitebloodcell #pus #immunesystem #howitworks #잡학사전 #8bitcurious
