@@ -1,30 +1,26 @@
-바닷물은 왜 하루에 두 번 오르내릴까요? 🌊
-1) 달: 달의 중력이 지구와 바다를 끌어당깁니다.
-2) 앞쪽: 달에 가까운 쪽 바다는 더 세게 끌려 달 쪽으로 부풉니다.
-3) 뒤쪽: 달에서 먼 쪽 바다는 덜 끌려서 뒤에 남듯 반대쪽으로 부풉니다. 그래서 부푼 곳이 두 군데입니다.
-4) 자전: 지구가 하루에 한 바퀴 돌면서 이 두 곳을 차례로 지나갑니다. 그래서 밀물이 두 번 옵니다.
-밀물 간격은 정확히 12시간이 아니라 약 12시간 25분입니다. 달도 같은 방향으로 돌고 있어서 지구가 조금 더 돌아야 하기 때문입니다.
-해도 바다를 끌어당기는데 그 힘은 달의 46%쯤입니다. 해와 달이 한 줄에 서는 초승과 보름에는 힘이 합쳐져 밀물이 더 커집니다.
-영상의 크기와 거리는 과장한 것이고, 실제 바다는 지형에 따라 더 복잡하게 움직입니다.
+바닷물은 하루에 왜 두 번 오르내릴까요? 🌊
+아침에는 바다였던 곳이 낮에는 넓은 갯벌이 돼요. 바닷물이 밀려오는 걸 '밀물', 빠져나가는 걸 '썰물'이라고 해요.
+먼저, 하늘의 달은 지구를 늘 끌어당기고 있어요. 그래서 달과 가까운 쪽 바닷물이 달 쪽으로 불룩 솟아요.
+그런데 신기하게도 반대쪽 바닷물도 불룩해요. 달이 가까운 쪽을 더 세게 당겨서 지구의 바다가 양쪽으로 늘어나기 때문이에요.
+지구는 하루에 한 바퀴 도니까 불룩한 곳을 두 번 지나가요. 그래서 밀물도 두 번, 썰물도 두 번 찾아와요.
+밀물은 약 12시간 25분마다 돌아와요. 해와 달이 한 줄로 서면 물이 더 크게 움직여요.
+물 높이 차이가 가장 큰 캐나다 펀디만은 16.3미터나 돼요.
+영상의 불룩한 정도는 실제보다 크게 그렸습니다.
 달 쪽 바다만이 아니라 반대쪽 바다도 부풀어서 밀물이 하루에 두 번 와요. 지구가 양쪽으로 기지개를 켜는 셈이죠. 🌊
 
-HOW TIDES WORK 🌊
+WHY TWO TIDES A DAY? 🌊
 Why does the sea rise and fall twice a day? 🌊
-👉 The Moon's gravity pulls on Earth and its oceans
-👉 Water on the near side gets pulled harder and bulges toward the Moon
-👉 Water on the far side gets pulled less, so it's kind of left behind and bulges the other way
-👉 Earth spins through both bulges once a day, so you get two high tides
-They come about 12 h 25 min apart, not exactly 12 h, because the Moon is moving along its orbit too.
-Plot twist: the Sun pulls as well, about 46% as strongly as the Moon. When the Sun and Moon line up (new and full moon), the tides get bigger.
-(Sizes and distances are exaggerated. Real coastlines make it messier.)
+👉 The Moon is always pulling on Earth
+👉 The sea nearest the Moon bulges toward it
+👉 The far side bulges too: the Moon pulls the near side harder than the far side, stretching the oceans both ways
+👉 Earth spins once a day, passing through both bulges
+👉 So we get two high tides and two low tides
+👉 High tide comes back about every 12 h 25 min
+👉 The Sun adds about 46% of the Moon's effect; when they line up, tides get bigger
+The record range, in Canada's Bay of Fundy, is 16.3 meters.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Tide), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 달의 중력은 지구의 가까운 쪽을 먼 쪽보다 더 세게 당겨 지구와 달을 잇는 선을 따라 지구를 살짝 잡아 늘이고, 바다는 달 쪽과 반대쪽으로 부푼다. 지구가 자전하며 이 두 부푼 곳을 지나 대부분의 곳에서 하루 두 번 밀물이 온다. 달이 하늘의 같은 자리로 돌아오는 데 약 24시간 50분이 걸려 주된 주기는 약 12시간 25.2분이다. 해의 기조력은 달의 46%이며, 초승과 보름에 해와 달이 한 줄에 서면 조차가 가장 큰 사리가 된다: Wikipedia, Tide
-
-#밀물 #썰물 #달 #바다 #조석 #과학상식 #tides #moon #ocean #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#밀물 #썰물 #갯벌 #왜그럴까 #달 #바다 #과학상식 #tides #moon #ocean #howitworks #잡학사전 #8bitcurious
