@@ -1,30 +1,25 @@
-채찍은 왜 '딱!' 소리가 날까요? 💥
-1) 휘두름: 손잡이를 휘두르면 채찍에 고리가 생깁니다.
-2) 고리: 그 고리가 채찍 끝을 향해 달려 나갑니다.
-3) 가속: 채찍 끝은 고리보다 2배 빠르게 움직입니다. 자동차 바퀴의 윗부분이 차보다 2배 빠른 것과 같습니다.
-4) 폭음: 채찍의 한 부분이 소리보다 빨라지는 순간 작은 소닉붐이 생기고, 그것이 '딱!' 소리입니다.
-소리는 공기 속에서 1초에 약 340m를 갑니다. 이 소닉붐은 1927년에 찍은 고속 사진을 분석해 1958년에 확인되었습니다.
-그런데 긴 꼬리 공룡도 꼬리로 '딱!' 소리를 냈을까요? 2022년 연구에 따르면 꼬리를 채찍처럼 쓸 수는 있었어도 음속은 넘지 못했을 것이라고 합니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+채찍을 휘두르면 왜 '딱' 소리가 날까요? 💥
+채찍은 아무것도 안 때렸는데 허공에서 '딱!' 소리가 나요.
+먼저, 채찍은 손잡이 쪽이 굵고 끝으로 갈수록 가늘어져요. 채찍을 휘두르면 구부러진 고리가 생겨 끝을 향해 달려가요.
+그런데 끝으로 갈수록 줄이 가볍죠? 그래서 고리는 점점 더 빨라져요. 끝에 다다르면 손보다 30배 넘게 빨라져요.
+결국 채찍 끝은 소리보다도 빨리 움직여요(소리는 한 시간에 약 1,200km).
+소리보다 빠르면 앞의 공기가 비켜날 틈 없이 한꺼번에 눌려요. 눌린 공기가 '쾅' 하고 퍼지는 소리를 '소닉 붐'이라고 해요.
+그래서 '딱' 소리는 무엇을 때려서가 아니라 공기가 터지는 소리예요. 전투기가 소리보다 빨리 날 때 나는 '쾅'도 같은 원리예요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 채찍의 '딱!'은 끝이 소리보다 빨라질 때 나는 작은 충격파예요. 사람이 처음 만든 '음속 돌파' 도구로 꼽히죠. 💥
 
-WHY A WHIP CRACKS 💥
-Why does a whip go CRACK? 💥
-👉 A swing puts a loop in the whip
-👉 The loop races toward the tip
-👉 The tip moves twice as fast as the loop, like the top of a rolling wheel
-👉 When part of the whip beats the speed of sound (about 340 m/s), you get a tiny sonic boom
-It was confirmed in 1958 using high-speed photos taken back in 1927.
-Plot twist: could long-tailed dinosaurs crack their tails? A 2022 model says they could whip them, but not past the sound barrier 🦕
-(Speed labels assume the scene takes half a second. Simplified drawing.)
+WHY DOES A WHIP GO 'CRACK'? 💥
+Why does a whip go 'crack' when it hits nothing? 💥
+👉 A whip is thick at the handle and thin at the tip
+👉 A swing sends a loop racing down the whip
+👉 The rope gets lighter and lighter, so the loop gets faster and faster
+👉 By the tip it is moving more than 30 times faster than your hand
+👉 Faster than sound itself (about 1,200 km/h)
+👉 Air ahead can't get out of the way, piles up and bursts outward: a sonic boom
+So the crack isn't the whip hitting anything. It's a tiny version of the boom a supersonic jet makes.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Whip, Sonic boom), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 채찍의 딱 소리는 채찍의 한 부분이 소리의 속도보다 빠르게 움직여 작은 소닉붐을 만들 때 난다. 소닉붐이 생긴다는 것은 1927년에 찍은 고속 그림자 사진을 분석해 1958년에 확인되었다. 채찍 끝은 채찍의 고리보다 2배 빠르게 움직이는데, 자동차 바퀴의 윗부분이 차보다 2배 빠른 것과 같다. 2022년의 더 정교한 모형은 일부 디플로도쿠스류 공룡이 꼬리를 채찍처럼 쓸 수는 있었겠지만 음속의 벽을 넘지는 못했을 것임을 보였다: Wikipedia, Whipcracking
-
-#채찍 #소닉붐 #음속 #과학상식 #원리 #whip #sonicboom #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#채찍 #소닉붐 #왜그럴까 #소리 #음속 #과학상식 #whip #sonicboom #howitworks #잡학사전 #8bitcurious
