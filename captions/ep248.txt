@@ -1,0 +1,22 @@
+드라이기 바람은 어떻게 금방 뜨거워질까요? 💨
+먼저, 드라이기 속에는 날개와 열선이 들어 있어요.
+뒤쪽의 날개가 빙글빙글 돌면서 바람을 앞으로 불어 줘요.
+그런데 앞쪽에는 가는 선이 돌돌 감겨 있어요.
+전기가 지나가기 힘든 이 선을 '니크롬선'이라고 해요.
+그래서 전기가 힘들게 지나가면서 선이 뜨겁게 달아올라요.
+바람은 달아오른 선 사이를 스쳐 지나가며 데워져요.
+찬바람 버튼을 누르면 열선만 꺼져요.
+
+HOW DOES A HAIR DRYER HEAT AIR? 💨
+How does a hair dryer heat air so fast? 💨
+👉 Inside there is just a fan and a heating coil
+👉 The coil is nichrome wire, hard for current to pass
+👉 Current heats the wire until it glows
+👉 Air rushing past the coil warms up
+👉 The cool button only switches the heater off
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hair dryer), 안내
+
+#드라이기 #헤어드라이어 #니크롬선 #열선 #왜그럴까 #과학상식 #hairdryer #nichrome #science #howitworks #잡학사전 #8bitcurious

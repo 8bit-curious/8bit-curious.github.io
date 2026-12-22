@@ -2195,5 +2195,13 @@
     "caption_file": "captions/ep155.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 248,
+    "title": "드라이기 바람은 어떻게 금방 뜨거워질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep248_hairdryer_v1.mp4",
+    "caption_file": "captions/ep248.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
