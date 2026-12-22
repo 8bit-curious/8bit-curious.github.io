@@ -1886,6 +1886,7 @@
   "t": 3.9,
   "kr": "겨울 공기는\n왜 건조할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
