@@ -1629,5 +1629,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "247": {
+  "t": 3.9,
+  "kr": "로봇청소기는 집 구조를\n어떻게 알까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

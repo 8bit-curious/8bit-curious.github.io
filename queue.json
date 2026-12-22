@@ -2075,5 +2075,13 @@
     "caption_file": "captions/ep337.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 247,
+    "title": "로봇청소기는 집 구조를 어떻게 알까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep247_robovac_v1.mp4",
+    "caption_file": "captions/ep247.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
