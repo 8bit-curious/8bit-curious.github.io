@@ -1844,6 +1844,7 @@
   "t": 3.9,
   "kr": "머리카락 끝은\n왜 갈라질까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
