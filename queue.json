@@ -1899,5 +1899,13 @@
     "caption_file": "captions/ep304.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 208,
+    "title": "땀은 왜 짤까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep208_sweat_v1.mp4",
+    "caption_file": "captions/ep208.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
