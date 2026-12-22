@@ -2059,5 +2059,13 @@
     "caption_file": "captions/ep236.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 310,
+    "title": "민트는 왜 시원하게 느껴질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep310_mint_v1.mp4",
+    "caption_file": "captions/ep310.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
