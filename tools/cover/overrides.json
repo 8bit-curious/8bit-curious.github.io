@@ -1204,6 +1204,14 @@
   "title_mid": 730,
   "shift": 250
  },
+ "12": {
+  "t": 1.5,
+  "kr": "하드디스크는 왜\n흔들면 고장 날까?",
+  "text_bottom": 650,
+  "title_mid": 730,
+  "shift": 330,
+  "en": "WHY DO HARD DRIVES HATE BUMPS?"
+ },
  "156": {
   "t": 4.2,
   "kr": "쇠처럼 우리 몸도\n녹슨다고?",
