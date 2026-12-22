@@ -1048,5 +1048,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "51": {
+  "t": 3.9,
+  "kr": "에어컨이 가져간 더위는\n어디로 갈까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
