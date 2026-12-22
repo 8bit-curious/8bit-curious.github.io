@@ -1,30 +1,28 @@
-간은 잘라 내도 왜 다시 자랄까요? 🫀
-먼저 간이 얼마나 바쁜 장기인지부터 볼게요.
-
-1) 가장 큰 장기: 간은 오른쪽 갈비뼈 아래에 있는 몸속에서 가장 큰 장기예요. 성인 기준 약 1.5kg이에요.
-2) 당 창고: 남는 당을 글리코겐이라는 '상자'로 쌓아 뒀다가 배고플 때 풀어서 피로 내보내요.
-3) 처리 공장: 장에서 흡수한 것을 실은 피는 간을 먼저 거쳐요. 간은 알코올과 약 같은 물질을 분해해 처리합니다.
-4) 담즙: 기름을 잘게 쪼개는 세제 같은 담즙을 만들어요. 담즙은 쓸개에 모였다가 장으로 나가요.
-
-🔍 잘라 내면 어떻게 될까?
-5) 병든 부분을 떼어 내거나 간 기증을 위해 일부를 잘라 내면,
-6) 몇 시간 안에 남은 간세포들이 다시 나뉠 준비를 시작해요.
-7) 평소엔 거의 쉬던 간세포가 여러 번 분열해요.
-8) 남은 쪽이 커지면서 원래 크기를 채워요. 건강하면 30일 동안 질량의 절반까지 다시 자랄 수 있고, 원래의 10%만 남아도 재생할 수 있다고 해요.
-
-⚠️ 한계: 간에 이미 병이 있으면 재생이 중간에 멈추거나 흉터가 남을 수 있어요. 재생력이 좋다고 무리해도 된다는 뜻은 아니에요.
-
-🔄 반전: 도마뱀 꼬리처럼 잘린 모양이 다시 돋는 게 아니에요. 남은 쪽이 커져서 일할 양을 채우는 '보상 성장'이에요.
-
-그림은 단순화한 일반 원리 설명이에요.
-
+간은 잘라 내도 다시 자란다고요? 🫀
+먼저, 간은 배 오른쪽 위에 있는 아주 큰 장기예요.
+간을 아주 크게 보면 작은 일꾼들이 빽빽이 모여 있어요.
+그런데 간의 일부를 잘라 내면 남은 일꾼들이 금세 신호를 받아요.
+그러면 일꾼들이 스스로 둘로, 넷으로 나뉘며 늘어나요.
+이렇게 잃은 부분을 다시 채우는 힘을 '재생'이라고 해요.
+건강한 간은 30일이면 절반 가까이를 다시 채울 수 있어요. 심지어 10분의 1만 남아도 원래 크기까지 다시 자랄 수 있어요.
+하지만 잘린 자리가 다시 돋는 게 아니라 남은 쪽이 커져서 크기를 채워요.
+그런데 상처가 계속 이어지면 흉터가 남아 재생이 멈출 수 있어요.
 간은 일부를 잘라 내도 다시 자라 원래 크기에 가까워져요. 그리스 신화의 프로메테우스 이야기가 떠오르죠. 🦅
 
-WHAT YOUR LIVER DOES 🫀
-Why can a liver grow back? 🫀 Your liver is your biggest internal organ (about 1.5 kg) and a busy factory: it stores sugar as glycogen, breaks down alcohol and drugs (blood from the gut passes through it first), and makes bile to break up fat. When part is surgically removed, the remaining cells prepare to divide within hours, then divide several times until the original mass returns, up to half in 30 days in healthy people, from as little as 10%. A diseased liver may stall and scar. Plot twist: the cut shape never regrows; the rest just gets bigger.
+CAN THE LIVER GROW BACK? 🫀
+Can the liver really grow back? 🫀
+👉 The liver is a large organ in the upper right belly
+👉 It is packed with tiny worker cells
+👉 Remove part of it and the remaining cells get a signal within minutes
+👉 They divide and multiply: this is regeneration
+👉 A healthy liver can regrow up to half its mass in 30 days
+👉 Even 10% can grow back to full size
+👉 The remaining part enlarges; the original shape is not rebuilt
+👉 Repeated damage can leave scars and stall regrowth
+A Greek myth even tells of a liver that regrew every night.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Liver, Liver regeneration)
+Sources: Wikipedia (Liver regeneration), 안내
 
-#간 #간재생 #담즙 #해독 #몸의원리 #과학상식 #liver #regeneration #humanbody #sciencefacts #잡학사전 #8bitcurious
+#간 #재생 #우리몸 #왜그럴까 #과학상식 #인체 #liver #regeneration #body #howitworks #잡학사전 #8bitcurious
