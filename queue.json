@@ -2547,5 +2547,13 @@
     "caption_file": "captions/ep232.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 284,
+    "title": "다리 위 이음매는 왜 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep284_bridgejoint_v1.mp4",
+    "caption_file": "captions/ep284.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
