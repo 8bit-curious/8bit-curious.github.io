@@ -116,43 +116,226 @@
     "yt_title": "변기 물은 왜 한 번에 쏟아져 내려갈까? #Shorts"
   },
   {
-    "no": 6,
-    "title": "카메라 셔터",
-    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v8.mp4",
-    "caption_file": "captions/ep006.txt",
-    "approved": false,
-    "detail": 3
+    "no": 64,
+    "title": "하늘은 왜 파랗고 노을은 왜 붉을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep064_sky_v6.mp4",
+    "caption_file": "captions/ep064.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "하늘은 왜 파랗고 노을은 왜 붉을까? #Shorts"
   },
   {
-    "no": 83,
-    "title": "눈 깜빡임",
-    "video_url": "https://8bit-curious.github.io/videos/ep083_blink_v6.mp4",
-    "caption_file": "captions/ep083.txt",
-    "approved": false,
-    "detail": 5
+    "no": 2,
+    "title": "엘리베이터 줄이 끊어지면 정말 추락할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep002_elevator_v6.mp4",
+    "caption_file": "captions/ep002.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "엘리베이터 줄이 끊어지면 정말 추락할까? #Shorts"
   },
   {
-    "no": 7,
-    "title": "잉크젯 프린터",
-    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v8.mp4",
-    "caption_file": "captions/ep007.txt",
-    "approved": false,
-    "detail": 3
+    "no": 54,
+    "title": "팝콘은 왜 '펑' 하고 터질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep054_popcorn_v7.mp4",
+    "caption_file": "captions/ep054.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "팝콘은 왜 '펑' 하고 터질까? #Shorts"
   },
   {
-    "no": 12,
-    "title": "하드디스크",
-    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v10.mp4",
-    "caption_file": "captions/ep012.txt",
-    "approved": false,
+    "no": 77,
+    "title": "고양이는 공중에서 어떻게 몸을 돌릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep077_cat_v7.mp4",
+    "caption_file": "captions/ep077.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "고양이는 공중에서 어떻게 몸을 돌릴까? #Shorts"
+  },
+  {
+    "no": 88,
+    "title": "손가락을 꺾으면 왜 '뚝' 소리가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep088_knuckle_v8.mp4",
+    "caption_file": "captions/ep088.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "손가락을 꺾으면 왜 '뚝' 소리가 날까? #Shorts"
+  },
+  {
+    "no": 44,
+    "title": "수백 톤짜리 비행기는 어떻게 하늘에 뜰까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep044_wing_v6.mp4",
+    "caption_file": "captions/ep044.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "수백 톤짜리 비행기는 어떻게 하늘에 뜰까? #Shorts"
+  },
+  {
+    "no": 56,
+    "title": "콜라는 흔들면 왜 넘칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep056_soda_v7.mp4",
+    "caption_file": "captions/ep056.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "콜라는 흔들면 왜 넘칠까? #Shorts"
+  },
+  {
+    "no": 62,
+    "title": "번개는 위에서 칠까, 아래에서 칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep062_lightning_v9.mp4",
+    "caption_file": "captions/ep062.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "번개는 위에서 칠까, 아래에서 칠까? #Shorts"
+  },
+  {
+    "no": 22,
+    "title": "에스컬레이터 계단은 끝에서 어디로 사라질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep022_escalator_v6.mp4",
+    "caption_file": "captions/ep022.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "에스컬레이터 계단은 끝에서 어디로 사라질까? #Shorts"
+  },
+  {
+    "no": 59,
+    "title": "겨울엔 문고리를 잡으면 왜 찌릿할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep059_static_v7.mp4",
+    "caption_file": "captions/ep059.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "겨울엔 문고리를 잡으면 왜 찌릿할까? #Shorts"
+  },
+  {
+    "no": 219,
+    "title": "모기는 왜 앵 소리가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep219_mosquito_v7.mp4",
+    "caption_file": "captions/ep219.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "모기는 왜 앵 소리가 날까? #Shorts"
+  },
+  {
+    "no": 85,
+    "title": "하품은 왜 옮을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep085_yawn_v7.mp4",
+    "caption_file": "captions/ep085.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "하품은 왜 옮을까? #Shorts"
+  },
+  {
+    "no": 26,
+    "title": "장갑을 끼면 휴대폰 화면이 왜 안 눌릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep026_touch_v6.mp4",
+    "caption_file": "captions/ep026.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "장갑을 끼면 휴대폰 화면이 왜 안 눌릴까? #Shorts"
+  },
+  {
+    "no": 63,
+    "title": "무지개는 왜 항상 둥글까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep063_rainbow_v6.mp4",
+    "caption_file": "captions/ep063.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "무지개는 왜 항상 둥글까? #Shorts"
+  },
+  {
+    "no": 293,
+    "title": "비행기는 왜 거의 다 하얀색일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep293_whiteplane_v1.mp4",
+    "caption_file": "captions/ep293.txt",
+    "approved": true,
     "detail": 4
   },
   {
-    "no": 13,
-    "title": "로터리 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v9.mp4",
-    "caption_file": "captions/ep013.txt",
-    "approved": false,
+    "no": 49,
+    "title": "전자레인지는 불도 없이 어떻게 음식을 데울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v9.mp4",
+    "caption_file": "captions/ep049.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "전자레인지는 불도 없이 어떻게 음식을 데울까? #Shorts"
+  },
+  {
+    "no": 97,
+    "title": "키보드 자판은 왜 ABC 순서가 아닐까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep097_qwerty_v6.mp4",
+    "caption_file": "captions/ep097.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "키보드 자판은 왜 ABC 순서가 아닐까? #Shorts"
+  },
+  {
+    "no": 221,
+    "title": "딱따구리는 그렇게 쪼는데 왜 머리가 안 아플까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep221_woodpecker_v7.mp4",
+    "caption_file": "captions/ep221.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "딱따구리는 그렇게 쪼는데 왜 머리가 안 아플까? #Shorts"
+  },
+  {
+    "no": 96,
+    "title": "신호등은 왜 하필 빨강, 노랑, 초록일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep096_signal_v6.mp4",
+    "caption_file": "captions/ep096.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "신호등은 왜 하필 빨강, 노랑, 초록일까? #Shorts"
+  },
+  {
+    "no": 104,
+    "title": "마스크는 왜 빨아 쓰면 안 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep104_mask_v2.mp4",
+    "caption_file": "captions/ep104.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "마스크는 왜 빨아 쓰면 안 될까? #Shorts"
+  },
+  {
+    "no": 107,
+    "title": "피 묻은 옷은 왜 찬물로 빨아야 할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep107_enzyme_v2.mp4",
+    "caption_file": "captions/ep107.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "피 묻은 옷은 왜 찬물로 빨아야 할까? #Shorts"
+  },
+  {
+    "no": 80,
+    "title": "카멜레온은 어떻게 몸 색깔을 바꿀까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep080_chameleon_v6.mp4",
+    "caption_file": "captions/ep080.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "카멜레온은 어떻게 몸 색깔을 바꿀까? #Shorts"
+  },
+  {
+    "no": 91,
+    "title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep091_compound_v6.mp4",
+    "caption_file": "captions/ep091.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "세뱃돈 100만 원을 30년 동안 안 꺼내면 얼마가 될까? #Shorts"
+  },
+  {
+    "no": 220,
+    "title": "매미는 어떻게 그렇게 크게 울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep220_cicada_v7.mp4",
+    "caption_file": "captions/ep220.txt",
+    "approved": true,
+    "detail": 4,
+    "yt_title": "매미는 어떻게 그렇게 크게 울까? #Shorts"
+  },
+  {
+    "no": 106,
+    "title": "수돗물 염소의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep106_chlorine_v2.mp4",
+    "caption_file": "captions/ep106.txt",
+    "approved": true,
     "detail": 4
   },
   {
@@ -160,312 +343,128 @@
     "title": "딸꾹질",
     "video_url": "https://8bit-curious.github.io/videos/ep084_hiccup_v7.mp4",
     "caption_file": "captions/ep084.txt",
-    "approved": false,
+    "approved": true,
     "detail": 5
   },
   {
-    "no": 14,
-    "title": "디젤 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v8.mp4",
-    "caption_file": "captions/ep014.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 24,
-    "title": "세탁기 탈수",
-    "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v8.mp4",
-    "caption_file": "captions/ep024.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 49,
-    "title": "전자레인지",
-    "video_url": "https://8bit-curious.github.io/videos/ep049_microwave_v9.mp4",
-    "caption_file": "captions/ep049.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 88,
-    "title": "손가락 관절 소리",
-    "video_url": "https://8bit-curious.github.io/videos/ep088_knuckle_v8.mp4",
-    "caption_file": "captions/ep088.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 62,
-    "title": "번개",
-    "video_url": "https://8bit-curious.github.io/videos/ep062_lightning_v9.mp4",
-    "caption_file": "captions/ep062.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 73,
-    "title": "벌새",
-    "video_url": "https://8bit-curious.github.io/videos/ep073_hummingbird_v8.mp4",
-    "caption_file": "captions/ep073.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 184,
-    "title": "2행정 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v8.mp4",
-    "caption_file": "captions/ep184.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 174,
-    "title": "백혈구",
-    "video_url": "https://8bit-curious.github.io/videos/ep174_phago_v7.mp4",
-    "caption_file": "captions/ep174.txt",
-    "approved": false,
+    "no": 87,
+    "title": "귀가 먹먹한 이유",
+    "video_url": "https://8bit-curious.github.io/videos/ep087_earpop_v6.mp4",
+    "caption_file": "captions/ep087.txt",
+    "approved": true,
     "detail": 5
   },
   {
-    "no": 9,
-    "title": "피아노",
-    "video_url": "https://8bit-curious.github.io/videos/ep009_piano_v8.mp4",
-    "caption_file": "captions/ep009.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 10,
-    "title": "볼펜 딸깍 장치",
-    "video_url": "https://8bit-curious.github.io/videos/ep010_pen_v6.mp4",
-    "caption_file": "captions/ep010.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 11,
-    "title": "스테이플러",
-    "video_url": "https://8bit-curious.github.io/videos/ep011_stapler_v6.mp4",
-    "caption_file": "captions/ep011.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 166,
-    "title": "ATP",
-    "video_url": "https://8bit-curious.github.io/videos/ep166_atp_v8.mp4",
-    "caption_file": "captions/ep166.txt",
-    "approved": false,
+    "no": 139,
+    "title": "술과 빨간 얼굴",
+    "video_url": "https://8bit-curious.github.io/videos/ep139_flush_v6.mp4",
+    "caption_file": "captions/ep139.txt",
+    "approved": true,
     "detail": 5
   },
   {
-    "no": 52,
-    "title": "라이터",
-    "video_url": "https://8bit-curious.github.io/videos/ep052_lighter_v6.mp4",
-    "caption_file": "captions/ep052.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 53,
-    "title": "성냥",
-    "video_url": "https://8bit-curious.github.io/videos/ep053_match_v6.mp4",
-    "caption_file": "captions/ep053.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 54,
-    "title": "팝콘",
-    "video_url": "https://8bit-curious.github.io/videos/ep054_popcorn_v7.mp4",
-    "caption_file": "captions/ep054.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 153,
-    "title": "긴장과 심장",
-    "video_url": "https://8bit-curious.github.io/videos/ep153_nervous_v7.mp4",
-    "caption_file": "captions/ep153.txt",
-    "approved": false,
+    "no": 90,
+    "title": "멍",
+    "video_url": "https://8bit-curious.github.io/videos/ep090_bruise_v6.mp4",
+    "caption_file": "captions/ep090.txt",
+    "approved": true,
     "detail": 5
-  },
-  {
-    "no": 56,
-    "title": "탄산음료",
-    "video_url": "https://8bit-curious.github.io/videos/ep056_soda_v7.mp4",
-    "caption_file": "captions/ep056.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 59,
-    "title": "정전기",
-    "video_url": "https://8bit-curious.github.io/videos/ep059_static_v7.mp4",
-    "caption_file": "captions/ep059.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 67,
-    "title": "지진",
-    "video_url": "https://8bit-curious.github.io/videos/ep067_quake_v6.mp4",
-    "caption_file": "captions/ep067.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 201,
-    "title": "근육의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep201_muscle_v7.mp4",
-    "caption_file": "captions/ep201.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 77,
-    "title": "고양이 착지",
-    "video_url": "https://8bit-curious.github.io/videos/ep077_cat_v7.mp4",
-    "caption_file": "captions/ep077.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 76,
-    "title": "물방울 왕관",
-    "video_url": "https://8bit-curious.github.io/videos/ep076_splash_v7.mp4",
-    "caption_file": "captions/ep076.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 113,
-    "title": "전동칫솔",
-    "video_url": "https://8bit-curious.github.io/videos/ep113_toothbrush_v6.mp4",
-    "caption_file": "captions/ep113.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 118,
-    "title": "달군 팬 위 물방울",
-    "video_url": "https://8bit-curious.github.io/videos/ep118_leidenfrost_v7.mp4",
-    "caption_file": "captions/ep118.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 111,
-    "title": "주방 세제",
-    "video_url": "https://8bit-curious.github.io/videos/ep111_dishsoap_v7.mp4",
-    "caption_file": "captions/ep111.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 121,
-    "title": "흡수체",
-    "video_url": "https://8bit-curious.github.io/videos/ep121_absorb_v7.mp4",
-    "caption_file": "captions/ep121.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 75,
-    "title": "채찍 소리의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep075_whip_v6.mp4",
-    "caption_file": "captions/ep075.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 192,
-    "title": "손 씻기의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep192_handwash_v6.mp4",
-    "caption_file": "captions/ep192.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 223,
-    "title": "기타 줄의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep223_guitar_v6.mp4",
-    "caption_file": "captions/ep223.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 38,
-    "title": "쿼츠 시계",
-    "video_url": "https://8bit-curious.github.io/videos/ep038_quartz_v8.mp4",
-    "caption_file": "captions/ep038.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 74,
-    "title": "딱총새우",
-    "video_url": "https://8bit-curious.github.io/videos/ep074_shrimp_v8.mp4",
-    "caption_file": "captions/ep074.txt",
-    "approved": false,
-    "detail": 3
-  },
-  {
-    "no": 219,
-    "title": "모기 소리의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep219_mosquito_v7.mp4",
-    "caption_file": "captions/ep219.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 220,
-    "title": "매미 울음의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep220_cicada_v7.mp4",
-    "caption_file": "captions/ep220.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 221,
-    "title": "딱따구리의 머리",
-    "video_url": "https://8bit-curious.github.io/videos/ep221_woodpecker_v7.mp4",
-    "caption_file": "captions/ep221.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 204,
-    "title": "몸속 회전 모터",
-    "video_url": "https://8bit-curious.github.io/videos/ep204_atpmotor_v6.mp4",
-    "caption_file": "captions/ep204.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 222,
-    "title": "물 털기의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep222_dogshake_v6.mp4",
-    "caption_file": "captions/ep222.txt",
-    "approved": false,
-    "detail": 4
   },
   {
     "no": 224,
     "title": "전기면도기의 원리",
     "video_url": "https://8bit-curious.github.io/videos/ep224_shaver_v5.mp4",
     "caption_file": "captions/ep224.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
-    "no": 225,
-    "title": "믹서기",
-    "video_url": "https://8bit-curious.github.io/videos/ep225_blender_v5.mp4",
-    "caption_file": "captions/ep225.txt",
-    "approved": false,
+    "no": 25,
+    "title": "자동문",
+    "video_url": "https://8bit-curious.github.io/videos/ep025_autodoor_v5.mp4",
+    "caption_file": "captions/ep025.txt",
+    "approved": true,
     "detail": 4
+  },
+  {
+    "no": 184,
+    "title": "2행정 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep184_twostroke_v8.mp4",
+    "caption_file": "captions/ep184.txt",
+    "approved": true,
+    "detail": 3
+  },
+  {
+    "no": 150,
+    "title": "고구마를 먹으면 왜 방귀가 나올까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep150_gas_v1.mp4",
+    "caption_file": "captions/ep150.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 144,
+    "title": "달걀노른자는 왜 노랄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep144_yolk_v1.mp4",
+    "caption_file": "captions/ep144.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 294,
+    "title": "얼음은 왜 물에 뜰까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep294_ice_v1.mp4",
+    "caption_file": "captions/ep294.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 311,
+    "title": "왜 내가 나를 간지럽히면 안 간지러울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep311_tickle_v1.mp4",
+    "caption_file": "captions/ep311.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 297,
+    "title": "전깃줄에 앉은 새는 왜 감전되지 않을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep297_birdwire_v1.mp4",
+    "caption_file": "captions/ep297.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 328,
+    "title": "콜라에 멘토스를 넣으면 왜 솟구칠까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep328_mentos_v1.mp4",
+    "caption_file": "captions/ep328.txt",
+    "approved": true,
+    "detail": 4
+  },
+  {
+    "no": 132,
+    "title": "식이섬유",
+    "video_url": "https://8bit-curious.github.io/videos/ep132_fiber_v6.mp4",
+    "caption_file": "captions/ep132.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 136,
+    "title": "남은 당의 행방",
+    "video_url": "https://8bit-curious.github.io/videos/ep136_sugarfate_v6.mp4",
+    "caption_file": "captions/ep136.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 133,
+    "title": "식곤증",
+    "video_url": "https://8bit-curious.github.io/videos/ep133_sleepy_v6.mp4",
+    "caption_file": "captions/ep133.txt",
+    "approved": false,
+    "detail": 5
   },
   {
     "no": 205,
@@ -476,90 +475,44 @@
     "detail": 5
   },
   {
-    "no": 226,
-    "title": "뉴턴의 요람",
-    "video_url": "https://8bit-curious.github.io/videos/ep226_cradle_v5.mp4",
-    "caption_file": "captions/ep226.txt",
+    "no": 58,
+    "title": "얼음 위는 왜 미끄러울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep058_ice_v6.mp4",
+    "caption_file": "captions/ep058.txt",
     "approved": false,
-    "detail": 4
+    "detail": 4,
+    "yt_title": "얼음 위는 왜 미끄러울까? #Shorts"
   },
   {
-    "no": 227,
-    "title": "메트로놈",
-    "video_url": "https://8bit-curious.github.io/videos/ep227_metronome_v5.mp4",
-    "caption_file": "captions/ep227.txt",
+    "no": 222,
+    "title": "개는 어떻게 몇 초 만에 물을 털까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep222_dogshake_v6.mp4",
+    "caption_file": "captions/ep222.txt",
     "approved": false,
-    "detail": 4
+    "detail": 4,
+    "yt_title": "개는 어떻게 몇 초 만에 물을 털까? #Shorts"
   },
   {
-    "no": 228,
-    "title": "귀뚜라미 울음",
-    "video_url": "https://8bit-curious.github.io/videos/ep228_cricket_v5.mp4",
-    "caption_file": "captions/ep228.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 209,
-    "title": "신경 신호의 속도",
-    "video_url": "https://8bit-curious.github.io/videos/ep209_nerve_v6.mp4",
-    "caption_file": "captions/ep209.txt",
+    "no": 129,
+    "title": "장 속 세균",
+    "video_url": "https://8bit-curious.github.io/videos/ep129_gut_v6.mp4",
+    "caption_file": "captions/ep129.txt",
     "approved": false,
     "detail": 5
   },
   {
-    "no": 229,
-    "title": "개구리 혀",
-    "video_url": "https://8bit-curious.github.io/videos/ep229_frog_v5.mp4",
-    "caption_file": "captions/ep229.txt",
+    "no": 79,
+    "title": "반딧불이",
+    "video_url": "https://8bit-curious.github.io/videos/ep079_firefly_v5.mp4",
+    "caption_file": "captions/ep079.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 230,
-    "title": "호루라기",
-    "video_url": "https://8bit-curious.github.io/videos/ep230_whistle_v5.mp4",
-    "caption_file": "captions/ep230.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 2,
-    "title": "엘리베이터",
-    "video_url": "https://8bit-curious.github.io/videos/ep002_elevator_v6.mp4",
-    "caption_file": "captions/ep002.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 85,
-    "title": "하품",
-    "video_url": "https://8bit-curious.github.io/videos/ep085_yawn_v7.mp4",
-    "caption_file": "captions/ep085.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 15,
-    "title": "제트 엔진",
-    "video_url": "https://8bit-curious.github.io/videos/ep015_jet_v5.mp4",
-    "caption_file": "captions/ep015.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 16,
-    "title": "터보차저",
-    "video_url": "https://8bit-curious.github.io/videos/ep016_turbo_v6.mp4",
-    "caption_file": "captions/ep016.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 17,
-    "title": "차동 기어",
-    "video_url": "https://8bit-curious.github.io/videos/ep017_diff_v6.mp4",
-    "caption_file": "captions/ep017.txt",
+    "no": 95,
+    "title": "인플레이션",
+    "video_url": "https://8bit-curious.github.io/videos/ep095_inflation_v6.mp4",
+    "caption_file": "captions/ep095.txt",
     "approved": false,
     "detail": 4
   },
@@ -572,54 +525,6 @@
     "detail": 5
   },
   {
-    "no": 18,
-    "title": "자전거 변속기",
-    "video_url": "https://8bit-curious.github.io/videos/ep018_bikegear_v5.mp4",
-    "caption_file": "captions/ep018.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 19,
-    "title": "지퍼",
-    "video_url": "https://8bit-curious.github.io/videos/ep019_zipper_v5.mp4",
-    "caption_file": "captions/ep019.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 20,
-    "title": "자물쇠와 열쇠",
-    "video_url": "https://8bit-curious.github.io/videos/ep020_lock_v5.mp4",
-    "caption_file": "captions/ep020.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 87,
-    "title": "귀가 먹먹한 이유",
-    "video_url": "https://8bit-curious.github.io/videos/ep087_earpop_v6.mp4",
-    "caption_file": "captions/ep087.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 22,
-    "title": "에스컬레이터",
-    "video_url": "https://8bit-curious.github.io/videos/ep022_escalator_v6.mp4",
-    "caption_file": "captions/ep022.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 23,
-    "title": "헬리콥터",
-    "video_url": "https://8bit-curious.github.io/videos/ep023_heli_v5.mp4",
-    "caption_file": "captions/ep023.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
     "no": 89,
     "title": "카페인",
     "video_url": "https://8bit-curious.github.io/videos/ep089_caffeine_v6.mp4",
@@ -628,84 +533,28 @@
     "detail": 5
   },
   {
-    "no": 25,
-    "title": "자동문",
-    "video_url": "https://8bit-curious.github.io/videos/ep025_autodoor_v5.mp4",
-    "caption_file": "captions/ep025.txt",
+    "no": 71,
+    "title": "오로라",
+    "video_url": "https://8bit-curious.github.io/videos/ep071_aurora_v5.mp4",
+    "caption_file": "captions/ep071.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 26,
-    "title": "터치스크린",
-    "video_url": "https://8bit-curious.github.io/videos/ep026_touch_v6.mp4",
-    "caption_file": "captions/ep026.txt",
+    "no": 52,
+    "title": "라이터",
+    "video_url": "https://8bit-curious.github.io/videos/ep052_lighter_v6.mp4",
+    "caption_file": "captions/ep052.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 27,
-    "title": "바코드",
-    "video_url": "https://8bit-curious.github.io/videos/ep027_barcode_v5.mp4",
-    "caption_file": "captions/ep027.txt",
+    "no": 74,
+    "title": "딱총새우",
+    "video_url": "https://8bit-curious.github.io/videos/ep074_shrimp_v8.mp4",
+    "caption_file": "captions/ep074.txt",
     "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 90,
-    "title": "멍",
-    "video_url": "https://8bit-curious.github.io/videos/ep090_bruise_v6.mp4",
-    "caption_file": "captions/ep090.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 28,
-    "title": "QR코드",
-    "video_url": "https://8bit-curious.github.io/videos/ep028_qr_v5.mp4",
-    "caption_file": "captions/ep028.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 30,
-    "title": "교통카드",
-    "video_url": "https://8bit-curious.github.io/videos/ep030_card_v5.mp4",
-    "caption_file": "captions/ep030.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 32,
-    "title": "LED",
-    "video_url": "https://8bit-curious.github.io/videos/ep032_led_v5.mp4",
-    "caption_file": "captions/ep032.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 129,
-    "title": "장 속 세균",
-    "video_url": "https://8bit-curious.github.io/videos/ep129_gut_v6.mp4",
-    "caption_file": "captions/ep129.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 34,
-    "title": "무선 충전",
-    "video_url": "https://8bit-curious.github.io/videos/ep034_wireless_v5.mp4",
-    "caption_file": "captions/ep034.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 35,
-    "title": "GPS",
-    "video_url": "https://8bit-curious.github.io/videos/ep035_gps_v5.mp4",
-    "caption_file": "captions/ep035.txt",
-    "approved": false,
-    "detail": 4
+    "detail": 3
   },
   {
     "no": 36,
@@ -716,18 +565,50 @@
     "detail": 4
   },
   {
-    "no": 130,
-    "title": "비타민 D와 햇빛",
-    "video_url": "https://8bit-curious.github.io/videos/ep130_vitd_v6.mp4",
-    "caption_file": "captions/ep130.txt",
+    "no": 66,
+    "title": "계절",
+    "video_url": "https://8bit-curious.github.io/videos/ep066_season_v5.mp4",
+    "caption_file": "captions/ep066.txt",
     "approved": false,
-    "detail": 5
+    "detail": 4
   },
   {
-    "no": 37,
-    "title": "광섬유",
-    "video_url": "https://8bit-curious.github.io/videos/ep037_fiber_v5.mp4",
-    "caption_file": "captions/ep037.txt",
+    "no": 6,
+    "title": "카메라 셔터",
+    "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v8.mp4",
+    "caption_file": "captions/ep006.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
+    "no": 47,
+    "title": "압력밥솥",
+    "video_url": "https://8bit-curious.github.io/videos/ep047_pcooker_v5.mp4",
+    "caption_file": "captions/ep047.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 28,
+    "title": "QR코드",
+    "video_url": "https://8bit-curious.github.io/videos/ep028_qr_v5.mp4",
+    "caption_file": "captions/ep028.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 69,
+    "title": "태풍",
+    "video_url": "https://8bit-curious.github.io/videos/ep069_typhoon_v5.mp4",
+    "caption_file": "captions/ep069.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 230,
+    "title": "호루라기",
+    "video_url": "https://8bit-curious.github.io/videos/ep230_whistle_v5.mp4",
+    "caption_file": "captions/ep230.txt",
     "approved": false,
     "detail": 4
   },
@@ -740,82 +621,18 @@
     "detail": 4
   },
   {
-    "no": 41,
-    "title": "전자잉크",
-    "video_url": "https://8bit-curious.github.io/videos/ep041_eink_v5.mp4",
-    "caption_file": "captions/ep041.txt",
+    "no": 72,
+    "title": "일식과 월식",
+    "video_url": "https://8bit-curious.github.io/videos/ep072_eclipse_v5.mp4",
+    "caption_file": "captions/ep072.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 131,
-    "title": "단백질 소화",
-    "video_url": "https://8bit-curious.github.io/videos/ep131_protein_v6.mp4",
-    "caption_file": "captions/ep131.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 42,
-    "title": "배터리",
-    "video_url": "https://8bit-curious.github.io/videos/ep042_battery_v5.mp4",
-    "caption_file": "captions/ep042.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 43,
-    "title": "태양광 패널",
-    "video_url": "https://8bit-curious.github.io/videos/ep043_solar_v5.mp4",
-    "caption_file": "captions/ep043.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 44,
-    "title": "비행기 날개",
-    "video_url": "https://8bit-curious.github.io/videos/ep044_wing_v6.mp4",
-    "caption_file": "captions/ep044.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 132,
-    "title": "식이섬유",
-    "video_url": "https://8bit-curious.github.io/videos/ep132_fiber_v6.mp4",
-    "caption_file": "captions/ep132.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 46,
-    "title": "보온병",
-    "video_url": "https://8bit-curious.github.io/videos/ep046_thermos_v5.mp4",
-    "caption_file": "captions/ep046.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 47,
-    "title": "압력밥솥",
-    "video_url": "https://8bit-curious.github.io/videos/ep047_pcooker_v5.mp4",
-    "caption_file": "captions/ep047.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 133,
-    "title": "식곤증",
-    "video_url": "https://8bit-curious.github.io/videos/ep133_sleepy_v6.mp4",
-    "caption_file": "captions/ep133.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 48,
-    "title": "인덕션",
-    "video_url": "https://8bit-curious.github.io/videos/ep048_induction_v5.mp4",
-    "caption_file": "captions/ep048.txt",
+    "no": 99,
+    "title": "시간대의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep099_timezone_v5.mp4",
+    "caption_file": "captions/ep099.txt",
     "approved": false,
     "detail": 4
   },
@@ -828,10 +645,194 @@
     "detail": 4
   },
   {
+    "no": 20,
+    "title": "자물쇠와 열쇠",
+    "video_url": "https://8bit-curious.github.io/videos/ep020_lock_v5.mp4",
+    "caption_file": "captions/ep020.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 75,
+    "title": "채찍 소리의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep075_whip_v6.mp4",
+    "caption_file": "captions/ep075.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 121,
+    "title": "흡수체",
+    "video_url": "https://8bit-curious.github.io/videos/ep121_absorb_v7.mp4",
+    "caption_file": "captions/ep121.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 228,
+    "title": "귀뚜라미 울음",
+    "video_url": "https://8bit-curious.github.io/videos/ep228_cricket_v5.mp4",
+    "caption_file": "captions/ep228.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 61,
+    "title": "접착제",
+    "video_url": "https://8bit-curious.github.io/videos/ep061_glue_v5.mp4",
+    "caption_file": "captions/ep061.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 67,
+    "title": "지진",
+    "video_url": "https://8bit-curious.github.io/videos/ep067_quake_v6.mp4",
+    "caption_file": "captions/ep067.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 83,
+    "title": "눈 깜빡임",
+    "video_url": "https://8bit-curious.github.io/videos/ep083_blink_v6.mp4",
+    "caption_file": "captions/ep083.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 23,
+    "title": "헬리콥터",
+    "video_url": "https://8bit-curious.github.io/videos/ep023_heli_v5.mp4",
+    "caption_file": "captions/ep023.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 78,
+    "title": "박쥐의 초음파",
+    "video_url": "https://8bit-curious.github.io/videos/ep078_bat_v5.mp4",
+    "caption_file": "captions/ep078.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 70,
+    "title": "눈 결정",
+    "video_url": "https://8bit-curious.github.io/videos/ep070_snow_v5.mp4",
+    "caption_file": "captions/ep070.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 53,
+    "title": "성냥",
+    "video_url": "https://8bit-curious.github.io/videos/ep053_match_v6.mp4",
+    "caption_file": "captions/ep053.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 34,
+    "title": "무선 충전",
+    "video_url": "https://8bit-curious.github.io/videos/ep034_wireless_v5.mp4",
+    "caption_file": "captions/ep034.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 73,
+    "title": "벌새",
+    "video_url": "https://8bit-curious.github.io/videos/ep073_hummingbird_v8.mp4",
+    "caption_file": "captions/ep073.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
+    "no": 65,
+    "title": "밀물과 썰물",
+    "video_url": "https://8bit-curious.github.io/videos/ep065_tide_v5.mp4",
+    "caption_file": "captions/ep065.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 76,
+    "title": "물방울 왕관",
+    "video_url": "https://8bit-curious.github.io/videos/ep076_splash_v7.mp4",
+    "caption_file": "captions/ep076.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 229,
+    "title": "개구리 혀",
+    "video_url": "https://8bit-curious.github.io/videos/ep229_frog_v5.mp4",
+    "caption_file": "captions/ep229.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 48,
+    "title": "인덕션",
+    "video_url": "https://8bit-curious.github.io/videos/ep048_induction_v5.mp4",
+    "caption_file": "captions/ep048.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 18,
+    "title": "자전거 변속기",
+    "video_url": "https://8bit-curious.github.io/videos/ep018_bikegear_v5.mp4",
+    "caption_file": "captions/ep018.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 68,
+    "title": "화산",
+    "video_url": "https://8bit-curious.github.io/videos/ep068_volcano_v5.mp4",
+    "caption_file": "captions/ep068.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 10,
+    "title": "볼펜 딸깍 장치",
+    "video_url": "https://8bit-curious.github.io/videos/ep010_pen_v6.mp4",
+    "caption_file": "captions/ep010.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 223,
+    "title": "기타 줄의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep223_guitar_v6.mp4",
+    "caption_file": "captions/ep223.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 24,
+    "title": "세탁기 탈수",
+    "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v8.mp4",
+    "caption_file": "captions/ep024.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
     "no": 51,
     "title": "에어컨",
     "video_url": "https://8bit-curious.github.io/videos/ep051_aircon_v5.mp4",
     "caption_file": "captions/ep051.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 46,
+    "title": "보온병",
+    "video_url": "https://8bit-curious.github.io/videos/ep046_thermos_v5.mp4",
+    "caption_file": "captions/ep046.txt",
     "approved": false,
     "detail": 4
   },
@@ -844,10 +845,58 @@
     "detail": 4
   },
   {
-    "no": 58,
-    "title": "얼음이 미끄러운 이유",
-    "video_url": "https://8bit-curious.github.io/videos/ep058_ice_v6.mp4",
-    "caption_file": "captions/ep058.txt",
+    "no": 19,
+    "title": "지퍼",
+    "video_url": "https://8bit-curious.github.io/videos/ep019_zipper_v5.mp4",
+    "caption_file": "captions/ep019.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 98,
+    "title": "윤년의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep098_leap_v5.mp4",
+    "caption_file": "captions/ep098.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 30,
+    "title": "교통카드",
+    "video_url": "https://8bit-curious.github.io/videos/ep030_card_v5.mp4",
+    "caption_file": "captions/ep030.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 109,
+    "title": "섬유유연제의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep109_softener_v1.mp4",
+    "caption_file": "captions/ep109.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 153,
+    "title": "긴장과 심장",
+    "video_url": "https://8bit-curious.github.io/videos/ep153_nervous_v7.mp4",
+    "caption_file": "captions/ep153.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 120,
+    "title": "휴지와 물티슈의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep120_tissue_v1.mp4",
+    "caption_file": "captions/ep120.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 11,
+    "title": "스테이플러",
+    "video_url": "https://8bit-curious.github.io/videos/ep011_stapler_v6.mp4",
+    "caption_file": "captions/ep011.txt",
     "approved": false,
     "detail": 4
   },
@@ -868,26 +917,18 @@
     "detail": 5
   },
   {
-    "no": 61,
-    "title": "접착제",
-    "video_url": "https://8bit-curious.github.io/videos/ep061_glue_v5.mp4",
-    "caption_file": "captions/ep061.txt",
+    "no": 140,
+    "title": "다시 자라는 간",
+    "video_url": "https://8bit-curious.github.io/videos/ep140_liver_v6.mp4",
+    "caption_file": "captions/ep140.txt",
     "approved": false,
-    "detail": 4
+    "detail": 5
   },
   {
-    "no": 63,
-    "title": "무지개",
-    "video_url": "https://8bit-curious.github.io/videos/ep063_rainbow_v6.mp4",
-    "caption_file": "captions/ep063.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 64,
-    "title": "파란 하늘",
-    "video_url": "https://8bit-curious.github.io/videos/ep064_sky_v6.mp4",
-    "caption_file": "captions/ep064.txt",
+    "no": 118,
+    "title": "달군 팬 위 물방울",
+    "video_url": "https://8bit-curious.github.io/videos/ep118_leidenfrost_v7.mp4",
+    "caption_file": "captions/ep118.txt",
     "approved": false,
     "detail": 4
   },
@@ -900,82 +941,10 @@
     "detail": 5
   },
   {
-    "no": 65,
-    "title": "밀물과 썰물",
-    "video_url": "https://8bit-curious.github.io/videos/ep065_tide_v5.mp4",
-    "caption_file": "captions/ep065.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 66,
-    "title": "계절",
-    "video_url": "https://8bit-curious.github.io/videos/ep066_season_v5.mp4",
-    "caption_file": "captions/ep066.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 68,
-    "title": "화산",
-    "video_url": "https://8bit-curious.github.io/videos/ep068_volcano_v5.mp4",
-    "caption_file": "captions/ep068.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 136,
-    "title": "남은 당의 행방",
-    "video_url": "https://8bit-curious.github.io/videos/ep136_sugarfate_v6.mp4",
-    "caption_file": "captions/ep136.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 69,
-    "title": "태풍",
-    "video_url": "https://8bit-curious.github.io/videos/ep069_typhoon_v5.mp4",
-    "caption_file": "captions/ep069.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 70,
-    "title": "눈 결정",
-    "video_url": "https://8bit-curious.github.io/videos/ep070_snow_v5.mp4",
-    "caption_file": "captions/ep070.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 71,
-    "title": "오로라",
-    "video_url": "https://8bit-curious.github.io/videos/ep071_aurora_v5.mp4",
-    "caption_file": "captions/ep071.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 72,
-    "title": "일식과 월식",
-    "video_url": "https://8bit-curious.github.io/videos/ep072_eclipse_v5.mp4",
-    "caption_file": "captions/ep072.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 78,
-    "title": "박쥐의 초음파",
-    "video_url": "https://8bit-curious.github.io/videos/ep078_bat_v5.mp4",
-    "caption_file": "captions/ep078.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 79,
-    "title": "반딧불이",
-    "video_url": "https://8bit-curious.github.io/videos/ep079_firefly_v5.mp4",
-    "caption_file": "captions/ep079.txt",
+    "no": 192,
+    "title": "손 씻기의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep192_handwash_v6.mp4",
+    "caption_file": "captions/ep192.txt",
     "approved": false,
     "detail": 4
   },
@@ -988,92 +957,20 @@
     "detail": 5
   },
   {
-    "no": 80,
-    "title": "카멜레온의 색",
-    "video_url": "https://8bit-curious.github.io/videos/ep080_chameleon_v6.mp4",
-    "caption_file": "captions/ep080.txt",
+    "no": 116,
+    "title": "선크림의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep116_sunscreen_v1.mp4",
+    "caption_file": "captions/ep116.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 91,
-    "title": "복리의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep091_compound_v6.mp4",
-    "caption_file": "captions/ep091.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 92,
-    "title": "승자의 저주",
-    "video_url": "https://8bit-curious.github.io/videos/ep092_auction_v5.mp4",
-    "caption_file": "captions/ep092.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 139,
-    "title": "술과 빨간 얼굴",
-    "video_url": "https://8bit-curious.github.io/videos/ep139_flush_v6.mp4",
-    "caption_file": "captions/ep139.txt",
+    "no": 130,
+    "title": "비타민 D와 햇빛",
+    "video_url": "https://8bit-curious.github.io/videos/ep130_vitd_v6.mp4",
+    "caption_file": "captions/ep130.txt",
     "approved": false,
     "detail": 5
-  },
-  {
-    "no": 93,
-    "title": "카드 결제의 길",
-    "video_url": "https://8bit-curious.github.io/videos/ep093_card_v5.mp4",
-    "caption_file": "captions/ep093.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 94,
-    "title": "환율의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep094_fx_v5.mp4",
-    "caption_file": "captions/ep094.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 95,
-    "title": "인플레이션",
-    "video_url": "https://8bit-curious.github.io/videos/ep095_inflation_v6.mp4",
-    "caption_file": "captions/ep095.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 140,
-    "title": "다시 자라는 간",
-    "video_url": "https://8bit-curious.github.io/videos/ep140_liver_v6.mp4",
-    "caption_file": "captions/ep140.txt",
-    "approved": false,
-    "detail": 5
-  },
-  {
-    "no": 96,
-    "title": "신호등의 세 가지 색",
-    "video_url": "https://8bit-curious.github.io/videos/ep096_signal_v6.mp4",
-    "caption_file": "captions/ep096.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 97,
-    "title": "쿼티 자판의 비밀",
-    "video_url": "https://8bit-curious.github.io/videos/ep097_qwerty_v6.mp4",
-    "caption_file": "captions/ep097.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 98,
-    "title": "윤년의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep098_leap_v5.mp4",
-    "caption_file": "captions/ep098.txt",
-    "approved": false,
-    "detail": 4
   },
   {
     "no": 141,
@@ -1084,98 +981,82 @@
     "detail": 5
   },
   {
-    "no": 234,
-    "title": "인슐린은 열쇠 (오퍼스 시험, 느린 상세판)",
-    "video_url": "https://8bit-curious.github.io/videos/ep234_insulinkey_v6.mp4",
-    "caption_file": "captions/ep234.txt",
+    "no": 111,
+    "title": "주방 세제",
+    "video_url": "https://8bit-curious.github.io/videos/ep111_dishsoap_v7.mp4",
+    "caption_file": "captions/ep111.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 99,
-    "title": "시간대의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep099_timezone_v5.mp4",
-    "caption_file": "captions/ep099.txt",
+    "no": 174,
+    "title": "백혈구",
+    "video_url": "https://8bit-curious.github.io/videos/ep174_phago_v7.mp4",
+    "caption_file": "captions/ep174.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 114,
+    "title": "린스의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep114_conditioner_v1.mp4",
+    "caption_file": "captions/ep114.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 100,
-    "title": "1미터의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep100_meter_v1.mp4",
-    "caption_file": "captions/ep100.txt",
+    "no": 9,
+    "title": "피아노",
+    "video_url": "https://8bit-curious.github.io/videos/ep009_piano_v8.mp4",
+    "caption_file": "captions/ep009.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
+    "no": 12,
+    "title": "하드디스크",
+    "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v10.mp4",
+    "caption_file": "captions/ep012.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 101,
-    "title": "숯 필터의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep101_filter_v1.mp4",
-    "caption_file": "captions/ep101.txt",
+    "no": 225,
+    "title": "믹서기",
+    "video_url": "https://8bit-curious.github.io/videos/ep225_blender_v5.mp4",
+    "caption_file": "captions/ep225.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 102,
-    "title": "자외선 살균의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep102_uv_v1.mp4",
-    "caption_file": "captions/ep102.txt",
+    "no": 15,
+    "title": "제트 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep015_jet_v5.mp4",
+    "caption_file": "captions/ep015.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 103,
-    "title": "헤파 필터의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep103_hepa_v1.mp4",
-    "caption_file": "captions/ep103.txt",
+    "no": 7,
+    "title": "잉크젯 프린터",
+    "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v8.mp4",
+    "caption_file": "captions/ep007.txt",
+    "approved": false,
+    "detail": 3
+  },
+  {
+    "no": 35,
+    "title": "GPS",
+    "video_url": "https://8bit-curious.github.io/videos/ep035_gps_v5.mp4",
+    "caption_file": "captions/ep035.txt",
     "approved": false,
     "detail": 4
   },
   {
-    "no": 104,
-    "title": "KF94의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep104_mask_v2.mp4",
-    "caption_file": "captions/ep104.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 105,
-    "title": "가습기의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep105_humid_v1.mp4",
-    "caption_file": "captions/ep105.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 106,
-    "title": "수돗물 염소의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep106_chlorine_v2.mp4",
-    "caption_file": "captions/ep106.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 107,
-    "title": "세제 속 효소의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep107_enzyme_v2.mp4",
-    "caption_file": "captions/ep107.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 108,
-    "title": "표백제의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep108_bleach_v1.mp4",
-    "caption_file": "captions/ep108.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 109,
-    "title": "섬유유연제의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep109_softener_v1.mp4",
-    "caption_file": "captions/ep109.txt",
+    "no": 27,
+    "title": "바코드",
+    "video_url": "https://8bit-curious.github.io/videos/ep027_barcode_v5.mp4",
+    "caption_file": "captions/ep027.txt",
     "approved": false,
     "detail": 4
   },
@@ -1196,12 +1077,52 @@
     "detail": 4
   },
   {
-    "no": 114,
-    "title": "린스의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep114_conditioner_v1.mp4",
-    "caption_file": "captions/ep114.txt",
+    "no": 119,
+    "title": "칼날의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep119_knife_v1.mp4",
+    "caption_file": "captions/ep119.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 131,
+    "title": "단백질 소화",
+    "video_url": "https://8bit-curious.github.io/videos/ep131_protein_v6.mp4",
+    "caption_file": "captions/ep131.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 41,
+    "title": "전자잉크",
+    "video_url": "https://8bit-curious.github.io/videos/ep041_eink_v5.mp4",
+    "caption_file": "captions/ep041.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 101,
+    "title": "숯 필터의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep101_filter_v1.mp4",
+    "caption_file": "captions/ep101.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 93,
+    "title": "카드 결제의 길",
+    "video_url": "https://8bit-curious.github.io/videos/ep093_card_v5.mp4",
+    "caption_file": "captions/ep093.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 14,
+    "title": "디젤 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v8.mp4",
+    "caption_file": "captions/ep014.txt",
+    "approved": false,
+    "detail": 3
   },
   {
     "no": 115,
@@ -1212,10 +1133,178 @@
     "detail": 4
   },
   {
-    "no": 116,
-    "title": "선크림의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep116_sunscreen_v1.mp4",
-    "caption_file": "captions/ep116.txt",
+    "no": 227,
+    "title": "메트로놈",
+    "video_url": "https://8bit-curious.github.io/videos/ep227_metronome_v5.mp4",
+    "caption_file": "captions/ep227.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 17,
+    "title": "차동 기어",
+    "video_url": "https://8bit-curious.github.io/videos/ep017_diff_v6.mp4",
+    "caption_file": "captions/ep017.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 42,
+    "title": "배터리",
+    "video_url": "https://8bit-curious.github.io/videos/ep042_battery_v5.mp4",
+    "caption_file": "captions/ep042.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 209,
+    "title": "신경 신호의 속도",
+    "video_url": "https://8bit-curious.github.io/videos/ep209_nerve_v6.mp4",
+    "caption_file": "captions/ep209.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 102,
+    "title": "자외선 살균의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep102_uv_v1.mp4",
+    "caption_file": "captions/ep102.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 94,
+    "title": "환율의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep094_fx_v5.mp4",
+    "caption_file": "captions/ep094.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 113,
+    "title": "전동칫솔",
+    "video_url": "https://8bit-curious.github.io/videos/ep113_toothbrush_v6.mp4",
+    "caption_file": "captions/ep113.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 201,
+    "title": "근육의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep201_muscle_v7.mp4",
+    "caption_file": "captions/ep201.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 105,
+    "title": "가습기의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep105_humid_v1.mp4",
+    "caption_file": "captions/ep105.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 37,
+    "title": "광섬유",
+    "video_url": "https://8bit-curious.github.io/videos/ep037_fiber_v5.mp4",
+    "caption_file": "captions/ep037.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 234,
+    "title": "인슐린은 열쇠 (오퍼스 시험, 느린 상세판)",
+    "video_url": "https://8bit-curious.github.io/videos/ep234_insulinkey_v6.mp4",
+    "caption_file": "captions/ep234.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 204,
+    "title": "몸속 회전 모터",
+    "video_url": "https://8bit-curious.github.io/videos/ep204_atpmotor_v6.mp4",
+    "caption_file": "captions/ep204.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 108,
+    "title": "표백제의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep108_bleach_v1.mp4",
+    "caption_file": "captions/ep108.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 166,
+    "title": "ATP",
+    "video_url": "https://8bit-curious.github.io/videos/ep166_atp_v8.mp4",
+    "caption_file": "captions/ep166.txt",
+    "approved": false,
+    "detail": 5
+  },
+  {
+    "no": 100,
+    "title": "1미터의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep100_meter_v1.mp4",
+    "caption_file": "captions/ep100.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 32,
+    "title": "LED",
+    "video_url": "https://8bit-curious.github.io/videos/ep032_led_v5.mp4",
+    "caption_file": "captions/ep032.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 43,
+    "title": "태양광 패널",
+    "video_url": "https://8bit-curious.github.io/videos/ep043_solar_v5.mp4",
+    "caption_file": "captions/ep043.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 13,
+    "title": "로터리 엔진",
+    "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v9.mp4",
+    "caption_file": "captions/ep013.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 92,
+    "title": "승자의 저주",
+    "video_url": "https://8bit-curious.github.io/videos/ep092_auction_v5.mp4",
+    "caption_file": "captions/ep092.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 226,
+    "title": "뉴턴의 요람",
+    "video_url": "https://8bit-curious.github.io/videos/ep226_cradle_v5.mp4",
+    "caption_file": "captions/ep226.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 103,
+    "title": "헤파 필터의 원리",
+    "video_url": "https://8bit-curious.github.io/videos/ep103_hepa_v1.mp4",
+    "caption_file": "captions/ep103.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 16,
+    "title": "터보차저",
+    "video_url": "https://8bit-curious.github.io/videos/ep016_turbo_v6.mp4",
+    "caption_file": "captions/ep016.txt",
     "approved": false,
     "detail": 4
   },
@@ -1228,68 +1317,12 @@
     "detail": 4
   },
   {
-    "no": 119,
-    "title": "칼날의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep119_knife_v1.mp4",
-    "caption_file": "captions/ep119.txt",
+    "no": 38,
+    "title": "쿼츠 시계",
+    "video_url": "https://8bit-curious.github.io/videos/ep038_quartz_v8.mp4",
+    "caption_file": "captions/ep038.txt",
     "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 120,
-    "title": "휴지와 물티슈의 원리",
-    "video_url": "https://8bit-curious.github.io/videos/ep120_tissue_v1.mp4",
-    "caption_file": "captions/ep120.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 150,
-    "title": "고구마를 먹으면 왜 방귀가 나올까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep150_gas_v1.mp4",
-    "caption_file": "captions/ep150.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 144,
-    "title": "달걀노른자는 왜 노랄까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep144_yolk_v1.mp4",
-    "caption_file": "captions/ep144.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 294,
-    "title": "얼음은 왜 물에 뜰까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep294_ice_v1.mp4",
-    "caption_file": "captions/ep294.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 311,
-    "title": "왜 내가 나를 간지럽히면 안 간지러울까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep311_tickle_v1.mp4",
-    "caption_file": "captions/ep311.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 297,
-    "title": "전깃줄에 앉은 새는 왜 감전되지 않을까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep297_birdwire_v1.mp4",
-    "caption_file": "captions/ep297.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 328,
-    "title": "콜라에 멘토스를 넣으면 왜 솟구칠까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep328_mentos_v1.mp4",
-    "caption_file": "captions/ep328.txt",
-    "approved": false,
-    "detail": 4
+    "detail": 3
   },
   {
     "no": 308,
@@ -1304,7 +1337,7 @@
     "title": "펭귄 발은 얼음 위에서 왜 안 얼까?",
     "video_url": "https://8bit-curious.github.io/videos/ep299_penguin_v1.mp4",
     "caption_file": "captions/ep299.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1320,7 +1353,7 @@
     "title": "바나나는 왜 휘었을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep303_banana_v1.mp4",
     "caption_file": "captions/ep303.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1352,7 +1385,7 @@
     "title": "연필심은 정말 납일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep268_pencil_v1.mp4",
     "caption_file": "captions/ep268.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1360,7 +1393,7 @@
     "title": "달은 왜 매일 모양이 바뀔까?",
     "video_url": "https://8bit-curious.github.io/videos/ep279_moon_v1.mp4",
     "caption_file": "captions/ep279.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1376,7 +1409,7 @@
     "title": "피는 빨간데 손등 핏줄은 왜 파랗게 보일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep317_vein_v1.mp4",
     "caption_file": "captions/ep317.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1384,7 +1417,7 @@
     "title": "매운 걸 먹으면 왜 땀이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep309_spicy_v1.mp4",
     "caption_file": "captions/ep309.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1392,15 +1425,7 @@
     "title": "맨홀 뚜껑은 왜 동그랄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep282_manhole_v1.mp4",
     "caption_file": "captions/ep282.txt",
-    "approved": false,
-    "detail": 4
-  },
-  {
-    "no": 293,
-    "title": "비행기는 왜 거의 다 하얀색일까?",
-    "video_url": "https://8bit-curious.github.io/videos/ep293_whiteplane_v1.mp4",
-    "caption_file": "captions/ep293.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1408,7 +1433,7 @@
     "title": "부러진 뼈는 어떻게 다시 붙을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep148_bone_v1.mp4",
     "caption_file": "captions/ep148.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1840,6 +1865,14 @@
     "title": "사과에 레몬즙을 뿌리면 왜 색이 안 변할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep287_applelemon_v1.mp4",
     "caption_file": "captions/ep287.txt",
+    "approved": false,
+    "detail": 4
+  },
+  {
+    "no": 238,
+    "title": "자동차는 왜 기어를 바꿀까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep238_gearbox_v1.mp4",
+    "caption_file": "captions/ep238.txt",
     "approved": false,
     "detail": 4
   },

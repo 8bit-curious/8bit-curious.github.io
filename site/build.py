@@ -16,12 +16,44 @@ PUBLIC = [
     ("핵심 질문", "q"), ("발행일", "d"), ("한줄 설명", "x"),
     ("Short Explanation", "xe"), ("릴스 링크", "u"),
     ("제품 노출명", "pn"), ("제품 공식 문구", "pw"), ("제품 링크", "pl"),
+    ("구좌 켜기", "po"), ("구좌 기간", "pp"),  # 편별 제품 구좌: 시트 체크박스와 노출 기간
     ("연동 구분", "pk"),  # 건강기능식품 여부 판별에만 쓰고 페이지에는 넣지 않음
 ]
 
 
 SOON_TOTAL = [0]
+# 시트 '한줄 설명'(M열)이 빈 채로 발행된 편은 캡션 파일(captions/epNNN.txt)에서 설명을 뽑아 채운다.
+CAPTIONS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "captions")
+SKIP = ("영상의 그림", "그림과 음악", "이해를 돕기", "🔎", "Sources", "#")
+
+
+def caption_summary(no, limit=110):
+    """캡션 첫 줄(질문) 다음의 한국어 설명에서 앞 문장 2~3개(최대 limit자)를 뽑는다."""
+    try:
+        lines = open(os.path.join(CAPTIONS, f"ep{int(no):03d}.txt"), encoding="utf-8").read().splitlines()[1:]
+    except (OSError, ValueError):
+        return ""
+    sents = []
+    for ln in lines:
+        ln = ln.strip()
+        if not ln:
+            continue
+        if re.match(r"[A-Z0-9 '?!,.\-]{6,}", ln) and not re.search(r"[가-힣]", ln):
+            break  # 영어 문단 시작
+        if ln.startswith(SKIP) or not re.search(r"[가-힣]", ln) or re.match(r"^[^\w가-힣(]", ln):
+            continue  # 🔍 소제목, 안내 줄
+        ln = re.sub(r"^\d+\)\s*", "", ln)
+        sents += [x.strip() for x in re.split(r"(?<=[.!?])\s+", ln) if x.strip()]
+    out = ""
+    for x in sents:
+        if out and len(out) + 1 + len(x) > limit:
+            break
+        out = (out + " " + x).strip()
+        if len(out) >= 60:
+            break
+    return out[:limit]
 TEASE = 3  # 공개 전 편은 발행 대기열 앞의 몇 편만 "다음 편 예고"로 보여 준다(나머지는 개수만)
+
 
 
 def load(path):
@@ -105,19 +137,17 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         # 인스타그램 릴스/게시물 링크만 허용
         if u and not u.startswith(("https://www.instagram.com/", "https://instagram.com/")):
             it["u"] = ""
+        if it["u"] and not it["x"]:
+            it["x"] = caption_summary(it["n"])
+            if it["x"]:
+                print(f"경고: {it['n']}번 한줄 설명(M열)이 비어 캡션에서 채움", file=sys.stderr)
         if not it["u"]:
             # 공개 전 항목은 설명을 숨기고 질문만 보여준다
             it["x"] = it["xe"] = ""
-        hf = "건강기능식품" in it.pop("pk")
-        if not it["pl"].startswith("https://") or cfg["products"] != "link":
-            it["pl"] = ""
-        # 제품은 공개된 원리에만, 설정이 켜져 있을 때만. 건강기능식품은 공식 문구가 있어야 노출
-        if cfg["products"] == "off" or not it["u"] or not it["pn"] or (hf and not it["pw"]):
-            it["pn"] = it["pw"] = it["pl"] = ""
-        if it["pn"]:
-            it["hf"] = 1
-            if not hf:
-                del it["hf"]
+        # 제품 구좌는 페이지가 열릴 때 시트 공개 탭(검수 탭 '구좌 여부' 체크)에서 읽어 붙인다(template.html applySlots).
+        # 빌드 결과에는 제품 칸을 넣지 않아 체크를 풀면 바로 꺼지게 한다.
+        for k in ("pk", "pn", "pw", "pl", "po", "pp"):
+            it.pop(k, None)
         items.append(it)
     # 공개 전 편: 대기열 앞의 TEASE 편만 남기고 나머지는 개수로만
     pending = sorted((i for i in items if not i["u"]), key=lambda i: (i.get("o") is None, i.get("o") or 0))
@@ -129,7 +159,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
     reqs = []
     if reqs_path and os.path.exists(reqs_path):
         for r in json.load(open(reqs_path, encoding="utf-8")):
-            if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정") and str(r.get("q", "")).strip():
+            if isinstance(r, dict) and r.get("s") in ("공개", "제작 예정", "제작 완료") and str(r.get("q", "")).strip():
                 reqs.append({"q": str(r["q"]).strip()[:80], "s": r["s"]})
     payload = json.dumps({"items": items, "updated": today, "reqs": reqs[:100], "soon": soon}, ensure_ascii=False)
     payload = payload.replace("</", "<\\/")

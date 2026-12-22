@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>8비트 잡학사전</title>
-<meta name="claude:search" content="8비트 잡학사전의 원리 검색 페이지. 방문자가 궁금한 원리를 한글이나 영어로 검색하고 분류별로 둘러본 뒤 30초 픽셀아트 릴스로 이동한다. 짙은 밤하늘색 바탕에 주황과 하늘색 픽셀 글꼴을 쓴 레트로 게임 화면 같은 모습이며, 매일 새 항목이 채워지는 백과사전형 링크 페이지다. 결과는 60개씩 더 보기로 이어진다.">
+<meta name="claude:search" content="8비트 잡학사전의 원리 검색 페이지. 방문자가 궁금한 원리를 한글이나 영어로 검색하고 분류별로 둘러본 뒤 픽셀아트 릴스로 이동한다. 짙은 밤하늘색 바탕에 주황과 하늘색 픽셀 글꼴을 쓴 레트로 게임 화면 같은 모습이며, 매일 새 항목이 채워지는 백과사전형 링크 페이지다. 카드 제목은 궁금한 질문, 아래에 쉬운 설명 2~3줄이 있다. 결과는 60개씩 더 보기로 이어진다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
 <style>
 :root{color-scheme:dark;--bg:#0b1026;--panel:#1d2b53;--ink:#fff1e8;--dim:#9aa3c7;--or:#ffa300;--bl:#29adff;--pk:#ff77a8;--px:'Galmuri11','Galmuri9',ui-monospace,monospace}
@@ -45,11 +45,12 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .card:target{border-color:var(--or)}
 .meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--dim)}
 .meta .tag{color:var(--bl)}
-.card h2{margin:0;font-size:20px;line-height:1.3}
+.card h2{margin:0;font-size:21px;line-height:1.35;word-break:keep-all}
 .card .e{font-size:13px;color:var(--dim)}
 .card .q{margin:4px 0 0;color:var(--or)}
-.card .x{margin:0;font-size:15px}
+.card .x{margin:2px 0 0;font-size:15px;line-height:1.6;word-break:keep-all}
 .card .xe{margin:0;font-size:13px;color:var(--dim)}
+.btns{display:flex;flex-wrap:nowrap;align-items:stretch;gap:8px;margin-top:auto}.btns .go{margin-top:8px;white-space:nowrap;padding:8px 10px}.card .go.pb{font-size:13px;background:transparent;color:#fff1e8;border:2px solid #5a6aa8;box-shadow:3px 3px 0 #000}.card .go.pb .lb{color:var(--dim);font-size:11px;margin-inline-end:3px}
 .card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
 .card.soon{background:#141c3d;border-style:dashed;border-color:#2c3a6b;box-shadow:none}
 .card.soon h2{color:#c9cde4}
@@ -72,6 +73,7 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 #reqs li{background:#000;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;font-size:15px}
 #reqs li span{flex:none;font-size:12px;color:#0b1026;background:var(--bl);padding:2px 8px;align-self:center}
 #reqs li span.mk{background:var(--or)}
+#reqs li span.dn{background:#7bd88f}
 footer{padding:22px 0;color:var(--dim);font-size:13px}
 .follow{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--or);color:#0b1026;border-top:3px solid #000}
 .follow .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
@@ -97,7 +99,7 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
     <div class="en"><span id="enn"></span>매일 늘어나는 원리 백과사전<small class="tr">How things work, explained in pixels</small></div>
    </div>
   </div>
-  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 30초 픽셀 릴스로 볼 수 있어요.<small class="tr">Ever wondered how something works? Search in Korean or English and watch the answer in a 30-second pixel-art reel.</small></p>
+  <p class="lead">“이건 왜 이렇게 될까?” 궁금한 원리를 검색해 보세요. 모든 원리는 짧은 픽셀 릴스로 볼 수 있어요.<small class="tr">Ever wondered how something works? Search in Korean or English and watch the answer in a short pixel-art reel.</small></p>
   <div class="prog" id="prog"></div>
  </div>
 </header>
@@ -135,7 +137,7 @@ footer{padding:22px 0;color:var(--dim);font-size:13px}
 
 <div class="follow">
  <div class="wrap">
-  <p><b>매일 새 원리 3개+</b><br>3+ new reels daily</p>
+  <p><b>매일 새 원리 5개+</b><br>5+ new reels daily</p>
   <a id="fl" href="https://www.instagram.com/">팔로우</a>
  </div>
 </div>
@@ -187,21 +189,25 @@ items.sort(order);
 
 function prod(i) {
   if (!i.pn) return '';
-  return '<div class="ad"><span class="lb">광고 · 관련 제품</span><b>' + esc(i.pn) + '</b>'
+  return '<div class="ad"><span class="lb">' + (i.pl ? '관련 제품' : '광고 · 관련 제품') + '</span><b>' + esc(i.pn) + '</b>'
     + (i.pw ? '<p>' + esc(i.pw) + '</p>' : '')
     + (i.hf ? '<p>이 제품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>' : '')
-    + (i.pl ? '<a href="' + esc(i.pl) + '" rel="sponsored noopener">제품 정보 보기 · Product info</a>' : '')
     + '</div>';
+}
+// 편별 제품 구좌: 릴스 보기 바로 오른쪽, 같은 크기의 차분한 버튼. "(광고)" 고지는 유지(링크가 있고 구좌 기간 안일 때만, build.py가 거름)
+function pbtn(i) {
+  if (!i.pl) return '';
+  return '<a class="go pb" href="' + esc(i.pl) + '" rel="sponsored noopener"><span class="lb">(광고)</span>관련 제품 보러가기<small>Related product</small></a>';
 }
 function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
   const no = i.u ? (i.dn ? 'No.' + i.dn : '') : '다음 편 예고 · Next up';
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
-    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
-    + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '') + (i.xe ? '<p class="xe">' + esc(i.xe) + '</p>' : '')
-    + '<a class="go" href="' + esc(i.u) + '">▶ 30초 릴스 보기<small>Watch the 30s reel</small></a>' + prod(i) + '</article>';
+    + '<h2>' + esc(i.q || i.t) + '</h2>'
+    + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '')
+    + '<div class="btns"><a class="go" href="' + esc(i.u) + '">▶ 릴스 보기<small>Watch the reel</small></a>' + pbtn(i) + '</div>' + prod(i) + '</article>';
   return '<article class="card soon" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + '</span></div>'
-    + '<h2>' + esc(i.t) + '</h2><div class="e">' + esc(i.e) + '</div><p class="q">Q. ' + esc(i.q) + '</p>'
+    + '<h2>' + esc(i.q || i.t) + '</h2>'
     + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';
 }
 
@@ -216,7 +222,7 @@ function filter() {
   more.hidden = rows.length <= shown;
   // 검색어가 있으면 공개된 신청(접수·제작 예정)도 함께 보여 준다
   const rq = t && cat === '전체' && !onlyPub ? reqList.filter(r => norm(r.q).includes(t)) : [];
-  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증 · Requested</span><span>' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
+  const rqHtml = rq.map(r => '<article class="card soon"><div class="meta"><span class="tag">신청된 궁금증 · Requested</span><span>' + reqLabel(r.s) + '</span></div><h2>' + esc(String(r.q).trim().slice(0, 80)) + '</h2><div class="lock">' + (r.s === '제작 완료' ? '영상이 완성됐어요 · 곧 공개돼요, 팔로우하면 바로 볼 수 있어요' : r.s === '제작 예정' ? '곧 만들어요 · 팔로우하면 올라올 때 바로 볼 수 있어요' : '신청이 접수됐어요 · 다음 편 후보예요') + '</div></article>').join('');
   if (rq.length) count.textContent += ' · 신청 ' + rq.length + '개';
   list.innerHTML = rows.length || rq.length ? (() => { const v = rows.slice(0, shown), k = v.filter(i => i.u).length; return v.slice(0, k).map(card).join('') + rqHtml + v.slice(k).map(card).join(''); })()
     : (CFG.form_action && CFG.form_entry ? '<div class="empty"><p>아직 사전에 없는 원리예요.<small class="tr">Not in the encyclopedia yet.</small></p><p>한 줄로 신청하면 다음 편 후보에 올려요.<small class="tr">Ask for it and it may become a reel.</small></p><a href="#askq" onclick="document.getElementById(\'askq\').value=document.getElementById(\'q\').value">아래에서 신청하기 · Ask below</a></div>' : '<div class="empty"><p>아직 사전에 없는 원리예요.</p><p>DM으로 신청하면 다음 편 후보에 올려요.</p><a href="' + igUrl + '">' + esc(at) + '에 신청하기</a></div>');
@@ -229,10 +235,12 @@ chips.addEventListener('click', e => {
 });
 document.getElementById('op').addEventListener('change', e => { onlyPub = e.target.checked; render(); });
 q.addEventListener('input', render);
+// 신청 상태 표시: 발행 완료는 목록에 오지 않음(시트·빌더에서 뺌)
+function reqLabel(s) { return s === '제작 완료' ? '제작 완료' : s === '제작 예정' ? '제작 예정' : '접수'; }
 function showReqs(list) {
-  list = list.filter(r => r && (r.s === '공개' || r.s === '제작 예정') && String(r.q || '').trim()).slice(0, 100);
+  list = list.filter(r => r && ['공개', '제작 예정', '제작 완료'].includes(r.s) && String(r.q || '').trim()).slice(0, 100);
   reqList = list; if (q.value) filter();
-  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증 <small class="tr">Requested by viewers</small></h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 예정' ? 'mk' : '') + '">' + (r.s === '제작 예정' ? '제작 예정' : '접수') + '</span></li>').join('') + '</ul>' : '';
+  document.getElementById('reqs').innerHTML = list.length ? '<h4>신청된 궁금증 <small class="tr">Requested by viewers</small></h4><ul>' + list.map(r => '<li>' + esc(String(r.q).trim().slice(0, 80)) + '<span class="' + (r.s === '제작 완료' ? 'dn' : r.s === '제작 예정' ? 'mk' : '') + '">' + reqLabel(r.s) + '</span></li>').join('') + '</ul>' : '';
 }
 function parseCsv(t) {
   const rows = []; let row = [], f = '', q = false;
@@ -250,9 +258,43 @@ function parseCsv(t) {
 showReqs(DATA.reqs || []);
 // 시트에서 '공개·제작 예정'으로 고른 신청만 모은 탭(웹 게시 CSV)을 바로 읽어 최신으로 바꾼다
 if (CFG.req_csv) fetch(CFG.req_csv, {cache: 'no-store'}).then(r => r.ok ? r.text() : Promise.reject()).then(t => {
-  const rows = parseCsv(t).slice(1);
+  const all = parseCsv(t), rows = all.slice(1);
   showReqs(rows.map(r => ({q: r[0], s: r[1]})));
+  applySlots(all);
 }).catch(() => {});
+// 편별 제품 구좌: 검수 탭에서 '구좌 여부'를 체크한 편만 같은 공개 탭(slot_* 열)에 모인다.
+// 체크하면 켜지고 풀면 꺼진다(구글 웹 게시 반영까지 몇 분). 광고주·기간의 날짜가 지나면 저절로 꺼진다.
+function slotOpen(period) {
+  // '암웨이 2026-12-20~2027-01-31', '~2027-01-31', '2026-12-20~', 날짜 하나(=종료일), 비어 있으면 늘 켜짐
+  const D = /(\d{4})[-./](\d{1,2})[-./](\d{1,2})/;
+  const iso = x => { const m = String(x || '').match(D); return m ? m[1] + '-' + m[2].padStart(2, '0') + '-' + m[3].padStart(2, '0') : ''; };
+  const p = String(period || ''), today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const [start, end] = p.includes('~') ? p.split('~').map(iso) : ['', iso(p)];
+  if (p.includes('~') && !start && !end) return false;  // '~'를 썼는데 날짜를 못 읽으면 끈다
+  return (!start || start <= today) && (!end || today <= end);
+}
+function applySlots(all) {
+  const h = (all[0] || []).map(x => String(x).trim()), col = k => h.indexOf('slot_' + k);
+  const [cn, cu, cp, cw, ck, cd] = ['no', 'url', 'pn', 'pw', 'kind', 'period'].map(col);
+  if (cn < 0 || cu < 0) return;
+  const byNo = {};
+  all.slice(1).forEach(r => {
+    const no = String(r[cn] || '').trim(), url = String(r[cu] || '').trim();
+    if (!no || !/^https:\/\//.test(url)) return;
+    const pn = cp < 0 ? '' : String(r[cp] || '').trim(), pw = cw < 0 ? '' : String(r[cw] || '').trim();
+    const hf = ck >= 0 && String(r[ck] || '').includes('건강기능식품');
+    if (hf && !(pn && pw)) return;  // 건강기능식품은 제품명·공식 문구가 있어야 노출
+    if (cd >= 0 && !slotOpen(r[cd])) return;
+    byNo[no] = {pl: url, pn, pw: pn ? pw : '', hf: hf ? 1 : 0};
+  });
+  let changed = false;
+  items.forEach(i => {
+    const s = i.u ? byNo[i.n] : null;
+    if (!s && !i.pl && !i.pn) return;
+    i.pl = s ? s.pl : ''; i.pn = s ? s.pn : ''; i.pw = s ? s.pw : ''; i.hf = s ? s.hf : 0; changed = true;
+  });
+  if (changed) filter();
+}
 const askf = document.getElementById('askf');
 if (CFG.form_action && CFG.form_entry) {
   askf.hidden = false;
