@@ -1350,6 +1350,7 @@
   "t": 3.9,
   "kr": "가습기의 하얀 김은\n뜨거울까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
