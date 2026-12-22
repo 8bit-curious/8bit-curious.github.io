@@ -1,0 +1,21 @@
+급브레이크를 밟으면 왜 페달이 드르륵 떨릴까요? 🚗
+먼저, 브레이크를 너무 세게 밟으면 바퀴가 딱 멈춰 버려요.
+바퀴가 멈춘 채 미끄러지면 차는 방향을 잡지 못해요.
+그래서 바퀴가 잠기지 않게 막는 장치를 'ABS'라고 해요.
+바퀴가 멈추려 하면 컴퓨터가 브레이크를 살짝 풀어 줘요.
+그리고 곧바로 펌프가 브레이크를 다시 꽉 잡아요.
+이 풀었다 잡았다를 1초에 15번까지 되풀이해서 페달이 떨려요.
+
+WHY DOES THE BRAKE PEDAL SHUDDER? 🚗
+Why does the brake pedal shudder? 🚗
+👉 Brake too hard and the wheels lock
+👉 A sliding car can't be steered
+👉 ABS eases the brake when a wheel is about to lock
+👉 Then a pump clamps it again
+👉 Up to 15 times a second: you feel it in the pedal
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Anti-lock braking system), 안내
+
+#브레이크 #ABS #자동차 #급브레이크 #왜그럴까 #과학상식 #생활과학 #car #science #howitworks #잡학사전 #8bitcurious

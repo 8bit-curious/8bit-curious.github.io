@@ -2523,5 +2523,13 @@
     "caption_file": "captions/ep292.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 237,
+    "title": "급브레이크를 밟으면 왜 페달이 떨릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep237_abs_v1.mp4",
+    "caption_file": "captions/ep237.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
