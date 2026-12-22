@@ -880,5 +880,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "99": {
+  "t": 3.9,
+  "kr": "나라마다 시간은\n왜 다를까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
