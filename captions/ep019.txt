@@ -1,30 +1,25 @@
-지퍼는 어떻게 그렇게 꽉 맞물릴까요? 🧥
-1) 이빨: 이빨마다 볼록한 머리와 오목한 홈이 있습니다.
-2) 통로: 손잡이 속에는 Y자 모양 길이 있습니다.
-3) 끼움: 손잡이를 올리면 이 길이 양쪽 이빨을 비스듬히 모아 하나씩 밀어 끼웁니다.
-4) 잠김: 머리가 맞은편 홈에 걸려서 옆으로 당겨도 빠지지 않습니다.
-내릴 때는 손잡이 가운데의 쐐기가 이빨을 다시 갈라 줍니다. 이빨은 약 2.5mm마다 하나씩 달려 있습니다.
-그리고 지퍼의 초기 특허(1893년)는 옷이 아니라 신발용이었습니다. 지금 같은 모양은 1913년에 팔리기 시작했습니다.
-영상은 크게 확대해서 단순하게 그렸습니다.
+지퍼는 올리기만 하면 왜 잠길까요? 🧥
+먼저, 지퍼를 가까이에서 보면 작은 이빨이 두 줄로 서 있어요.
+이빨마다 위쪽은 볼록 튀어나오고 아래쪽은 오목하게 파여 있어요. 볼록한 곳이 옆 이빨의 오목한 곳에 쏙 끼워지면 빠지지 않아요.
+그런데 이 작은 이빨을 손으로 하나씩 끼우기는 너무 힘들어요.
+그래서 손잡이가 대신 끼워 줘요. 이것을 '슬라이더'라고 해요.
+슬라이더 속에는 Y자 모양의 길이 숨어 있어요. 올리면 두 줄이 비스듬히 모이면서 이빨이 번갈아 쏙쏙 끼워져요.
+하지만 내리면 가운데 쐐기가 이빨 사이를 하나씩 벌려 줘요.
+지금 같은 지퍼는 1913년에 처음 팔리기 시작했고, 1923년에 고무장화에 달리면서 '지퍼'라는 이름이 붙었어요.
 지퍼 이빨은 손으로 아무리 눌러도 잘 안 맞물려요. 손잡이 속 작은 쐐기가 각도를 맞춰 줘야만 착 맞죠. 🤐
 
-HOW A ZIPPER WORKS 🧥
-How does a zipper lock so tight? 🧥
-👉 Every tooth has a bump on one side and a dip on the other
-👉 The slider hides a Y-shaped channel
-👉 Pull up and the channel angles both rows together, wedging the teeth in one at a time
-👉 Each bump sits in the dip across from it, so pulling sideways won't open it
-Pull down and a wedge inside the slider splits them apart again. Teeth sit about every 2.5 mm.
-Plot twist: the early 1893 patent was a shoe fastening, not for clothes. The modern design went on sale in 1913 👟
-(Drawn enlarged and simplified.)
+HOW DOES A ZIPPER LOCK? 🧥
+Why does a zipper lock just by pulling it up? 🧥
+👉 A zipper is two rows of tiny teeth
+👉 Each tooth has a bump on one side and a hollow on the other
+👉 A bump snaps into the next tooth's hollow and holds
+👉 The slider does this for you, with a Y-shaped channel inside
+👉 Going up, the two rows merge at an angle and interlock one by one
+👉 Going down, a wedge in the middle splits them apart
+The modern zipper went on sale in 1913 with 10 to 11 teeth per inch, and got its name on rubber boots in 1923.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Zipper), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 지퍼의 손잡이(슬라이더)는 두 줄의 이빨을 따라 움직이며, 안쪽의 Y자 모양 통로가 움직이는 방향에 따라 이빨을 맞물리거나 가른다. 이빨마다 튀어나온 부분과 들어간 부분이 있어 서로 끼워진다. 휘트컴 저드슨은 1893년 8월 29일 '신발 잠금 장치' 특허를 받았고 옷에는 쓰이지 않았다. 기드온 순드베크가 다시 설계해 1913년에 판매가 시작됐으며, 이빨 수를 1인치에 4개에서 10~11개(약 2.5mm마다 하나)로 늘렸다: Wikipedia, Zipper
-
-#지퍼 #지퍼원리 #생활과학 #발명 #기계의원리 #과학상식 #zipper #invention #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#지퍼 #슬라이더 #왜그럴까 #과학상식 #생활과학 #발명 #zipper #invention #mechanism #howitworks #잡학사전 #8bitcurious
