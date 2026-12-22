@@ -2435,5 +2435,13 @@
     "caption_file": "captions/ep212.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 127,
+    "title": "튀김은 왜 아무 기름으로나 하면 안 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep127_smokepoint_v1.mp4",
+    "caption_file": "captions/ep127.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
