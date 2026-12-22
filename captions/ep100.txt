@@ -1,28 +1,25 @@
-줄자에 적힌 1미터, 누가 어떻게 정했을까요? 📏
-1) 지구: 1790년대 프랑스는 누구나 납득할 기준을 찾다가 지구를 골랐습니다. 북극에서 적도까지 거리를 1천만으로 나눈 길이를 1미터로 하자는 것이었죠.
-2) 측량: 그래서 학자들이 됭케르크에서 바르셀로나까지 땅을 직접 쟀습니다.
-3) 막대: 그 결과로 1799년 백금 막대를 만들어 표준으로 삼았습니다. 1889년에는 더 튼튼한 백금·이리듐 막대를 만들어 여러 나라가 복제본을 나눠 썼습니다.
-4) 빛: 하지만 막대는 세상에 하나뿐인 물건입니다. 그래서 1960년에는 크립톤 원자가 내는 빛의 파장으로, 1983년부터는 빛이 진공에서 1/299,792,458초 동안 간 거리로 바꿨습니다.
-반전: 첫 막대는 측량 오차 때문에 원래 정의보다 약 0.2mm 짧았습니다. 그래도 이미 그 막대가 기준이 되었고, 지금의 1미터도 그 길이를 이어받았습니다.
-그림의 크기와 거리는 실제와 다릅니다.
-지구를 재서 만든 1미터가, 이제는 빛만 있으면 우주 어디서든 똑같이 만들 수 있는 길이가 됐네요. ✨
+1미터는 누가 어떻게 정했을까요? 📏
+먼저, 옛날에는 마을마다 쓰는 자의 길이가 달랐어요.
+그래서 똑같이 '세 자'라고 해도 실제 길이는 서로 달랐어요.
+그래서 1790년, 프랑스 과학자들이 누구나 쓸 자를 만들기로 했어요.
+기준은 지구! 북극에서 적도까지의 거리를 천만 조각으로 나눈 한 조각이 1미터예요.
+이런 약속을 '미터법'이라고 해요.
+두 과학자가 먼 길을 직접 쟀고, 그 길이대로 백금 막대를 만들었어요.
+하지만 막대는 물건이라 긁히거나 변할 수 있어요.
+그래서 1983년부터는 빛이 약 3억분의 1초 동안 간 거리로 정해요.
 
-HOW A METER IS DEFINED 📏
-Who decided how long a meter is? 📏
-👉 In the 1790s France picked the Earth itself: one ten-millionth of the distance from the North Pole to the equator
-👉 Surveyors measured the land from Dunkirk to Barcelona to work it out
-👉 In 1799 a platinum bar became the standard meter. In 1889 a new platinum-iridium bar took over, with copies shared between nations
-👉 A bar is a one-of-a-kind object, so in 1960 the meter was redefined with krypton light waves, and since 1983 it is the distance light travels in vacuum in 1/299,792,458 of a second
-Plot twist: because of survey errors, that first bar came out about 0.2 mm shorter than intended. It became the standard anyway, and today's meter still carries that length.
-(Sizes and distances not to scale.)
+WHO DECIDED HOW LONG A METRE IS? 📏
+Who decided how long a metre is? 📏
+👉 Long ago, units of length varied from place to place
+👉 In 1790 French scientists took on the job of fixing that
+👉 They chose one ten-millionth of the distance from the North Pole to the Equator
+👉 A survey from Dunkirk to Barcelona was finished in 1799
+👉 A platinum bar of that length became the standard
+👉 In 1889 a platinum-iridium bar became the international metre
+👉 Since 1983: the distance light travels in 1/299,792,458 of a second
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (History of the metre, History of the metre), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 1790년 프랑스 과학 아카데미는 새 길이 단위를 북극에서 적도까지 거리의 1천만분의 1로 정하기로 했다. 됭케르크에서 바르셀로나까지 자오선 일부를 측량했고, 1799년 백금 막대가 법으로 표준 미터가 되었다. 미터는 원래 제안된 정의보다 0.197mm 짧다. 1889년 제1차 국제도량형총회에서 국제 미터원기가 지정되었다. 1960년에는 크립톤-86 빛 파장 1,650,763.73개의 길이로, 1983년에는 빛이 진공에서 1/299,792,458초 동안 간 거리로 정의가 바뀌었다: Wikipedia, History of the metre
-
-#미터 #단위 #길이 #빛의속도 #과학사 #잡학 #meter #metricsystem #speedoflight #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#미터 #미터법 #단위 #왜그럴까 #과학상식 #역사 #metre #metricsystem #measurement #howitworks #잡학사전 #8bitcurious
