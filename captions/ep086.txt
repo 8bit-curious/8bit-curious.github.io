@@ -1,31 +1,25 @@
 추우면 왜 닭살이 돋을까요? 🥶
-
-털뿌리마다 아주 작은 근육(털세움근)이 하나씩 붙어 있어요. 털주머니와 피부 바로 아래를 비스듬히 잇고 있어요.
-
-1) 센서: 찬 공기가 닿으면 피부의 온도 센서가 '추워!'를 뇌에 알려요.
-2) 자동 신호: 내 뜻과 상관없이 움직이는 신경(교감신경)이 털뿌리로 신호를 보내요. 그래서 소름은 일부러 돋게 하거나 멈출 수 없어요.
-3) 당김: 작은 근육이 수축하며 비스듬히 누운 털을 잡아당겨요.
-4) 오돌토돌: 털이 쭈뼛 서고, 근육이 당긴 자리의 피부가 솟아요. 털 뽑은 닭 껍질 같아서 '닭살'이라고 불러요.
-
-🔍 이 반응은 원래 무엇에 쓰였을까?
-털이 많은 동물은 선 털 사이에 공기가 갇혀 따뜻한 코트가 돼요. 또 털이 부풀면 몸집이 커 보여 적을 겁주기도 해요. 고양이가 놀라면 털을 부풀리는 것과 같아요.
-
-🔍 사람에게는 쓸모가 있을까?
-털이 적은 사람에게는 효과가 거의 없는, 흔적처럼 남은 반응으로 여겨져요. 추울 때 몸을 진짜로 데우는 건 근육이 빠르게 떠는 '떨림'이에요.
-
-😱 무서울 때 소름이 돋는 것도 같은 신경 때문이에요. 위험을 느끼면 투쟁-도피 반응과 함께 교감신경이 켜져요.
-
-🔄 반전: 좋은 음악이나 감동적인 장면에도 소름이 돋아요. 강한 감정이 같은 스위치를 켜는 거예요.
-
-피부 단면을 단순하게 그린 일반 원리 설명이에요.
-
+먼저, 우리 피부에는 가는 털이 잔뜩 나 있어요. 피부 속을 들여다보면 털은 비스듬히 누워 있고, 털뿌리 옆에는 아주 작은 근육이 하나씩 붙어 있어요. 이 근육을 '털세움근'이라고 해요.
+그런데 찬 바람이 불면 피부가 추위를 느끼고, 신경이 털세움근에 저절로 신호를 보내요. 그래서 털세움근이 오그라들며 털뿌리를 잡아당기고, 누워 있던 털이 똑바로 벌떡 서요. 그때 털 둘레의 피부가 볼록 솟는데, 이게 바로 닭살이에요. 털 뽑은 닭의 살갗과 닮아서 붙은 이름이에요.
+그런데 왜 털을 세울까요? 털 많은 동물은 털이 서면 털 사이에 공기가 갇혀 따뜻한 이불이 돼요. 겁날 때 털을 세우면 몸이 커 보여서 상대가 물러나기도 해요.
+하지만 사람의 털은 가늘고 짧아서 세워도 따뜻해지지 않아요. 그래서 닭살은 털이 많던 먼 옛날의 흔적으로 보기도 해요.
+무섭거나 크게 감동했을 때도 똑같이 닭살이 돋아요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 작은 털이지만 우리를 따뜻하게 해 주려고 애쓰는 털세움근, 너무 귀엽지 않나요? 🥰
 
-WHY WE GET GOOSEBUMPS 🥶
-Why do we get goosebumps? 🥶 Every hair has a tiny muscle (arrector pili) at its root. When skin sensors feel cold, automatic sympathetic nerves fire, the muscles contract, and the hairs stand up while the skin around them bumps out, like a plucked chicken. In furry animals, raised fur traps a warm layer of air and makes them look bigger to scare off enemies (think puffed-up cats). For mostly hairless humans it's a leftover reflex; shivering is what really warms us. Fear flips the same switch through the fight-or-flight response. Plot twist: a moving song can give you goosebumps too.
+WHY DO WE GET GOOSEBUMPS? 🥶
+Why do we get goosebumps when it's cold? 🥶
+👉 Your skin is covered in fine hairs, and each one lies at a slant
+👉 A tiny muscle is tied to each hair root (the arrector pili, the "hair-raising muscle")
+👉 When you feel cold, nerves signal that muscle automatically
+👉 It shrinks, tugs the root, and the hair stands straight up
+👉 The skin around the hair rises into a bump. That's a goosebump, named after plucked bird skin
+👉 In furry animals, raised fur traps air like a blanket and makes them look bigger when scared
+👉 Our hair is too thin for that, so some see it as a leftover reflex
+👉 Fear and strong emotions trigger it too
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Goose bumps, Shivering, Arrector pili muscle)
+Sources: Wikipedia (Goose bumps), 안내
 
-#소름 #닭살 #피부 #교감신경 #몸의원리 #과학상식 #goosebumps #skin #humanbody #sciencefacts #잡학사전 #8bitcurious
+#닭살 #소름 #왜그럴까 #추위 #우리몸 #털세움근 #과학상식 #goosebumps #skin #howitworks #잡학사전 #8bitcurious
