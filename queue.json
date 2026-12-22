@@ -2371,5 +2371,13 @@
     "caption_file": "captions/ep181.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 233,
+    "title": "수건은 왜 고리 모양 실로 덮여 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep233_towel_v1.mp4",
+    "caption_file": "captions/ep233.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
