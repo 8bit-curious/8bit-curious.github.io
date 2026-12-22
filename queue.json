@@ -2331,5 +2331,13 @@
     "caption_file": "captions/ep194.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 189,
+    "title": "감기 때 코 밑은 왜 빨갛게 헐까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep189_rawnose_v1.mp4",
+    "caption_file": "captions/ep189.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
