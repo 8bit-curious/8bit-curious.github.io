@@ -2355,5 +2355,13 @@
     "caption_file": "captions/ep214.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 271,
+    "title": "무회전 슛은 왜 흔들리며 날아갈까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep271_knuckle_v1.mp4",
+    "caption_file": "captions/ep271.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
