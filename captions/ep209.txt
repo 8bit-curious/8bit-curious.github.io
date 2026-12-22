@@ -1,31 +1,27 @@
-뜨거운 걸 만지면 우리는 얼마나 빨리 알까요? ⚡
-
-신경은 손끝에서 척수까지 이어진 긴 전선이에요. 신경세포 하나의 꼬리(축삭)가 1m 가까이 되기도 해요. 평소 신경은 배터리처럼 충전돼 있어요. 바깥에는 나트륨이 많고, 안쪽은 약 -70mV의 음전하예요.
-
-1) 문 열림: 뜨거운 자극이 오면 피부의 열 센서가 반응해 신경의 문(통로)이 열려요.
-2) 나트륨: 나트륨이 안으로 쏟아져 들어오며 전기 신호(활동 전위)가 생겨요.
-3) 건너뛰기: 빠른 신경은 지방으로 된 절연체(말이집)에 감싸여 있어서, 신호가 절연된 구간을 건너뛰어요.
-4) 징검다리: 절연체 사이 틈(랑비에 마디)에서만 다시 신호가 생겨, 마디에서 마디로 징검다리처럼 달려요.
-
-🔍 얼마나 빠를까?
-빠른 신경은 1초에 약 100m(시속 약 360km)예요. 손끝에서 척수까지 1m로 치면 약 0.01초면 닿아요.
-
-🔍 왜 '앗!' 뒤에 욱신거림이 늦게 올까?
-절연체가 없는 가는 신경은 1초에 0.5~2m로 느려요. 날카로운 첫 통증은 빠른 신경이, 뒤따르는 둔하고 욱신거리는 통증은 느린 신경이 전해요.
-
-⚠️ 절연체가 손상되는 병에서는 신호가 느려지거나 끊겨 감각이나 움직임에 문제가 생길 수 있어요.
-
-🔄 반전: 뜨거운 걸 만지면 신호가 뇌까지 가서 '뜨겁다'고 느끼기 전에, 척수가 먼저 팔 근육에 '손 빼!' 명령을 내려요(움츠림 반사).
-
-그림은 단순화한 일반 원리 설명이에요.
-
+뜨거운 걸 만지면 왜 생각보다 손이 먼저 떼질까요? 🔥
+먼저, 보통은 손끝의 느낌이 뇌까지 올라가고 뇌가 생각한 뒤 명령을 내려요.
+그런데 뇌까지 다녀오는 동안 손은 계속 뜨거운 데 닿아 있어요.
+그래서 우리 몸에는 급할 때 쓰는 지름길이 있어요.
+뜨겁다는 신호는 우선 등뼈 속의 척수까지만 가요.
+척수가 그 자리에서 바로 팔 근육에 당기라고 명령해요.
+그래서 생각할 틈도 없이 0.5초 안에 손이 먼저 휙 떼져요.
+이렇게 생각 없이 저절로 나오는 움직임을 '반사'라고 해요.
+그동안 신호는 뇌로도 올라가서 뇌는 손을 뗀 뒤에야 알아요.
 '앗 뜨거!' 하고 손을 떼는 건 뇌보다 척수가 먼저 정해요. 뇌는 한발 늦게 보고를 받죠. 🔥
 
-HOW FAST NERVES FIRE ⚡
-Touch something hot. How fast does your body know? ⚡ Nerves are living wires, some nearly a meter long, kept charged like batteries (about -70 mV inside). Heat opens gates in the nerve, sodium rushes in, and an electrical signal fires. Fast nerves are wrapped in fatty insulation (myelin), so the signal hops from gap to gap like stepping stones, at about 100 m/s (360 km/h): fingertip to spine in 0.01 s. Bare nerves crawl at 0.5-2 m/s, which is why the dull ache arrives after the sharp "ouch." Damaged insulation can slow or block signals. Plot twist: your spinal cord pulls your hand away before your brain even feels the heat.
+WHY DOES YOUR HAND JERK BACK FIRST? 🔥
+Why does your hand jerk back before you think? 🔥
+👉 Normally a sensation travels to the brain, which decides and sends a command
+👉 For a burn, that round trip is too slow
+👉 The signal goes to the spinal cord
+👉 The spinal cord directly tells the arm muscles to pull back
+👉 It happens within 0.5 seconds
+👉 This is called a reflex
+👉 The brain gets the signal too, and analyzes it after the move
+👉 So the "ouch!" arrives a beat late
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Nerve conduction velocity, Saltatory conduction / Resting potential / Demyelinating disease, Nociception / Withdrawal reflex)
+Sources: Wikipedia (Withdrawal reflex, Reflex arc), 안내
 
-#신경 #반사신경 #뇌과학 #말이집 #몸의원리 #과학상식 #nerves #neuroscience #humanbody #sciencefacts #잡학사전 #8bitcurious
+#반사 #척수 #신경 #왜그럴까 #과학상식 #우리몸 #reflex #spinalcord #nerves #howitworks #잡학사전 #8bitcurious
