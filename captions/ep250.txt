@@ -1,0 +1,21 @@
+자판기는 가짜 동전을 어떻게 알아낼까요? 🪙
+먼저, 동전은 종류마다 크기와 무게와 금속이 달라요.
+자판기 속에서 동전을 검사하는 장치를 '동전 선별기'라고 해요.
+동전을 넣으면 좁은 길을 따라 굴러 내려가요.
+빛 센서가 크기를 재고, 전자석이 어떤 금속인지 알아내요.
+그래서 크기만 똑같이 만든 가짜도 금속이 달라서 들켜요.
+맞으면 통과시키고, 안 맞으면 반환구로 떨어뜨려요.
+
+HOW DO VENDING MACHINES SPOT FAKE COINS? 🪙
+How do vending machines spot fake coins? 🪙
+👉 Each coin has its own size and metal
+👉 Light sensors measure the size
+👉 Electromagnets detect the metal type
+👉 The data is compared to real coins
+👉 A match passes; the rest drop out
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Currency detector), TechAcute, 안내
+
+#자판기 #동전 #센서 #전자석 #왜그럴까 #과학상식 #생활과학 #vendingmachine #science #howitworks #잡학사전 #8bitcurious

@@ -2467,5 +2467,13 @@
     "caption_file": "captions/ep269.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 250,
+    "title": "자판기는 가짜 동전을 어떻게 알아낼까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep250_coincheck_v1.mp4",
+    "caption_file": "captions/ep250.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
