@@ -1,30 +1,28 @@
-비행기 엔진은 무엇을 밀어내서 앞으로 갈까요? ✈️
-1) 흡입: 앞의 큰 날개(팬)가 공기를 빨아들입니다.
-2) 압축: 압축기가 공기를 꾹꾹 눌러 담습니다.
-3) 연소: 연료를 뿌려 태우면 가스가 뜨겁게 부풉니다.
-4) 분출: 가스를 뒤로 세차게 뿜고, 그 반동으로 앞으로 나아갑니다.
-나가는 가스는 터빈을 돌리고, 터빈은 축으로 이어진 앞쪽 압축기와 팬을 돌립니다. 회전축은 1분에 수천 번 넘게 돕니다. 여객기 엔진(터보팬)은 가운데를 거치지 않고 옆길로 보낸 바람도 전체 힘의 30~70%를 냅니다.
-결국 엔진이 밀어내는 것은 공기입니다. 풍선을 불어서 놓으면 날아가는 것과 같은 원리입니다.
-영상은 터보팬 엔진을 단순하게 그린 것입니다.
+비행기는 프로펠러도 안 보이는데 어떻게 앞으로 갈까요? ✈️
+먼저, 분 풍선을 놓으면 바람을 뿜으며 반대쪽으로 날아가요.
+비행기 날개 밑의 커다란 통도 바람을 뒤로 세게 뿜어요.
+이 통을 '제트 엔진'이라고 해요.
+엔진은 먼저 앞에서 공기를 빨아들여 꾹꾹 눌러 담아요.
+그다음, 눌린 공기에 연료를 뿌리고 불을 붙여요.
+뜨거워진 공기는 확 부풀어서 뒤쪽으로 세차게 뿜어져 나가요.
+나가는 바람이 바람개비를 돌리고, 그 힘으로 앞쪽 날개가 돌아 다시 공기를 빨아들여요.
+사실 여객기 엔진 맨 앞에는 커다란 날개가 통 속에 숨어 있어요.
+제트 엔진을 단 첫 비행기는 1939년에 하늘을 날았어요.
 제트 엔진은 공기를 빨아들여 뒤로 세게 던져요. 수백 톤 비행기가 결국 공기를 던진 반동으로 나는 거죠. ✈️
 
-HOW A JET ENGINE WORKS ✈️
-What does a jet engine actually push against? ✈️
-👉 A big fan up front sucks in air
-👉 The compressor squeezes it tight
-👉 Fuel is sprayed in and burned, so the gas gets hot and expands
-👉 It blasts out the back, and the reaction pushes the plane forward
-On the way out, the gas spins a turbine, which drives the compressor and fan through a shaft at thousands of rpm. On airliners, the air that bypasses the core makes 30 to 70% of the thrust.
-So the engine pushes air. Same trick as a balloon you blow up and let go 🎈
-(Simplified turbofan.)
+HOW DOES A JET PUSH A PLANE? ✈️
+No propeller in sight. So what pushes a jet plane? ✈️
+👉 Let go of a balloon: air rushes out one way, the balloon goes the other
+👉 A jet engine does the same thing, nonstop
+👉 It sucks in air and compresses it
+👉 It sprays in fuel and burns the mix
+👉 Hot gas blasts out the back and pushes the plane forward
+👉 On the way out, the gas spins a turbine that drives the compressor
+👉 Airliner engines also hide a big fan up front, giving 30-70% of the thrust
+👉 The first jet plane flew in 1939
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Jet engine), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 제트 엔진은 흡입구와 압축기로 공기를 압축하고, 연료와 섞어 연소실에서 태운 뒤, 뜨거운 고압 가스를 터빈과 노즐로 내보낸다. 압축기는 터빈이 돌린다. 유체 줄기를 뒤로 빠르게 뿜어내는 데 필요한 힘이 엔진을 앞으로 미는 추력이 된다. 회전부는 1분에 수천 번 넘게 돈다. 터보팬의 옆길(바이패스) 바람은 전체 추력의 30~70%를 낸다: Wikipedia, Jet engine
-
-#제트엔진 #비행기 #항공 #기계의원리 #과학상식 #jetengine #aviation #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#비행기 #제트엔진 #왜그럴까 #과학상식 #기계의원리 #항공 #jetengine #airplane #physics #howitworks #잡학사전 #8bitcurious
