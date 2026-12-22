@@ -2491,5 +2491,13 @@
     "caption_file": "captions/ep179.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 242,
+    "title": "도어락은 비밀번호가 맞는지 어떻게 알까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep242_doorlock_v1.mp4",
+    "caption_file": "captions/ep242.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
