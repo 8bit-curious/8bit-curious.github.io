@@ -1830,6 +1830,7 @@
   "t": 3.9,
   "kr": "와이퍼는 어떻게\n왔다 갔다 할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
