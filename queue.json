@@ -2515,5 +2515,13 @@
     "caption_file": "captions/ep210.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 292,
+    "title": "몸에 좋은 것도 많이 먹으면 독이 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep292_dose_v1.mp4",
+    "caption_file": "captions/ep292.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
