@@ -990,6 +990,7 @@
   "t": 3.9,
   "kr": "바닷물은 하루에\n왜 두 번 오르내릴까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
