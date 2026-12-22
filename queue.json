@@ -2395,5 +2395,13 @@
     "caption_file": "captions/ep291.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 195,
+    "title": "참깨는 왜 볶아야 고소해질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep195_sesame_v1.mp4",
+    "caption_file": "captions/ep195.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
