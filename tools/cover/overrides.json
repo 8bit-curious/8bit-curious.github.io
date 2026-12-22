@@ -1620,6 +1620,7 @@
   "t": 3.9,
   "kr": "민트는 왜\n시원하게 느껴질까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
