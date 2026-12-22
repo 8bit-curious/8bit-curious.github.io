@@ -1,31 +1,29 @@
-줄무늬에 숫자가 어떻게 들어 있을까요? 🛒
-1) 빛: 스캐너가 줄무늬에 빛을 비춥니다.
-2) 반사: 흰 칸은 빛을 반사하고 검은 줄은 빛을 삼킵니다.
-3) 신호: 센서가 돌아온 빛의 세기를 전기 신호로 바꿉니다.
-4) 숫자: 그 신호에서 줄 굵기의 무늬를 찾아 숫자로 바꿔 읽습니다.
-숫자 하나는 줄 2개와 빈칸 2개, 모두 7칸으로 이루어집니다. 양 끝과 가운데의 줄은 기준 표시이고, 마지막 숫자는 잘못 읽지 않았는지 확인하는 검사 숫자입니다.
-그리고 계산대에서 처음 찍힌 바코드 상품은 1974년의 껌 한 통이었습니다.
-영상의 번호는 예시이고, 줄무늬는 실제 규칙(UPC-A)대로 그렸습니다.
+바코드 줄무늬에는 뭐가 적혀 있을까요? 🏷️
+먼저, 바코드는 사실 숫자예요. 줄무늬 아래에도 숫자가 적혀 있어요.
+줄무늬는 그 숫자를 기계가 읽기 쉽게 바꿔 쓴 거예요.
+숫자 하나는 좁은 칸 7개로 나타내요. 숫자마다 칸을 칠하는 무늬가 달라요.
+그래서 검은 칸이 나란히 이어지면 굵은 줄처럼 보여요.
+계산대 기계가 빛을 비추면 검은 줄은 빛을 삼키고 흰 줄은 튕겨 내요.
+돌아온 빛으로 숫자를 알아내는 이 기계를 '스캐너'라고 해요.
+숫자는 만든 회사 번호와 상품 번호예요.
+맨 끝 숫자는 잘못 읽었는지 확인하는 검사용이에요.
+계산대에서 처음 찍힌 물건은 1974년의 껌 한 통이었어요.
 바코드 숫자의 마지막 한 자리는 '검산용'이에요. 앞 숫자를 잘못 읽었는지 스스로 확인하는 거죠. 🔢
 
-HOW BARCODES WORK 🛒
-How do a bunch of stripes hold a number? 🛒
-👉 The scanner shines a light across the stripes
-👉 White gaps reflect the light, black bars swallow it
-👉 A sensor turns that flickering brightness into an electrical signal
-👉 The pattern of thick and thin gets decoded into digits
-Each digit is 2 bars and 2 gaps, 7 units wide in total. The bars at both ends and the middle are guides, and the last digit is a check digit that catches misreads.
-Plot twist: the first barcoded product ever scanned at a checkout was a pack of gum, in 1974.
-(Example number, drawn with the real UPC-A pattern.)
+WHAT DO BARCODE STRIPES SAY? 🏷️
+What's actually written in a barcode? 🏷️
+👉 A barcode is a number: the same digits printed underneath
+👉 The stripes are that number written for machines
+👉 Each digit is a pattern across 7 thin slots, black or white
+👉 Neighbouring black slots merge into thicker bars
+👉 A scanner shines light: black absorbs it, white reflects it
+👉 The digits identify the manufacturer and the product
+👉 The last digit is a check digit that catches misreads
+👉 Long guard bars mark the start, middle and end
+👉 The first item ever scanned at a checkout was a pack of gum in 1974
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Universal Product Code, Barcode reader), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• UPC-A 바코드는 12자리이고, 숫자 하나는 줄 2개와 빈칸 2개(각각 1~4칸 굵기)로 모두 7칸이다. 시작과 끝 기준 줄은 3칸, 가운데 기준 줄은 5칸이며 전체는 95칸이다. 오른쪽 숫자의 무늬는 왼쪽 무늬를 뒤집은 것이어서 스캐너가 읽는 방향을 알 수 있다. 마지막 자리는 검사 숫자로, 홀수 자리 합에 3을 곱하고 짝수 자리 합을 더한 값으로 정한다. 1974년 6월 26일 오하이오주 트로이의 마시 슈퍼마켓에서 리글리 껌 10개들이 한 통이 소매 계산대에서 처음 찍힌 UPC 상품이다: Wikipedia, Universal Product Code
-• 바코드 리더는 빛을 비추고 광다이오드로 반사된 빛의 세기를 잰다. 검은 줄은 빛을 흡수하고 흰 칸은 빛을 반사한다. 센서가 이 빛의 변화를 전기 신호로 바꾸고, 그 파형을 해독한다: Wikipedia, Barcode reader
-
-#바코드 #스캐너 #마트 #생활과학 #기계의원리 #과학상식 #barcode #scanner #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#바코드 #스캐너 #줄무늬 #왜그럴까 #과학상식 #생활과학 #barcode #scanner #technology #howitworks #잡학사전 #8bitcurious
