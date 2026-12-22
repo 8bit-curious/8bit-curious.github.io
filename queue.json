@@ -2531,5 +2531,13 @@
     "caption_file": "captions/ep237.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 191,
+    "title": "립밤은 입술에 물을 줄까, 막아 줄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep191_lipbalm_v1.mp4",
+    "caption_file": "captions/ep191.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
