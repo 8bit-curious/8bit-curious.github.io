@@ -1006,5 +1006,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "48": {
+  "t": 3.9,
+  "kr": "인덕션은 왜\n냄비만 뜨거워질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
