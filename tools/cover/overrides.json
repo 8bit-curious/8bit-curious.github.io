@@ -1503,5 +1503,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "296": {
+  "t": 3.9,
+  "kr": "비 오기 전엔 왜\n흙냄새가 날까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

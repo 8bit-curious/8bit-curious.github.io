@@ -1931,5 +1931,13 @@
     "caption_file": "captions/ep241.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 296,
+    "title": "비 오기 전엔 왜 흙냄새가 날까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep296_rainsmell_v1.mp4",
+    "caption_file": "captions/ep296.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
