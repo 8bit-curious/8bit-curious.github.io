@@ -1907,5 +1907,13 @@
     "caption_file": "captions/ep208.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 331,
+    "title": "뜨거운 물을 부으면 유리컵은 왜 깨질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep331_glass_v1.mp4",
+    "caption_file": "captions/ep331.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
