@@ -1461,5 +1461,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "350": {
+  "t": 3.9,
+  "kr": "바나나는 왜\n금방 검어질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
