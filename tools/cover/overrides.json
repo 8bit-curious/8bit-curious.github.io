@@ -2054,6 +2054,7 @@
   "t": 3.9,
   "kr": "내 몸속에도 금속이\n들어 있다고?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
