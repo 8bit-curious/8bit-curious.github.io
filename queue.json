@@ -2027,5 +2027,13 @@
     "caption_file": "captions/ep176.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 305,
+    "title": "겨울에는 왜 입김이 하얗게 보일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep305_breathfog_v1.mp4",
+    "caption_file": "captions/ep305.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
