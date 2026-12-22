@@ -1955,5 +1955,13 @@
     "caption_file": "captions/ep342.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 307,
+    "title": "바닷물은 파란데 떠 보면 왜 투명할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep307_seacolor_v1.mp4",
+    "caption_file": "captions/ep307.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
