@@ -2107,5 +2107,13 @@
     "caption_file": "captions/ep286.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 340,
+    "title": "볼펜 뚜껑에는 왜 구멍이 뚫려 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep340_pencap_v1.mp4",
+    "caption_file": "captions/ep340.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
