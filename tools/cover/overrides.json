@@ -992,5 +992,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "76": {
+  "t": 3.9,
+  "kr": "물방울이 떨어지면\n왜 왕관이 생길까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
