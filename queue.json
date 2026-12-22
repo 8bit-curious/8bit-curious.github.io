@@ -2475,5 +2475,13 @@
     "caption_file": "captions/ep250.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 196,
+    "title": "머릿결은 왜 반짝일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep196_hairshine_v1.mp4",
+    "caption_file": "captions/ep196.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
