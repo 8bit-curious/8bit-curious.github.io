@@ -859,5 +859,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "230": {
+  "t": 3.9,
+  "kr": "호루라기 속 구슬은\n왜 있을까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
