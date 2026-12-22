@@ -1,31 +1,23 @@
 배에서는 왜 꼬르륵 소리가 날까요? 🫃
-
-위는 여러 겹의 근육으로 된 주머니예요. 밥을 먹으면 음식을 섞어 죽처럼 만든 뒤, 몇 시간에 걸쳐 조금씩 장으로 내려보내요.
-
-1) 약 2시간: 위와 소장이 다 비고 약 2시간이 지나면 '청소 물결'이 시작돼요.
-2) 조임: 위와 장의 근육이 물결처럼 꾹꾹 조여요.
-3) 밀림: 안에 남아 있던 공기와 액체가 좁은 길로 밀려가요.
-4) 울림: 그때 나는 소리가 빈 속에서 크게 울려요. 속이 차 있으면 음식이 소리를 덮어 주지만, 빈 속은 울림통이 돼요.
-
-🔍 왜 빈 속에 굳이 움직일까?
-남은 음식 찌꺼기와 세균을 아래로 쓸어내는 청소 시간이에요. 한 번에 10~20분쯤 이어지고, 다음 식사 전까지 1~2시간마다 되풀이돼요.
-
-🔍 꼬르륵과 배고픔은 무슨 사이일까?
-빈 위에서는 '그렐린'이라는 배고픔 호르몬이 늘어 뇌에 '배고파' 신호를 보내요. 그래서 꼬르륵 소리와 배고픈 느낌이 같이 오는 경우가 많아요.
-
-🍚 밥을 먹은 뒤에도 장이 소화하며 움직이면 꾸르륵 소리가 날 수 있어요. 대부분 정상이지만, 심한 복통이나 설사가 함께 있으면 진료를 받아 보는 게 좋아요.
-
-🔄 반전: 밥을 먹으면 청소 물결은 다음 공복까지 쉬고, 소리도 그쳐요.
-
-위를 단순하게 그린 일반 원리 설명이에요.
-
+먼저, 배 속에는 음식이 지나가는 주머니(위)와 긴 관(장)이 있어요. 이 관의 근육은 치약을 짜듯이 꾹꾹 조이면서 안에 든 것을 앞으로 밀어요. 물결처럼 밀어 주는 이 움직임을 '연동 운동'이라고 해요.
+그런데 관 속에는 음식 말고 물과 공기도 들어 있어요. 물과 공기가 좁은 길로 밀릴 때 꾸르륵 소리가 나요.
+배가 차 있을 때는 음식이 소리를 덮어 줘요. 하지만 배가 비면 덮어 줄 게 없어서 소리가 크게 울려요.
+게다가 배가 빈 지 2시간쯤 지나면 위와 장이 남은 찌꺼기를 쓸어내는 청소를 시작해요. 청소는 한 번에 10~20분씩, 1~2시간마다 밥을 먹을 때까지 되풀이돼요.
+그래서 배가 고플 때 꼬르륵 소리가 더 잘 들려요.
+영상의 움직임은 보기 쉽게 실제보다 빠르게 그렸습니다.
 배가 고플 때 꼬르륵이 더 크게 들리는 건 텅 빈 장 속에서 공기와 물이 울리기 때문이에요. 배가 '밥 줘' 하고 대신 말해 주는 셈이죠. 😋
 
-WHY YOUR STOMACH GROWLS 🫃
-Why does your stomach growl? 🫃 Your stomach is a muscular bag that mixes food and sends it on to the gut over a few hours. About two hours after the stomach and small intestine are empty, a "housekeeping" wave begins: muscles squeeze, pushing leftover gas and fluid through narrow passages, and the empty gut echoes like a drum. Each round lasts 10-20 minutes and repeats every 1-2 hours, sweeping leftovers and bacteria along. Meanwhile your stomach releases ghrelin, the hunger hormone. Digesting guts can gurgle too; see a doctor if it comes with severe pain or diarrhea. Plot twist: eat something and the sweep stops, so the growling stops too.
+WHY DOES YOUR STOMACH GROWL? 🫃
+Why does your stomach growl? 🫃
+👉 Your stomach and intestines are muscular tubes that squeeze in waves to push things along. That's peristalsis
+👉 Besides food, they hold liquid and air. Squeezing those through narrow spots makes the gurgle
+👉 When you're full, food muffles the sound. When you're empty, it echoes
+👉 About 2 hours after the gut empties, cleanup contractions begin
+👉 They last 10 to 20 minutes and repeat every 1 to 2 hours until you eat
+So a growl is mostly the sound of housekeeping in an empty tummy.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Ghrelin), Scientific American, Why does your stomach growl when you are hungry?, Colorado State University, The Migrating Motor Complex
+Sources: Scientific American, Why does your stomach growl when you are hungry?, 안내
 
-#꼬르륵 #배고픔 #소화 #위장 #몸의원리 #과학상식 #stomach #digestion #humanbody #sciencefacts #잡학사전 #8bitcurious
+#꼬르륵 #배고픔 #왜그럴까 #연동운동 #소화 #우리몸 #과학상식 #stomachgrowl #digestion #howitworks #잡학사전 #8bitcurious
