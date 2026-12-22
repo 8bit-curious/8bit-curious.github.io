@@ -1,30 +1,26 @@
-정수기 속 까만 숯은 물속 냄새를 어떻게 잡을까요? 💧
-1) 숯: 필터 속 까만 알갱이는 야자 껍데기 같은 재료를 구워 만든 숯입니다.
-2) 구멍: 이 숯을 한 번 더 가공해 눈에 보이지 않는 구멍을 무수히 냅니다. 이것을 활성탄이라고 부릅니다.
-3) 넓이: 구멍 안쪽 벽까지 모두 펼치면 1g의 표면이 500㎡를 넘습니다. 농구 코트 한 면(28×15m, 420㎡)보다 넓습니다.
-4) 흡착: 물이 지나가는 동안 냄새를 내는 분자가 구멍 벽에 달라붙습니다. 스펀지처럼 속으로 빨아들이는 흡수가 아니라 표면에 붙는 흡착입니다. 분자끼리 서로 끌어당기는 약한 힘(반데르발스 힘) 덕분입니다.
-붙을 자리가 다 차면 더는 잡지 못합니다. 필터를 때맞춰 갈아야 하는 이유입니다.
-반전: 숯이 뭐든 잡는 것은 아닙니다. 나트륨 같은 무기물은 잘 붙지 않아 그대로 지나갑니다.
-그림의 분자와 구멍은 실제보다 훨씬 크게 그렸습니다.
-숯 한 숟갈 안에 운동장이 접혀 들어 있는 셈이니, 까맣다고 얕보면 안 되겠네요. 😄
+정수기 물에서는 왜 수돗물 냄새가 안 날까요? 🚰
+먼저, 수돗물의 그 냄새는 소독하려고 넣은 염소 냄새예요.
+그런데 정수기 속에는 숯으로 만든 까만 필터가 있어요.
+이 숯은 아주 뜨거운 김을 쐬어서 작은 구멍을 잔뜩 낸 숯이에요.
+이렇게 구멍을 잔뜩 낸 숯을 '활성탄'이라고 해요.
+구멍의 벽을 다 펼치면, 숯 1그램이 3,000제곱미터가 넘어서 축구장의 절반 가까이 돼요.
+물이 구멍 사이를 지나갈 때 냄새 알갱이가 벽에 착 달라붙어요.
+그래서 냄새는 숯에 남고 물만 빠져나와요.
+하지만 벽이 꽉 차면 더는 못 붙잡아서 필터를 새것으로 갈아 줘요.
 
-HOW CARBON FILTERS WORK 💧
-How does the black carbon in a water filter trap smells? 💧
-👉 Those black granules are charcoal, often made from coconut shells
-👉 It gets "activated": processed again to open up countless microscopic pores
-👉 Unfold all those pore walls and a single gram has over 500 m² of surface, more than a basketball court
-👉 As water flows past, smelly molecules stick to the pore walls. That's adsorption (sticking to a surface), not absorption, and it works through weak attraction between molecules
-Once every spot is taken, nothing more can stick. That's why filters need replacing.
-Plot twist: carbon doesn't catch everything. Inorganic stuff like sodium barely sticks and passes right through.
-(Molecules and pores are drawn much larger than real.)
+WHY DOESN'T FILTERED WATER SMELL? 🚰
+Why doesn't filtered water smell like tap water? 🚰
+👉 The tap water smell is chlorine, added to kill germs
+👉 A purifier holds a black charcoal filter
+👉 The charcoal was treated with very hot steam to open countless pores
+👉 This is called activated carbon
+👉 One gram has over 3,000 square meters of surface
+👉 Smelly molecules stick to those walls as water passes
+👉 The smell stays, the water moves on
+👉 When the walls fill up, the filter is replaced
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Water chlorination, Activated carbon), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 활성탄은 보통 야자 껍데기 같은 재료로 만들고, 가공(활성화)해 작은 구멍을 많이 내 표면적을 크게 늘린다. 활성탄 1g의 표면적은 500㎡를 넘을 수 있다. 흡착은 원자나 분자가 표면에 달라붙는 과정으로 흡수와 다르다. 활성탄은 반데르발스 힘(런던 분산력)으로 물질을 붙잡는다. 알코올류와 리튬, 나트륨, 철 같은 대부분의 무기물은 잘 붙지 않는다. 필터는 시간이 지나면 교체해야 한다: Wikipedia, Activated carbon
-
-#정수기 #필터 #활성탄 #숯 #흡착 #생활과학 #잡학 #activatedcarbon #waterfilter #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#정수기 #활성탄 #수돗물 #왜그럴까 #과학상식 #생활과학 #activatedcarbon #waterfilter #chlorine #howitworks #잡학사전 #8bitcurious

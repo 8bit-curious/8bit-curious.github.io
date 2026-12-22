@@ -1281,5 +1281,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 300
+ },
+ "101": {
+  "t": 3.9,
+  "kr": "정수기 물은 왜\n냄새가 안 날까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
