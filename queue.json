@@ -2315,5 +2315,13 @@
     "caption_file": "captions/ep216.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 197,
+    "title": "머리카락 끝은 왜 갈라질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep197_splitends_v1.mp4",
+    "caption_file": "captions/ep197.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
