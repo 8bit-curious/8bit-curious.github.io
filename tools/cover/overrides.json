@@ -892,6 +892,7 @@
   "t": 3.9,
   "kr": "냉장고는 차가움을\n어디서 만들까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
