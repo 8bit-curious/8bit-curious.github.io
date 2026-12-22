@@ -1,32 +1,26 @@
-얇은 기저귀는 어떻게 그 많은 물을 머금을까요? 💧
-비밀은 기저귀 속에 든 흡수 가루(고흡수성 수지)입니다.
-1) 물: 흡수 가루의 알갱이는 긴 사슬이 그물처럼 엮인 구조입니다.
-2) 붙음: 물이 닿으면 물 분자가 사슬에 달라붙습니다.
-3) 팽창: 그물이 쭉 늘어나면서 알갱이가 부풉니다.
-4) 젤: 물을 가둔 말랑한 젤이 됩니다. 사슬끼리 묶여 있어서 녹아 버리지 않습니다.
-깨끗한 물이라면 제 무게의 300배까지 머금을 수 있고, 가장 많이 쓰이는 곳은 아기 기저귀입니다.
-그런데 소금물(0.9%)에서는 약 50배로 뚝 떨어집니다. 물속의 이온이 방해하기 때문입니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다. 실제로 부푸는 데는 훨씬 오래 걸립니다.
+기저귀는 어떻게 그 많은 물을 머금을까요? 👶
+먼저, 솜이나 휴지는 실 사이의 틈에 물을 담아요(제 무게의 11배쯤). 그런데 꾹 누르면 틈에 있던 물이 도로 나와요.
+그래서 기저귀 속에는 솜과 함께 특별한 하얀 가루가 들어 있어요. 이 가루를 아주 크게 보면 긴 사슬들이 그물처럼 엮여 있어요.
+물이 닿으면 사슬들이 물을 하나하나 꽉 붙잡아요. 물을 붙잡은 그물은 점점 부풀어 말랑말랑한 젤리가 돼요.
+이 가루를 '고흡수성 수지'라고 해요. 맹물은 제 무게의 300배나 머금어요.
+그래서 아기가 깔고 앉아도 젤리가 물을 놓지 않아요.
+하지만 소금기가 있는 물은 50배쯤으로 덜 머금어요.
+이 가루는 1978년에 생리대와 환자용 깔개에 처음 쓰였고, 지금은 기저귀에 가장 많이 써요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 기저귀 속 가루는 자기 무게의 수백 배 물을 머금을 수 있어요. 작은 가루 한 줌이 물 한 컵을 가두는 셈이죠. 💧
 
-HOW DIAPERS HOLD WATER 💧
-How does a thin diaper hold so much water? 💧
-The secret is the absorbent powder inside (superabsorbent polymer).
-👉 Each grain is a net of long chains tied together
-👉 When water arrives, the water molecules stick to the chains
-👉 The net stretches and the grain swells
-👉 It becomes a squishy gel that locks the water in. The cross-links keep it from dissolving
-In pure water it can hold up to 300 times its own weight. Its biggest job: baby diapers.
-Plot twist: in salty water (0.9%) that drops to about 50 times, because the ions get in the way 🤯
-(Speed labels assume the scene takes half a second. Real swelling takes much longer.)
+HOW DO DIAPERS HOLD SO MUCH? 👶
+How does a thin diaper hold so much? 👶
+👉 Cotton and tissue hold water in the gaps between fibres, about 11 times their weight
+👉 Squeeze them and the water comes straight back out
+👉 Diapers also contain a white powder: a superabsorbent polymer
+👉 Up close it is long chains tied together like a net
+👉 The chains grab water, and the net swells into a soft jelly
+👉 It can hold about 300 times its weight in pure water, and won't let go when pressed
+Salty liquid cuts that to about 50 times. First sold in 1978 in pads and bed liners; diapers are now its biggest use.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Superabsorbent polymer), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 고흡수성 수지는 물 분자와 수소 결합을 해서 액체를 흡수한다. 녹아 버리지 않도록 사슬끼리 가교되어 있다. 이온을 뺀 물이나 증류수에서는 제 무게의 300배(부피로는 30~60배)를 흡수할 수 있지만, 0.9% 소금물에서는 약 50배로 떨어진다. 용액 속 양이온이 물 분자와 결합하는 능력을 방해하기 때문이다. 가장 흔한 종류는 폴리아크릴산 나트륨이며, 가장 큰 쓰임새는 아기 기저귀 같은 일회용 위생용품이다: Wikipedia, Superabsorbent polymer
-
-#흡수체 #기저귀 #고흡수성수지 #생활과학 #과학상식 #superabsorbent #polymer #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#기저귀 #고흡수성수지 #왜그럴까 #육아 #생활과학 #과학상식 #diaper #superabsorbent #howitworks #잡학사전 #8bitcurious
