@@ -1061,12 +1061,13 @@
   "kr": "보온병은 전기도 없이\n어떻게 뜨거움을 지킬까?",
   "text_bottom": 650,
   "title_mid": 730,
-  "shift": 250
+  "shift": 330
  },
  "57": {
   "t": 3.9,
   "kr": "소화기에서 나오는\n하얀 가루는 뭘까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
