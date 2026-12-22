@@ -1891,5 +1891,13 @@
     "caption_file": "captions/ep350.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 304,
+    "title": "단풍은 왜 빨갛게 물들까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep304_autumn_v1.mp4",
+    "caption_file": "captions/ep304.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
