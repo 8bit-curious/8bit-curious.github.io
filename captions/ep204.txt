@@ -1,35 +1,28 @@
-몸속에 1초에 150번 도는 모터가 있다는 사실, 알고 있었나요? ⚙️
-
-이 모터의 이름은 ATP 합성효소예요. 세포 속 발전소 미토콘드리아의 안쪽 막에 수없이 박혀 있어요.
-
-🔧 부품
-• 막 속 고리(회전자): 양성자가 타는 칸이 빙 둘러 있어요.
-• 가운데 축: 고리와 함께 도는데, 끝이 비뚤어진 혹(캠) 모양이에요.
-• 머리: 주머니 3개가 있고, 옆 팔이 붙잡고 있어서 따라 돌지 않아요.
-
-1) 물레방아: 막 아래쪽엔 양성자(수소 이온)가 잔뜩 쌓여 있어요. 위로 넘어갈 수 있는 길은 이 모터뿐이에요.
-2) 회전: 양성자가 고리 칸에 탔다가 한 바퀴 돌아 내리면서 고리와 축을 돌려요.
-3) 혹이 누름: 축이 돌 때마다 혹이 머리 속 주머니를 하나씩 차례로 눌러요.
-4) 세 주머니: 각 주머니는 '열림(재료 받기) → 느슨(잡기) → 꽉(붙이기)'을 돌아가며 해요.
-5) 완성: 꽉 눌린 주머니에서 ADP와 인산이 붙어 ATP가 툭 나와요.
-
-🔍 얼마나 빨리?
-120도씩 끊어 돌아서 한 바퀴에 ATP 3개, 1초에 약 150바퀴면 모터 하나가 1초에 약 450개를 만드는 셈이에요.
-
-🔍 양성자가 새면?
-양성자가 모터를 거치지 않고 막을 새어 나가면 ATP 대신 열이 나요. 갓난아기와 동물의 갈색 지방은 일부러 이렇게 새게 해서 몸을 데워요.
-
-🔄 반전: 1997년 과학자들은 축에 형광 막대를 붙여서 이 모터가 실제로 빙글빙글 도는 모습을 현미경으로 직접 봤어요. 거꾸로 ATP를 써서 돌 수도 있어요.
-
-구조는 단순하게 그린 일반 원리 설명이에요.
-
+우리 몸속에 1초에 100번 넘게 도는 모터가 있다고요? ⚙️
+먼저, 우리 몸은 무슨 일을 하든 아주 작은 건전지를 꺼내 써요.
+몸이 쓰는 이 작은 건전지를 'ATP'라고 해요.
+그런데 건전지는 쓰면 닳아서 계속 다시 충전해야 해요.
+충전하는 곳은 세포 속에 있는 작은 발전소예요.
+이 발전소의 벽에는 빙글빙글 도는 모터가 박혀 있어요.
+벽 한쪽에 잔뜩 쌓인 알갱이가 모터를 지나가면서 돌려요.
+모터가 돌 때마다 닳은 건전지가 다시 충전돼요.
+이 모터는 1초에 약 150번이나 돌아요.
 ATP 합성 효소는 세상에서 가장 작은 회전 모터 중 하나예요. 우리 몸속엔 이런 모터가 셀 수 없이 돌고 있죠. ⚙️
 
-THE MOTOR IN YOUR CELLS ⚙️
-There's a motor in your cells spinning about 150 times a second ⚙️ ATP synthase sits in the inner membrane of mitochondria: a ring in the membrane, a bent central axle, and a head with 3 pockets held still by a side arm. Protons piled below can only cross through the motor, like water through a waterwheel, turning the ring and axle. The bent axle squeezes each pocket in turn: open (take in parts), loose (hold), tight (join), and out pops ATP. That's 3 ATP per turn, roughly 450 per second per motor. If protons leak past the motor you get heat instead; brown fat does this on purpose. Plot twist: in 1997 scientists stuck a glowing rod on the axle and watched it spin.
+A MOTOR SPINNING INSIDE YOU? ⚙️
+A motor in your body that spins 100+ times a second? ⚙️
+👉 Your body runs on tiny batteries called ATP
+👉 Used ATP has to be recharged again and again
+👉 That happens in mitochondria, the cell's power plants
+👉 A rotary motor, ATP synthase, sits in their inner membrane
+👉 Protons piled up on one side flow through it and turn it
+👉 The turning makes ATP from ADP and phosphate
+👉 Its rotor turns about 150 times a second
+👉 Its head is just 9 nanometers across
+👉 Nobel Prize in Chemistry, 1997
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (ATP synthase, Thermogenin), MRC Mitochondrial Biology Unit, ATP synthase
+Sources: Wikipedia (ATP synthase), MRC Mitochondrial Biology Unit, ATP synthase, 안내
 
-#ATP #미토콘드리아 #분자모터 #세포 #몸의원리 #과학상식 #atpsynthase #biology #humanbody #sciencefacts #잡학사전 #8bitcurious
+#ATP #미토콘드리아 #세포 #왜그럴까 #과학상식 #우리몸 #atpsynthase #mitochondria #biology #howitworks #잡학사전 #8bitcurious
