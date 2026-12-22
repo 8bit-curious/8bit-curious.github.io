@@ -1,30 +1,26 @@
-칫솔 살균기나 정수기 속 보랏빛, 빛만 쬐는데 세균이 왜 힘을 못 쓸까요? 🔦
-1) 빛: 살균에 쓰는 빛은 자외선 C입니다. 파장이 180~280nm로 짧아 눈에는 보이지 않습니다. 우리가 보는 보랏빛은 함께 나오는 가시광선입니다.
-2) 흡수: 세균의 설계도인 DNA가 이 빛을 잘 흡수합니다. 특히 265nm 부근에서 효과가 큽니다.
-3) 엉킴: 빛 에너지를 받은 DNA에서는 나란히 있던 글자(염기) 둘이 서로 붙어 버립니다.
-4) 멈춤: 설계도가 엉키면 제대로 복사할 수 없습니다. 그래서 세균은 더 불어나지 못합니다. 죽인다기보다 불어나지 못하게 만드는 쪽에 가깝습니다.
-한계도 있습니다. 빛이 직접 닿아야 해서 먼지 뒤나 그림자 속 세균은 피해 갑니다. 물이 탁하면 빛이 깊이 들어가지 못합니다. 그리고 먼지나 화학 물질은 그대로 남습니다.
-반전: 햇빛에도 자외선 C가 있지만 땅까지는 거의 오지 않습니다. 그래서 램프로 직접 만들어 씁니다. 이 빛은 사람의 눈과 피부에도 해로울 수 있어 살균기는 대개 뚜껑을 닫아야 켜집니다.
-그림의 세균과 DNA는 실제보다 훨씬 크게 그렸습니다.
-세균 입장에선 설계도에 풀칠을 당한 셈이죠. 복사기 앞에서 한참 난감했을 거예요. 😅
+식당 수저 살균기의 파란 빛은 무슨 일을 할까요? 🥄
+먼저, 진짜 일을 하는 건 함께 나오는 눈에 안 보이는 빛이에요.
+이 눈에 안 보이는 빛을 '자외선'이라고 해요.
+그런데 세균 속에는 자기를 만드는 설계도가 들어 있어요.
+자외선은 세균 속으로 들어가 바로 그 설계도를 맞혀요.
+빛을 맞은 설계도는 칸과 칸이 서로 엉겨 붙어요.
+그러면 설계도를 베낄 수 없어서 세균이 수를 늘리지 못해요.
+하지만 빛이 닿지 않는 겹친 곳과 그늘은 그대로예요.
+이 빛은 사람에게도 해로워서 문을 열면 꺼지게 만들어요.
 
-HOW UV LIGHT STOPS GERMS 🔦
-Just light, no chemicals. So how does UV stop germs? 🔦
-👉 Germicidal lamps emit UV-C, a short wavelength (180–280 nm) our eyes can't see
-👉 A germ's DNA absorbs this light very well, especially around 265 nm
-👉 The energy makes neighboring DNA letters fuse together
-👉 With its blueprint tangled, the germ can't copy itself, so it can't multiply. It's less "killed" and more "shut down"
-Limits: the light has to actually reach the germ. Shadows, dust and cloudy water shield them. And UV doesn't remove particles or chemicals.
-Plot twist: sunlight contains UV-C too, but almost none reaches the ground. That's why we make it with lamps. It can harm eyes and skin, which is why sanitizers usually only switch on with the lid closed.
-(Germ and DNA drawn much larger than real.)
+WHAT DOES THAT BLUE LIGHT DO? 🥄
+What does that blue sterilizer light do? 🥄
+👉 The real work is done by invisible ultraviolet light (UV-C)
+👉 Mercury lamps emit it at 254 nanometers
+👉 Every microbe carries genetic material, its blueprint
+👉 UV-C is absorbed there and fuses neighboring letters together
+👉 The blueprint can't be copied, so the microbe can't multiply
+👉 The ozone layer blocks the sun's UV-C before it reaches us
+👉 Shaded spots are not treated
+👉 It harms eyes and skin, so the lamp shuts off when opened
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Ultraviolet germicidal irradiation), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 자외선 살균은 주로 자외선 C(180~280nm)로 미생물을 죽이거나 불활성화한다. 대장균에는 265nm 부근이 가장 효과적이고, 저압 수은등은 254nm에서 강한 빛을 낸다. 자외선은 유전 물질을 손상시키며, 이때 생기는 이합체가 복제를 막는다. 입자 속에 묻힌 미생물은 자외선에서 가려지고, 그늘진 곳이 생긴다. 물이 탁하면 자외선 C가 덜 들어간다. 자외선 소독은 물속에 녹은 유기물, 무기 화합물, 입자를 없애지 못한다. 지표에 닿는 햇빛에는 자외선 C가 거의 없다. 많은 자외선 살균 장치의 파장은 사람의 눈과 피부에 해로울 수 있다: Wikipedia, Ultraviolet germicidal irradiation
-
-#자외선 #살균 #UVC #DNA #세균 #생활과학 #잡학 #uvlight #germs #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#자외선 #살균기 #세균 #왜그럴까 #과학상식 #생활과학 #ultraviolet #uvc #germs #howitworks #잡학사전 #8bitcurious
