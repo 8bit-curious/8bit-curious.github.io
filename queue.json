@@ -2043,5 +2043,13 @@
     "caption_file": "captions/ep157.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 124,
+    "title": "김치는 왜 시어질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep124_kimchi_v1.mp4",
+    "caption_file": "captions/ep124.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
