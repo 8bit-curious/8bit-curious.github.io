@@ -2163,5 +2163,13 @@
     "caption_file": "captions/ep158.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 332,
+    "title": "목욕탕 거울은 왜 뿌옇게 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep332_mirrorfog_v1.mp4",
+    "caption_file": "captions/ep332.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
