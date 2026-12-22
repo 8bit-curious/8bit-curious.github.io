@@ -1872,6 +1872,7 @@
   "t": 3.9,
   "kr": "냄새는 왜\n옛 기억을 불러올까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
