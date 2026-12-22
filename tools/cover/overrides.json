@@ -1203,5 +1203,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "12": {
+  "t": 3.6,
+  "kr": "컴퓨터를 꺼도\n사진은 왜 안 지워질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

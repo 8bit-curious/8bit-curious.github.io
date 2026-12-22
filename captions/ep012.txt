@@ -1,26 +1,28 @@
-하드디스크 속 원판은 1초에 몇 바퀴나 돌까요? 💽
-🔍 뚜껑을 열면 보이는 것
-1) 도는 원판: 거울처럼 반짝이는 원판이 레코드판처럼 쉬지 않고 돕니다.
-2) 작은 자석: 원판 겉에는 아주 작은 자석이 줄지어 있습니다. 자석의 방향이 만드는 무늬가 0과 1, 곧 사진과 글이 됩니다.
-3) 찾기: 레코드 바늘 같은 팔이 원하는 줄 위로 움직입니다.
-4) 기다리기: 원판이 계속 도니까 잠깐 기다리면 읽고 싶은 자리가 팔 끝 아래로 옵니다.
-5) 읽기: 팔 끝이 지나가는 자석의 방향을 느껴 0과 1로 읽습니다.
-6) 쓰기: 저장할 때는 팔 끝이 자석의 방향을 바꿔 적습니다.
-🔍 왜 전기가 꺼져도 안 지워질까?
-자석은 전기가 없어도 방향을 그대로 지킵니다. 그래서 컴퓨터를 꺼도 사진이 남아 있습니다.
-🔍 얼마나 빠를까?
-7,200rpm 디스크는 1분에 7,200바퀴, 1초에 120바퀴를 돕니다. 눈 한 번 깜빡이는 0.1초 사이에 12바퀴입니다.
-🔍 반전
-이렇게 빨리 도는데도 팔 끝은 원판에 닿지 않습니다. 원판 위 공기에 받쳐져 수십 나노미터, 머리카락 굵기보다 훨씬 얇은 틈을 두고 떠서 납니다.
-하드디스크가 충격을 싫어하는 이유가 여기 있습니다. 세상에서 가장 낮게 나는 비행기를 품고 있는 셈이니까요.
-영상 속 움직임은 보기 쉽게 아주 느리게 그렸습니다.
+하드디스크는 왜 흔들면 고장 날까요? 💽
+먼저, 하드디스크 속에는 반짝이는 원판이 들어 있어요.
+이 원판은 켜져 있는 동안 1초에 120바퀴나 돌아요.
+사진과 글은 이 원판 위에 아주 작은 자석 무늬로 적혀 있어요.
+긴 팔 끝의 작은 부품이 그 무늬를 읽고 새로 써요. 이 부품을 '헤드'라고 해요.
+그런데 헤드는 원판에 닿지 않아요. 바람을 타고 아주 살짝 떠 있어요.
+그 틈은 머리카락 굵기의 천분의 일쯤밖에 안 돼요.
+그래서 돌고 있을 때 쿵 흔들리면 헤드가 원판에 부딪혀요.
+그러면 원판의 자석 막이 긁혀 나가요. 이걸 '헤드 크래시'라고 해요.
+그래서 전원이 꺼질 때는 헤드를 안전한 자리에 내려 둬요.
 헤드와 원판 사이 틈은 머리카락보다 훨씬 좁아요. 비행기가 땅에 닿을 듯 말 듯 낮게 나는 것에 자주 비유되죠. ✈️
 
-HOW A HARD DRIVE WORKS 💽
-How fast does the disk spin? A platter coated with a thin magnetic film spins nonstop. A head on the tip of an arm swings to the right track, waits for the spot to come round, reads changes in the direction of magnetization as bits, and writes by flipping that direction. Magnets keep their direction without power, so your files stay. A 7,200 rpm drive turns 120 times a second, about 12 turns in one blink, and the head never touches the platter: it flies just tens of nanometres above it.
+WHY DO HARD DRIVES HATE BUMPS? 💽
+Why can a bump kill a hard drive? 💽
+👉 Inside is a shiny disk spinning about 120 times a second (7,200 rpm)
+👉 Your files are tiny magnetic marks on that disk
+👉 A small part on the end of an arm, the head, reads and writes them
+👉 The head never touches the disk: it floats on a cushion of air
+👉 The gap is tens of nanometers, roughly 1/1000 of a hair's width
+👉 A jolt while it spins can slam the head into the disk
+👉 That scrapes off the magnetic coating: a head crash
+👉 At power-off, the head parks in a safe spot
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Hard disk drive, Hard disk drive, Blinking), 7,200 ÷ 60
+Sources: Wikipedia (Hard disk drive), 안내
 
-#하드디스크 #HDD #컴퓨터원리 #작동원리 #harddrive #computer #howitworks #잡학사전 #8bitcurious
+#하드디스크 #컴퓨터 #헤드 #왜그럴까 #과학상식 #기계의원리 #harddrive #hdd #computer #howitworks #잡학사전 #8bitcurious
