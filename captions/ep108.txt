@@ -1,32 +1,26 @@
-흰옷에 튄 김칫국물, 표백제는 얼룩을 지우는 걸까요, 부수는 걸까요? 👕
-1) 색: 얼룩이 색을 띠는 것은 분자 속에 빛을 삼키는 부분이 있기 때문입니다. 이 부분이 빛의 일부를 삼키고 나머지를 돌려보내서 우리 눈에 색으로 보입니다.
-2) 끊김: 표백제는 바로 그 부분의 결합을 끊습니다.
-3) 무색: 결합이 끊긴 분자는 더 이상 눈에 보이는 빛을 삼키지 못합니다. 그래서 색이 보이지 않게 됩니다.
-4) 남음: 즉 얼룩 분자가 통째로 사라진 것이 아니라 색을 내는 부분이 망가져 안 보이게 된 것입니다.
-표백제에는 락스 같은 염소계와 과산화수소, 과탄산소다 같은 과산화물계가 있습니다. 색을 내는 결합을 끊는다는 점은 같습니다.
-주의: 염소계 표백제를 식초 같은 산과 섞으면 독한 염소 가스가 나옵니다. 절대 섞지 마세요.
-반전: 햇빛에 오래 둔 옷이 바래는 것도 같은 원리입니다. 에너지가 큰 빛이 색을 내는 결합을 깨뜨립니다.
-그림의 분자는 실제보다 훨씬 크게 그렸습니다.
-얼룩 입장에서는 지워진 게 아니라 투명 망토를 뒤집어쓴 셈이네요. 🫥
+새하얗던 옷은 왜 시간이 지나면 누렇게 변할까요? 👕
+먼저, 옷을 입으면 피부의 기름과 때가 묻어요.
+이 얼룩은 처음에는 눈에 잘 띄지 않아요.
+그런데 남은 얼룩이 공기와 만나면 조금씩 다른 것으로 변해요.
+이렇게 공기와 만나 변하는 것을 '산화'라고 해요.
+변한 얼룩은 흰빛 가운데 파란빛을 삼켜서 누렇게 보여요.
+게다가 햇빛 속의 자외선은 실 자체를 누렇게 만들어요.
+그래서 깨끗해 보여 넣어 둔 옷도 옷장 속에서 누래져요.
+표백제는 얼룩에서 색을 내는 부분을 끊어서 다시 희게 보이게 해요.
 
-HOW BLEACH WORKS 👕
-Kimchi stain on a white shirt. Does bleach erase it, or break it? 👕
-👉 A stain has color because part of its molecule absorbs some light and sends the rest back to your eyes
-👉 Bleach breaks the chemical bonds in exactly that part
-👉 With those bonds broken, the molecule can no longer absorb visible light, so the color disappears
-👉 So the stain isn't really gone. Its color-making part is just broken
-Household bleaches are chlorine-based or peroxide-based (hydrogen peroxide, sodium percarbonate). Both work by breaking those color bonds.
-Warning: never mix chlorine bleach with vinegar or other acids. It releases toxic chlorine gas.
-Plot twist: clothes fading in the sun is the same thing. High-energy light breaks the color bonds.
-(Molecules drawn much larger than real.)
+WHY DO WHITE CLOTHES TURN YELLOW? 👕
+Why do white clothes turn yellow over time? 👕
+👉 Wearing and handling leave oils and soils on fabric
+👉 At first they are hard to see
+👉 Over time they oxidize and set
+👉 The changed stain absorbs some visible light, so the cloth looks yellow
+👉 Ultraviolet light is a major cause of yellowing in fibers
+👉 Chemical decay roughly doubles for every 5°C of warming
+👉 Oxidizing bleach breaks the chromophore, the part that absorbs light
+👉 The stain becomes a different, colorless substance
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bleach), Canadian Conservation Institute, Textiles and the Environment (CCI Notes 13/1), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 산화 표백제는 발색단을 이루는 화학 결합을 끊어, 분자를 발색단이 없거나 가시광선을 흡수하지 않는 발색단을 가진 물질로 바꾼다. 염소는 많은 가정용 표백제의 유효 성분이고, 염소가 없는 산화 표백제는 대개 과산화수소나 과탄산나트륨 같은 과산화물 기반이다. 햇빛의 고에너지 광자(보라색이나 자외선 영역)도 발색단의 결합을 깨뜨릴 수 있다. 표백제를 식초 같은 산과 섞으면 매우 독한 염소 가스가 생기므로 절대 섞으면 안 된다: Wikipedia, Bleach
-
-#표백제 #락스 #얼룩 #빨래 #색 #생활과학 #잡학 #bleach #laundry #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#흰옷 #누런때 #산화 #왜그럴까 #과학상식 #생활과학 #laundry #oxidation #bleach #howitworks #잡학사전 #8bitcurious
