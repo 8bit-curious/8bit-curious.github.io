@@ -2307,5 +2307,13 @@
     "caption_file": "captions/ep235.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 216,
+    "title": "머리카락은 하루에 얼마나 자랄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep216_hairgrow_v1.mp4",
+    "caption_file": "captions/ep216.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
