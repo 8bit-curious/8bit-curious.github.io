@@ -2259,5 +2259,13 @@
     "caption_file": "captions/ep207.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 202,
+    "title": "운동하면 근육은 왜 커질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep202_musclegrow_v1.mp4",
+    "caption_file": "captions/ep202.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
