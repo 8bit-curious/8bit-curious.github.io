@@ -2571,5 +2571,13 @@
     "caption_file": "captions/ep257.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 167,
+    "title": "비타민 이름은 왜 A, B, C일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep167_vitaminname_v1.mp4",
+    "caption_file": "captions/ep167.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
