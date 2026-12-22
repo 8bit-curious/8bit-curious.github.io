@@ -1,0 +1,22 @@
+전기차는 왜 그렇게 조용할까요? 🚗
+먼저, 보통 차의 엔진은 안에서 연료를 계속 태워요.
+그리고 타고 남은 가스가 배기관으로 빠져나가며 소리를 내요.
+그런데 전기차에는 엔진 대신 모터가 들어 있어요.
+모터는 아무것도 태우지 않아서 배기가스도 나오지 않아요.
+그래서 천천히 달릴 때는 소리가 거의 나지 않아요.
+너무 조용해서 일부러 소리를 내요. 이 장치를 'AVAS'라고 해요.
+빨리 달릴 때 나는 소리는 대부분 타이어와 바람 소리예요.
+
+WHY ARE ELECTRIC CARS SO QUIET? 🚗
+Why are electric cars so quiet? 🚗
+👉 An engine burns fuel, over and over
+👉 Burnt gas rushes out of the exhaust
+👉 An electric car has a motor: nothing burns
+👉 So quiet that it plays a sound on purpose (AVAS)
+👉 At speed, it's mostly tyres and wind
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Internal combustion engine, Electric car, Electric vehicle warning sounds), 안내
+
+#전기차 #모터 #엔진 #AVAS #왜그럴까 #과학상식 #자동차 #electriccar #science #howitworks #잡학사전 #8bitcurious

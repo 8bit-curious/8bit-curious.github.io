@@ -2451,5 +2451,13 @@
     "caption_file": "captions/ep198.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 239,
+    "title": "전기차는 왜 그렇게 조용할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep239_evquiet_v1.mp4",
+    "caption_file": "captions/ep239.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
