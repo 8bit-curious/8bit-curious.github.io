@@ -1,15 +1,16 @@
 얼음 위는 왜 미끄러울까요? ⛸️
 🔍 미끄러운 건 물기
-바닥이 미끄러운 건 보통 물기가 있을 때입니다. 옛날에는 밟는 힘에 눌려서 얼음이 녹는다고 생각했습니다. 그런데 그 설명대로라면 영하 4도 밑에서는 스케이트를 못 타야 합니다. 피겨 얼음은 영하 5.5도쯤입니다.
+바닥이 미끄러운 건 보통 물기가 있을 때예요. 그럼 꽁꽁 언 얼음 위에도 물이 있을까요?
 🔍 맨 겉의 알갱이
-얼음 속 물 알갱이들은 서로 꽉 붙잡고 있습니다. 하지만 맨 겉의 알갱이는 위에서 잡아 줄 친구가 없어서 꽁꽁 얼지 못하고 헐렁하게 움직입니다. 그래서 얼음은 늘 눈에 안 보이는 아주 얇은 물 옷을 입고 있습니다(표면 녹음).
-🔍 아직 연구 중
-여기에 문지르는 열도 얼음을 조금 더 녹입니다. 어느 쪽이 더 큰 이유인지는 지금도 연구하고 있습니다.
+얼음을 아주 크게 보면 작은 물 알갱이가 가득해요. 알갱이들은 서로 손을 꽉 잡고 있어서 얼음이 단단해요. 하지만 맨 겉의 알갱이는 위에서 잡아 줄 친구가 없어서 꽁꽁 얼지 못하고 헐렁하게 움직여요.
+🔍 얇은 물 옷
+그래서 얼음은 늘 눈에 안 보이는 아주 얇은 물 옷을 입고 있어요. 이걸 '표면 녹음'이라고 해요. 아무도 밟지 않아도 늘 있어요. 발을 디디면 이 물 옷 위에서 쭉 미끄러지는 거예요.
+스케이트 날이 문지르는 열도 물을 조금 더 만들어요. 어느 쪽이 더 큰 이유인지는 지금도 연구하고 있어요.
 영상의 그림은 설명을 위해 단순하게 그렸습니다.
 얼음이 왜 미끄러운지는 과학자들 사이에서도 오래 논쟁거리였어요. 매일 보는 얼음에도 아직 비밀이 남아 있죠. 🧊
 
 WHY IS ICE SLIPPERY? ⛸️
-Why is ice slippery? Floors are slippery when wet, so is there water on ice? People once thought your weight melts the ice, but that idea fails below about -4 C, and figure-skating ice is kept near -5.5 C. The better answer: inside ice, water molecules hold on to each other tightly, but the ones on the very top have no neighbors above, so they stay loose. Ice always wears a very thin coat of water (surface melting). Friction heat melts a little more. Which effect matters most is still being studied.
+Why is ice slippery? Floors are slippery when wet, so is there water on ice? Zoom way in: ice is packed with tiny water molecules holding on to each other tightly. But the ones on the very top have no neighbors above, so they stay loose, like water. That means ice always wears a very thin coat of water, even when nobody is standing on it. Step on it and you slide on that coat. A skate blade also rubs and warms the ice, making a little more water. Scientists still debate which effect matters most.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
