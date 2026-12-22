@@ -2051,5 +2051,13 @@
     "caption_file": "captions/ep124.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 236,
+    "title": "발로 살짝 밟는데 어떻게 무거운 차가 멈출까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep236_brake_v1.mp4",
+    "caption_file": "captions/ep236.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
