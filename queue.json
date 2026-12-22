@@ -2139,5 +2139,13 @@
     "caption_file": "captions/ep351.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 218,
+    "title": "키는 언제까지 클까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep218_growthplate_v1.mp4",
+    "caption_file": "captions/ep218.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

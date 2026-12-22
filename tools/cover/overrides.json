@@ -1685,5 +1685,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "218": {
+  "t": 3.9,
+  "kr": "키는 언제까지\n클까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
