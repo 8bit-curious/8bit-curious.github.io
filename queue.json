@@ -2507,5 +2507,13 @@
     "caption_file": "captions/ep272.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 210,
+    "title": "주름은 왜 생길까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep210_wrinkle_v1.mp4",
+    "caption_file": "captions/ep210.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
