@@ -1090,5 +1090,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "109": {
+  "t": 3.9,
+  "kr": "수건은 빨수록\n왜 뻣뻣해질까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
