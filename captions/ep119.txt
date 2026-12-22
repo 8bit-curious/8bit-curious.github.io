@@ -1,32 +1,27 @@
-잘 들던 칼이 어느 날부터 토마토를 썰지 못하고 뭉갭니다. 칼날이 닳아 없어진 걸까요? 🔪
-1) 얇음: 칼이 잘 드는 것은 날 끝이 아주 얇게 갈려 있기 때문입니다.
-2) 눌림: 그런데 이 얇은 끝이 딱딱한 도마나 뼈, 얼음에 세게 눌리거나 옆으로 힘을 받습니다.
-3) 말림: 쇠는 부러지기 전에 휘는 성질이 있어서 날 끝이 옆으로 휘어 말립니다.
-4) 무딤: 말린 날은 뭉툭한 면이 먼저 닿습니다. 그래서 썰지 못하고 눌러 뭉갭니다.
-칼갈이 봉은 쇠를 깎는 도구가 아니라 말린 날을 다시 곧게 세우는 도구입니다. 숫돌은 쇠를 갈아 내서 새 날을 만듭니다.
-부엌칼의 날 각도는 보통 20도쯤입니다. 서양 칼은 20~22도, 동아시아 칼은 15~18도로 더 날카롭습니다.
-반전: 토마토와 레몬의 산, 높은 열, 식기세척기 세제도 칼날을 상하게 합니다. 딱딱한 도마보다 부드러운 도마가 칼에 좋습니다.
-그림은 칼날의 단면을 아주 크게 본 모습으로, 단순하게 그렸습니다.
-칼은 닳기 전에 먼저 고개를 숙이는군요. 겸손한 건 좋지만 토마토 앞에서는 곤란합니다. 🍅
+칼은 쓰다 보면 왜 안 들까요? 🔪
+먼저, 칼날 끝을 아주 크게 보면 뾰족한 쐐기 모양이에요.
+끝이 아주 얇아서 재료를 쉽게 가르고 들어가요.
+그런데 얇은 만큼 약해요. 단단한 것에 눌리면 버티지 못해요.
+그래서 날 끝이 옆으로 휘거나 돌돌 말려 버려요.
+말린 날은 뭉툭해서, 가르지 못하고 눌러 버려요.
+그래서 쇠막대에 문질러서 휜 날 끝을 다시 곧게 세워요.
+많이 상했으면 숫돌로 갈아 새 날을 세워요. 이걸 '연마'라고 해요.
+칼날은 보통 한쪽이 20도쯤이에요.
+식기세척기와 신맛 나는 음식도 날을 무디게 만들어요.
 
-WHY KNIVES GO DULL 🔪
-Your trusty knife suddenly crushes tomatoes instead of slicing them. Did the edge wear away? 🔪
-👉 A knife cuts well because its edge is ground extremely thin
-👉 That thin edge gets pressed into hard boards, bone or ice, or pushed sideways
-👉 Steel bends before it breaks, so the very tip rolls over to one side
-👉 A rolled edge meets food with a blunt face, so it crushes instead of cutting
-A honing rod does not grind steel. It straightens the rolled edge. A whetstone removes metal to form a brand new edge.
-Kitchen edges are typically about 20°. Western knives use 20-22°, East Asian knives a keener 15-18°.
-Plot twist: acid from tomatoes and lemons, high heat and dishwasher detergent also damage blades. A soft cutting board is kinder than a hard one.
-(Blade cross-section, hugely magnified and simplified.)
+WHY DO KNIVES GO DULL? 🔪
+Why does a sharp knife go dull with use? 🔪
+👉 A knife edge is a very thin wedge
+👉 That thinness is why it slices so easily
+👉 It's also why it's weak: pressing on hard things buckles it
+👉 The tip of the edge rolls over to one side
+👉 A rolled edge squashes food instead of slicing it
+👉 A honing rod realigns the edge
+👉 Sharpening on a stone removes metal to make a new edge
+👉 Typical edges are about 20 degrees a side; very sharp ones go down to 10
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Knife sharpening), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 칼날은 주로 뼈, 얼음, 딱딱한 도마 같은 단단한 것에 눌릴 때의 압축력과 옆으로 받는 힘으로 상하며, 둘 다 쇠의 연성 때문에 날 끝을 말리게 한다. 레몬·토마토의 산, 높은 열, 식기세척기의 부식성 세제도 날을 부식시킨다. 봉으로 문지르는 것(스틸링)은 말린 날을 다시 정렬하고, 연마(샤프닝)는 쇠를 깎아 새 날을 만든다. 날 각도는 보통 약 20도이며 서양 부엌칼은 20~22도, 동아시아 부엌칼은 15~18도다. 부드러운 도마를 쓰는 것이 좋다: Wikipedia, Knife sharpening
-
-#칼 #칼갈이 #부엌칼 #숫돌 #요리 #생활과학 #잡학 #knife #sharpening #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#칼 #칼갈이 #연마 #왜그럴까 #과학상식 #생활과학 #knife #sharpening #kitchen #howitworks #잡학사전 #8bitcurious
