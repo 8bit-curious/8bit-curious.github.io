@@ -2347,5 +2347,13 @@
     "caption_file": "captions/ep200.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 214,
+    "title": "냄새는 왜 옛 기억을 불러올까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep214_smellmemory_v1.mp4",
+    "caption_file": "captions/ep214.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
