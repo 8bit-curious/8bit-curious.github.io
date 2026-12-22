@@ -1,28 +1,26 @@
-나라마다 시간은 왜 다 다를까요? 🌍
-1) 해: 옛날에는 마을마다 해가 가장 높이 뜬 때를 정오로 삼아 시계를 맞췄습니다. 그래서 옆 마을과 몇 분씩 달랐습니다. (그림은 경도 3도 차이, 12분으로 가정)
-2) 기차: 철도가 생기자 역마다 시간이 달라 시간표가 엉망이 됐습니다.
-3) 나눔: 그래서 지구를 경도 15도씩 24칸으로 나누자는 생각이 나왔습니다.
-4) 한 칸: 같은 칸 안에서는 같은 시간을 쓰고, 한 칸을 넘을 때마다 1시간씩 달라집니다.
-지구는 24시간에 360도를 돌기 때문에 한 시간에 15도입니다. 미국 철도는 1883년에 시간대를 쓰기 시작했습니다. 다만 실제 경계는 국경과 행정 구역을 따라 삐뚤빼뚤합니다.
-그래서 중국처럼 아주 넓은 땅 전체가 한 시간대를 쓰는 나라도 있습니다.
+나라마다 시간은 왜 다를까요? 🕒
+한국이 낮 12시일 때 영국 런던은 캄캄한 새벽 3시예요.
+먼저, 지구는 둥글어서 해가 한 번에 절반만 비춰요. 그리고 지구는 하루에 한 바퀴 돌아요. 그래서 곳마다 해 뜨는 때가 달라요.
+옛날에는 마을마다 해가 가장 높이 떴을 때를 낮 12시로 정했어요. 그래서 조금만 떨어진 도시끼리도 시계가 몇 분씩 달랐어요.
+그런데 빠른 기차가 생기자 시간표가 뒤죽박죽이 됐어요. 그래서 지구를 세로로 24조각 내고 한 조각을 1시간으로 정했어요.
+같은 조각 안에서는 같은 시간을 써요. 이 조각을 '시간대'라고 해요. 동쪽으로 한 칸 가면 1시간 빠르고, 서쪽으로 한 칸 가면 1시간 늦어요.
+한국은 영국보다 9칸 동쪽이라 9시간이 빨라요.
+하지만 조각이 반듯하진 않아요. 넓은 중국은 나라 전체가 한 가지 시간만 써요.
+(런던 시각은 서머타임이 아닐 때 기준이에요.)
 시간대가 가장 많은 나라는 프랑스예요. 바다 건너 영토까지 합치면 12개나 되죠. 🕐
 
-HOW TIME ZONES WORK 🌍
-Why is it a different time in different places? 🌍
-👉 Towns used to set clocks by the Sun, so neighbors differed by minutes (drawn here as 3 degrees apart, 12 minutes)
-👉 Railways turned that into chaos: every station had its own time
-👉 The fix: slice the Earth into 24 zones of 15 degrees each
-👉 Everyone in a slice shares a time, and each slice is one hour off the next
-The Earth turns 360 degrees in 24 hours, so 15 degrees per hour. US railroads adopted zones in 1883. Real boundaries follow borders, so they zigzag.
-Plot twist: China, far wider than one slice, runs entirely on a single time zone.
+WHY IS THE TIME DIFFERENT ABROAD? 🕒
+Why is it a different time in other countries? 🕒
+👉 The Sun lights only half of the round Earth at once
+👉 Earth spins once a day, so sunrise arrives at a different moment in each place
+👉 Long ago every town set noon by its own Sun, so even nearby cities were minutes apart
+👉 Fast trains made that a mess of timetables
+👉 So the globe was cut into 24 slices, one hour each: time zones
+👉 One slice east is an hour ahead; one slice west is an hour behind
+Korea is 9 slices east of the UK, so it is 9 hours ahead. The slices aren't neat, though: all of China uses a single time.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Time zone), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 지역 태양시는 장소마다 달랐고 교통과 통신이 발달하면서 불편해졌다. 영국 그레이트 웨스턴 철도는 1840년 11월 그리니치 평균시를 쓰기 시작했고, 북미 철도들은 제각각의 시간을 쓰다가 1883년 11월 18일 시간대 체계를 시행했다. 샌드퍼드 플레밍은 1876년 경도 15도씩 24개 시간대를 제안했다. 태양시는 경도 1도에 약 4분씩 달라지므로 15도가 1시간이다. 많은 시간대 경계는 엄밀한 경도가 아니라 나라와 행정 구역 경계를 따른다. 중국과 인도는 이상적인 15도보다 훨씬 넓은 영토에 하나의 시간대를 쓴다: Wikipedia, Time zone
-
-#시간대 #표준시 #지구 #철도 #역사 #잡학 #timezones #geography #history #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#시간대 #시차 #왜그럴까 #지구 #시간 #과학상식 #timezone #earth #howitworks #잡학사전 #8bitcurious
