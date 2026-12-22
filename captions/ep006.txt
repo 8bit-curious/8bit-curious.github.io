@@ -1,27 +1,25 @@
-카메라의 1/4000초 셔터는 어떻게 그렇게 빨리 열고 닫을까요? 📷
-1) 첫 번째 막이 내려가며 센서를 열기 시작합니다.
-2) 1/4000초 뒤 두 번째 막이 바로 뒤따라 내려갑니다.
-3) 두 막 사이의 좁은 틈이 센서 위를 훑고 지나갑니다.
-4) 센서의 각 지점은 틈이 지나가는 1/4000초 동안만 빛을 받습니다.
-막이 더 빨리 움직이는 것이 아니라 틈을 좁혀서 빠른 셔터 속도를 만듭니다. 막이 24mm를 지나는 데 3.6ms가 걸리는 셔터라면 틈은 약 1.7mm입니다. 그래서 사진은 한순간이 아니라 위에서 아래로 차례차례 찍힙니다.
+사진을 찍으면 왜 '찰칵' 소리가 날까요? 📷
+먼저, 큰 카메라 속에는 비스듬한 거울이 있어서 들어온 빛을 눈 쪽으로 올려 보내요. 그리고 맨 뒤에는 빛을 받아 사진을 만드는 판(센서나 필름)이 있어요.
+이 판 앞은 평소에 얇은 막으로 꼭 가려 두어요. 빛을 막았다가 잠깐 열어 주는 이 막을 '셔터'라고 해요.
+버튼을 누르면 먼저 거울이 위로 휙 올라가요. 그다음 첫째 막이 열리면서 빛이 판에 닿고, 곧바로 둘째 막이 따라와서 다시 빛을 막아요.
+그래서 '찰칵'은 거울과 막이 재빨리 움직이는 소리예요.
+아주 빠른 사진(1/4000초 같은)은 두 막 사이의 좁은 틈이 판 위를 훑고 지나가며 찍어요.
+휴대폰에는 이런 거울도 막도 없어서 찰칵 소리를 스피커로 내요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 1/4000초의 비밀은 '틈'이에요. 문을 그만큼 빨리 여닫는 게 아니라, 두 장의 막이 좁은 틈을 만들어 함께 달리는 거죠. 📸
 
-HOW A CAMERA SHUTTER WORKS 📷
-How can a shutter open and close in 1/4000 of a second? 📷
-👉 A focal-plane shutter has TWO curtains
-👉 The first one drops, and the second follows just 1/4000 s later
-👉 So a thin slit sweeps across the sensor, and each point only sees light while it passes
-👉 Faster shutter speed? The curtains don't move faster. The slit just gets narrower
-With a 3.6 ms curtain travel over 24 mm, that slit is only about 1.7 mm wide 🤯
+WHY DO CAMERAS GO 'CLICK'? 📷
+Why does a camera go "click"? 📷
+👉 In an SLR, an angled mirror sends light up to your eye
+👉 At the back sits the sensor (or film), normally covered by a thin curtain: the shutter
+👉 Press the button and the mirror flips up
+👉 The first curtain opens and light reaches the sensor
+👉 A second curtain follows and closes it
+👉 That quick mirror-and-curtain motion is the "click"
+For very fast shots like 1/4000 s, the two curtains form a narrow slit that sweeps across the sensor. Phones have no mirror or mechanical shutter, so the click comes from the speaker.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Single-lens reflex camera, Focal-plane shutter, Camera phone), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 포컬 플레인 셔터는 막 두 장을 쓰고, 빠른 셔터 속도는 막의 속도를 바꾸지 않고 틈을 좁혀서 만든다. Nikon FM2의 막 이동 시간은 3.6ms: Wikipedia, Focal-plane shutter
-• 틈 약 1.7mm: 24mm × (1/4000초 ÷ 0.0036초)
-
-#카메라 #셔터 #셔터스피드 #사진 #camera #shutter #photography #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#카메라 #찰칵 #왜그럴까 #셔터 #사진 #기계의원리 #과학상식 #camera #shutter #howitworks #잡학사전 #8bitcurious
