@@ -1,30 +1,29 @@
-한쪽 공을 놓으면 왜 반대쪽 끝의 공만 튀어 나갈까요? ⚪
-1) 낙하: 들어 올린 공이 내려오며 빨라집니다.
-2) 전달: 딱! 충격이 가운데 공들을 지나 끝의 공을 튕겨 냅니다.
-3) 복귀: 튀어 오른 공이 다시 내려옵니다.
-4) 반복: 이번에는 반대 방향으로 충격을 보내 처음 공이 튑니다.
-충격은 강철 속을 1초에 약 5km로 달립니다. 공 2개를 놓으면 반대쪽에서도 2개가 튀는데, 들어간 운동량과 에너지가 그대로 건너가기 때문입니다. 가운데 공들은 거의 제자리입니다.
-그리고 부딪힐 때마다 에너지가 열로 조금씩 새기 때문에 결국에는 멈춥니다.
-영상은 줄 길이 12cm를 가정해 왕복 약 0.7초로 그렸습니다.
+한쪽 쇠구슬을 치면 왜 반대쪽만 튀어 오를까요? ⚪
+먼저, 쇠구슬 다섯 개가 나란히 매달려 있어요. 한쪽 구슬을 들었다 놓으면,
+가운데 구슬들은 가만히 있고 반대쪽 끝 구슬만 튀어 올라요.
+그런데 사실은 부딪힌 구슬이 옆 구슬을 아주 살짝 눌러요.
+눌린 구슬은 또 옆 구슬을 눌러서 미는 힘이 줄줄이 건너가요.
+끝 구슬은 넘겨줄 곳이 없어서 받은 힘으로 혼자 튀어 나가요.
+이렇게 움직이는 물체가 가진 기세를 '운동량'이라고 해요.
+그래서 구슬 두 개를 놓으면 반대쪽에서도 두 개가 튀어요.
+하지만 부딪칠 때마다 소리와 열로 힘이 조금씩 새서 결국 멈춰요.
+이 장난감은 '뉴턴의 요람'이라고 불러요.
 뉴턴의 요람을 만든 건 뉴턴이 아니에요. 뉴턴의 운동 법칙을 잘 보여 줘서 붙은 이름이죠. 😄
 
-HOW NEWTON'S CRADLE WORKS ⚪
-Let one ball go. Why does only the ball at the far end fly out? ⚪
-👉 The lifted ball swings down and speeds up
-👉 Clack! The hit runs through the middle balls and kicks the last one out
-👉 That ball swings back down
-👉 The hit travels the other way and the first ball pops out. Repeat
-The hit moves through steel at about 5 km per second. Drop two balls and two fly out, because the momentum and energy that go in come out the other side. The middle ones barely move.
-Plot twist: a little energy leaks away as heat on every hit, so it always stops 🫠
-(Drawn with an assumed 12 cm string, about 0.7 s per swing.)
+WHY DOES ONLY THE FAR BALL FLY OUT? ⚪
+Why does only the far ball fly out? ⚪
+👉 Five steel balls hang in a row, touching
+👉 The striking ball compresses the row
+👉 A pressure wave passes through the middle balls
+👉 They barely move, and the far ball is pushed out
+👉 Momentum and energy are passed along
+👉 Drop two, and two swing out
+👉 Steel is very elastic, so little is lost
+👉 Some energy leaves as heat and sound, so it stops
+👉 Named "Newton's cradle" in 1967
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Newton's cradle), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 공 두 개(세 개)를 놓으면 반대쪽에서 두 개(세 개)가 튀어 나간다. 충격은 가운데 공들을 지나는 압력 물결로 전해지고, 강철 속 압력 물결은 10마이크로초에 약 5cm를 간다. 실제 요람에서는 모든 공이 조금씩은 움직인다. 과정마다 역학적 에너지가 주로 열로 사라져 영원히 움직이지는 않는다: Wikipedia, Newton's cradle
-
-#뉴턴의요람 #운동량 #물리 #기계의원리 #과학상식 #newtonscradle #physics #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#뉴턴의요람 #운동량 #쇠구슬 #왜그럴까 #과학상식 #물리 #newtonscradle #momentum #physics #howitworks #잡학사전 #8bitcurious
