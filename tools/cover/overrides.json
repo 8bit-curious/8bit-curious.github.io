@@ -1431,6 +1431,7 @@
   "t": 3.9,
   "kr": "쇠구슬을 치면 왜\n반대쪽만 튈까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
