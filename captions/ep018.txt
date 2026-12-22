@@ -1,30 +1,25 @@
-기어를 바꾸면 왜 페달이 가벼워질까요? 🚲
-1) 밟기: 페달이 앞 톱니를 한 바퀴 돌리면
-2) 체인: 체인이 앞 톱니의 톱니 수(예: 36개)만큼 당겨집니다.
-3) 톱니: 뒤 톱니가 12개라면 36 ÷ 12 = 3, 뒷바퀴가 세 바퀴나 돕니다.
-4) 바퀴: 한 번 밟아 멀리 가지만 그만큼 힘이 듭니다.
-뒤 톱니를 36개짜리로 바꾸면 페달 한 바퀴에 뒷바퀴도 딱 한 바퀴만 돕니다. 조금씩 가는 대신 페달이 가벼워집니다.
-그래서 빨리 달릴 때는 작은 뒤 톱니, 오르막에서는 큰 뒤 톱니를 씁니다.
-영상의 톱니 수(앞 36, 뒤 12와 36)는 예시이고, 1분에 80번 밟는 속도를 가정했습니다.
+자전거 기어를 바꾸면 왜 페달이 가벼워질까요? 🚲
+먼저, 자전거에는 앞 톱니와 뒤 톱니가 체인으로 이어져 있어요. 페달을 밟으면 체인이 뒤 톱니와 바퀴를 돌려요.
+뒤 톱니가 작으면 페달 한 바퀴에 바퀴가 여러 바퀴나 돌아요. 멀리 가지만 무거워요.
+반대로 뒤 톱니가 크면 바퀴가 조금만 돌아서 가벼워요.
+이렇게 앞뒤 톱니 수를 견준 값을 '기어비'라고 해요.
+가파른 계단 대신 완만한 길로 가면 힘은 덜 들고 걸음은 늘죠? 그것과 똑같아요.
+가벼운 기어는 페달 한 바퀴에 3.2미터, 무거운 기어는 10미터쯤 가요.
+그래서 언덕에서는 뒤 톱니를 큰 쪽으로 바꿔요. 무거운 기어로 꾹꾹 밟기보다 가벼운 기어로 자주 밟는 게 무릎에도 좋아요.
 가벼운 기어는 페달을 더 많이 돌리는 대신 힘을 덜 들게 해요. 일의 양은 같고, 나눠 내는 방법만 바뀌는 거죠. 🚲
 
-HOW BIKE GEARS WORK 🚲
-Why does pedaling get easier when you shift gears? 🚲
-👉 One turn of the pedals spins the front chainring once
-👉 That pulls the chain by the chainring's tooth count, say 36 teeth
-👉 With a 12-tooth cog in back, 36 ÷ 12 = 3. The rear wheel spins three times
-👉 You go far per pedal stroke, but it takes more force
-Switch to a 36-tooth cog and one pedal turn gives exactly one wheel turn. Less distance, much lighter pedal.
-So: small cog for speed, big cog for hills ⛰️
-(Tooth counts are an example. Assumes pedaling at 80 rpm.)
+WHY DO LOW GEARS FEEL EASY? 🚲
+Why does shifting make pedalling easier? 🚲
+👉 A chain links the front cog (by the pedals) to the rear cog (on the wheel)
+👉 Small rear cog: one pedal turn spins the wheel many times. Far, but hard
+👉 Big rear cog: the wheel turns less per stroke. Easy
+👉 That front-to-rear tooth ratio is the gear ratio
+👉 It is like taking a gentle ramp instead of steep stairs: less force, more steps
+👉 A low gear (34/23) moves you about 3.2 m per pedal turn; a high one (53/11) about 10 m
+So on hills, shift to the big rear cog and spin.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bicycle gearing), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 체인 구동 자전거의 기어비는 앞 톱니(체인링)의 톱니 수를 뒤 톱니(스프로킷)의 톱니 수로 나눈 값이다. 낮은 기어(작은 앞 톱니나 큰 뒤 톱니)는 더 적은 힘으로 밟지만 더 빨리 밟아야 한다. '전개 거리'는 페달 한 바퀴에 자전거가 나아가는 거리다: Wikipedia, Bicycle gearing
-
-#자전거 #기어 #변속기 #생활과학 #기계의원리 #과학상식 #cycling #bikegears #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#자전거 #기어 #왜그럴까 #기어비 #과학상식 #생활과학 #bicycle #gears #cycling #howitworks #잡학사전 #8bitcurious
