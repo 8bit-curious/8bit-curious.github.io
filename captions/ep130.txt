@@ -1,30 +1,28 @@
-햇빛을 쬐면 피부에서 무슨 일이 생길까요? ☀️
-
-1) 재료 대기: 피부 속에는 비타민 D의 재료(7-디하이드로콜레스테롤)가 미리 들어 있어요.
-2) 자외선B: 햇빛 속 자외선B(290~315nm)가 이 재료의 고리 하나를 열어요.
-3) 저절로 변신: 열린 재료(프리비타민 D3)는 체온에서 저절로 모양이 바뀌어 비타민 D3가 돼요.
-4) 간 공장: 피를 타고 간에 가서 첫 번째 가공을 받아요. 건강검진에서 비타민 D를 잴 때 재는 게 바로 이 형태예요.
-5) 콩팥 공장: 콩팥에서 두 번째 가공을 받아 실제로 일하는 활성형(칼시트리올)이 돼요.
-6) 장의 문: 활성형은 장에서 칼슘이 더 잘 흡수되도록 도와요.
-7) 뼈: 흡수된 칼슘은 뼈를 만들고 유지하는 데 쓰여요. 비타민 D는 칼슘과 인의 흡수·이용, 뼈의 형성과 유지에 필요해요.
-
-🔍 창가에 앉아 있으면 될까?
-유리는 자외선B를 거의 막아서, 창문 너머 햇빛으로는 비타민 D가 거의 만들어지지 않아요.
-
-🔍 왜 겨울엔 모자랄까?
-겨울에는 해가 낮게 떠서 자외선B가 약해져요. 위도가 높은 곳에서는 겨울 끝 혈중 농도가 여름 끝보다 3분의 1에서 절반까지 낮을 수 있어요. 다만 자외선은 화상도 일으키니 오래 쬐는 건 금물이에요.
-
-🔄 반전: 햇빛을 오래 쬐도 비타민 D가 끝없이 쌓이지 않아요. 남는 재료는 쓸모없는 모양으로 바뀌어서, 피부가 알아서 브레이크를 거는 셈이에요.
-
-그림은 단순화한 일반 원리 설명이에요.
-
+햇빛을 쬐면 몸에서 비타민이 만들어진다고요? ☀️
+먼저, 우리 피부 속에는 비타민의 재료가 미리 들어 있어요.
+햇빛 속 자외선이 피부에 닿으면 이 재료의 모양이 바뀌어요.
+이렇게 만들어지는 것을 '비타민 D'라고 해요.
+그런데 이대로는 아직 일을 못 해요. 피를 타고 간으로 가요.
+간과 콩팥을 차례로 거치면서 일할 수 있는 모양으로 바뀌어요.
+그래서 장에서 음식 속 칼슘을 몸 안으로 받아들이는 일을 해요.
+하지만 유리창을 지난 햇빛으로는 안 돼요. 유리가 그 자외선을 거의 다 막거든요.
+겨울에는 여름 끝보다 훨씬 적게 만들어지고, 많이 쬔다고 넘치지도 않아요.
+빛을 쬐면 생긴다는 사실은 1925년에 밝혀졌어요.
 비타민 D는 햇빛을 받으면 피부에서 직접 만들어지기도 해요. 피부가 햇빛 요리사인 셈이죠. ☀️
 
-SUNLIGHT AND VITAMIN D ☀️
-What does sunlight do inside your skin? ☀️ Skin stores a vitamin D raw material (7-DHC). UVB (290-315 nm) snaps open one of its rings, and body heat finishes turning it into vitamin D3. The liver processes it first (the form blood tests measure), then the kidneys make the active form, which helps your gut absorb calcium for building and keeping bones. Window glass blocks UVB, and winter sun is too weak at high latitudes. UV also burns, so don't overdo it. Plot twist: skin has a brake: extra material turns into inactive forms, so sun alone can't overload you.
+DOES SUNLIGHT MAKE A VITAMIN? ☀️
+Can sunlight really make a vitamin inside you? ☀️
+👉 Your skin already holds the raw ingredient
+👉 UVB light from the sun reshapes it
+👉 The result is vitamin D
+👉 The liver and then the kidneys convert it to its active form
+👉 That form helps the gut absorb calcium
+👉 Glass blocks almost all UVB, so light through a window doesn't do it
+👉 Levels are much lower at the end of winter than at the end of summer
+👉 The light connection was established in 1925
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Vitamin D), 식품의약품안전처 건강기능식품 기준 및 규격
+Sources: Wikipedia (Vitamin D), 안내
 
-#비타민D #햇빛 #칼슘 #뼈건강 #몸의원리 #과학상식 #vitaminD #sunlight #humanbody #sciencefacts #잡학사전 #8bitcurious
+#비타민D #햇빛 #자외선 #왜그럴까 #과학상식 #우리몸 #vitamind #sunlight #science #howitworks #잡학사전 #8bitcurious
