@@ -1669,6 +1669,7 @@
   "t": 3.9,
   "kr": "넘어져 생긴 딱지는\n왜 생길까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
