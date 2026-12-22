@@ -2419,5 +2419,13 @@
     "caption_file": "captions/ep171.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 187,
+    "title": "냄비 뚜껑을 덮으면 왜 더 빨리 익을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep187_potlid_v1.mp4",
+    "caption_file": "captions/ep187.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
