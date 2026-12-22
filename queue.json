@@ -1979,5 +1979,13 @@
     "caption_file": "captions/ep143.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 315,
+    "title": "눈물은 왜 짤까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep315_tears_v1.mp4",
+    "caption_file": "captions/ep315.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
