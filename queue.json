@@ -2227,5 +2227,13 @@
     "caption_file": "captions/ep180.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 281,
+    "title": "비행기 창문은 왜 모서리가 둥글까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep281_planewindow_v1.mp4",
+    "caption_file": "captions/ep281.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
