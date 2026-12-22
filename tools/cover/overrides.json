@@ -1165,6 +1165,7 @@
   "t": 3.9,
   "kr": "선크림의 SPF 50은\n무슨 뜻일까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
