@@ -894,5 +894,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "20": {
+  "t": 3.9,
+  "kr": "열쇠는 왜\n우리 집 문만 열까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }

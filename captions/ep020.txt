@@ -1,30 +1,26 @@
-자물쇠는 왜 내 열쇠로만 열릴까요? 🔑
-1) 잠김: 스프링이 핀을 아래로 눌러서, 핀이 원통과 바깥 통 사이에 걸쳐 있습니다. 그래서 원통이 돌지 못합니다.
-2) 열쇠: 열쇠를 넣으면 열쇠의 홈이 핀을 저마다 다른 높이로 올립니다.
-3) 정렬: 맞는 열쇠라면 핀과 핀 사이의 틈이 경계선에 한 줄로 맞춰집니다.
-4) 회전: 막는 핀이 없으니 원통이 돌아가고 문이 열립니다.
-다른 열쇠는 핀 높이가 맞지 않아 여전히 막힙니다. 핀 길이의 조합이 곧 비밀번호인 셈입니다.
-지금 같은 납작한 열쇠는 1861년에 나왔지만, 핀으로 잠그는 원리는 약 2,700년 전 궁전 유적에서도 발견됩니다.
-영상은 핀 5개짜리 예시이고 단순하게 그렸습니다.
+열쇠는 왜 우리 집 문만 열까요? 🔑
+먼저, 자물쇠 속에는 둥근 통이 있어요. 이 통이 돌아가야 문이 열려요. 그런데 작은 쇠막대들이 통과 바깥 틀 사이에 걸쳐 막고 있어요.
+쇠막대는 위아래 두 토막이고 용수철이 위에서 꾹 눌러요. 그런데 아래 토막의 길이가 줄마다 서로 달라요.
+열쇠를 넣으면 울퉁불퉁한 톱니가 쇠막대를 저마다 밀어 올려요. 맞는 열쇠라면 두 토막 사이의 틈이 통의 경계선에 딱 나란히 서요. 그래서 통이 돌아요.
+이런 자물쇠를 '핀 텀블러 자물쇠'라고 해요.
+하지만 다른 열쇠는 톱니 높이가 달라서 하나라도 걸리면 통이 안 돌아요.
+높이가 10가지인 쇠막대가 5줄이면 조합이 10만 가지나 돼요(계산 예).
+이 납작한 톱니 열쇠는 1861년 미국의 라이너스 예일 2세가 특허를 냈어요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 열쇠 홈 깊이가 몇 군데만 달라도 조합은 수천 가지가 넘어요. 그래서 내 열쇠는 내 문만 알아보죠. 🔑
 
-HOW A LOCK WORKS 🔑
-Why does only your key open your lock? 🔑
-👉 Springs push pins down so they straddle the line between the plug and the housing. The plug can't turn
-👉 Slide the key in and its cuts lift each pin to a different height
-👉 With the right key, the gaps between the pins all line up on that one line
-👉 Nothing is in the way, so the plug turns and the door opens
-A wrong key leaves pins at the wrong heights, still blocking. The mix of pin lengths is basically the password.
-The flat key we use today dates from 1861, but pin locks go way back: one is often credited to a palace from about 2,700 years ago 🏛️
-(A simplified 5-pin example.)
+WHY DOES A KEY OPEN ONLY ONE LOCK? 🔑
+Why does your key open only your door? 🔑
+👉 Inside a lock is a round plug that has to turn
+👉 Little pins sit across the edge of the plug and block it
+👉 Each pin is two pieces pushed down by a spring, and the lower pieces are all different lengths
+👉 The key's teeth push each pin up by a different amount
+👉 With the right key, every gap lines up exactly at the edge of the plug, so it turns
+👉 With the wrong key, even one pin out of place keeps it locked
+This is a pin tumbler lock. With 10 possible heights on 5 pins you'd get 100,000 combinations (an example). Linus Yale Jr. patented the flat toothed key in 1861.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Pin tumbler lock), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 핀 텀블러 자물쇠는 핀 구멍마다 아래쪽 열쇠 핀과 위쪽 드라이버 핀이 있고 스프링이 눌러 준다. 맞는 열쇠가 없으면 핀이 원통(플러그)과 바깥 통의 경계(시어 라인)에 걸쳐 회전을 막는다. 맞는 열쇠는 핀의 틈을 경계에 맞춰 원통이 돌 수 있게 한다. 가장 오래된 예는 사르곤 2세(기원전 721~705년)가 지은 코르사바드 궁전 유적에서 발견된 것으로 흔히 꼽힌다. 1848년 라이너스 예일 시니어가 현대식 핀 텀블러 자물쇠를 발명했고, 1861년 라이너스 예일 주니어가 작고 납작한 톱니 열쇠와 길이가 서로 다른 핀으로 특허를 받았다(지금도 쓰는 기본 설계): Wikipedia, Pin tumbler lock
-
-#자물쇠 #열쇠 #도어락 #생활과학 #기계의원리 #과학상식 #locks #keys #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#열쇠 #자물쇠 #왜그럴까 #핀텀블러 #생활과학 #과학상식 #lock #key #pintumbler #howitworks #잡학사전 #8bitcurious
