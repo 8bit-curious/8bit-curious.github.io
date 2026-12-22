@@ -2539,5 +2539,13 @@
     "caption_file": "captions/ep191.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 232,
+    "title": "키친타월은 왜 물을 쭉 빨아올릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep232_papertowel_v1.mp4",
+    "caption_file": "captions/ep232.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
