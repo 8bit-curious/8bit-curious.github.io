@@ -2243,5 +2243,13 @@
     "caption_file": "captions/ep338.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 352,
+    "title": "컵라면 용기는 왜 뜨거운 물을 부어도 안 뜨거울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep352_cupnoodle_v1.mp4",
+    "caption_file": "captions/ep352.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
