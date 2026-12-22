@@ -2291,5 +2291,13 @@
     "caption_file": "captions/ep265.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 123,
+    "title": "디카페인 커피는 카페인을 어떻게 뺐을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep123_decaf_v1.mp4",
+    "caption_file": "captions/ep123.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
