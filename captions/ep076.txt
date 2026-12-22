@@ -1,34 +1,24 @@
-물방울이 떨어지면 왜 왕관 모양이 생길까요? 💧
-1) 충돌: 떨어진 물방울의 힘이 수면의 물을 밀어냅니다.
-2) 퍼짐: 밀려난 물이 옆과 위로 얇은 벽처럼 솟아오릅니다.
-3) 왕관: 벽의 끝은 표면장력 때문에 방울방울 뭉칩니다. 그래서 뾰족뾰족한 왕관 모양이 됩니다.
-4) 기둥: 이어서 가운데 물이 되튀어 물기둥으로 솟아오릅니다.
-왕관의 뿔이 생기는 원리는 수도꼭지의 가는 물줄기가 방울로 끊어지는 것과 같습니다. 물은 겉넓이를 줄이려고 동그랗게 뭉치기 때문입니다(레일리-플라토 불안정).
-이 장면은 1908년 워딩턴이 처음 사진으로 체계적으로 연구했고, 우유 방울 왕관 사진으로 널리 알려졌습니다.
-그리고 2005년 실험에서는 지름 3.4mm 방울 주변의 공기를 약 0.2기압까지 빼자 튀는 현상이 억제되었습니다. 공기도 한몫한다는 뜻입니다.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했고, 그림은 단순하게 그렸습니다.
+물방울이 떨어지면 왜 왕관이 생길까요? 👑
+우유에 방울이 '퐁' 떨어지면 한순간 왕관 모양이 생겨요.
+먼저, 떨어진 방울이 수면을 세게 때려요. 그러면 밀려난 우유가 둥글고 얇은 벽으로 솟아올라요. 이 벽의 맨 위에는 도톰한 테두리가 생겨요.
+그런데 물이나 우유는 동글동글 뭉치려는 성질이 있어요. 이렇게 겉을 팽팽하게 당기는 힘을 '표면 장력'이라고 해요.
+그래서 테두리가 군데군데 뭉치면서 뾰족한 왕관 끝이 생겨요. 뾰족한 끝에서는 작은 방울이 떨어져 나가요.
+이 왕관은 순식간에 생겼다 사라져요. 그래서 1957년에 10만분의 1초만 번쩍이는 불빛으로 사진을 찍었어요. 물은 투명해서 잘 안 보이니까 하얀 우유로 찍었어요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 우유 왕관 사진은 1950년대 고속 사진으로 유명해졌어요. 눈 깜짝할 새보다 짧은 순간이 만든 작품이죠. 👑
 
-WHY DROPS MAKE CROWNS 💧
-Why does a falling drop make a tiny crown? 💧
-👉 The falling drop shoves the surface water aside
-👉 That water shoots out and up as a thin wall
-👉 Surface tension makes the rim of the wall bead up, and those beads are the points of the crown
-👉 Then the middle rebounds as a jet
-It's the same reason a thin stream from a tap breaks into drops: water pulls itself into blobs to shrink its surface (the Rayleigh-Plateau instability).
-Worthington first studied this with photographs in 1908, and a famous milk-drop photo made it iconic.
-Plot twist: in a 2005 experiment with 3.4 mm drops, lowering the air pressure to about 0.2 atm suppressed the splash. The air matters too 🤯
-(Speed labels assume the scene takes half a second. Simplified drawing.)
+WHY DOES A SPLASH MAKE A CROWN? 👑
+Why does a splash make a crown? 👑
+👉 A falling drop slams into the surface
+👉 The liquid it pushes aside shoots up as a thin circular wall
+👉 A thicker rim forms along the top of that wall
+👉 Liquids pull themselves into round blobs: surface tension
+👉 So the rim beads up into evenly spaced points, like a crown
+👉 Tiny droplets pinch off from the tips
+It all happens too fast to see. In 1957, Harold Edgerton froze it with a flash lasting about 1/100,000 of a second, using milk because it is opaque.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Splash (fluid mechanics), Plateau–Rayleigh instability, Milk Drop Coronet), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 튐(스플래시)은 고요하던 액체 표면이 갑자기 흐트러지는 현상이다. 방울이 액체나 고체 표면에 부딪히면 보통 작은 왕관을 닮은 대칭 모양이 생기고, 이어 되튀는 물기둥이 만들어지기도 한다. 워딩턴(1908)이 사진으로 튐을 처음 체계적으로 연구했고, 불투명한 우유를 쓴 해럴드 에저턴의 사진이 유명하다. 2005년 연구에서는 기압을 어떤 값 아래로 낮추면 튐이 억제되었는데, 지름 3.4mm 방울의 경우 약 20킬로파스칼(0.2기압)이었다: Wikipedia, Splash (fluid mechanics)
-• 왕관 튐에서 가장자리가 작은 방울들로 나뉘는 것은 레일리-플라토 불안정 때문이며, 방울의 평균 개수는 그 불안정에서 가장 잘 자라는 파장으로 정해진다: Rayleigh-Plateau instability causes the crown splash (arXiv:0806.3050)
-• 플라토-레일리 불안정은 떨어지는 물줄기가 왜 작은 방울들로 끊어지는지 설명한다. 표면장력이 액체의 겉넓이를 줄이려 하기 때문이다: Wikipedia, Plateau-Rayleigh instability
-
-#물방울 #왕관현상 #고속촬영 #과학상식 #자연 #splash #slowmotion #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#물방울 #왕관 #왜그럴까 #표면장력 #우유 #과학상식 #splash #surfacetension #physics #howitworks #잡학사전 #8bitcurious
