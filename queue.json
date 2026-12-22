@@ -1875,5 +1875,13 @@
     "caption_file": "captions/ep238.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 353,
+    "title": "강아지는 왜 잘 때 낑낑거릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep353_dogdream_v1.mp4",
+    "caption_file": "captions/ep353.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
