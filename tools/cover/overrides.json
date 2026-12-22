@@ -1411,5 +1411,13 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "13": {
+  "t": 3.9,
+  "kr": "삼각김밥 모양이\n도는 엔진이 있다?",
+  "en": "AN ENGINE WITH A SPINNING TRIANGLE?",
+  "text_bottom": 650,
+  "title_mid": 730,
+  "shift": 250
  }
 }
