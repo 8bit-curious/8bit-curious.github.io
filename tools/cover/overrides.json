@@ -1480,6 +1480,7 @@
   "t": 3.9,
   "kr": "땀은 왜\n짤까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
