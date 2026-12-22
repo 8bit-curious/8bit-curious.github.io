@@ -2563,5 +2563,13 @@
     "caption_file": "captions/ep175.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 257,
+    "title": "풍력 발전기 날개는 왜 천천히 돌까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep257_windturbine_v1.mp4",
+    "caption_file": "captions/ep257.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

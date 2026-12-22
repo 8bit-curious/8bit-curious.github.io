@@ -1,0 +1,21 @@
+풍력 발전기 날개는 왜 그렇게 천천히 돌까요? 🌬️
+큰 풍력 발전기 날개는 1분에 15~20바퀴만 돌아요.
+그런데 날개 하나가 20~80m나 될 만큼 길어요.
+그래서 1분에 15바퀴만 돌아도 날개 끝은 시속 약 226km예요.
+여기서 더 빨리 돌리면 소음이 확 커져요.
+발전기는 1분에 1,800바퀴쯤 빠르게 돌아야 해요.
+그래서 느린 회전을 빠르게 바꾸는 톱니를 '증속기'라고 해요.
+
+WHY DO WIND TURBINES TURN SO SLOWLY? 🌬️
+Why do wind turbines turn so slowly? 🌬️
+👉 Big rotors turn only 15-20 times a minute
+👉 But each blade is 20-80 m long
+👉 So the tips still move at ~226 km/h
+👉 Any faster and noise shoots up
+👉 A gearbox speeds it up to ~1,800 rpm for the generator
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Wind turbine design, Wind turbine), 안내
+
+#풍력발전 #바람 #증속기 #전기 #왜그럴까 #과학상식 #생활과학 #windturbine #science #howitworks #잡학사전 #8bitcurious
