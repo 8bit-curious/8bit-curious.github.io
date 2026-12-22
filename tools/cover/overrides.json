@@ -1781,6 +1781,7 @@
   "t": 3.9,
   "kr": "컵라면 용기는 왜\n안 뜨거울까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
