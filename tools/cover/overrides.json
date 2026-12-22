@@ -1372,6 +1372,8 @@
   "t": 3.9,
   "kr": "몸속에 1초에 100번\n도는 모터가 있다?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250,
+  "en": "A MOTOR SPINNING INSIDE YOU?"
  }
 }
