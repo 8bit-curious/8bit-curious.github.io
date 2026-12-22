@@ -2179,5 +2179,13 @@
     "caption_file": "captions/ep245.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 343,
+    "title": "엘리베이터에는 왜 거울이 있을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep343_liftmirror_v1.mp4",
+    "caption_file": "captions/ep343.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
