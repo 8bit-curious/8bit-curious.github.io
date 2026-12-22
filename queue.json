@@ -2379,5 +2379,13 @@
     "caption_file": "captions/ep233.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 244,
+    "title": "에스프레소는 왜 그렇게 진할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep244_espresso_v1.mp4",
+    "caption_file": "captions/ep244.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
