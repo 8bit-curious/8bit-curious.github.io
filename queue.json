@@ -1923,5 +1923,13 @@
     "caption_file": "captions/ep170.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 241,
+    "title": "자전거는 왜 달리면 안 넘어질까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep241_bikebalance_v1.mp4",
+    "caption_file": "captions/ep241.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

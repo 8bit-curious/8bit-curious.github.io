@@ -1,0 +1,23 @@
+자전거는 왜 달리면 안 넘어질까요? 🚲
+먼저, 멈춰 선 자전거는 손을 놓으면 바로 쓰러져요.
+그런데 달리기 시작하면 신기하게 잘 안 넘어져요.
+비밀은 앞바퀴를 돌리는 핸들에 있어요.
+몸이 왼쪽으로 기울면 핸들을 왼쪽으로 살짝 돌려요.
+그러면 바퀴가 기운 몸 밑으로 다시 쏙 들어가요.
+손바닥에 빗자루를 세우고 중심을 잡는 것과 같아요.
+이렇게 바퀴의 방향을 바꾸는 걸 '조향'이라고 해요.
+게다가 달리는 자전거는 스스로도 기우는 쪽으로 앞바퀴를 돌려요.
+그래서 핸들을 못 돌리게 묶으면 달려도 금방 넘어져요.
+
+WHY DON'T MOVING BIKES FALL? 🚲
+Why don't moving bikes fall over? 🚲
+👉 A bike stays up when it is steered to keep its center of mass over its wheels
+👉 Lean one way, steer that way, and the wheels come back under you
+👉 A rolling bike can even do this by itself above a certain speed
+👉 With the steering locked, balancing is virtually impossible
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bicycle and motorcycle dynamics), 안내
+
+#자전거 #균형 #조향 #왜그럴까 #과학상식 #물리 #bicycle #balance #steering #howitworks #잡학사전 #8bitcurious
