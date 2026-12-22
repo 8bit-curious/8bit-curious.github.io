@@ -1,30 +1,28 @@
-먹은 단백질은 어떻게 내 몸이 될까요? 🥚
-
-1) 구슬 목걸이: 단백질은 아미노산이라는 구슬 20종이 길게 꿰여 꼬깃꼬깃 접힌 줄이에요.
-2) 위산: 위산이 접힌 줄을 쭉 펴 줘요. 이렇게 풀리는 걸 '변성'이라고 해요. 달걀이 익으면 하얗게 굳는 것도 같은 원리예요.
-3) 첫 가위: 위의 효소 펩신이 긴 줄을 큼직하게 잘라요.
-4) 둘째 가위: 소장에서는 췌장에서 온 트립신, 키모트립신이 더 잘게 잘라요.
-5) 낱개로: 장 벽의 가위가 마저 잘라 구슬 하나, 또는 두세 개 묶음으로 흡수해요.
-6) 배달: 구슬은 피를 타고 간을 거쳐 온몸의 세포로 가요.
-7) 다시 꿰기: 세포는 DNA 설계도에 따라 리보솜이라는 기계로 구슬을 새 순서로 꿰어 근육, 효소, 머리카락 같은 내 단백질을 만들어요.
-
-🔍 왜 고기, 달걀, 콩을 골고루 먹으라고 할까?
-20종 중 9종(필수 아미노산)은 몸이 만들지 못해서 꼭 음식으로 얻어야 해요. 설계도에 필요한 구슬이 하나라도 없으면 그 줄은 완성할 수 없어요.
-
-🔍 한꺼번에 많이 먹으면 쌓아 둘까?
-몸에는 지방처럼 아미노산을 쌓아 두는 창고가 따로 없어요. 남는 구슬은 질소를 떼고 연료로 쓰이며, 떼어 낸 질소는 간에서 요소가 되어 소변으로 나가요.
-
-🔄 반전: 먹은 것만이 아니에요. 내 몸의 단백질도 날마다 풀렸다가 다시 꿰어지며 계속 새것으로 바뀌어요.
-
-그림은 단순화한 일반 원리 설명이에요.
-
+닭가슴살은 어떻게 내 근육이 될까요? 🍗
+먼저, 고기 속 단백질을 아주 크게 보면 구슬을 길게 꿴 목걸이 같아요.
+이 구슬 하나하나를 '아미노산'이라고 해요.
+그런데 이건 닭의 순서로 꿴 목걸이라서 내 몸에 그대로는 못 써요.
+그래서 먼저, 위에서 강한 산이 뭉친 목걸이를 풀어 헤쳐요.
+그다음, 가위 같은 효소가 목걸이를 토막토막 잘라요.
+작은창자에서 한 번 더 잘려서 거의 낱개 구슬이 돼요.
+낱개 구슬은 몸 안으로 들어와 피를 타고 온몸으로 가요.
+내 몸의 세포는 이 구슬을 내 순서대로 다시 꿰어요.
+구슬 가운데 9가지는 몸이 못 만들어서 음식으로만 얻을 수 있어요.
 고기를 먹어도 그 고기가 그대로 내 근육이 되진 않아요. 레고처럼 낱개로 다 분해한 뒤 내 설계도대로 다시 조립하죠. 🧱
 
-HOW PROTEIN BECOMES YOU 🥚
-How does the protein you eat become you? 🥚 Protein is a folded string of amino-acid beads (20 kinds). Stomach acid unfolds it, pepsin cuts it into chunks, pancreatic enzymes cut finer, and enzymes on the gut wall free single beads to be absorbed. They ride the blood to every cell, where ribosomes restring them by DNA blueprints into muscle, enzymes and hair. 9 of the 20 can't be made by the body, so they must come from food. Extra beads aren't stored; their nitrogen leaves as urea. Plot twist: your own proteins are unstrung and restrung every day.
+HOW DOES CHICKEN BECOME MUSCLE? 🍗
+How does chicken turn into your muscle? 🍗
+👉 Protein is a long chain of beads called amino acids
+👉 The order of the beads decides what the protein is
+👉 A chicken's chain is in chicken order, so you can't use it as is
+👉 Stomach acid and pepsin loosen and cut the chain
+👉 More enzymes in the small intestine cut it down to single amino acids
+👉 Those are absorbed and travel in the blood
+👉 Your cells link them back together in your own order
+👉 9 of the amino acids can't be made by the body and must come from food
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Protein catabolism, Essential amino acid, Protein turnover)
+Sources: Wikipedia (Protein (nutrient), Protein biosynthesis), 안내
 
-#단백질 #아미노산 #소화 #효소 #몸의원리 #과학상식 #protein #aminoacids #digestion #sciencefacts #잡학사전 #8bitcurious
+#단백질 #아미노산 #닭가슴살 #왜그럴까 #과학상식 #우리몸 #protein #aminoacid #digestion #howitworks #잡학사전 #8bitcurious
