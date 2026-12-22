@@ -2203,5 +2203,13 @@
     "caption_file": "captions/ep248.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 251,
+    "title": "낙하산은 천 한 장으로 어떻게 사람을 천천히 내려 줄까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep251_parachute_v1.mp4",
+    "caption_file": "captions/ep251.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
