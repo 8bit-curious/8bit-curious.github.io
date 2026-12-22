@@ -2211,5 +2211,13 @@
     "caption_file": "captions/ep251.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 341,
+    "title": "소방차는 왜 빨간색일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep341_firetruck_v1.mp4",
+    "caption_file": "captions/ep341.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
