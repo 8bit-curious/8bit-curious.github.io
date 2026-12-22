@@ -2387,5 +2387,13 @@
     "caption_file": "captions/ep244.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 291,
+    "title": "운동은 힘든데 왜 몸에 좋을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep291_exercise_v1.mp4",
+    "caption_file": "captions/ep291.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
