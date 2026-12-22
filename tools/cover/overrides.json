@@ -1205,10 +1205,11 @@
   "shift": 250
  },
  "12": {
-  "t": 3.9,
-  "kr": "컴퓨터를 꺼도\n사진은 왜 안 지워질까?",
+  "t": 1.5,
+  "kr": "하드디스크는 왜\n흔들면 고장 날까?",
   "text_bottom": 650,
   "title_mid": 730,
-  "shift": 250
+  "shift": 330,
+  "en": "WHY DO HARD DRIVES HATE BUMPS?"
  }
 }
