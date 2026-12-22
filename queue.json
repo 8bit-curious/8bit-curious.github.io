@@ -1987,5 +1987,13 @@
     "caption_file": "captions/ep315.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 255,
+    "title": "공기도 없는 우주에서 로켓은 무엇을 밀까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep255_rocket_v1.mp4",
+    "caption_file": "captions/ep255.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
