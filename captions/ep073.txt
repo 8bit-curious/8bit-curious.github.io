@@ -1,26 +1,26 @@
-벌새는 어떻게 꽃 앞에 가만히 떠 있을까요? 🐦
-1) 날개를 앞으로 휘저으며 공기를 아래로 밀어냅니다.
-2) 끝에서 날개를 뒤집습니다.
-3) 뒤로 저을 때도 공기를 아래로 밀어냅니다.
-4) 다시 뒤집어 처음으로. 날개 끝은 8자를 그립니다.
-대부분 앞으로 저을 때(약 75%) 힘을 얻지만 뒤로 저을 때도 약 25%를 얻어서 제자리에 떠 있을 수 있습니다. 날갯짓은 종에 따라 1초에 약 12번에서 99번. 영상은 1초 50번을 기준으로 배속을 계산했습니다. 심장은 1분에 최대 1,260번까지 뜁니다.
+벌새는 어떻게 공중에 가만히 멈춰 있을까요? 🐦
+벌새는 꽃 앞에 딱 멈춰 서서 긴 부리로 꿀을 먹어요.
+먼저, 벌새는 날개를 위아래가 아니라 앞뒤로 휘저어요. 이때 날개 끝은 숫자 8을 눕힌 모양을 그려요.
+그래서 날개가 갈 때도 올 때도 몸을 위로 띄우는 힘이 생겨요. 이렇게 공중에 멈춰 떠 있는 걸 '정지 비행'이라고 해요.
+날갯짓은 1초에 12번에서 많게는 99번이나 해요. 너무 빨라서 '윙' 하는 소리가 나요.
+심장도 1분에 1,260번까지 뛰어요. 힘을 많이 쓰니까 하루에 꽃을 1,000~2,000송이나 찾아요.
+밤에는 먹을 수가 없어서 쓰는 힘을 15분의 1로 낮춰요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 벌새는 날갯짓이 너무 빨라 '웅~' 소리가 나요. 영어 이름 hummingbird도 바로 그 콧노래 소리에서 왔답니다. 🐦
 
-HOW HUMMINGBIRDS HOVER 🐦
-How does a hummingbird just hang in mid-air? 🐦
-👉 It sweeps its wings forward, flips them over, sweeps back and flips again
+HOW DO HUMMINGBIRDS HOVER? 🐦
+How does a hummingbird hang in mid-air? 🐦
+👉 Its wings sweep forward and back, not just up and down
 👉 The wingtips trace a figure 8
-👉 About 75% of the lift comes from the forward (down) stroke, 25% from the back stroke
-Wingbeats range from about 12 a second in the largest species to 99 in small ones (this video uses 50). The heart is even busier: up to 1,260 beats a minute 🤯
+👉 So both strokes hold the bird up: about 75% on the downstroke, 25% on the upstroke
+👉 That is hovering, at 12 to 99 wingbeats a second
+👉 The wings move so fast they hum
+👉 The heart can reach 1,260 beats a minute
+👉 To fuel it, a hummingbird visits 1,000-2,000 flowers a day
+At night it drops its energy use to about 1/15.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hummingbird), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 정지 비행 날갯짓은 큰 종 약 12회/초에서 작은 종 99회/초, 날개는 8자를 그리고 내리칠 때 75%, 올릴 때 25%의 양력을 얻는다. 심박수는 최대 분당 1,260회: Wikipedia, Hummingbird
-• 1초 21번: 1,260 ÷ 60
-
-#벌새 #날갯짓 #자연의원리 #hummingbird #slowmotion #nature #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#벌새 #왜그럴까 #정지비행 #새 #동물 #과학상식 #hummingbird #hovering #birds #howitworks #잡학사전 #8bitcurious
