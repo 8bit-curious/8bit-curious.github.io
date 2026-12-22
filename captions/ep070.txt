@@ -1,30 +1,26 @@
-눈송이는 왜 모두 육각형일까요? ❄️
-1) 씨앗: 구름 속의 아주 작은 먼지에 물이 얼어붙으면서 시작됩니다.
-2) 육각: 얼음은 물 분자가 육각형으로 짜인 결정입니다. 그래서 처음에 아주 작은 육각형이 됩니다.
-3) 가지: 육각형의 여섯 모서리에서 가지가 하나씩 뻗어 나옵니다.
-4) 무늬: 떨어지는 동안 만나는 기온과 습도에 따라 무늬가 달라집니다. 영하 3도쯤에서는 얇은 판 모양이 됩니다.
-여섯 가지는 같은 길을 함께 지나오기 때문에 서로 닮습니다. 눈송이 하나에는 물 분자가 천 경(10의 19제곱) 개쯤 들어 있어서 똑같은 눈송이는 있기 어렵습니다.
-그리고 그림처럼 완벽하게 대칭인 눈송이는 천 개 중 하나도 안 됩니다(0.1% 미만).
-영상은 크게 확대해 단순하게 그린 것입니다.
+눈송이는 왜 육각형일까요? ❄️
+눈송이를 돋보기로 들여다보면 가지가 꼭 여섯 개예요.
+먼저, 눈송이는 구름 속의 아주 작은 먼지에서 시작돼요. 이 먼지에 물이 달라붙어서 꽁꽁 얼어붙어요.
+그런데 물 알갱이는 얼 때 꼭 육각형 모양으로 손을 잡아요. 이렇게 줄 맞춰 쌓인 덩어리를 '결정'이라고 해요.
+그래서 갓 생긴 눈송이는 아주 작은 육각형이에요. 여기에 물기가 계속 달라붙으면서 여섯 모서리에서 가지가 자라요.
+여섯 가지는 똑같은 날씨를 겪어서 서로 비슷한 모양으로 자라요. 하지만 눈송이마다 떨어지는 길이 달라 모양이 저마다 달라져요.
+사실 좌우가 딱 맞는 완벽한 눈송이는 아주아주 드물어요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 눈송이는 모두 육각형이지만 하늘에서 내려오는 길이 저마다 달라서, 똑같은 모양은 찾기 어려워요. ❄️
 
-WHY SNOWFLAKES HAVE 6 ARMS ❄️
-Why do snowflakes always have six arms? ❄️
-👉 It starts when water freezes onto a tiny speck of dust inside a cloud
-👉 Ice is a crystal where water molecules lock into hexagons, so the baby flake is a tiny hexagon
-👉 An arm grows out from each of the six corners
-👉 The temperature and humidity it falls through decide the pattern (near -3 C you get thin flat plates)
-All six arms travel the same path, so they end up looking alike. One flake holds about 10^19 water molecules, which is why two identical flakes are so unlikely.
-Plot twist: fewer than 0.1% of snowflakes are perfectly symmetric like the drawings.
-(Hugely magnified, simplified.)
+WHY ARE SNOWFLAKES SIX-SIDED? ❄️
+Why are snowflakes six-sided? ❄️
+👉 A snowflake starts on a tiny speck of dust high in a cloud
+👉 Water sticks to it and freezes
+👉 When water freezes, its molecules link up in hexagons: an ice crystal
+👉 So a newborn snowflake is a tiny hexagon
+👉 Arms grow from its six corners as more moisture lands
+👉 All six arms pass through the same weather, so they grow alike
+👉 But every flake takes its own path down, so each one ends up different
+Truly symmetrical flakes are rare: fewer than 0.1%.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Snowflake), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 눈송이는 습기가 가득한 영하의 공기 속에서 광물이나 유기물 입자를 핵으로 생긴다. 처음에는 아주 작은 육각형이 되고, 여섯 가지가 각 모서리에서 따로 자란다. 여섯 방향 대칭은 얼음의 육각 결정 구조에서 나온다. 영하 3도 부근에서는 얇고 납작한 판, 영하 8도까지는 기둥이나 바늘, 영하 22도까지는 다시 판 모양(가지 달린 것 포함)이 잘 생긴다. 각 가지의 주변 환경이 거의 같아 비슷하게 자란다. 눈송이 하나에는 물 분자가 약 10의 19제곱 개 들어 있어 똑같은 두 눈송이는 있기 어렵고, 이상적인 여섯 방향 대칭을 보이는 눈송이는 0.1% 미만이다: Wikipedia, Snowflake
-
-#눈송이 #눈결정 #겨울 #눈 #자연 #과학상식 #snowflake #snow #crystal #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#눈송이 #눈 #왜그럴까 #육각형 #결정 #겨울 #과학상식 #snowflake #snow #howitworks #잡학사전 #8bitcurious
