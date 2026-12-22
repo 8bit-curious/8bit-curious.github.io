@@ -2123,5 +2123,13 @@
     "caption_file": "captions/ep327.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 177,
+    "title": "머리를 쓰면 왜 배가 고플까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep177_brainhungry_v1.mp4",
+    "caption_file": "captions/ep177.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
