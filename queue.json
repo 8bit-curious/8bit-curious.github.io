@@ -2115,5 +2115,13 @@
     "caption_file": "captions/ep340.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 327,
+    "title": "넘어져 생긴 딱지는 왜 생길까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep327_scab_v1.mp4",
+    "caption_file": "captions/ep327.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
