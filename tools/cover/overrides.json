@@ -730,6 +730,7 @@
   "t": 3.6,
   "kr": "자동차는 왜\n기어를 바꿀까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 280
  }
 }
