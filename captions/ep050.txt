@@ -1,30 +1,26 @@
-냉장고의 차가움은 어디서 만들어질까요? 🧊
-1) 압축: 압축기가 냉매 기체를 꽉 눌러서 압력과 온도를 올립니다.
-2) 방열: 뜨거워진 냉매는 냉장고 뒤쪽 관을 지나며 열을 바깥 공기로 내보내고 액체가 됩니다.
-3) 팽창: 액체 냉매가 좁은 틈을 지나면 압력이 뚝 떨어지면서 아주 차가워집니다.
-4) 흡열: 차가운 냉매는 냉장고 안쪽 관을 지나며 음식과 공기의 열을 빼앗아 다시 기체가 됩니다.
-같은 냉매가 이 길을 쉬지 않고 돕니다. 그래서 냉장고 뒤나 옆은 늘 따뜻하고, 안에서 뺀 열을 같은 방에 내놓기 때문에 문을 열어 둬도 방은 시원해지지 않습니다.
-그러니까 냉장고는 찬 기운을 만드는 것이 아니라, 안의 열을 밖으로 옮기는 기계입니다.
-영상은 옆에서 자른 단면이며 관을 실제보다 굵게 그렸습니다.
+냉장고는 차가움을 어디서 만들까요? 🧊
+사실 냉장고는 차가움을 만들지 않아요. 안에 있는 열을 밖으로 퍼 날라요.
+열을 나르는 일꾼은 관 속을 도는 물질, '냉매'예요. 손 소독제를 바르면 마르면서 시원하죠? 액체가 기체로 변할 때 열을 빼앗기 때문이에요.
+먼저 냉장고 안쪽 관에서 냉매가 기체로 변하며 음식의 열을 빼앗아요. 그다음 아래의 기계(압축기)가 이 기체를 꾹 눌러 아주 뜨겁게 만들어요.
+뜨거워진 냉매는 바깥쪽 관을 지나며 열을 방 안 공기로 내보내요. 그래서 냉장고 뒤쪽이 따뜻한 거예요.
+열을 내보낸 냉매는 다시 액체가 되고, 아주 좁은 구멍을 지나는 순간 확 차가워져요. 그리고 다시 안으로 들어가 계속 돌아요.
+그래서 냉장고 문을 열어 둬도 방은 시원해지지 않아요.
+냉장실은 3~5도, 냉동실은 영하 18도가 알맞아요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 냉장고는 차가움을 만드는 게 아니라 안쪽 열을 바깥으로 퍼다 버려요. 그래서 냉장고 뒤쪽은 늘 따뜻하죠. 🧊
 
-HOW A REFRIGERATOR WORKS 🧊
-Where does a fridge's cold actually come from? 🧊
-👉 The compressor squeezes the refrigerant gas, raising its pressure and temperature
-👉 The hot refrigerant runs through coils on the back, dumps its heat into the room and becomes liquid
-👉 Forced through a tiny opening, its pressure drops and it turns very cold
-👉 That cold refrigerant runs through coils inside, soaks up heat from your food and turns back into gas
-The same fluid loops around nonstop. That's why the back of a fridge is warm, and why leaving the door open won't cool the room: the heat is released right back into it.
-Plot twist: a fridge doesn't make cold. It's a machine that moves heat from inside to outside.
-(Cutaway view, pipes drawn thicker than real.)
+WHERE DOES A FRIDGE GET ITS COLD? 🧊
+Where does a fridge get its cold? 🧊
+👉 A fridge doesn't make cold. It carries heat from inside to outside
+👉 The carrier is a refrigerant flowing round and round in pipes
+👉 Inside the fridge it turns from liquid to gas, soaking up heat (like hand gel drying on your skin)
+👉 A compressor squeezes that gas until it is hot
+👉 In the pipes outside, it dumps the heat into the room and turns back to liquid
+👉 Squeezed through a tiny opening, it turns icy cold and goes back in
+That's why the back of a fridge is warm, and why leaving the door open won't cool your room. Ideal: 3-5 °C in the fridge, -18 °C in the freezer.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Refrigerator), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 증기 압축 냉동에서 냉매 증기는 압축기에서 더 높은 압력으로 압축되어 온도도 올라간다. 응축기에서 순환하는 냉매의 열이 바깥 매체로 전달된다. 팽창 밸브에서 압력이 낮아지면 액체 냉매 일부가 순간 증발하면서 냉매 혼합물의 온도가 내려간다. 증발기에서는 공기의 열이 냉매로 전달되어 냉매가 증발해 기체로 돌아간다. 냉동이란 공간에서 열을 빼내 더 높은 온도 쪽으로 옮기는 것이며, 냉매는 식힐 공간의 열을 흡수해 다른 곳에 내보낸다: Wikipedia, Vapor-compression refrigeration
-
-#냉장고 #냉매 #열 #가전 #기계의원리 #과학상식 #refrigerator #heatpump #howitworks #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#냉장고 #냉매 #왜그럴까 #열 #생활과학 #과학상식 #refrigerator #heatpump #howitworks #잡학사전 #8bitcurious
