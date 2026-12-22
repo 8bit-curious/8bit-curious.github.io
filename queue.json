@@ -2171,5 +2171,13 @@
     "caption_file": "captions/ep332.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 245,
+    "title": "토스터는 빵이 다 구워진 걸 어떻게 알까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep245_toaster_v1.mp4",
+    "caption_file": "captions/ep245.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

@@ -1,0 +1,22 @@
+토스터는 빵이 다 구워진 걸 어떻게 알까요? 🍞
+먼저, 손잡이를 내리면 열선에 전기가 흘러 달아올라요.
+그런데 손잡이 아래에는 위로 밀어 올리는 용수철이 있어요.
+그래서 아래에 있는 자석이 손잡이를 붙잡고 있어요.
+전기가 흐를 때만 붙는 이 자석을 '전자석'이라고 해요.
+토스터는 빵을 보지 않고 시간을 재고 있어요.
+속에 있는 작은 부품에 전기가 조금씩 차오르고,
+다 차면 전자석의 전기가 끊겨 용수철이 빵을 밀어 올려요.
+
+HOW DOES A TOASTER KNOW? 🍞
+How does a toaster know it's done? 🍞
+👉 Pushing the lever powers the heating wires
+👉 A spring wants to push the bread back up
+👉 An electromagnet holds the lever down
+👉 A small part fills with charge like a timer
+👉 When it's full, the magnet lets go and the toast pops
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bimetallic strip), HowStuffWorks, How Toasters Work (3), HowStuffWorks, How Toasters Work (4), 안내
+
+#토스터 #전자석 #식빵 #왜그럴까 #과학상식 #생활과학 #toaster #electromagnet #science #howitworks #잡학사전 #8bitcurious
