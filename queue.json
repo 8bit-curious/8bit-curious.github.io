@@ -2443,5 +2443,13 @@
     "caption_file": "captions/ep127.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 198,
+    "title": "사과 껍질의 끈적한 윤기는 농약일까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep198_applewax_v1.mp4",
+    "caption_file": "captions/ep198.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
