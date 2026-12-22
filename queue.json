@@ -2187,5 +2187,13 @@
     "caption_file": "captions/ep343.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 155,
+    "title": "깎은 사과는 왜 갈색이 될까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep155_cutapple_v1.mp4",
+    "caption_file": "captions/ep155.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
