@@ -2555,5 +2555,13 @@
     "caption_file": "captions/ep284.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 175,
+    "title": "내 몸속에도 금속이 들어 있다고?",
+    "video_url": "https://8bit-curious.github.io/videos/ep175_bodymetal_v1.mp4",
+    "caption_file": "captions/ep175.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
