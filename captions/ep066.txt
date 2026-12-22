@@ -1,30 +1,27 @@
-여름이 더운 건 해가 가까워서일까요? 🌍
-1) 기울기: 지구는 자전축이 약 23.4도 기울어진 채로 해 둘레를 돕니다. 기운 방향은 일 년 내내 같습니다.
-2) 여름: 우리가 사는 북반구가 해 쪽으로 기울면 햇빛을 곧게 받습니다. 같은 햇빛이 좁은 땅에 모여 뜨겁습니다.
-3) 겨울: 반년 뒤 반대쪽으로 기울면 햇빛이 비스듬히 들어와 넓게 퍼집니다. 그래서 춥습니다.
-4) 낮: 낮의 길이도 함께 길어졌다 짧아집니다.
-남반구는 기운 방향이 반대라 계절도 우리와 정반대입니다.
-그리고 지구는 사실 1월에 해와 가장 가깝습니다. 북반구가 한겨울일 때입니다. 거리 때문에 달라지는 햇빛은 7%쯤일 뿐입니다.
-영상의 크기와 거리는 과장한 것이고 북반구를 기준으로 그렸습니다.
+여름이 더운 건 태양이 가까워서일까요? ☀️
+먼저, 지구는 1년에 한 바퀴 태양 둘레를 돌아요.
+그런데 지구가 태양에 가장 가까운 때는 놀랍게도 한겨울인 1월이에요.
+가장 멀어지는 때가 한여름인 7월이고요. 그러니까 거리 때문이 아니에요.
+진짜 이유는 지구가 약 23.4도 기울어 있어서예요.
+지구는 기울어진 채 팽이처럼 도는데, 그 가운데 축을 '자전축'이라고 해요.
+여름에는 우리가 사는 쪽이 태양을 향해 기울어요.
+그래서 햇빛을 똑바로 받고, 낮도 길어져서 땅이 더 오래 데워져요.
+겨울에는 반대쪽으로 기울어 햇빛이 비스듬히 퍼지고 낮도 짧아요.
+그래서 우리가 여름일 때 지구 남쪽 절반은 겨울이에요.
 북반구가 여름일 때 지구는 오히려 해에서 조금 더 멀어요. 계절은 거리 아닌 기울기 덕분이죠. 🌍
 
-WHY WE HAVE SEASONS 🌍
-Is summer hot because the Sun is closer? 🌍
-👉 Earth orbits the Sun with its axis tilted about 23.4 degrees, always pointing the same way
-👉 When your hemisphere leans toward the Sun, sunlight hits more directly and gets concentrated: summer
-👉 Half a year later it leans away, the same light comes in at a slant and spreads out: winter
-👉 Day length stretches and shrinks along with it
-The southern hemisphere leans the other way, so its seasons are flipped.
-Plot twist: Earth is actually closest to the Sun in January, the middle of northern winter. Distance only changes the sunlight by about 7%.
-(Sizes and distances exaggerated. Northern hemisphere view.)
+IS SUMMER HOT BECAUSE THE SUN IS CLOSER? ☀️
+Is summer hot because the Sun is closer? ☀️
+👉 Earth is actually closest to the Sun in early January
+👉 And farthest in early July
+👉 So distance is not the cause
+👉 Earth's axis is tilted about 23.4 degrees
+👉 The half tilted toward the Sun gets more direct light
+👉 It also gets longer days
+👉 The two hemispheres always have opposite seasons
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Season), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 계절은 지구 자전축이 공전 궤도면에 대해 약 23.4도 기울어져 있어서 생기며, 타원 궤도 때문에 해와의 거리가 달라져서 생기는 것이 아니다. 지구는 1월에 해와 가장 가깝고(근일점) 7월에 가장 멀다(원일점). 궤도 이심률이 계절에 주는 영향은 받는 햇빛의 7% 변화다. 겨울에는 해의 고도가 낮아 햇빛이 더 넓은 면적에 퍼지고, 기울기의 영향은 낮 길이 변화로도 나타난다. 한 반구의 계절은 다른 반구와 반대다: Wikipedia, Season
-
-#계절 #여름 #겨울 #지구 #자전축 #과학상식 #seasons #earth #axialtilt #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#계절 #여름 #자전축 #왜그럴까 #과학상식 #지구 #seasons #axialtilt #earth #howitworks #잡학사전 #8bitcurious
