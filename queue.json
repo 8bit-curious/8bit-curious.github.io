@@ -2339,5 +2339,13 @@
     "caption_file": "captions/ep189.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 200,
+    "title": "불고기 양념에는 왜 배나 키위를 갈아 넣을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep200_tenderize_v1.mp4",
+    "caption_file": "captions/ep200.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
