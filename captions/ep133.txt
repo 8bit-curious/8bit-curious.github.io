@@ -1,28 +1,23 @@
-밥만 먹으면 왜 눈꺼풀이 무거워질까요? 😴
-한 가지 이유가 아니라, 몸속에서 여러 일이 한꺼번에 일어나기 때문이라고 봐요.
-
-1) 당과 열쇠: 밥을 먹으면 혈당이 오르고, 췌장이 인슐린(열쇠)을 내보냅니다.
-2) 뇌의 문: 뇌로 들어가는 문은 좁아서, 피 속 아미노산들이 서로 먼저 들어가려고 다툽니다. 그중 트립토판이 '잠의 재료'예요.
-3) 경쟁자 퇴장: 인슐린은 발린, 류신 같은 다른 아미노산을 근육으로 데려갑니다. 트립토판은 그대로 남아요.
-4) 트립토판 입장: 줄이 짧아지니 트립토판이 뇌로 더 쉽게 들어갑니다.
-5) 잠 재료 공장: 뇌에서 트립토판은 세로토닌을 거쳐, 잠과 관련된 멜라토닌으로 바뀝니다.
-6) 졸린 경비병: 우리를 깨어 있게 하는 신경(오렉신)이 포도당에 눌려 조용해진다는 연구도 있어요.
-7) 휴식 모드: 식사 뒤에는 소화를 돕는 부교감 신경이 활발해지고, 몸을 긴장시키는 교감 신경은 쉬어 갑니다.
-
-🔍 왜 '단 것'을 많이 먹으면 더 졸릴까?
-당이 빨리, 많이 들어올수록 인슐린도 많이 나오고, 위의 2~4번 과정이 더 세게 일어난다고 설명합니다.
-
-🔄 반전: "피가 위로 몰려 뇌에 피가 모자라서 졸리다"는 말은 근거가 없어요. 뇌로 가는 피는 아주 엄격하게 조절되어 식사 뒤에도 줄지 않습니다.
-
-정확한 원인은 아직 다 밝혀지지 않았고, 위 내용은 유력한 가설들입니다. 일반적인 원리 설명이에요.
-
+밥 먹고 나면 왜 졸릴까요? 😴
+이렇게 밥 먹고 졸린 것을 '식곤증'이라고 해요.
+먼저, 우리 몸에는 움직이는 모드와 쉬는 모드가 있어요. 밥이 배에 들어오면 몸은 쉬면서 소화하는 모드로 바뀌어요. 그래서 몸이 느긋해지고 나른해져요.
+그런데 이유가 하나 더 있어요. 뇌에는 '깨어 있어!' 하고 알려 주는 알람 세포가 있어요. 밥을 먹으면 피 속에 당이 늘어나는데, 그러면 이 알람 세포가 조용해지는 것으로 보여요. 그래서 정신이 흐릿해지고 졸음이 밀려와요.
+하지만 "피가 배로 몰려서 뇌에 피가 모자라 졸리다"는 말은 사실이 아니에요. 뇌로 가는 피는 밥을 먹은 뒤에도 줄지 않아요.
+사실 정확한 까닭은 아직 다 밝혀지지 않았어요. 위 내용은 지금까지 알려진 유력한 설명이에요.
+영상의 그림은 설명을 위해 단순하게 그렸습니다.
 점심 먹고 졸린 건 밥 때문만은 아니에요. 우리 몸 시계가 원래 오후 2~3시쯤 한 번 졸리게 되어 있다고 해요. 😴
 
-WHY MEALS MAKE YOU SLEEPY 😴
-Why do you get sleepy after eating? 😴 Several things at once: insulin sends rival amino acids into muscle, so tryptophan gets into the brain more easily and becomes serotonin, then melatonin. Glucose may quiet the orexin neurons that keep you awake, and rest-and-digest nerves take over. Plot twist: "blood rushes to your stomach" is a myth, brain blood flow doesn't drop. (Leading hypotheses, simplified. Not medical advice.)
+WHY DO MEALS MAKE US SLEEPY? 😴
+Why do we get sleepy after a meal? 😴
+👉 It has a name: postprandial somnolence, or a "food coma"
+👉 Your body has a "go" mode and a "rest" mode. When food arrives, it shifts toward rest-and-digest
+👉 Your brain also has wake-promoting cells. As blood sugar rises after eating, they seem to quiet down
+👉 Less wake-up signal means more drowsiness
+👉 Myth: "blood rushes to your stomach and away from your brain." Brain blood flow doesn't drop after a meal
+The exact cause still isn't fully known. These are the leading explanations.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Postprandial somnolence)
+Sources: Wikipedia (Postprandial somnolence), 안내
 
-#식곤증 #졸음 #혈당 #트립토판 #몸의원리 #과학상식 #foodcoma #sleepy #humanbody #sciencefacts #잡학사전 #8bitcurious
+#식곤증 #졸음 #왜그럴까 #점심 #우리몸 #뇌 #과학상식 #foodcoma #sleepy #howitworks #잡학사전 #8bitcurious

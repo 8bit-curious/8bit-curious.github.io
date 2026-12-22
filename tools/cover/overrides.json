@@ -788,5 +788,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "133": {
+  "t": 3.9,
+  "kr": "밥 먹고 나면\n왜 졸릴까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
