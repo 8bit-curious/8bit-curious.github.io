@@ -1,31 +1,28 @@
-달군 팬에 물을 튀기면 왜 구슬처럼 굴러다닐까요? 🍳
-1) 닿음: 물방울이 아주 뜨거운 팬에 닿습니다.
-2) 증기: 닿는 순간 물방울의 아랫면이 수증기로 변합니다.
-3) 뜸: 이 증기 막이 물방울을 살짝 띄워 올립니다.
-4) 미끌: 팬에 직접 닿지 않으니 구슬처럼 미끄러져 다닙니다.
-증기 막이 열을 막아 주기 때문에 물방울은 오히려 천천히 마릅니다. 물은 약 193도부터 이런 일이 생깁니다.
-그래서 168도에서는 거의 바로 증발한 물방울이 202도에서는 152초나 버텼다는 기록이 있습니다. 더 뜨거운데 더 오래 남는 셈입니다.
-🔍 스테인리스(강철) 팬은 왜 이때 굽는 게 좋을까?
-물방울이 구르면 팬 전체가 충분히 달궈졌다는 신호예요. 이때 기름을 두르고 재료를 올리면 재료 겉의 수분이 바로 증기가 되어 팬과의 사이를 살짝 띄워 주고, 겉면이 빨리 익어 굳으면서 덜 달라붙는다고 알려져 있어요. 덜 달군 팬에 올리면 재료가 팬 표면에 눌어붙기 쉬워요. 다만 차가운 재료를 한꺼번에 많이 올리면 팬이 식어 다시 달라붙을 수 있고, 달라붙는 정확한 까닭은 아직 의견이 갈려요.
-이 현상은 1756년 독일 의사 라이덴프로스트가 관찰해 그의 이름이 붙었습니다. 달군 팬은 위험하니 따라 하실 때는 조심하세요.
-영상의 배속은 한 장면을 0.5초로 가정해 계산했습니다.
+달군 팬 위 물방울은 왜 구슬처럼 구를까요? 🍳
+먼저, 덜 달궈진 팬에서는 물이 납작하게 퍼져 천천히 말라요.
+팬이 더 뜨거워지면 물이 '치익' 하고 금방 사라져요.
+하지만 팬이 그보다 훨씬 더 뜨거우면 물방울 바닥이 닿자마자 김이 돼요.
+그 김이 물방울 밑에 깔려서 방석처럼 물방울을 받쳐 줘요.
+그래서 물방울은 팬에 닿지 않고 김 위에 둥둥 떠서 미끄러져요.
+이것을 '라이덴프로스트 현상'이라고 해요.
+게다가 김 방석이 열을 막아 줘서 물방울이 더 오래 살아남아요.
+물은 팬이 대략 193도를 넘으면 구르기 시작해요.
+이 현상은 1756년에 한 독일 의사가 자세히 적었어요.
 물방울이 구슬처럼 굴러다니는 건 자기가 만든 수증기 쿠션 위에 떠 있어서예요. 뜨거운 팬 위의 작은 에어하키죠. 🏒
 
-WHY DROPS DANCE ON PANS 🍳
-Why do water drops dance on a hot pan? 🍳
-👉 A drop lands on a very hot pan
-👉 Its underside instantly turns to steam
-👉 That steam layer lifts the drop
-👉 With no contact, it skates around like a bead
-The steam layer also insulates the drop, so it actually dries slower. For water this starts at about 193°C.
-Plot twist: a drop that vanished almost at once at 168°C lasted 152 seconds at 202°C. Hotter pan, longer life 🤯
-That's why cooks use the water-drop test on stainless steel: rolling beads mean the pan is properly preheated. Add oil then, and food is said to stick less as its moisture turns to steam. Cold food can still cool the pan and stick, and the exact reason food bonds to steel is still debated.
-It is called the Leidenfrost effect, after the German doctor who described it in 1756. Careful with hot pans.
-(Speed labels assume the scene takes half a second.)
+WHY DO DROPS DANCE ON A HOT PAN? 🍳
+Why do water drops roll like beads on a very hot pan? 🍳
+👉 On a warm pan, water spreads and dries slowly
+👉 Past 100 °C it hisses and evaporates fast
+👉 Much hotter, the bottom of the drop flashes to steam on contact
+👉 That steam forms a cushion that holds the drop up
+👉 The drop never touches the pan, so it slides around
+👉 This is the Leidenfrost effect
+👉 Steam conducts heat poorly, so the drop actually lasts longer
+For water it starts at roughly 193 °C, depending on the surface. Johann Leidenfrost described it in 1756.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
-
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Leidenfrost effect), Popular Science, Use the Leidenfrost effect to make your stainless steel pan non-stick
+Sources: Wikipedia (Leidenfrost effect), 안내
 
-#라이덴프로스트 #물방울 #프라이팬 #요리과학 #과학상식 #leidenfrost #kitchenscience #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#물방울 #프라이팬 #라이덴프로스트 #왜그럴까 #과학상식 #요리과학 #leidenfrost #water #cooking #howitworks #잡학사전 #8bitcurious
