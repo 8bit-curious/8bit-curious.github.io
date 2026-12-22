@@ -1274,5 +1274,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "41": {
+  "t": 3.9,
+  "kr": "전자책 화면은 왜\n종이처럼 보일까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
