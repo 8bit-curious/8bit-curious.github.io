@@ -1,32 +1,26 @@
-바싹 말린 수건, 왜 이렇게 뻣뻣할까요? 🧺
-1) 뻣뻣: 세탁기 속에서 섬유는 큰 힘을 받습니다. 천 겉의 섬유가 눌리고 일어난 채로 마르면서 굳어 거칠어집니다.
-2) 붙음: 유연제 분자는 (+) 전기를 띤 머리와 기름 같은 긴 꼬리로 되어 있습니다. 물속의 섬유 겉은 (-) 전기를 띠어서 머리가 찰싹 붙습니다.
-3) 꼬리: 머리가 붙으면 긴 꼬리는 섬유 바깥쪽으로 늘어섭니다.
-4) 매끈: 섬유끼리 닿을 때 이 꼬리들이 서로 미끄러져서 천이 부드럽게 느껴집니다.
-세제는 (-) 전기를 띠는 성분이 많아서 유연제와 만나면 서로 엉겨 굳습니다. 그래서 유연제는 세제가 씻겨 나간 헹굼 단계에 따로 들어갑니다.
-전기가 쌓이는 것도 줄어서 옷이 정전기로 달라붙는 일도 줄어듭니다.
-반전: 대신 기름 같은 꼬리가 겉을 덮기 때문에 천이 물을 덜 빨아들입니다. 수건에는 아쉬운 일입니다.
-그림의 섬유와 분자는 실제보다 훨씬 크게 그렸습니다.
-수건이 뻣뻣한 건 성격 탓이 아니라 섬유들이 팔짱을 꽉 낀 탓이었네요. 🧶
+수건은 빨수록 왜 뻣뻣해질까요? 🧺
+먼저, 수건 겉에는 가는 실이 보송보송 서 있어요.
+그런데 빨래를 하면 이 실들이 물속에서 눌리고 엉켜요.
+그리고 그대로 널어 말리면 눌린 모양 그대로 굳어 버려요. 그래서 마른 수건이 뻣뻣하고 까슬까슬해요.
+이럴 때 헹굼 물에 넣는 것을 '섬유유연제'라고 해요.
+유연제 알갱이는 플러스 전기를 띠어서 마이너스인 실에 착 달라붙어요.
+달라붙은 알갱이가 미끄러운 옷이 돼서 실이 다시 보송하게 일어서고, 정전기도 줄어들어요.
+하지만 수건은 그 옷 때문에 물을 덜 빨아들이게 돼요.
+세제와 한꺼번에 만나면 서로 뭉쳐 버려서 헹굼 때 따로 넣어요.
 
-HOW FABRIC SOFTENER WORKS 🧺
-A towel dried in the sun. Why is it so stiff? 🧺
-👉 Machine washing stresses the fibers. Surface fibers get squashed and frayed, then set hard as they dry
-👉 A softener molecule has a positively charged head and a long oily tail. Fiber surfaces carry negative charge, so the heads stick
-👉 The long tails line up pointing away from the fiber
-👉 When fibers touch, the tails slide past each other, so the fabric feels soft
-Detergents are mostly negatively charged, so they clump with softener. That is why softener goes in at the rinse, after the detergent is gone.
-It also keeps charge from building up, so less static cling.
-Plot twist: the oily coating makes fabric absorb less water. Not great news for towels.
-(Fibers and molecules drawn much larger than real.)
+WHY DO TOWELS GET STIFF? 🧺
+Why do towels get stiff after washing? 🧺
+👉 A towel's surface is covered in tiny standing threads
+👉 Washing squashes and tangles them
+👉 Air-drying sets them hard in that squashed shape
+👉 Fabric softener, added in the rinse, carries a positive charge
+👉 It clings to the negatively charged fibers and coats them
+👉 The slippery coat lets threads stand up again and cuts static
+👉 The trade-off: coated towels absorb less water
+👉 It clumps with detergent, so it goes in during the rinse
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Fabric softener), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 세탁기 빨래는 섬유에 큰 힘을 주어 천 겉의 섬유가 눌리고 보풀처럼 일어나며, 이 상태가 바람에 말리는 동안 굳어 거친 촉감이 된다. 양이온 유연제는 섬유 겉의 음전하를 띤 부분에 정전기적 인력으로 붙고, 긴 지방족 사슬이 섬유 바깥쪽으로 늘어서 미끄러움을 준다. 합성 섬유에 전하가 쌓이는 것을 막아 옷이 달라붙는 것도 줄인다. 양이온 유연제는 세제의 음이온 계면활성제와 만나면 고체 침전을 만들기 때문에 헹굼 단계에 넣어야 한다. 유연제는 천의 흡수력을 떨어뜨려 수건과 극세사 천의 기능에 나쁜 영향을 준다: Wikipedia, Fabric softener
-
-#섬유유연제 #빨래 #수건 #정전기 #세탁 #생활과학 #잡학 #fabricsoftener #laundry #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#수건 #빨래 #왜그럴까 #과학상식 #생활과학 #섬유유연제 #towel #laundry #fabric #howitworks #잡학사전 #8bitcurious

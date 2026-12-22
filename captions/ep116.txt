@@ -1,32 +1,25 @@
-선크림에 적힌 SPF 50, 이 50은 무슨 뜻일까요? ☀️
-1) 햇빛: 햇빛 속 자외선은 피부를 태웁니다.
-2) 흡수: 선크림 성분은 자외선이 피부에 닿기 전에 흡수합니다.
-3) 열로: 흡수한 에너지는 약한 열로 바뀌어 빠져나갑니다.
-4) 통과: SPF 50은 피부를 태우는 자외선이 50분의 1만 피부에 닿는다는 뜻입니다.
-같은 식으로 SPF 30은 30분의 1, SPF 15는 15분의 1입니다. 막는 양으로 바꾸면 SPF 50은 98%, SPF 30은 약 97%입니다. 숫자 차이만큼 크게 벌어지지는 않습니다.
-땀과 물에 지워지므로 보통 2시간마다 다시 바릅니다. SPF는 주로 피부를 태우는 자외선(UVB) 기준이라는 점도 기억해 두세요.
-반전: SPF는 피부 1㎠에 2mg을 발라서 잰 값입니다. 사람들은 흔히 그 절반 이하만 바르는데, 절반만 바르면 실제 SPF는 제곱근, 그러니까 SPF 50이 약 7 수준으로 떨어집니다.
-그림은 피부 겉을 아주 크게 본 모습으로, 단순하게 그렸습니다.
-높은 숫자를 사는 것보다 넉넉히 바르는 쪽이 싸게 먹히네요. 🧴
+선크림의 SPF 50은 무슨 뜻일까요? 🧴
+먼저, 햇빛에는 살을 빨갛게 태우는 '자외선'이 섞여 있어요.
+선크림은 피부 위에 얇은 막을 만들어 이 빛을 막아 줘요.
+그런데 다 막지는 못해요. 조금은 막을 지나 피부에 닿아요.
+SPF 50은 태우는 빛 50개 중에 1개만 피부에 닿는다는 뜻이에요.
+이 숫자를 '자외선 차단 지수'라고 해요.
+그래서 SPF 30은 30개 중 1개예요. 100개로 치면 97개쯤과 98개를 막으니 생각보다 비슷해요.
+하지만 이 숫자는 정해진 양을 듬뿍 발랐을 때 얘기예요. 사람들은 보통 그 절반도 안 발라요.
+또 숫자가 커도 더 오래가지는 않아서, 보통 2시간마다 덧바르라고 안내해요.
 
-HOW SUNSCREEN WORKS ☀️
-What does the 50 in SPF 50 actually mean? ☀️
-👉 UV rays in sunlight burn the skin
-👉 Sunscreen ingredients absorb UV before it reaches the skin
-👉 The absorbed energy leaves as a little heat
-👉 SPF 50 means only 1/50 of the burning UV reaches your skin
-Likewise SPF 30 lets 1/30 through and SPF 15 lets 1/15 through. In terms of blocking, SPF 50 is 98% and SPF 30 is about 97%. The gap is smaller than the numbers suggest.
-It wears off with sweat and water, so reapply about every two hours. SPF mainly reflects burning UV (UVB).
-Plot twist: SPF is measured at 2 mg per cm² of skin. People often apply half of that or less, and at half the amount the real SPF drops to its square root. SPF 50 becomes about 7.
-(Skin surface drawn hugely magnified and simplified.)
+WHAT DOES SPF 50 MEAN? 🧴
+What does the 50 in SPF 50 mean? 🧴
+👉 Sunlight includes UV rays that burn the skin
+👉 Sunscreen forms a thin film that blocks most of them
+👉 SPF 50 means only 1 in 50 of those burning rays reaches the skin
+👉 SPF stands for sun protection factor
+👉 SPF 30 blocks about 97%, SPF 50 about 98%
+👉 The number assumes a thick, even layer, and most people apply half or less
+👉 A higher SPF doesn't last longer: labels usually say to reapply every 2 hours
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Sunscreen (Sun protection factor)), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• SPF(1974년 도입)는 햇볕 화상을 일으키는 자외선 가운데 피부에 닿는 비율을 나타낸다. 예를 들어 SPF 15는 태우는 자외선의 15분의 1이 피부에 닿는다는 뜻이다. 화학적 선크림 성분은 자외선을 흡수해 열로 내보내고, 무기 성분도 주로 자외선을 흡수하며 일부는 반사·산란한다. 시험할 때 바르는 양은 피부 1㎠에 2mg인데 사람들은 흔히 권장량의 4분의 1에서 절반만 바르며, 이때 실제 SPF 는 표시값의 네제곱근 또는 제곱근으로 낮춰 봐야 한다. 보통 2시간마다 다시 발라야 한다. 일반적인 선크림은 표시 SPF 에 비해 UVA 를 훨씬 적게 막는다: Wikipedia, Sunscreen
-
-#선크림 #자외선 #SPF #자외선차단제 #원리 #생활과학 #잡학 #sunscreen #SPF50 #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#선크림 #SPF #자외선 #왜그럴까 #과학상식 #여름 #sunscreen #spf #science #howitworks #잡학사전 #8bitcurious

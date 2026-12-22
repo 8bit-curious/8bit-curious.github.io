@@ -1,28 +1,26 @@
-밥을 먹으면 혈당은 어떻게 움직일까요? 🎢
-피를 물탱크, 혈당을 물 높이라고 생각하면 쉬워요.
-
-1) 오르막: 먹은 탄수화물이 소화되어 포도당이 되고 피로 들어와 물 높이가 올라갑니다.
-2) 꼭대기: 당뇨가 없는 사람은 식사 시작 1시간쯤 뒤에 가장 높고, 보통 140 mg/dL을 잘 넘지 않습니다.
-3) 배수구 열기: 췌장이 인슐린을 내보내면 근육과 지방 세포가 문을 열어 당을 받아들입니다.
-4) 내리막: 간은 남는 당을 글리코겐이라는 '상자'로 쌓아 둡니다. 그래서 2~3시간이면 식사 전 높이로 돌아옵니다.
-5) 바닥 지킴이: 반대로 너무 내려가면 췌장의 다른 세포가 글루카곤을 내보내고, 간이 상자를 풀어 당을 다시 채웁니다. 몸은 양쪽 밸브로 높이를 맞춰요.
-
-💡 혈당 스파이크는 뭘까?
-단 음료나 흰 빵처럼 소화가 빨리 되는 음식은 당이 한꺼번에 쏟아져 들어와 곡선이 가파르게 치솟습니다. 크게 오르면 인슐린도 많이 나와 출렁임이 커지는데, 이런 뾰족한 모양을 흔히 '혈당 스파이크'라고 불러요.
-🔍 왜 음식마다 다를까?
-당이 얼마나 빨리 풀려나느냐의 차이예요. 이를 숫자로 나타낸 것이 '혈당지수(GI)'입니다. 함께 먹은 지방이나 수용성 식이섬유는 위가 비는 속도를 늦춰 곡선을 완만하게 만듭니다.
-
-🔄 반전: 같은 양의 당이라도 천천히 들어오면 언덕은 낮고 순해집니다. 높이만큼 '속도'도 중요하다는 뜻이에요.
-
-건강한 몸을 기준으로 모양을 단순하게 그린 그림입니다. 건강 상태는 전문가와 상담하세요.
-
+단 걸 먹으면 왜 금방 또 배가 고플까요? 🍪
+먼저, 단것 속의 당은 아주 빨리 피 속으로 들어와요. 그래서 피 속을 떠다니는 당이 갑자기 확 늘어나요.
+그러면 몸은 열쇠를 내보내요. 이 열쇠를 '인슐린'이라고 해요.
+인슐린은 온몸의 세포 문을 열어서 당을 안으로 들여보내요.
+그런데 당이 너무 갑자기 늘면 인슐린도 한꺼번에 많이 나와요.
+그래서 피 속의 당이 이번에는 쑥 내려가 버려요.
+당이 줄어들면 몸은 배고플 때와 비슷한 신호를 보내요. 그래서 힘이 빠지고 달콤한 것이 또 먹고 싶어져요.
+이런 일은 보통 먹고 나서 4시간 안에 일어나요.
+확 올랐다가 쑥 내려가는 모습이 꼭 롤러코스터 같아요.
 밥 먹고 혈당이 오르내리는 건 몸이 정상적으로 일하는 모습이에요. 다만 너무 가파른 롤러코스터는 피하자는 거죠. 🎢
 
-YOUR BLOOD SUGAR RIDE 🎢
-What does your blood sugar do after a meal? 🎢 Think of your blood as a water tank. Glucose fills it, peaking about an hour in (rarely above 140 mg/dL if you don't have diabetes). Insulin opens the drains into muscle, fat and liver, so it's back to baseline in 2-3 hours, and glucagon refills it from the liver if it dips. Fast-digesting sugar makes a steep spike; fat and soluble fiber slow stomach emptying for a gentler hill. (Simplified. Not medical advice.)
+WHY HUNGRY AGAIN SO SOON? 🍪
+Why are you hungry again soon after something sweet? 🍪
+👉 Sugar from sweets enters the blood very quickly
+👉 Blood sugar shoots up
+👉 The body releases insulin, a key that opens cells to let sugar in
+👉 A sudden surge of sugar calls out a lot of insulin at once
+👉 Blood sugar then drops fast
+👉 Low sugar feels a lot like hunger: tired, craving sweets
+It usually shows up within 4 hours of a sugary meal. Up fast, down fast, like a roller coaster.
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Blood sugar regulation, Postprandial glucose test, Glycemic index)
+Sources: Wikipedia (Reactive hypoglycemia), 안내
 
-#혈당 #혈당스파이크 #인슐린 #글루카곤 #몸의원리 #과학상식 #bloodsugar #glucose #humanbody #sciencefacts #잡학사전 #8bitcurious
+#혈당 #인슐린 #단것 #왜그럴까 #과학상식 #우리몸 #bloodsugar #insulin #sugar #howitworks #잡학사전 #8bitcurious

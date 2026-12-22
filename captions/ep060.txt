@@ -1,30 +1,27 @@
-핫팩은 뜯기만 해도 왜 뜨거워질까요? 🔥
-1) 개봉: 겉 포장을 뜯으면 공기가 통하는 속 주머니로 공기가 스며듭니다.
-2) 철: 주머니 안에는 고운 철가루가 들어 있고, 공기 속 산소와 만납니다.
-3) 녹: 철이 산소, 물과 반응해 녹이 되면서 열을 내놓습니다.
-4) 소금: 함께 든 소금이 이 반응을 재촉합니다. 질석은 반응에 쓸 물을 머금고 있습니다.
-20분쯤 지나면 가장 뜨거워지고 여러 시간 동안 열이 이어집니다. 최고 74도까지 올라갈 수 있으니 맨살에 오래 대지 마세요.
-그러니까 핫팩의 열은 아주 빠르게 일어나는 녹슬기에서 나옵니다.
-영상은 핫팩을 자른 단면을 단순하게 그린 것입니다.
+핫팩은 흔들면 왜 뜨거워질까요? 🔥
+먼저, 핫팩 속에는 아주 고운 쇳가루가 들어 있어요.
+쇠는 공기 속 산소와 만나면 붉은 녹이 슬어요. 그런데 녹이 슬 때는 열이 조금 나요. 이것을 '산화'라고 해요.
+못은 아주 천천히 녹슬어서 열이 나도 느낄 수가 없어요.
+핫팩은 쇠를 가루로 만들어서 한꺼번에 빨리 녹슬게 했어요. 소금과 물기도 함께 넣어서 더 빨리 녹슬게 도와줘요.
+흔들면 공기가 가루 사이사이로 골고루 들어가요.
+그래서 20분쯤 지나면 가장 뜨겁고, 그 뒤로 몇 시간 동안 따뜻해요. 74도까지 오르기도 하니 맨살에 오래 대지 않아요.
+포장을 뜯기 전에는 비닐이 공기를 막고 있어서 안 뜨거워요.
+쇳가루가 모두 녹슬고 나면 더는 열이 나지 않아요.
 핫팩은 철가루가 녹스는 반응을 일부러 빠르게 만든 거예요. 녹이 스는 게 이렇게 따뜻할 줄 누가 알았을까요? 🔥
 
-HOW HAND WARMERS WORK 🔥
-Why does a hand warmer heat up the moment you open it? 🔥
-👉 Tear the wrapper and air seeps into the breathable pouch
-👉 Inside is fine iron powder, and it meets the oxygen
-👉 Iron + oxygen + water turns into rust, and that reaction releases heat
-👉 Salt speeds it up, and vermiculite holds the water
-It peaks after about 20 minutes and stays warm for hours. It can reach 74 C, so don't hold it on bare skin for long.
-Plot twist: the heat is literally just very fast rusting.
-(Cutaway, simplified.)
+WHY DO HAND WARMERS HEAT UP? 🔥
+Why does a hand warmer heat up when you shake it? 🔥
+👉 Inside is a very fine iron powder
+👉 Iron reacts with oxygen in the air and rusts
+👉 Rusting (oxidation) gives off a little heat
+👉 A nail rusts too slowly for you to feel it
+👉 Powder touches far more air, so it rusts quickly
+👉 Salt and moisture in the mix speed it up
+👉 Shaking lets air reach all of the powder
+It peaks about 20 minutes after opening, can reach 74 °C, and stays warm for hours. Once all the iron has rusted, it is finished.
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hand warmer), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 공기로 작동하는 손난로는 철가루, 활성탄, 질석(물을 머금음), 소금(반응 촉매), 셀룰로스를 공기가 통하는 주머니에 담은 것이다. 겉 포장에서 꺼내 공기에 닿는 순간 반응이 시작되고, 철이 산소·물과 반응해 녹(수화된 산화철)이 되는 발열 산화 반응으로 열을 낸다. 약 20분 뒤 최고 온도에 이르고 여러 시간 동안 열을 내며, 74도까지 올라갈 수 있어 어린아이 피부에 닿지 않게 하라는 주의가 붙는다: Wikipedia, Hand warmer
-
-#핫팩 #손난로 #겨울 #녹 #생활과학 #과학상식 #handwarmer #rust #chemistry #sciencefacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#핫팩 #손난로 #산화 #왜그럴까 #과학상식 #겨울 #handwarmer #rust #chemistry #howitworks #잡학사전 #8bitcurious
