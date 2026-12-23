@@ -2173,6 +2173,7 @@
   "t": 3.9,
   "kr": "굴착기 팔은 왜\n그렇게 힘이 셀까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
