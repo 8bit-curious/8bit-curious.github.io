@@ -2152,6 +2152,7 @@
   "t": 3.9,
   "kr": "잠드는 순간 뇌는\n무슨 일을 할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
