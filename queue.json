@@ -2579,5 +2579,13 @@
     "caption_file": "captions/ep167.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 186,
+    "title": "냄비 바닥은 왜 두꺼울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep186_panbase_v1.mp4",
+    "caption_file": "captions/ep186.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
