@@ -2731,5 +2731,13 @@
     "caption_file": "captions/ep283.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 122,
+    "title": "꽃향기는 어떻게 병에 담을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep122_essential_v1.mp4",
+    "caption_file": "captions/ep122.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
