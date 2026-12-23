@@ -2715,5 +2715,13 @@
     "caption_file": "captions/ep264.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 289,
+    "title": "마늘과 양파의 톡 쏘는 냄새, 몸은 어디에 쓸까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep289_sulfur_v1.mp4",
+    "caption_file": "captions/ep289.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
