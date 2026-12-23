@@ -1,0 +1,21 @@
+손이 떨리는데 사진은 왜 안 흔들릴까요? 📷
+사진은 셔터가 열린 동안 들어온 빛을 모아서 찍어요.
+그동안 손이 떨리면 빛이 번져서 사진이 흐려져요.
+그래서 카메라 속에는 떨림을 재는 센서가 두 개 있어요.
+카메라가 흔들리면 렌즈 한 장을 반대로 밀어서 빛을 제자리에 보내요.
+이것을 '광학식 손떨림 보정'이라고 해요.
+덕분에 셔터를 4~30배 더 오래 열어도 사진이 안 흔들려요.
+
+WHY AREN'T SHAKY PHOTOS BLURRY? 📷
+Why aren't shaky-hand photos blurry? 📷
+👉 A photo gathers light while the shutter is open
+👉 Shake smears that light into blur
+👉 Two sensors measure the shake
+👉 A lens element moves the opposite way
+👉 Exposures can be 4-30x longer without blur
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Image stabilization), 안내
+
+#손떨림보정 #카메라 #스마트폰카메라 #생활과학 #왜그럴까 #과학상식 #잡학 #imagestabilization #science #howitworks #잡학사전 #8bitcurious

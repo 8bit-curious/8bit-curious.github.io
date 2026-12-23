@@ -1,0 +1,21 @@
+햇살 속에 떠다니는 먼지는 왜 바닥에 안 떨어질까요? ☀️
+먼저, 먼지도 사실은 아주 천천히 떨어지고 있어요.
+떨어지는 것을 공기가 막는 힘을 '공기 저항'이라고 해요.
+작은 알갱이는 너무 가벼워서 공기를 잘 밀치지 못해요.
+그래서 0.01mm 먼지는 3m를 내려오는 데 약 8분이 걸려요.
+더 작은 초미세먼지는 약 4시간이나 걸려요.
+게다가 방 안 공기는 늘 움직여서 먼지를 다시 띄워 올려요.
+
+WHY DOESN'T DUST IN A SUNBEAM FALL? ☀️
+Why doesn't dust in a sunbeam fall? ☀️
+👉 It does fall, just very slowly
+👉 Air resistance pushes back
+👉 Tiny specks are too light to push through
+👉 A 0.01 mm speck takes ~8 minutes to fall 3 m
+👉 Moving air keeps lifting it again
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Tyndall effect), Indoor Air Quality Curriculum Project, Settling vs. Suspension, 안내
+
+#먼지 #햇살 #공기저항 #미세먼지 #왜그럴까 #과학상식 #생활과학 #dust #science #howitworks #잡학사전 #8bitcurious

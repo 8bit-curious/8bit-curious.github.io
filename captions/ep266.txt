@@ -1,0 +1,22 @@
+과속 카메라는 내 속도를 어떻게 잴까요? 📸
+먼저, 속도는 간 거리를 걸린 시간으로 나누면 나와요.
+그런데 카메라 앞 도로 바닥에는 센서가 두 개 묻혀 있어요.
+차가 첫 번째 센서를 지나면 시계가 재기 시작하고,
+두 번째 센서를 지나면 시계가 딱 멈춰요.
+도로에 묻힌 이 고리 모양 센서를 '루프 센서'라고 해요.
+두 센서 사이 거리는 정해져 있어서 시간만 알면 속도가 나와요.
+계산한 속도가 과속이면 그때 카메라가 찰칵 찍어요.
+
+HOW DO SPEED CAMERAS KNOW YOUR SPEED? 📸
+How do speed cameras know your speed? 📸
+👉 Speed = distance ÷ time
+👉 Two loop sensors are buried in the road
+👉 Sensor one starts the clock, sensor two stops it
+👉 Known distance + measured time = your speed
+👉 Too fast? Only then the camera fires
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Traffic enforcement camera), 비즈한국, 과속 단속 카메라의 원리, 안내
+
+#과속카메라 #단속카메라 #루프센서 #구간단속 #왜그럴까 #과학상식 #자동차 #speedcamera #science #howitworks #잡학사전 #8bitcurious

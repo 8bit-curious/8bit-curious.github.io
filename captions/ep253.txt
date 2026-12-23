@@ -1,0 +1,21 @@
+굴착기 팔은 어떻게 그렇게 힘이 셀까요? 🚜
+굴착기 팔에는 마디마다 길쭉한 쇠 통이 달려 있어요.
+기름의 힘으로 팔을 미는 이 통을 '유압 실린더'라고 해요.
+기름은 꾹 눌러도 거의 줄지 않아서 민 힘이 고스란히 전해져요.
+좁은 통을 누르면 이어진 넓은 통에서는 힘이 커져요.
+반지름이 10배라면 힘은 100배, 대신 100만큼 밀어야 1만큼 움직여요.
+그래서 엔진이 펌프를 돌려 기름을 쉬지 않고 밀어 줘요.
+
+WHY IS AN EXCAVATOR ARM SO STRONG? 🚜
+Why is an excavator arm so strong? 🚜
+👉 Each joint has a hydraulic cylinder
+👉 Oil barely compresses, so force gets through
+👉 A wide cylinder pushes harder than a narrow one
+👉 10x the radius = 100x the force (but 1/100 the travel)
+👉 The engine's pump keeps the oil coming
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hydraulic machinery), 안내
+
+#굴착기 #포클레인 #유압 #중장비 #왜그럴까 #과학상식 #잡학 #excavator #hydraulics #howitworks #잡학사전 #8bitcurious

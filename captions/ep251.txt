@@ -1,0 +1,22 @@
+낙하산은 천 한 장으로 어떻게 사람을 천천히 내려 줄까요? 🪂
+먼저, 떨어지는 사람은 아래의 공기를 밀어내며 내려와요.
+그런데 공기도 그만큼 사람을 위로 밀어 올려요.
+이렇게 공기가 막아서는 힘을 '공기 저항'이라고 해요.
+몸만으로는 이 힘이 작아 시속 약 190킬로미터로 떨어져요.
+그래서 넓은 천을 펼쳐 훨씬 많은 공기를 붙잡아요.
+공기 저항이 커져서 시속 약 28킬로미터로 느려져요.
+꼭대기의 작은 구멍은 공기를 조금 빼서 흔들림을 줄여요.
+
+HOW DOES A PARACHUTE SLOW YOU? 🪂
+How does a sheet of cloth slow a fall? 🪂
+👉 A falling body pushes air, and the air pushes back
+👉 That push is air resistance (drag)
+👉 A body alone falls at about 190 km/h
+👉 A wide canopy catches far more air, slowing to about 28 km/h
+👉 The vent on top lets a little air out to stop swinging
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Parachute), 안내
+
+#낙하산 #공기저항 #스카이다이빙 #왜그럴까 #과학상식 #parachute #drag #skydiving #physics #howitworks #잡학사전 #8bitcurious

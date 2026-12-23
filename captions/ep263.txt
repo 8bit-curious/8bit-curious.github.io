@@ -1,0 +1,21 @@
+3D 프린터는 실을 녹여서 어떻게 물건을 만들까요? 🧵
+재료는 실패에 감긴 플라스틱 실이고, 이 실을 '필라멘트'라고 해요.
+실은 뜨거운 머리 속에서 녹아 0.2~1mm의 작은 구멍으로 가늘게 나와요.
+머리는 컴퓨터가 시키는 대로 움직이며 바닥에 한 층을 그려요.
+한 층이 끝나면 조금 올라가서 다음 층을 그려요.
+이렇게 얇은 층이 층층이 쌓여서 물건의 모양이 돼요.
+허공에는 그릴 수 없어서 받침을 같이 뽑고 나중에 떼요.
+
+HOW DOES A 3D PRINTER BUILD THINGS? 🧵
+How does a 3D printer build things? 🧵
+👉 Plastic thread called filament feeds in
+👉 It melts in the hot head
+👉 It squeezes out a 0.2-1 mm nozzle
+👉 The head draws one layer, then moves up
+👉 Layer by layer, the shape appears
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Fused filament fabrication), 안내
+
+#3D프린터 #필라멘트 #만들기 #기계의원리 #왜그럴까 #과학상식 #잡학 #3dprinting #maker #howitworks #잡학사전 #8bitcurious

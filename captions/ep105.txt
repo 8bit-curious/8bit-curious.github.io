@@ -1,30 +1,27 @@
-가습기의 하얀 김, 끓이지도 않는데 어떻게 나올까요? 💨
-1) 진동: 초음파 가습기 바닥에는 작은 판이 있습니다. 이 판이 1초에 100만 번 넘게 떨립니다. 너무 빨라 소리로는 들리지 않습니다.
-2) 쪼갬: 그 떨림이 물 표면을 잘게 부숴 아주 작은 물방울을 만듭니다.
-3) 안개: 물방울이 공기 중으로 떠올라 하얀 안개로 퍼집니다. 그래서 김이 차갑습니다.
-4) 기화: 기화식은 방법이 다릅니다. 젖은 필터에 바람을 불어 물을 증발시킵니다. 빨래가 마르면서 방이 촉촉해지는 것과 같습니다.
-차이도 있습니다. 초음파식은 물을 통째로 쪼개 날리기 때문에 물속 미네랄도 함께 나와 흰 가루가 앉을 수 있습니다. 물통의 물이 오래되면 그 속의 균도 함께 퍼질 수 있어 물을 자주 갈고 통을 씻어야 합니다. 기화식은 물만 날아가고 미네랄은 필터에 남습니다. 방이 습해질수록 덜 증발해 어느 정도 스스로 조절됩니다.
-반전: 초음파 가습기의 하얀 김은 수증기가 아니라 작은 물방울입니다.
-그림의 물방울은 실제보다 훨씬 크게 그렸습니다.
-1초에 100만 번이라니, 가습기 바닥에서 제일 바쁜 직원이 일하고 있었네요. 😄
+가습기에서 나오는 하얀 김은 뜨거울까요? 💨
+먼저, 주전자의 김은 물을 끓여서 나오니까 뜨거워요.
+그런데 가습기의 하얀 김은 손을 대 보면 오히려 시원해요.
+이 가습기는 물을 끓이지 않기 때문이에요.
+대신 물통 바닥에 작은 떨림판이 하나 있어요.
+이 판은 1초에 100만 번 넘게 떨어요.
+이렇게 빠른 떨림을 쓰는 가습기를 '초음파 가습기'라고 해요.
+떨림이 물을 아주 작은 물방울로 잘게 부숴서 튕겨 올려요.
+그래서 하얀 김의 정체는 작은 물방울이 뜬 안개예요.
+(물을 끓이는 가열식 가습기의 김은 뜨거워요.)
 
-HOW HUMIDIFIERS WORK 💨
-That white mist from a humidifier: how, without boiling? 💨
-👉 At the bottom of an ultrasonic humidifier sits a small disc vibrating over a million times a second, far too fast to hear
-👉 The vibration shatters the water surface into tiny droplets
-👉 The droplets float up and drift out as cool fog
-👉 Evaporative humidifiers work differently: a fan blows air through a wet wick, like laundry drying in a room
-The difference: ultrasonic models throw out whatever is in the water, minerals included (hello, white dust), so change the water often and keep the tank clean. Evaporative models release only water and leave the minerals in the wick, and they slow down on their own as the room gets humid.
-Plot twist: that white "steam" isn't steam at all. It's tiny droplets of liquid water.
-(Droplets drawn much larger than real.)
+IS HUMIDIFIER MIST HOT? 💨
+Is the white mist from a humidifier hot? 💨
+👉 Kettle steam is hot because the water is boiled
+👉 An ultrasonic humidifier boils nothing
+👉 A ceramic disc vibrates at 1 to 2 MHz, over a million times a second
+👉 The vibration breaks water into droplets about 1 micron across
+👉 So the white mist is a cool fog of droplets, not steam
+👉 The droplets quickly evaporate into invisible vapor
+👉 Minerals in hard tap water can settle nearby as white dust
+(Steam-type humidifiers do heat the water.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Humidifier), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 초음파 가습기는 초음파 주파수로 진동하는 세라믹 진동판(압전 소자, 1~2MHz)으로 물방울을 만든다. 기화식은 다공성 심지(필터)가 물통의 물을 빨아올리고 팬이 젖은 심지에 바람을 불며, 방의 습도가 오르면 증발이 줄어 어느 정도 스스로 조절된다. 초음파식과 임펠러식은 물통 속 미네랄 같은 불순물이 물방울에 섞여 나와 '흰 가루'를 만들 수 있고, 고인 물에서 자란 균도 함께 퍼질 수 있다. 흰 가루는 증류수를 쓰면 막을 수 있다. 기화식은 미네랄이 심지에 남는다. 가열식은 물을 끓이는 데 에너지가 훨씬 많이 든다: Wikipedia, Humidifier
-
-#가습기 #초음파 #기화식 #습도 #생활과학 #잡학 #humidifier #ultrasonic #mist #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#가습기 #초음파 #안개 #왜그럴까 #과학상식 #생활과학 #humidifier #ultrasonic #mist #howitworks #잡학사전 #8bitcurious

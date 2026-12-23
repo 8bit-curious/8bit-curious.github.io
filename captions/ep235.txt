@@ -1,0 +1,21 @@
+자동차 와이퍼는 어떻게 왔다 갔다 할까요? 🚗
+먼저, 와이퍼를 움직이는 건 작은 전기 모터예요.
+그런데 모터는 한쪽으로 빙글빙글 돌기만 해요.
+그래서 모터에 짧은 팔을 달고 그 끝에 긴 막대를 이어요.
+그러면 팔이 한 바퀴 돌 때마다 막대가 밀렸다 당겨졌다 해요.
+그 막대가 와이퍼 뿌리를 밀고 당겨 와이퍼가 왔다 갔다 해요.
+이렇게 막대를 이어 움직임을 바꾸는 장치를 '링크'라고 해요.
+
+HOW DO WIPERS SWING BACK AND FORTH? 🚗
+How do wipers swing back and forth? 🚗
+👉 A small electric motor drives them
+👉 But a motor only spins one way
+👉 A short arm on the motor pushes and pulls a long rod
+👉 The rod rocks the wiper to and fro
+👉 Rods joined like this are called a linkage
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Windscreen wiper), 안내
+
+#와이퍼 #자동차 #링크 #모터 #왜그럴까 #과학상식 #wipers #car #science #howitworks #잡학사전 #8bitcurious

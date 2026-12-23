@@ -1,32 +1,25 @@
-체중계에 올라섰을 뿐인데 근육량과 체지방이 나옵니다. 어떻게 아는 걸까요? ⚡
-1) 전류: 발바닥의 전극으로 아주 약한 전류를 몸에 흘립니다.
-2) 저항: 이때 전압을 재서 전기가 흐르기 힘든 정도(임피던스)를 계산합니다.
-3) 물길: 전기는 물이 많은 곳을 잘 지나갑니다. 근육이 많은 사람은 몸속 물이 많은 편이라 전기가 더 잘 흐릅니다.
-4) 계산: 여기에 키, 몸무게, 나이, 성별을 넣은 식으로 근육과 지방의 양을 어림합니다.
-즉 근육을 직접 들여다보고 재는 것이 아니라 식으로 추정한 값입니다. 그래서 물을 얼마나 마셨는지, 밥을 먹었는지, 운동을 했는지에 따라 숫자가 달라집니다. 식사 직후에는 체지방이 낮게 나옵니다.
-반전: 발만 대거나 손만 대는 두 전극 방식은 대체로 덜 정확합니다.
-이 방법의 첫 연구는 1962년에 나왔고, 가정용 측정기는 1980년대 중반부터 팔리기 시작했습니다.
-전류의 모습은 이해를 돕기 위해 크게 과장해 그렸습니다.
-숫자가 마음에 안 드는 날엔 근육 탓이 아니라 물 한 잔 탓일 수도 있겠네요. 🥤
+체중계에 올라서기만 했는데 근육량을 어떻게 알까요? ⚡
+먼저, 발이 닿는 금속판에서 아주 약한 전기가 나와요.
+이 전기는 한쪽 발로 들어가서 몸을 지나 반대쪽 발로 나와요.
+그런데 전기는 물이 많은 곳을 잘 지나가요.
+근육이 많은 몸에는 물이 많아서 전기가 쉽게 흘러요.
+체중계는 전기가 몸을 지나기가 얼마나 힘들었는지를 재요.
+이렇게 전기로 몸을 살피는 방법을 '생체 전기 저항 분석'이라고 해요.
+여기에 키, 몸무게, 나이를 넣어서 계산식으로 근육량을 어림해요.
+하지만 직접 잰 게 아니라서 밥을 먹거나 운동한 뒤엔 숫자가 달라져요.
 
-HOW BODY FAT SCALES WORK ⚡
-You just step on a scale, and it shows muscle and body fat. How? ⚡
-👉 Electrodes under your feet send a very weak current through your body
-👉 The scale measures the voltage and works out the impedance, how hard it is for current to flow
-👉 Current travels easily through water. A more muscular body tends to hold more water, so impedance is lower
-👉 A formula then combines that with your height, weight, age and sex
-So it is an estimate, not a direct look at your muscles. Hydration, meals and exercise all shift the numbers. Right after a meal, body fat reads lower.
-Plot twist: two-electrode devices, feet only or hands only, are generally less accurate.
-The first studies date from 1962, and consumer devices arrived in the mid-1980s.
-(The current is exaggerated for illustration.)
+HOW DOES A SCALE KNOW YOUR MUSCLE? ⚡
+How does a scale know your muscle mass? ⚡
+👉 Metal pads send a weak current through the body
+👉 The scale measures how hard it is for the current to pass (impedance)
+👉 A more muscular body tends to hold more water, so impedance is lower
+👉 This is bioelectrical impedance analysis (BIA)
+👉 Equations with height, weight, age and sex turn it into an estimate
+👉 Hydration, meals and exercise change the reading
+👉 Typical agreement with reference methods: about ±10%
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Bioelectrical impedance analysis), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 생체 전기 임피던스 분석은 약한 전류를 몸에 흘리고 전압을 재어 임피던스를 계산한다. 근육이 많은 사람은 몸속 물이 많은 경향이 있어 임피던스가 낮다. 체성분 추정은 입력한 키와 몸무게에 따른 가정에도 기대며, 성별·나이 등의 자료로 만든 경험식을 쓴다. 측정값은 탈수, 식사, 운동, 체온의 영향을 받고 식사 직후에는 체지방이 낮게 나온다. 발-발, 손-손 같은 두 전극 방식은 대체로 덜 정확하다. 1962년 토마세가 전기 임피던스 측정을 이용한 첫 연구를 했고, 소비자용 체지방 측정기와 체중계는 1980년대 중반에 판매되기 시작했다: Wikipedia, Bioelectrical impedance analysis
-
-#체성분 #체지방 #근육량 #체중계 #원리 #생활과학 #잡학 #bodycomposition #howitworks #funfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#체중계 #근육량 #체성분 #왜그럴까 #과학상식 #우리몸 #bia #bodycomposition #scale #howitworks #잡학사전 #8bitcurious

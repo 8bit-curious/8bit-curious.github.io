@@ -1,0 +1,24 @@
+로봇청소기는 집 구조를 어떻게 알까요? 🤖
+먼저, 옛날 로봇청소기는 부딪히면 방향만 바꾸며 이리저리 다녔어요.
+그런데 요즘 로봇청소기는 벽을 향해 레이저 빛을 쏴요.
+빛이 벽에 맞고 돌아오는 시간을 재면 거리를 알 수 있어요.
+이렇게 빛을 쏴서 거리를 재는 걸 '라이다'라고 해요.
+이 눈이 빙글빙글 돌면서 사방의 벽까지 거리를 재요.
+잰 곳마다 점을 찍어 이으면 방 모양의 지도가 돼요.
+동시에 지도 속에서 내가 어디 있는지도 계속 따져요.
+레이저 대신 카메라로 보고 지도를 그리는 로봇도 있어요.
+그래서 이리저리 헤매지 않고 줄을 맞춰 차례로 청소해요.
+
+HOW ROBOT VACUUMS MAP YOUR HOME 🤖
+How does a robot vacuum know your home? 🤖
+👉 Early robots bumped around at random
+👉 Lidar: shoot a laser, time the reflection, get the distance
+👉 A spinning scanner measures all around and the dots form a map
+👉 The robot tracks its own position on that map at the same time
+👉 Some use cameras, and drop sensors guard the stairs
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Robotic vacuum cleaner, Lidar, Simultaneous localization and mapping), 안내
+
+#로봇청소기 #라이다 #지도 #왜그럴까 #과학상식 #기계 #robotvacuum #lidar #mapping #howitworks #잡학사전 #8bitcurious

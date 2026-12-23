@@ -1,0 +1,22 @@
+비행기 창문은 왜 모서리가 둥글까요? ✈️
+먼저, 높이 날 때 비행기 안은 바깥보다 공기가 훨씬 빵빵해요.
+그래서 비행기 몸통은 풍선처럼 바깥으로 밀려요.
+그런데 창문 구멍이 있으면 힘이 구멍을 돌아서 지나가요.
+이때 뾰족한 모서리에는 힘이 한곳에 몰려요.
+이렇게 힘이 한곳에 몰리는 걸 '응력 집중'이라고 해요.
+날 때마다 힘을 받다 보면 몰린 곳에서 작은 금이 시작돼요.
+그래서 모서리를 둥글게 해서 힘이 고르게 퍼지게 해요.
+
+WHY ARE PLANE WINDOWS ROUNDED? ✈️
+Why are plane windows rounded? ✈️
+👉 At altitude, cabin air presses outward on the body
+👉 Force has to flow around every opening
+👉 At a sharp corner it piles up: stress concentration
+👉 Flight after flight, cracks can start there
+👉 Rounded corners spread the force evenly
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Stress concentration, De Havilland Comet), 안내
+
+#비행기 #창문 #응력집중 #왜그럴까 #과학상식 #공학 #airplane #window #engineering #howitworks #잡학사전 #8bitcurious

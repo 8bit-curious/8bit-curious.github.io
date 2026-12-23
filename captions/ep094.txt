@@ -1,30 +1,28 @@
-환율은 누가 정할까요? 💱
-(화면의 환율 숫자는 원리를 보여 주기 위한 예시입니다.)
-1) 시장: 대부분의 나라에서 환율은 외환 시장에서 매 순간 정해집니다.
-2) 수요: 달러를 사려는 사람이 많아지면 달러값이 오릅니다.
-3) 공급: 달러를 팔려는 사람이 많아지면 달러값이 내립니다.
-4) 금리: 보통 금리가 높은 나라의 돈은 찾는 사람이 늘어 값이 오르는 쪽으로 힘을 받습니다.
-누군가 숫자를 정해 주는 것이 아니라 사려는 힘과 팔려는 힘이 맞서는 자리에서 값이 정해집니다. 이 시장은 주말을 빼고 하루 24시간 열려 있고, 2013년 조사에서 하루 거래액이 5조 달러를 넘었습니다.
-다만 정부가 환율을 일정한 값에 묶어 두는 나라도 있습니다.
+뉴스에 매일 나오는 환율, 누가 정하는 걸까요? 💱
+먼저, 다른 나라에 가려면 우리 돈으로 그 나라 돈을 사야 해요.
+이때 다른 나라 돈 하나의 값을 '환율'이라고 해요.
+그런데 이 값은 보통 누가 딱 정해 주는 게 아니에요.
+시장에서 사과 값이 정해지듯이 돈의 값도 시장에서 정해져요.
+달러를 사려는 사람이 많아지면 환율이 오르고, 팔려는 사람이 많아지면 내려요.
+이 시장은 세계를 돌며 평일 24시간 열려서 값이 쉬지 않고 바뀌어요.
+값이 너무 크게 흔들리면 나라의 은행이 돈을 사고팔아 달래기도 해요.
+(영상 속 원화 숫자는 설명을 위한 예시예요.)
 환율은 누가 정해 주는 게 아니라 사고팔려는 사람들의 줄다리기로 매 순간 정해져요. 🌐
 
-HOW EXCHANGE RATES MOVE 💱
-Who actually sets exchange rates? 💱
-(The numbers on screen are made-up examples to show the idea.)
-👉 For most currencies the rate is set moment by moment in the foreign exchange market
-👉 More people wanting dollars pushes the dollar up
-👉 More people selling dollars pushes it down
-👉 Higher interest rates generally attract more demand for a currency
-Nobody announces the number. It's wherever buying and selling pressure balance. The market trades 24 hours a day except weekends, and a 2013 survey put daily trading above $5 trillion.
-Plot twist: some countries skip all this and fix their rate.
+WHO SETS THE EXCHANGE RATE? 💱
+Who decides the exchange rate? 💱
+👉 An exchange rate is the price of one currency in another
+👉 In a floating system nobody announces it
+👉 It is set in the foreign exchange market by supply and demand
+👉 More buyers for a currency push its price up, more sellers push it down
+👉 The market runs 24 hours a day except weekends
+👉 Higher interest rates draw money in and raise demand
+👉 Central banks can buy or sell currency to calm big swings
+👉 Some countries peg the rate instead, like China's 8.2768 yuan per dollar from 1994 to 2005
+(The won figures in the video are examples only.)
 
-Simplified visuals for educational purposes. 이해를 돕기 위해 단순화한 그림입니다.
-Picture and music are generated entirely by code. 그림과 음악은 모두 코드로 만들었습니다.
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Exchange rate), 안내
 
-🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요.
-🔎 Search every curious fact 👉 link in bio
-
-Sources
-• 변동 환율제에서 환율은 외환 시장에서 수요와 공급의 힘으로 정해진다. 어떤 통화에 대한 수요가 공급보다 많으면 그 통화의 가치가 오른다. 일반적으로 한 나라의 금리가 높을수록 그 통화에 대한 수요가 커진다. 외환 시장은 주말을 빼고 하루 24시간 거래되며, 국제결제은행의 2013년 조사에서 하루 거래액은 5조 3천억 달러였다. 나라마다 환율 제도를 정하며 환율을 고정해 두는 제도도 있다: Wikipedia, Exchange rate
-
-#환율 #달러 #외환시장 #경제상식 #돈의원리 #금리 #exchangerate #forex #economics #moneyfacts #잡학사전 #8비트 #픽셀아트 #howitworks #pixelart #chiptune #8bitcurious
+#환율 #달러 #외환시장 #왜그럴까 #경제상식 #생활경제 #exchangerate #forex #economics #howitworks #잡학사전 #8bitcurious

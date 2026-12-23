@@ -1,25 +1,28 @@
-피스톤이 없는 엔진, 로터리 엔진은 어떻게 돌까요? 🔺
-🔍 생김새
-땅콩처럼 생긴 통 안에서 세모난 로터가 돕니다. 로터와 벽 사이에 방이 세 개 생기고, 로터가 돌면 방의 크기가 계속 바뀝니다.
-🔍 방 하나를 따라가 보면
-1) 흡입: 방이 넓어지며 공기와 연료를 빨아들입니다.
-2) 압축: 로터가 돌면 방이 좁아져 꽉 눌립니다.
-3) 폭발: 점화되면 폭발이 로터를 밀고, 로터가 가운데 축을 돌립니다.
-4) 배기: 방이 다시 좁아지며 탄 가스를 밀어냅니다.
-🔍 왜 피스톤이 필요 없을까?
-보통 엔진은 피스톤이 오르내리는 힘을 회전으로 바꿉니다. 로터리 엔진은 처음부터 도는 로터가 네 가지 일을 다 합니다. 세 방이 동시에 서로 다른 일을 해서 축이 한 바퀴 돌 때마다 폭발이 한 번 일어납니다.
-🔍 얼마나 빠를까?
-축이 4,500rpm이면 로터 하나가 1초에 75번 폭발합니다.
-🔍 반전
-로터가 한 바퀴 도는 동안 가운데 축은 세 바퀴를 돕니다. 로터는 느긋해 보여도 축은 세 배로 바쁜 셈입니다.
-영상 속 움직임은 보기 쉽게 아주 느리게 그렸습니다.
+삼각김밥처럼 생긴 부품이 빙글빙글 도는 엔진이 있다고요? 🍙
+먼저, 보통 자동차 엔진은 피스톤이 위아래로 오르내려요.
+그런데 바퀴는 돌아야 하니까 오르내림을 도는 움직임으로 바꿔 줘야 해요.
+그래서 처음부터 도는 엔진이 나왔어요. 통 안에서 세모가 빙글빙글 돌아요.
+이 세모를 '로터'라고 하고, 이 엔진을 '로터리 엔진'이라고 해요.
+로터와 벽 사이에는 방이 세 개 생겨요.
+방이 넓어지면서 공기와 연료를 빨아들이고,
+좁아져 꾹 눌리면 불꽃이 튀고 폭발이 로터를 밀어 돌려요.
+세 방이 쉬지 않고 일해서 작아도 힘이 세고 부드러워요.
+하지만 로터 모서리의 마개가 잘 닳고 연료를 더 많이 쓰는 편이에요.
 로터리 엔진의 로터는 삼각김밥처럼 생겼어요. 이 삼각김밥 하나가 돌면서 흡입부터 배기까지 혼자 다 해내죠. 🍙
 
-HOW A ROTARY ENGINE WORKS 🔺
-An engine with no pistons: a triangular rotor turns inside a figure-eight-like housing, so the three chambers keep changing size. A chamber grows and draws in the mixture, shrinks and squeezes it, fires and pushes the rotor round, then shrinks again and sweeps the burnt gas out. All three chambers work at once, so there is one power pulse per shaft revolution: 75 a second at 4,500 rpm. The shaft turns three times for every turn of the rotor.
+AN ENGINE WITH A SPINNING TRIANGLE? 🍙
+An engine with a spinning triangle inside? 🍙
+👉 Most engines use pistons that go up and down
+👉 The Wankel rotary engine spins from the start
+👉 A triangular rotor turns in a figure-eight-like housing
+👉 It forms 3 moving chambers
+👉 Each one does intake, compression, expansion and exhaust
+👉 Compact, smooth, few parts
+👉 Weak points: apex seals, lower thermal efficiency
+👉 First ran in 1957
 
 그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
 🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
-Sources: Wikipedia (Wankel engine), 4,500rpm ÷ 60, ÷ 3
+Sources: Wikipedia (Wankel engine), 안내
 
-#로터리엔진 #방켈엔진 #엔진의원리 #작동원리 #rotaryengine #wankel #engine #잡학사전 #8bitcurious
+#로터리엔진 #방켈엔진 #엔진 #왜그럴까 #과학상식 #자동차 #rotaryengine #wankel #engine #howitworks #잡학사전 #8bitcurious

@@ -1,0 +1,21 @@
+도어락은 비밀번호가 맞는지 어떻게 알까요? 🔐
+먼저, 도어락 속에는 진짜 비밀번호가 저장돼 있어요.
+번호를 누르면 그 숫자가 전기 신호로 자물쇠에 들어가요.
+자물쇠는 누른 번호와 저장된 번호를 비교해요.
+이렇게 맞는지 확인하는 일을 '인증'이라고 해요.
+번호가 같으면 모터나 전자석이 빗장을 움직여 문이 열려요.
+하나라도 다르면 빗장은 움직이지 않아요.
+
+HOW DOES A DOOR LOCK CHECK YOUR CODE? 🔐
+How does a door lock check your code? 🔐
+👉 The real code is stored inside the lock
+👉 Each key press goes in as an electric signal
+👉 The lock compares the two codes
+👉 A match makes a motor move the bolt
+👉 Four digits: 10,000 codes. Six: a million
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Electronic lock, Smart lock), 안내
+
+#도어락 #비밀번호 #인증 #자물쇠 #왜그럴까 #과학상식 #생활과학 #doorlock #science #howitworks #잡학사전 #8bitcurious

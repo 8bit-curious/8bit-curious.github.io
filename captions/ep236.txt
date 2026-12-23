@@ -1,0 +1,24 @@
+발로 살짝 밟는데 어떻게 무거운 차가 멈출까요? 🚗
+먼저, 브레이크 페달은 힘을 키워 주는 긴 지렛대예요.
+이 힘이 기름이 가득 든 통의 마개를 밀어요.
+기름은 눌러도 줄어들지 않아서 미는 힘을 바퀴까지 전해요.
+그런데 바퀴 쪽 통이 더 넓어서 힘이 한 번 더 커져요.
+이렇게 액체로 힘을 전하고 키우는 걸 '유압'이라고 해요.
+게다가 차에는 밟는 힘을 더 키워 주는 장치도 있어요.
+이렇게 커진 힘이 패드를 도는 원판 양쪽에 꽉 눌러요.
+그러면 문지르는 힘, 마찰 때문에 바퀴가 점점 느려져요.
+(숫자 3배, 4배는 이해를 돕는 예시예요)
+
+HOW DO CAR BRAKES WORK? 🚗
+How can one foot stop a heavy car? 🚗
+👉 The pedal is a lever that multiplies your push
+👉 It pushes a piston, and brake fluid carries the force to the wheels
+👉 A wider piston at the wheel multiplies it again: hydraulics
+👉 A booster adds even more
+👉 Pads squeeze the spinning disc and friction slows the wheel
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Hydraulic brake, Hydraulic brake), 안내
+
+#브레이크 #자동차 #유압 #왜그럴까 #과학상식 #기계 #brakes #hydraulics #cars #howitworks #잡학사전 #8bitcurious

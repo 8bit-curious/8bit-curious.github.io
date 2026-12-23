@@ -1,0 +1,21 @@
+카메라는 어디에 초점을 맞출지 어떻게 알까요? 📷
+렌즈 위치가 딱 맞으면 사진이 또렷해요.
+또렷한 사진은 밝은 곳과 어두운 곳의 경계가 뚜렷해요.
+이 밝고 어두운 차이를 '대비'라고 해요.
+카메라는 렌즈를 움직이며 대비가 가장 큰 곳을 찾아요.
+더 빠른 방법은 빛을 둘로 나눠 두 그림을 비교해요.
+어둡거나 한 가지 색인 곳에서는 헤매기도 해요.
+
+HOW DOES A CAMERA KNOW WHERE TO FOCUS? 📷
+How does a camera know where to focus? 📷
+👉 Sharp photos have crisp light-dark edges
+👉 That difference is called contrast
+👉 The camera moves the lens until contrast peaks
+👉 A faster way splits light into two images and compares
+👉 Dark or plain scenes can still fool it
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Autofocus), 안내
+
+#카메라 #자동초점 #사진 #초점 #왜그럴까 #과학상식 #잡학 #autofocus #camera #howitworks #잡학사전 #8bitcurious

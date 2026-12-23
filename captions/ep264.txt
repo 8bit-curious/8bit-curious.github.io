@@ -1,0 +1,21 @@
+레이저 빛은 왜 퍼지지 않고 곧게 갈까요? 🔴
+손전등 빛은 알갱이들의 방향과 박자가 제각각이라 금방 퍼져요.
+레이저 속에는 거울 두 장이 마주 보고 있어요.
+그 사이에서 빛 알갱이 하나가 자기와 똑같은 쌍둥이를 불러내요.
+이걸 '유도 방출'이라고 해요.
+빛이 거울 사이를 오가며 쌍둥이가 불어나고, 살짝 비치는 거울로 나와요.
+모두 같은 방향, 같은 박자라서 곧게 가요.
+
+WHY DOES LASER LIGHT STAY STRAIGHT? 🔴
+Why does laser light stay straight? 🔴
+👉 Flashlight light goes every which way
+👉 A laser has two facing mirrors
+👉 One bit of light calls out an identical twin: stimulated emission
+👉 Twins multiply between the mirrors, then exit
+👉 Same direction, same beat (still ~500 km wide at the Moon)
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Laser), 안내
+
+#레이저 #빛 #유도방출 #과학 #왜그럴까 #과학상식 #잡학 #laser #light #howitworks #잡학사전 #8bitcurious
