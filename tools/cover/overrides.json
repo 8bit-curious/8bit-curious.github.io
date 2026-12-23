@@ -2075,6 +2075,7 @@
   "t": 3.9,
   "kr": "냄비 바닥은\n왜 두꺼울까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
