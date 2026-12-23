@@ -2755,5 +2755,13 @@
     "caption_file": "captions/ep163.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 267,
+    "title": "멈추지 않았는데 통행료는 어떻게 빠져나갈까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep267_etoll_v1.mp4",
+    "caption_file": "captions/ep267.txt",
+    "approved": false,
+    "detail": 4
   }
 ]

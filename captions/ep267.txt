@@ -1,0 +1,21 @@
+멈추지 않았는데 통행료는 어떻게 빠져나갈까요? 🚗
+차 앞 유리 쪽에는 작은 단말기가 있어요.
+요금소 위 안테나가 전파로 '누구세요?' 하고 물어요.
+단말기가 자기 번호를 전파로 바로 대답해요.
+이렇게 전파로 알아보는 걸 '무선 인식'이라고 해요.
+번호를 안 컴퓨터가 미리 넣어 둔 돈에서 요금을 빼요.
+단말기가 없으면 카메라가 번호판을 찍어 둬요.
+
+HOW DOES A TOLL GET PAID WITHOUT STOPPING? 🚗
+How is a toll paid without stopping? 🚗
+👉 A small unit sits behind the windshield
+👉 An antenna above the lane asks by radio
+👉 The unit answers with its ID number
+👉 A computer debits a prepaid account
+👉 No unit? A camera snaps the licence plate
+
+그림과 음악은 모두 코드로 만들었어요(단순화한 그림). Visuals & music made with code.
+🔎 세상의 모든 잡학 지식, 프로필 링크에서 검색해 보세요. / link in bio
+Sources: Wikipedia (Electronic toll collection), 안내
+
+#하이패스 #통행료 #고속도로 #무선인식 #왜그럴까 #과학상식 #잡학 #rfid #tollroad #howitworks #잡학사전 #8bitcurious
