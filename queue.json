@@ -2683,5 +2683,13 @@
     "caption_file": "captions/ep261.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 160,
+    "title": "버섯과 게 껍데기의 공통점은?",
+    "video_url": "https://8bit-curious.github.io/videos/ep160_chitin_v1.mp4",
+    "caption_file": "captions/ep160.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
