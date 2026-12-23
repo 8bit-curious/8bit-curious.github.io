@@ -1449,7 +1449,7 @@
     "title": "라면 먹고 자면 왜 얼굴이 부을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep320_puffy_v1.mp4",
     "caption_file": "captions/ep320.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1457,7 +1457,7 @@
     "title": "헬륨 풍선을 마시면 왜 목소리가 변할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep334_helium_v1.mp4",
     "caption_file": "captions/ep334.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1465,7 +1465,7 @@
     "title": "상처에 소독약을 바르면 왜 거품이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep290_peroxide_v1.mp4",
     "caption_file": "captions/ep290.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1473,7 +1473,7 @@
     "title": "양파를 썰면 왜 눈물이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep277_onion_v1.mp4",
     "caption_file": "captions/ep277.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
