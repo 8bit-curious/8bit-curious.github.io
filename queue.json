@@ -2659,5 +2659,13 @@
     "caption_file": "captions/ep149.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 258,
+    "title": "오르골은 어떻게 혼자 노래를 연주할까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep258_musicbox_v1.mp4",
+    "caption_file": "captions/ep258.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
