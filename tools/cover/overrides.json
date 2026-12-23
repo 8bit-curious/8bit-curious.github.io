@@ -2210,5 +2210,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "256": {
+  "t": 3.9,
+  "kr": "주전자 뚜껑은 왜\n들썩일까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
