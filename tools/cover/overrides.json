@@ -2098,5 +2098,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 280
+ },
+ "260": {
+  "t": 3.9,
+  "kr": "손이 떨리는데 사진은\n왜 안 흔들릴까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
