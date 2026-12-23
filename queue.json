@@ -2763,5 +2763,13 @@
     "caption_file": "captions/ep267.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 185,
+    "title": "스테인리스는 왜 녹이 안 슬까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep185_stainless_v1.mp4",
+    "caption_file": "captions/ep185.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
