@@ -2635,5 +2635,13 @@
     "caption_file": "captions/ep154.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 263,
+    "title": "실을 녹여서 어떻게 물건을 만들까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep263_printer3d_v1.mp4",
+    "caption_file": "captions/ep263.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
