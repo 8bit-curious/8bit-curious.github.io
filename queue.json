@@ -2779,5 +2779,13 @@
     "caption_file": "captions/ep125.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 259,
+    "title": "카메라는 어디에 초점을 맞출지 어떻게 알까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep259_autofocus_v1.mp4",
+    "caption_file": "captions/ep259.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
