@@ -2787,5 +2787,13 @@
     "caption_file": "captions/ep259.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 262,
+    "title": "선 없는 이어폰은 어떻게 음악을 받을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep262_earbuds_v1.mp4",
+    "caption_file": "captions/ep262.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
