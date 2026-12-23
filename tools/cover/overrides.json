@@ -2250,6 +2250,7 @@
   "t": 3.9,
   "kr": "카메라는 초점을\n어떻게 맞출까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
