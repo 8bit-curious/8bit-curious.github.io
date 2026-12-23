@@ -2699,5 +2699,13 @@
     "caption_file": "captions/ep253.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 147,
+    "title": "게 껍데기는 뭘로 만들어졌을까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep147_crabshell_v1.mp4",
+    "caption_file": "captions/ep147.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
