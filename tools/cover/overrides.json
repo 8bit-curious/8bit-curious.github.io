@@ -2117,6 +2117,7 @@
   "t": 3.9,
   "kr": "커피와 녹차는\n왜 느낌이 다를까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
