@@ -22,6 +22,7 @@ PUBLIC = [
 
 
 SOON_TOTAL = [0]
+CATS = {}  # 아직 topics.json 에 행이 없는 편의 번호 -> 분류
 # 시트 '한줄 설명'(M열)이 빈 채로 발행된 편은 캡션 파일(captions/epNNN.txt)에서 설명을 뽑아 채운다.
 CAPTIONS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "captions")
 SKIP = ("영상의 그림", "그림과 음악", "이해를 돕기", "🔎", "Sources", "#")
@@ -52,9 +53,20 @@ def caption_summary(no, limit=110):
         if len(out) >= 60:
             break
     return out[:limit]
-TEASE = 3  # 공개 전 편은 발행 대기열 앞의 몇 편만 "다음 편 예고"로 보여 준다(나머지는 개수만)
 
 
+def queue_question(e):
+    """대기열 항목의 핵심 질문: 제목이 질문이면 제목, 아니면 캡션 첫 줄(끝의 이모지는 뗌)."""
+    title = str(e.get("title") or "").strip()
+    if title.endswith("?"):
+        return title
+    try:
+        with open(os.path.join(CAPTIONS, f"ep{int(e.get('no')):03d}.txt"), encoding="utf-8") as f:
+            first = f.readline().strip()
+    except (OSError, TypeError, ValueError):
+        return title
+    m = re.match(r".*\?", first)
+    return m.group(0) if m else title
 
 def load(path):
     if path.endswith(".json"):
@@ -65,6 +77,8 @@ def load(path):
             SOON_TOTAL[0] = max(0, int(data.get("soon_total", 0)))
         except (TypeError, ValueError):
             SOON_TOTAL[0] = 0
+        if isinstance(data.get("cats"), dict):
+            CATS.update(data["cats"])
         return data["values"]
     return list(csv.reader(open(path, encoding="utf-8-sig")))
 
@@ -88,13 +102,13 @@ def load_posted(path):
 
 
 def load_queue(path):
-    """queue.json(발행 대기열) 순서를 번호 -> 순번으로."""
+    """queue.json(발행 대기열)에서 '발행 대기'(approved)인 편만 번호 -> (순번, 항목)으로."""
     if not path or not os.path.exists(path):
         return {}
     q = json.load(open(path, encoding="utf-8"))
     # 검수 탭의 "업로드 No."와 같은 기준: 대기열 목록 순서 그대로
     q = [e for e in q if isinstance(e, dict)]
-    return {str(e.get("no") or e.get("n") or e.get("번호")): i for i, e in enumerate(q)}
+    return {str(e.get("no") or e.get("n") or e.get("번호")): (i, e) for i, e in enumerate(q) if e.get("approved")}
 
 
 def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
@@ -132,7 +146,7 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         if p and p["s"]:
             it["s"] = p["s"]
         if not it["u"] and it["n"] in queue:
-            it["o"] = queue[it["n"]]
+            it["o"] = queue[it["n"]][0]
         u = it["u"]
         # 인스타그램 릴스/게시물 링크만 허용
         if u and not u.startswith(("https://www.instagram.com/", "https://instagram.com/")):
@@ -149,11 +163,26 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
         for k in ("pk", "pn", "pw", "pl", "po", "pp"):
             it.pop(k, None)
         items.append(it)
-    # 공개 전 편: 대기열 앞의 TEASE 편만 남기고 나머지는 개수로만
-    pending = sorted((i for i in items if not i["u"]), key=lambda i: (i.get("o") is None, i.get("o") or 0))
-    tease = {id(i) for i in pending[:TEASE] if i.get("o") is not None}
-    soon = SOON_TOTAL[0] + len(pending)
-    items = [i for i in items if i["u"] or id(i) in tease]
+    # 공개 전 편은 '발행 대기'(대기열에서 승인)인 편만 모두 보여 주고, 나머지는 개수로만 센다
+    soon = SOON_TOTAL[0] + sum(1 for i in items if not i["u"])
+    items = [i for i in items if i["u"] or i.get("o") is not None]
+    # topics.json 은 하루 한 번 갱신되므로, 그 사이 새로 승인된 편은 대기열 정보로 바로 채운다(개수는 soon_total 에 이미 포함)
+    have = {i["n"] for i in items}
+    for n, (order, e) in queue.items():
+        if n in have:
+            continue
+        it = {"n": n, "c": CATS.get(n, ""), "t": str(e.get("title") or ""), "e": "", "q": queue_question(e),
+              "d": "", "x": "", "xe": "", "u": "", "o": order}
+        p = posted.get(n)
+        if p and p["u"].startswith(("https://www.instagram.com/", "https://instagram.com/")):
+            # 승인된 그날 바로 발행까지 된 편
+            it.update(u=p["u"], d=p["d"], s=p["s"], x=caption_summary(n))
+            it.pop("o")
+            soon = max(0, soon - 1)
+        items.append(it)
+    for i in items:
+        if i["c"] == "생활":  # 시트에 섞여 있는 같은 분류. 필터 버튼이 둘로 나뉘지 않게 합친다
+            i["c"] = "생활 과학"
     published = sum(1 for i in items if i["u"])
     today = datetime.date.today().isoformat()
     reqs = []
