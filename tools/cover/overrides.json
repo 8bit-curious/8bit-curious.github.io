@@ -2238,5 +2238,11 @@
   "text_bottom": 650,
   "title_mid": 730,
   "shift": 250
+ },
+ "125": {
+  "t": 3.9,
+  "kr": "노란 콩이 어떻게\n간장이 될까?",
+  "text_bottom": 650,
+  "title_mid": 730
  }
 }
