@@ -2691,5 +2691,13 @@
     "caption_file": "captions/ep160.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 253,
+    "title": "굴착기 팔은 어떻게 그렇게 힘이 셀까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep253_excavator_v1.mp4",
+    "caption_file": "captions/ep253.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
