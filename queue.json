@@ -2707,5 +2707,13 @@
     "caption_file": "captions/ep147.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 264,
+    "title": "레이저 빛은 왜 퍼지지 않고 곧게 갈까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep264_laser_v1.mp4",
+    "caption_file": "captions/ep264.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
