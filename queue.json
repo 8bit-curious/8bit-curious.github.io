@@ -2667,5 +2667,13 @@
     "caption_file": "captions/ep258.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 152,
+    "title": "잠드는 순간, 뇌에서는 무슨 일이 생길까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep152_sleepswitch_v1.mp4",
+    "caption_file": "captions/ep152.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
