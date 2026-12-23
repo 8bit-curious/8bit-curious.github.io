@@ -2619,5 +2619,13 @@
     "caption_file": "captions/ep260.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 252,
+    "title": "높은 크레인은 스스로 어떻게 키를 키울까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep252_towercrane_v1.mp4",
+    "caption_file": "captions/ep252.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
