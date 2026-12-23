@@ -2675,5 +2675,13 @@
     "caption_file": "captions/ep152.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 261,
+    "title": "휴대폰은 어떻게 부르르 떨릴까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep261_vibration_v1.mp4",
+    "caption_file": "captions/ep261.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
