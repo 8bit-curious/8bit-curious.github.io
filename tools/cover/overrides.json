@@ -2145,6 +2145,7 @@
   "t": 3.9,
   "kr": "오르골은 어떻게\n혼자 연주할까?",
   "text_bottom": 650,
-  "title_mid": 730
+  "title_mid": 730,
+  "shift": 250
  }
 }
