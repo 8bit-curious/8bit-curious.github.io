@@ -2627,5 +2627,13 @@
     "caption_file": "captions/ep252.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 154,
+    "title": "커피와 녹차, 둘 다 카페인인데 왜 느낌이 다를까?",
+    "video_url": "https://8bit-curious.github.io/videos/ep154_coffeetea_v1.mp4",
+    "caption_file": "captions/ep154.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
