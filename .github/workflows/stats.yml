@@ -1,0 +1,31 @@
+name: Channel stats
+
+# 아침 보고용으로 팔로워 수와 게시물별 조회수를 읽어 로그에 남긴다(읽기 전용, 저장소에 쓰지 않음).
+# GitHub 예약 실행은 1시간 넘게 늦기도 해서 08:00 KST 보고 전에 세 번 돈다. 보고는 가장 최근 것을 쓴다.
+on:
+  schedule:
+    - cron: "37 20 * * *"   # 05:37 KST
+    - cron: "23 21 * * *"   # 06:23 KST
+    - cron: "7 22 * * *"    # 07:07 KST
+  push:
+    paths: ["tools/stats/fetch.py", ".github/workflows/stats.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /posted.json
+            /tools/stats/
+      - name: Read numbers
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 -I tools/stats/fetch.py
