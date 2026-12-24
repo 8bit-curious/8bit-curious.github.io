@@ -30,7 +30,8 @@ def num(n):
 
 
 def main():
-    runs = json.loads(gh("actions/workflows/stats.yml/runs?status=success&per_page=30"))["workflow_runs"]
+    runs = json.loads(gh("actions/workflows/stats.yml/runs?per_page=30"))["workflow_runs"]
+    runs = [r for r in runs if r["conclusion"] == "success"]
     if not runs:
         sys.exit("no successful stats run")
     when = lambda r: datetime.datetime.fromisoformat(r["run_started_at"].replace("Z", "+00:00"))
