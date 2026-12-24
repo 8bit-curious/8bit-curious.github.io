@@ -54,6 +54,19 @@ def main():
                                  "followers": me["followers_count"], "media_count": me["media_count"],
                                  "posts": posts}, ensure_ascii=False))
 
+def probe():
+    for path, p in [("me/permissions", {}), (f"{IG_USER_ID}/media", {"fields": "permalink,like_count,comments_count", "limit": 2}),
+                    (f"{IG_USER_ID}/media", {"fields": "permalink,view_count", "limit": 2}),
+                    (IG_USER_ID, {"fields": "business_discovery.username(8bit_curious){followers_count,media.limit(2){permalink,view_count,like_count}}"})]:
+        req = urllib.request.Request(f"{API}/{path}?{urllib.parse.urlencode(p)}")
+        req.add_header("Authorization", f"Bearer {TOKEN}")
+        try:
+            out = urllib.request.urlopen(req, timeout=60).read().decode()
+        except urllib.error.HTTPError as e:
+            out = f"{e.code} " + e.read().decode()
+        print("PROBE", path, p.get("fields", ""), out.replace(TOKEN, "***")[:900])
+
 
 if __name__ == "__main__":
+    probe()
     main()
