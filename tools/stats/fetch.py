@@ -13,6 +13,10 @@ TOKEN = os.environ.get("IG_TOKEN", "")
 KST = datetime.timezone(datetime.timedelta(hours=9))
 
 
+class NoPermission(Exception):
+    pass
+
+
 def get(path, **params):
     req = urllib.request.Request(f"{API}/{path}?{urllib.parse.urlencode(params)}")
     req.add_header("Authorization", f"Bearer {TOKEN}")
@@ -20,7 +24,10 @@ def get(path, **params):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        sys.exit(f"API error {e.code} on {path}: {e.read().decode('utf-8', 'replace').replace(TOKEN, '***')}")
+        body = e.read().decode("utf-8", "replace").replace(TOKEN, "***")
+        if "(#10)" in body:
+            raise NoPermission(body)
+        sys.exit(f"API error {e.code} on {path}: {body}")
 
 
 def shortcode(url):
@@ -33,9 +40,16 @@ def main():
     with open("posted.json", encoding="utf-8") as f:
         titles = {shortcode(r["permalink"]): r["title"] for r in json.load(f).values() if r.get("permalink")}
     me = get(IG_USER_ID, fields="followers_count,media_count")
+    fields = "caption,permalink,timestamp,like_count,comments_count"
+    try:
+        get(f"{IG_USER_ID}/media", fields="insights.metric(views)", limit=1)
+        fields += ",insights.metric(views)"
+    except NoPermission:
+        # Views need instagram_manage_insights on IG_TOKEN; likes and comments work without it.
+        print("No permission to read views; continuing with likes and comments only.")
     posts, after = [], None
     while True:
-        params = {"fields": "caption,permalink,timestamp,like_count,comments_count,insights.metric(views)", "limit": 50}
+        params = {"fields": fields, "limit": 50}
         if after:
             params["after"] = after
         page = get(f"{IG_USER_ID}/media", **params)
@@ -54,19 +68,6 @@ def main():
                                  "followers": me["followers_count"], "media_count": me["media_count"],
                                  "posts": posts}, ensure_ascii=False))
 
-def probe():
-    for path, p in [("me/permissions", {}), (f"{IG_USER_ID}/media", {"fields": "permalink,like_count,comments_count", "limit": 2}),
-                    (f"{IG_USER_ID}/media", {"fields": "permalink,view_count", "limit": 2}),
-                    (IG_USER_ID, {"fields": "business_discovery.username(8bit_curious){followers_count,media.limit(2){permalink,view_count,like_count}}"})]:
-        req = urllib.request.Request(f"{API}/{path}?{urllib.parse.urlencode(p)}")
-        req.add_header("Authorization", f"Bearer {TOKEN}")
-        try:
-            out = urllib.request.urlopen(req, timeout=60).read().decode()
-        except urllib.error.HTTPError as e:
-            out = f"{e.code} " + e.read().decode()
-        print("PROBE", path, p.get("fields", ""), out.replace(TOKEN, "***")[:900])
-
 
 if __name__ == "__main__":
-    probe()
     main()

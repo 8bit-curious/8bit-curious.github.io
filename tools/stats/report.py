@@ -45,12 +45,17 @@ def main():
     print(f"기준 {at:%m/%d %H:%M} KST" + (f", 비교 {datetime.datetime.fromisoformat(old['at']):%m/%d %H:%M}" if old else ", 비교할 어제 기록 없음"))
     print(f"팔로워 {now['followers']:,}명{diff(now['followers'], old and old['followers'])}, 게시물 {now['media_count']:,}개")
     known = [p for p in now["posts"] if p["views"] is not None]
-    print(f"전체 조회수 {sum(p['views'] for p in known):,}회, 조회수를 못 읽은 게시물 {len(now['posts']) - len(known)}개\n")
-    print("| 순위 | 게시물 | 조회수 | 좋아요 | 댓글 |\n|---|---|---|---|---|")
-    for i, p in enumerate(sorted(known, key=lambda p: -p["views"])[:TOP], 1):
+    if known:
+        key, ranked = "views", known
+        print(f"전체 조회수 {sum(p['views'] for p in known):,}회, 조회수를 못 읽은 게시물 {len(now['posts']) - len(known)}개")
+    else:
+        key, ranked = "likes", [p for p in now["posts"] if p["likes"] is not None]
+        print("조회수 읽기 권한이 없어 좋아요 순으로 정렬")
+    print("\n| 순위 | 게시물 | 조회수 | 좋아요 | 댓글 |\n|---|---|---|---|---|")
+    for i, p in enumerate(sorted(ranked, key=lambda p: -p[key])[:TOP], 1):
         q = prev.get(p["code"], {})
         title = p["title"].replace("|", "/").replace("[", "(").replace("]", ")")
-        print(f"| {i} | [{title}]({p['url']}) | {num(p['views'])}{diff(p['views'], q.get('views'))} | {num(p['likes'])} | {num(p['comments'])} |")
+        print(f"| {i} | [{title}]({p['url']}) | {num(p['views'])}{diff(p['views'], q.get('views'))} | {num(p['likes'])}{diff(p['likes'], q.get('likes'))} | {num(p['comments'])} |")
 
 
 if __name__ == "__main__":
