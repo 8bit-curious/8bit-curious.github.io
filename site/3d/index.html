@@ -159,7 +159,9 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-deco
 {
 // 공개할 때 채우는 값. ENDPOINT 가 비어 있으면 초안 모드(저장 안 함).
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzlS55eddUi6d3lE4qsvZ0YS0Nno1RXM0zG3m5f9YyQzmqUt_1m-4ZgtScDUHmh5-ZQ/exec';          // Apps Script 웹 앱 주소(/exec)
-const KAKAO = 'https://pf.kakao.com/_JxfPkX/friend';             // 카카오톡 채널 친구 추가 주소(https://pf.kakao.com/_.../friend)
+const CHANNEL = 'https://pf.kakao.com/_JxfPkX'; // 카카오톡 채널
+// 휴대폰은 친구 추가 화면으로 바로, PC 는 QR 코드가 있는 채널 홈으로 보낸다(PC 에서 친구 추가 주소는 카카오톡 계정이 없으면 실패 화면만 나온다)
+const KAKAO = /Android|iPhone|iPad|Mobi/.test(navigator.userAgent) ? CHANNEL + '/friend' : CHANNEL;
 const PRICES = ['2만원 미만', '2만원대', '3만원대', '4만원대', '5만원 이상'];
 const MODEL = 'engine';
 
