@@ -1441,7 +1441,7 @@
     "title": "강물은 싱거운데 바다는 왜 짤까?",
     "video_url": "https://8bit-curious.github.io/videos/ep280_seasalt_v2.mp4",
     "caption_file": "captions/ep280.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1481,7 +1481,7 @@
     "title": "홍학은 왜 분홍색일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep302_flamingo_v1.mp4",
     "caption_file": "captions/ep302.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1489,7 +1489,7 @@
     "title": "우유는 왜 하얀색일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep329_milk_v1.mp4",
     "caption_file": "captions/ep329.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1497,7 +1497,7 @@
     "title": "별은 왜 반짝반짝 깜빡일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep278_twinkle_v1.mp4",
     "caption_file": "captions/ep278.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1505,7 +1505,7 @@
     "title": "녹음된 내 목소리는 왜 이상하게 들릴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep312_myvoice_v1.mp4",
     "caption_file": "captions/ep312.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1513,7 +1513,7 @@
     "title": "조개껍데기를 귀에 대면 왜 바다 소리가 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep335_shell_v1.mp4",
     "caption_file": "captions/ep335.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1521,7 +1521,7 @@
     "title": "거미는 왜 자기 거미줄에 안 걸릴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep300_spider_v1.mp4",
     "caption_file": "captions/ep300.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1529,7 +1529,7 @@
     "title": "아프면 왜 열이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep173_fever_v1.mp4",
     "caption_file": "captions/ep173.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1537,7 +1537,7 @@
     "title": "라면 면발은 왜 꼬불꼬불할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep275_ramen_v1.mp4",
     "caption_file": "captions/ep275.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1545,7 +1545,7 @@
     "title": "달리면 왜 숨이 찰까?",
     "video_url": "https://8bit-curious.github.io/videos/ep285_breath_v1.mp4",
     "caption_file": "captions/ep285.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1553,7 +1553,7 @@
     "title": "토마토는 익으면 왜 빨개질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep346_tomato_v1.mp4",
     "caption_file": "captions/ep346.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1561,7 +1561,7 @@
     "title": "물속에서 손가락은 왜 쭈글해질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep206_prune_v1.mp4",
     "caption_file": "captions/ep206.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1569,7 +1569,7 @@
     "title": "아침에 키를 재면 왜 더 클까?",
     "video_url": "https://8bit-curious.github.io/videos/ep146_height_v1.mp4",
     "caption_file": "captions/ep146.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1577,7 +1577,7 @@
     "title": "흰머리는 왜 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep217_grayhair_v1.mp4",
     "caption_file": "captions/ep217.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1585,7 +1585,7 @@
     "title": "삼겹살 기름은 굳는데 참기름은 왜 안 굳을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep349_fat_v1.mp4",
     "caption_file": "captions/ep349.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1593,7 +1593,7 @@
     "title": "귤을 많이 먹으면 정말 손이 노래질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep318_tangerine_v1.mp4",
     "caption_file": "captions/ep318.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1601,7 +1601,7 @@
     "title": "제로 콜라는 설탕이 없는데 왜 달까?",
     "video_url": "https://8bit-curious.github.io/videos/ep128_zero_v1.mp4",
     "caption_file": "captions/ep128.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1609,7 +1609,7 @@
     "title": "높은 산에서는 왜 밥이 설익을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep330_rice_v1.mp4",
     "caption_file": "captions/ep330.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1617,7 +1617,7 @@
     "title": "오래된 과자는 왜 쩐내가 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep288_rancid_v1.mp4",
     "caption_file": "captions/ep288.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1625,7 +1625,7 @@
     "title": "골프공은 왜 울퉁불퉁할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep270_golf_v1.mp4",
     "caption_file": "captions/ep270.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1633,7 +1633,7 @@
     "title": "사람 피는 빨간데 문어 피는 왜 파랄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep168_blueblood_v1.mp4",
     "caption_file": "captions/ep168.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1641,7 +1641,7 @@
     "title": "풍선을 머리에 문지르면 왜 머리카락이 설까?",
     "video_url": "https://8bit-curious.github.io/videos/ep333_balloon_v1.mp4",
     "caption_file": "captions/ep333.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1649,7 +1649,7 @@
     "title": "자고 일어나면 왜 눈곱이 낄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep321_eyecrust_v1.mp4",
     "caption_file": "captions/ep321.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1657,7 +1657,7 @@
     "title": "오래 앉아 있으면 왜 발이 저릴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep313_footasleep_v1.mp4",
     "caption_file": "captions/ep313.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1665,7 +1665,7 @@
     "title": "단 걸 먹으면 왜 이가 썩을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep182_cavity_v1.mp4",
     "caption_file": "captions/ep182.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1673,7 +1673,7 @@
     "title": "차를 타고 책을 보면 왜 멀미가 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep324_carsick_v1.mp4",
     "caption_file": "captions/ep324.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1681,7 +1681,7 @@
     "title": "오줌은 왜 노랄까?",
     "video_url": "https://8bit-curious.github.io/videos/ep316_yellowpee_v1.mp4",
     "caption_file": "captions/ep316.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1689,7 +1689,7 @@
     "title": "자는 동안 정말 키가 클까?",
     "video_url": "https://8bit-curious.github.io/videos/ep319_sleeptall_v1.mp4",
     "caption_file": "captions/ep319.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1697,7 +1697,7 @@
     "title": "때는 밀어도 밀어도 왜 또 나올까?",
     "video_url": "https://8bit-curious.github.io/videos/ep199_deadskin_v1.mp4",
     "caption_file": "captions/ep199.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1705,7 +1705,7 @@
     "title": "뽀빠이는 시금치를 먹고 정말 힘이 세졌을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep169_spinach_v1.mp4",
     "caption_file": "captions/ep169.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1713,7 +1713,7 @@
     "title": "배꼽은 왜 있을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep322_navel_v1.mp4",
     "caption_file": "captions/ep322.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1721,7 +1721,7 @@
     "title": "잠수함은 어떻게 가라앉았다 떠오를까?",
     "video_url": "https://8bit-curious.github.io/videos/ep254_submarine_v1.mp4",
     "caption_file": "captions/ep254.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1729,7 +1729,7 @@
     "title": "살이 빠지면 지방은 어디로 사라질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep161_fatgone_v1.mp4",
     "caption_file": "captions/ep161.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1737,7 +1737,7 @@
     "title": "비행기에서 과자 봉지는 왜 빵빵해질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep273_chipbag_v1.mp4",
     "caption_file": "captions/ep273.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1745,7 +1745,7 @@
     "title": "달은 왜 나를 따라올까?",
     "video_url": "https://8bit-curious.github.io/videos/ep306_moonfollow_v1.mp4",
     "caption_file": "captions/ep306.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1753,7 +1753,7 @@
     "title": "봄만 되면 왜 재채기와 콧물이 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep172_pollen_v1.mp4",
     "caption_file": "captions/ep172.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1761,7 +1761,7 @@
     "title": "청소기는 먼지를 어떻게 빨아들일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep246_vacuum_v1.mp4",
     "caption_file": "captions/ep246.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1769,7 +1769,7 @@
     "title": "책을 읽을 때 눈은 왜 계속 움직일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep142_readeye_v1.mp4",
     "caption_file": "captions/ep142.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1777,7 +1777,7 @@
     "title": "설탕은 왜 뜨거운 물에 더 잘 녹을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep336_sugar_v1.mp4",
     "caption_file": "captions/ep336.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1785,7 +1785,7 @@
     "title": "물고기는 물속에서 어떻게 숨을 쉴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep298_gills_v1.mp4",
     "caption_file": "captions/ep298.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1793,7 +1793,7 @@
     "title": "추우면 왜 몸이 덜덜 떨릴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep314_shiver_v1.mp4",
     "caption_file": "captions/ep314.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1801,7 +1801,7 @@
     "title": "달걀은 삶으면 왜 단단해질까?",
     "video_url": "https://8bit-curious.github.io/videos/ep276_boiledegg_v1.mp4",
     "caption_file": "captions/ep276.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1809,7 +1809,7 @@
     "title": "햇볕에 왜 피부가 탈까?",
     "video_url": "https://8bit-curious.github.io/videos/ep183_suntan_v1.mp4",
     "caption_file": "captions/ep183.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1817,7 +1817,7 @@
     "title": "블루베리는 왜 보라색일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep347_blueberry_v1.mp4",
     "caption_file": "captions/ep347.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1825,7 +1825,7 @@
     "title": "길에 떨어진 은행은 왜 냄새가 날까?",
     "video_url": "https://8bit-curious.github.io/videos/ep178_ginkgo_v1.mp4",
     "caption_file": "captions/ep178.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1833,7 +1833,7 @@
     "title": "상한 음식은 냄새로 어떻게 알까?",
     "video_url": "https://8bit-curious.github.io/videos/ep325_spoiled_v1.mp4",
     "caption_file": "captions/ep325.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1841,7 +1841,7 @@
     "title": "동전 테두리에는 왜 톱니가 있을까?",
     "video_url": "https://8bit-curious.github.io/videos/ep339_coinedge_v1.mp4",
     "caption_file": "captions/ep339.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1849,7 +1849,7 @@
     "title": "선풍기 바람은 왜 시원할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep249_fan_v1.mp4",
     "caption_file": "captions/ep249.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1857,7 +1857,7 @@
     "title": "고양이는 왜 골골 소리를 낼까?",
     "video_url": "https://8bit-curious.github.io/videos/ep301_purr_v1.mp4",
     "caption_file": "captions/ep301.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1865,7 +1865,7 @@
     "title": "사과에 레몬즙을 뿌리면 왜 색이 안 변할까?",
     "video_url": "https://8bit-curious.github.io/videos/ep287_applelemon_v1.mp4",
     "caption_file": "captions/ep287.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1873,7 +1873,7 @@
     "title": "자동차는 왜 기어를 바꿀까?",
     "video_url": "https://8bit-curious.github.io/videos/ep238_gearbox_v1.mp4",
     "caption_file": "captions/ep238.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
