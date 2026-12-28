@@ -62,6 +62,21 @@ button.sub{width:100%;min-height:50px;margin-top:16px;border:2px solid var(--or)
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;color:#d5daf0}
 @media(max-width:760px){.card{padding:20px 16px}}
 .vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.detail{border-top:3px solid var(--panel);padding:44px 0 48px}
+.detail h2{font-size:clamp(22px,3.4vw,30px);color:var(--or);text-wrap:balance}
+.detail h2:not(:first-child){margin-top:48px}
+.detail p{margin:6px 0 0;max-width:62ch}
+.strokes{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.strokes li{background:var(--panel);border:3px solid #000}
+.strokes img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.strokes div{padding:12px 14px 16px}
+.strokes b{font:400 18px/1.4 var(--px)}
+.strokes p{font-size:15px;line-height:1.55}
+.spec{margin:18px 0 0;border-top:2px solid #5a6aa8}
+.spec div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid #35457f}
+.spec dt{color:var(--dim)}.spec dd{margin:0}
+.more{display:flex;width:max-content;align-items:center;min-height:44px}
+@media(max-width:760px){.strokes{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.spec div{grid-template-columns:84px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -74,7 +89,7 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-deco
  <div>
   <span class="tag">출시 준비 중</span>
   <h1>릴스 속 엔진을 책상 위로</h1>
-  <p class="lead">손으로 돌리면 피스톤이 움직이는 4행정 엔진 모형을 준비하고 있어요. 채널을 추가해 두시면 출시하는 날 카카오톡으로 구매 링크를 보내 드릴게요.</p>
+  <p class="lead">손으로 돌리면 피스톤이 움직이는 4행정 엔진 모형을 준비하고 있어요. 채널을 추가해 두시면 출시하는 날 카카오톡으로 구매 링크를 보내 드릴게요. <a class="more" href="#detail">모형 자세히 보기</a></p>
  </div>
  <div>
   <section class="card">
@@ -112,6 +127,28 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-deco
   </section>
  </div>
 </main>
+<!-- 상세 설명. 디자인등록을 신청한 뒤 이 section 을 완성된 상세페이지로 바꾼다. 그 전에는 3D 시안 그림과 모형의 생김새 설명을 넣지 않는다. -->
+<section class="detail" id="detail"><div class="wrap">
+ <h2>1초에 25번 터지는 엔진을 손으로 천천히</h2>
+ <p>자동차 엔진은 1분에 3,000바퀴를 돌 때 실린더 하나에서 1초에 25번 폭발해요. 너무 빨라서 눈으로는 볼 수 없어요. 이 모형은 손으로 돌리는 만큼만 움직여서, 엔진 속 네 박자를 원하는 속도로 볼 수 있게 준비하고 있어요.</p>
+ <h2>네 박자가 한 세트예요</h2>
+ <p>이런 엔진을 4행정 엔진이라고 해요. 크랭크가 두 바퀴 도는 동안 피스톤이 네 번 움직이고, 힘을 내는 건 그중 폭발 한 번뿐이에요.</p>
+ <ol class="strokes">
+  <li><img src="stroke1.jpg" width="360" height="333" loading="lazy" alt="릴스 속 엔진의 흡입 단계"><div><b>1. 흡입</b><p>피스톤이 내려가며 공기와 연료를 들이마셔요.</p></div></li>
+  <li><img src="stroke2.jpg" width="360" height="333" loading="lazy" alt="릴스 속 엔진의 압축 단계"><div><b>2. 압축</b><p>다시 올라가며 꽉 눌러 압축해요.</p></div></li>
+  <li><img src="stroke3.jpg" width="360" height="333" loading="lazy" alt="릴스 속 엔진의 폭발 단계"><div><b>3. 폭발</b><p>불꽃이 튀고, 폭발하는 힘이 피스톤을 밀어내요.</p></div></li>
+  <li><img src="stroke4.jpg" width="360" height="333" loading="lazy" alt="릴스 속 엔진의 배기 단계"><div><b>4. 배기</b><p>올라가며 탄 가스를 밖으로 내보내요.</p></div></li>
+ </ol>
+ <h2>이렇게 준비하고 있어요</h2>
+ <p>설계 단계의 예정 값이라 출시할 때 달라질 수 있어요.</p>
+ <dl class="spec">
+  <div><dt>크기</dt><dd>가로 약 9cm, 깊이 약 6cm, 높이 약 15cm</dd></div>
+  <div><dt>무게</dt><dd>약 150g</dd></div>
+  <div><dt>소재</dt><dd>PLA 플라스틱, 금속 볼트</dd></div>
+  <div><dt>움직임</dt><dd>손으로 돌리면 크랭크와 피스톤이 함께 움직여요. 연료나 전기는 쓰지 않아요.</dd></div>
+  <div><dt>만드는 방법</dt><dd>3D 프린터로 한 겹씩 쌓아 만들어요. 표면에 얇은 결이 보여요.</dd></div>
+ </dl>
+</div></section>
 <section class="facts"><div class="wrap">
  <div><h2>언제 나오나요?</h2><p>아직 정해지지 않았어요. 실물을 만들어 확인한 뒤에 정해요.</p></div>
  <div><h2>얼마인가요?</h2><p>아직 정하지 않았어요. 골라 주신 가격을 참고할게요.</p></div>
