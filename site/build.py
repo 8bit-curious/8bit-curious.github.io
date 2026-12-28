@@ -120,6 +120,8 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
            "en_name": str(raw.get("en_name", "")),
            # off: 제품 안 보임 / name: 제품명·문구만 / link: 링크까지
            "products": raw.get("products", "off") if raw.get("products") in ("off", "name", "link") else "off",
+           # 3D 모형이 있는 편(메인 맨 위에 적은 순서대로 고정, 카드에는 알림 버튼): n 주제 번호, name 모형 이름, img 이미 공개된 그림
+           "models": [{"n": str(m["n"]), "name": str(m.get("name", "")), "img": str(m.get("img", ""))} for m in raw.get("models") or [] if re.fullmatch(r"\d+", str(m.get("n", "")))],
            "disclosure": str(raw.get("disclosure", "")),
            "form_action": raw.get("form_action", "") if str(raw.get("form_action", "")).startswith("https://docs.google.com/forms/") else "",
            "req_csv": raw.get("req_csv", "") if str(raw.get("req_csv", "")).startswith("https://docs.google.com/spreadsheets/d/e/") else "",

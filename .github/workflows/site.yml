@@ -33,6 +33,7 @@ jobs:
           if [ -d videos ]; then cp -r videos _site/videos; fi
           if [ -d covers ]; then cp -r covers _site/covers; fi
           cp site/privacy.html _site/privacy.html
+          cp -r site/3d _site/3d
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
