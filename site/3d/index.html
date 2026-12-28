@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3D 모형 출시 알림</title>
-<meta name="description" content="릴스에서 본 4행정 엔진을 책상 위 모형으로 준비하고 있어요. 이메일을 남기면 출시할 때 알려 드려요.">
+<meta name="description" content="릴스에서 본 4행정 엔진을 책상 위 모형으로 준비하고 있어요. 카카오톡 채널을 추가하면 출시하는 날 알려 드려요.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
 <style>
 :root{color-scheme:dark;--bg:#0b1026;--panel:#1d2b53;--ink:#fff1e8;--dim:#aab2d6;--or:#ffa300;--bl:#29adff;--pk:#ff77a8;--px:'Galmuri11',ui-monospace,monospace;--tx:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif}
@@ -46,21 +46,26 @@ input::placeholder{color:#8a94bd}
 .ck input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--or)}
 .box{background:#0b1026;padding:12px 16px;margin:2px 0 6px 36px;font-size:14px;line-height:1.6;color:#d5daf0}
 .box p{margin:0 0 6px}.box p:last-child{margin:0}
-button.go{width:100%;min-height:54px;margin-top:18px;border:0;background:var(--or);color:#0b1026;font:18px var(--px);box-shadow:4px 4px 0 #000;cursor:pointer}
-button.go:disabled{opacity:.6;cursor:default}
-#msg{margin:14px 0 0;min-height:1.6em;color:#ffd08a}
 .trap{position:absolute;left:-9999px}
-.done{background:var(--panel);border:3px solid var(--or);padding:26px 22px}
-.done p{margin:10px 0 0}
 .facts{border-top:3px solid var(--panel);padding:36px 0}
 .facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 40px}
 .facts p{margin:6px 0 0;color:#d5daf0}
 footer{border-top:3px solid var(--panel);padding:22px 0 40px;font-size:14px;color:var(--dim)}
 @media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.pic{grid-row:auto;margin-bottom:22px}.box{margin-left:0}form{padding:20px 16px}}
+.kk{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:60px;margin-top:16px;padding:8px 14px;border:0;background:#fee500;color:#191600;font:700 18px/1.3 var(--tx);text-decoration:none;box-shadow:4px 4px 0 #000;cursor:pointer}
+.kk svg{flex:none;width:26px;height:26px}
+.card{background:var(--panel);padding:24px 22px;border:3px solid #000;box-shadow:5px 5px 0 #000;margin-bottom:22px}
+.card form{padding:0;border:0;box-shadow:none;background:none}
+.note{margin:14px 0 0;min-height:1.6em;color:#ffd08a}
+.note:empty{display:none}
+button.sub{width:100%;min-height:50px;margin-top:16px;border:2px solid var(--or);background:none;color:var(--or);font:17px var(--px);cursor:pointer}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;color:#d5daf0}
+@media(max-width:760px){.card{padding:20px 16px}}
+.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body>
-<div id="draft" hidden><div class="wrap"><p>초안입니다. 보내기를 눌러도 저장되지 않아요.</p></div></div>
+<div id="draft" hidden><div class="wrap"><p>초안입니다. 버튼을 눌러도 저장되거나 카카오톡으로 연결되지 않아요.</p></div></div>
 <nav><div class="wrap"><a href="https://8bit-curious.github.io/">← 8비트 잡학사전</a></div></nav>
 <main class="wrap">
  <div class="pic">
@@ -69,27 +74,42 @@ footer{border-top:3px solid var(--panel);padding:22px 0 40px;font-size:14px;colo
  <div>
   <span class="tag">출시 준비 중</span>
   <h1>릴스 속 엔진을 책상 위로</h1>
-  <p class="lead">손으로 돌리면 피스톤이 움직이는 4행정 엔진 모형을 준비하고 있어요. 이메일을 남겨 주시면 출시할 때 먼저 알려 드릴게요.</p>
+  <p class="lead">손으로 돌리면 피스톤이 움직이는 4행정 엔진 모형을 준비하고 있어요. 채널을 추가해 두시면 출시하는 날 카카오톡으로 구매 링크를 보내 드릴게요.</p>
  </div>
  <div>
-  <form id="f" novalidate>
-   <h2>출시 알림 신청</h2>
+  <section class="card">
+   <h2>출시 알림 받기</h2>
    <div class="hint">구매나 예약이 아니에요. 돈은 받지 않아요.</div>
-   <div class="f"><label for="email">이메일 <small>필수</small></label><input type="email" id="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@example.com" required></div>
-   <fieldset class="f"><legend>얼마면 사고 싶으세요? <small>선택</small></legend><div class="opts" id="prices"></div></fieldset>
-   <div class="f"><label for="want">모형으로 갖고 싶은 다른 릴스가 있나요? <small>선택</small></label><input type="text" id="want" maxlength="40" placeholder="예: 기계식 시계" autocomplete="off"></div>
-   <div class="trap" aria-hidden="true"><label for="hp">비워 두세요</label><input type="text" id="hp" tabindex="-1" autocomplete="off"></div>
-   <div class="f">
-    <label class="ck"><input type="checkbox" id="age"><span>만 14세 이상이에요. (필수)</span></label>
-    <label class="ck"><input type="checkbox" id="priv"><span>개인정보 수집·이용에 동의해요. (필수)</span></label>
-    <div class="box"><p><b>모으는 것:</b> 이메일. 고르거나 적으신 경우 희망 가격과 갖고 싶은 모형</p><p><b>쓰는 곳:</b> 3D 모형 출시 알림, 만들 모형과 가격을 정할 때 참고</p><p><b>보관:</b> 출시 알림을 마친 때와 신청한 날부터 1년이 된 때 중 먼저 오는 날에 지워요.</p><p><b>동의하지 않을 수 있어요.</b> 다만 이메일이 없으면 알림을 보낼 수 없어요. <a href="https://8bit-curious.github.io/privacy.html">개인정보처리방침</a></p></div>
-    <label class="ck"><input type="checkbox" id="ads"><span>이메일 광고성 정보 수신에 동의해요. (필수)</span></label>
-    <div class="box"><p>3D 모형의 출시일, 가격, 할인 소식을 이메일로만 보내요. 메일 안의 링크로 언제든 그만 받을 수 있어요.</p></div>
-   </div>
-   <button class="go" id="send" type="submit">출시하면 알려 주세요</button>
-   <p id="msg" role="status"></p>
-  </form>
-  <div class="done" id="done" tabindex="-1" hidden><h2>신청됐어요</h2><p id="doneText"></p><p><a href="https://www.instagram.com/8bit_curious/">인스타그램에서 새 릴스 보기</a></p></div>
+   <a class="kk" id="kakao" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191600" d="M12 3.5C6.5 3.5 2 7 2 11.3c0 2.8 1.9 5.2 4.700 6.600l-.9 3.300c-.1.400.3.700.6.500l3.900-2.600c.6.100 1.100.100 1.700.1 5.500 0 10-3.500 10-7.900S17.500 3.500 12 3.500z"/></svg>카카오톡으로 알림 받기</a>
+   <p class="note" id="kkMsg" role="status"></p>
+   <details id="mail">
+    <summary>카카오톡 대신 이메일로 받기</summary>
+    <form id="f" novalidate>
+     <div class="f"><label for="email">이메일 <small>필수</small></label><input type="email" id="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="name@example.com" required></div>
+     <div class="trap" aria-hidden="true"><label for="hp">비워 두세요</label><input type="text" id="hp" tabindex="-1" autocomplete="off"></div>
+     <div class="f">
+      <label class="ck"><input type="checkbox" id="age"><span>만 14세 이상이에요. (필수)</span></label>
+      <label class="ck"><input type="checkbox" id="priv"><span>개인정보 수집·이용에 동의해요. (필수)</span></label>
+      <div class="box"><p><b>모으는 것:</b> 이메일</p><p><b>쓰는 곳:</b> 3D 모형 출시 알림</p><p><b>보관:</b> 출시 알림을 마친 때와 신청한 날부터 1년이 된 때 중 먼저 오는 날에 지워요.</p><p><b>동의하지 않을 수 있어요.</b> 다만 이메일이 없으면 알림을 보낼 수 없어요. <a href="https://8bit-curious.github.io/privacy.html">개인정보처리방침</a></p></div>
+      <label class="ck"><input type="checkbox" id="ads"><span>이메일 광고성 정보 수신에 동의해요. (필수)</span></label>
+      <div class="box"><p>3D 모형의 출시일, 가격, 할인 소식을 이메일로만 보내요. 메일 안의 링크로 언제든 그만 받을 수 있어요.</p></div>
+     </div>
+     <button class="sub" id="send" type="submit">이메일로 알림 받기</button>
+     <p class="note" id="msg" role="status"></p>
+    </form>
+   </details>
+   <p class="note" id="done" tabindex="-1" role="status"></p>
+  </section>
+  <section class="card">
+   <form id="poll">
+    <h2>얼마면 사고 싶으세요?</h2>
+    <div class="hint">연락처 없이 답할 수 있어요.</div>
+    <fieldset class="f"><legend class="vh">희망 가격</legend><div class="opts" id="prices"></div></fieldset>
+    <div class="f"><label for="want">모형으로 갖고 싶은 다른 릴스 <small>선택</small></label><input type="text" id="want" maxlength="40" placeholder="예: 기계식 시계" autocomplete="off"></div>
+    <button class="sub" id="pollSend" type="submit">답 보내기</button>
+   </form>
+   <p class="note" id="pollMsg" role="status"></p>
+  </section>
  </div>
 </main>
 <section class="facts"><div class="wrap">
@@ -97,11 +117,12 @@ footer{border-top:3px solid var(--panel);padding:22px 0 40px;font-size:14px;colo
  <div><h2>얼마인가요?</h2><p>아직 정하지 않았어요. 골라 주신 가격을 참고할게요.</p></div>
  <div><h2>누구를 위한 모형인가요?</h2><p>어른을 위한 장식용 모형이에요. 어린이 장난감으로 만들지 않아요.</p></div>
 </div></section>
-<footer><div class="wrap">8비트 잡학사전(8BIT CURIOUS) · 문의와 삭제 요청 8bitcurious.kr@gmail.com<br>이 페이지는 어느 릴스에서 왔는지와 방문 횟수만 셉니다. 누가 방문했는지는 기록하지 않아요.</div></footer>
+<footer><div class="wrap">8비트 잡학사전(8BIT CURIOUS) · 문의와 삭제 요청 8bitcurious.kr@gmail.com<br>이 페이지는 어느 릴스에서 왔는지, 방문과 카카오톡 버튼을 누른 횟수, 보내 주신 답만 기록해요. 누구인지는 기록하지 않아요.</div></footer>
 <script>
 {
 // 공개할 때 채우는 값. ENDPOINT 가 비어 있으면 초안 모드(저장 안 함).
 const ENDPOINT = '';          // Apps Script 웹 앱 주소(/exec)
+const KAKAO = '';             // 카카오톡 채널 친구 추가 주소(https://pf.kakao.com/_.../friend)
 const PRICES = ['2만원 미만', '2만원대', '3만원대', '4만원대', '5만원 이상'];
 const MODEL = 'engine';
 
@@ -125,6 +146,28 @@ if (ENDPOINT) {
   if (!seen) post({kind: 'visit', model: MODEL, reel, src}).catch(() => {});
 }
 
+const act = (d) => ENDPOINT ? post({model: MODEL, reel, src, ...d}).then(r => { if (!r.ok) throw 0; }) : Promise.resolve();
+
+if (KAKAO) $('kakao').href = KAKAO; else if (ENDPOINT) { $('kakao').hidden = true; $('mail').open = true; }
+$('kakao').addEventListener('click', e => {
+  if (!KAKAO) { e.preventDefault(); $('kkMsg').textContent = '초안이라 연결하지 않았어요. 공개하면 카카오톡 채널 추가 화면이 열려요.'; return; }
+  // 페이지를 떠나도 전송되도록 sendBeacon 을 쓴다
+  if (ENDPOINT) navigator.sendBeacon(ENDPOINT, JSON.stringify({kind: 'kakao', model: MODEL, reel, src}));
+});
+
+$('poll').addEventListener('submit', async e => {
+  e.preventDefault();
+  const c = document.querySelector('[name=price]:checked'), want = $('want').value.trim();
+  if (!c && !want) { $('pollMsg').textContent = '가격을 고르거나 갖고 싶은 릴스를 적어 주세요.'; return; }
+  $('pollSend').disabled = true;
+  try {
+    await act({kind: 'poll', price: c ? c.value : '', want});
+    $('poll').hidden = true;
+    $('pollMsg').textContent = ENDPOINT ? '고마워요. 만들 모형과 가격을 정할 때 참고할게요.' : '초안이라 저장하지 않았어요. 공개하면 답이 기록돼요.';
+  } catch (err) { $('pollMsg').textContent = '보내지 못했어요. 잠시 뒤 다시 눌러 주세요.'; }
+  $('pollSend').disabled = false;
+});
+
 $('f').addEventListener('submit', async e => {
   e.preventDefault();
   const email = $('email').value.trim(), say = (t, id) => { $('msg').textContent = t; if (id) $(id).focus(); };
@@ -132,15 +175,12 @@ $('f').addEventListener('submit', async e => {
   if (!$('age').checked) return say('만 14세 이상인지 확인해 주세요.', 'age');
   if (!$('priv').checked) return say('개인정보 수집·이용에 동의해야 신청할 수 있어요.', 'priv');
   if (!$('ads').checked) return say('이메일 수신에 동의해야 알림을 보낼 수 있어요.', 'ads');
-  const price = document.querySelector('[name=price]:checked');
   $('send').disabled = true; say('보내는 중이에요.');
   try {
-    if (ENDPOINT) {
-      const r = await post({kind: 'signup', model: MODEL, reel, src, email, price: price ? price.value : '', want: $('want').value.trim(), age: true, priv: true, ads: true, hp: $('hp').value});
-      if (!r.ok) throw 0;
-    }
-    $('doneText').textContent = ENDPOINT ? '출시할 때 이메일로 알려 드릴게요. 신청 확인 메일도 곧 보내 드려요.' : '초안이라 실제로 저장하지는 않았어요. 공개하면 이 자리에 확인 메일 안내가 나와요.';
-    $('f').reset(); $('f').hidden = true; $('done').hidden = false; $('done').focus();
+    await act({kind: 'signup', email, age: true, priv: true, ads: true, hp: $('hp').value});
+    $('f').reset(); $('mail').hidden = true;
+    $('done').textContent = ENDPOINT ? '이메일 신청을 받았어요. 확인 메일도 곧 보내 드릴게요.' : '초안이라 저장하지 않았어요. 공개하면 확인 메일이 나가요.';
+    $('done').focus();
   } catch (err) { say('보내지 못했어요. 잠시 뒤 다시 눌러 주세요.'); }
   $('send').disabled = false;
 });
