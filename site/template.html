@@ -50,7 +50,7 @@ h1{margin:0;font-family:'Galmuri14',var(--px);font-size:clamp(30px,7vw,46px);lin
 .card .q{margin:4px 0 0;color:var(--or)}
 .card .x{margin:2px 0 0;font-size:15px;line-height:1.6;word-break:keep-all}
 .card .xe{margin:0;font-size:13px;color:var(--dim)}
-.btns{display:flex;flex-wrap:nowrap;align-items:stretch;gap:8px;margin-top:auto}.btns .go{margin-top:8px;white-space:nowrap;padding:8px 10px}.card .go.pb{font-size:13px;background:transparent;color:#fff1e8;border:2px solid #5a6aa8;box-shadow:3px 3px 0 #000}.card .go.pb .lb{color:var(--dim);font-size:11px;margin-inline-end:3px}
+.btns{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:auto}.btns .go{margin-top:8px;white-space:nowrap;padding:8px 10px}.card .go.pb{font-size:13px;background:transparent;color:#fff1e8;border:2px solid #5a6aa8;box-shadow:3px 3px 0 #000}.card .go.pb .lb{color:var(--dim);font-size:11px;margin-inline-end:3px}
 .card .go{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:8px;padding:8px 14px;min-height:40px;background:var(--or);color:#0b1026;text-decoration:none;box-shadow:3px 3px 0 #000}
 .card.soon{background:#141c3d;border-style:dashed;border-color:#2c3a6b;box-shadow:none}
 .card.soon h2{color:#c9cde4}
@@ -199,13 +199,18 @@ function pbtn(i) {
   if (!i.pl) return '';
   return '<a class="go pb" href="' + esc(i.pl) + '" rel="sponsored noopener"><span class="lb">(광고)</span>관련 제품 보러가기<small>Related product</small></a>';
 }
+// 3D 모형 출시 알림: config.json models 에 있는 편에만 신청 페이지 버튼을 단다
+function mbtn(i) {
+  if (!(CFG.models || {})[i.n]) return '';
+  return '<a class="go pb" href="/3d/?r=' + encodeURIComponent(i.n) + '&amp;s=site">3D 모형 출시 알림<small>3D model alert</small></a>';
+}
 function card(i) {
   const id = i.dn ? 'p' + i.dn : 't' + esc(i.n);
   const no = i.u ? (i.dn ? 'No.' + i.dn : '') : i.next ? '다음 편 예고 · Next up' : '공개 대기 · In line';
   if (i.u) return '<article class="card" id="' + id + '"><div class="meta"><span class="tag">' + esc(i.c) + '</span><span>' + no + (i.d ? ' · ' + esc(i.d) : '') + (isNew(i) ? '<span class="new">NEW</span>' : '') + '</span></div>'
     + '<h2>' + esc(i.q || i.t) + '</h2>'
     + (i.x ? '<p class="x">' + esc(i.x) + '</p>' : '')
-    + '<div class="btns"><a class="go" href="' + esc(i.u) + '">▶ 릴스 보기<small>Watch the reel</small></a>' + pbtn(i) + '</div>' + prod(i) + '</article>';
+    + '<div class="btns"><a class="go" href="' + esc(i.u) + '">▶ 릴스 보기<small>Watch the reel</small></a>' + mbtn(i) + pbtn(i) + '</div>' + prod(i) + '</article>';
   return '<article class="card soon" id="' + id + '"><div class="meta">' + (i.c ? '<span class="tag">' + esc(i.c) + '</span>' : '') + '<span>' + no + '</span></div>'
     + '<h2>' + esc(i.q || i.t) + '</h2>'
     + '<div class="lock">공개 예정 · 팔로우하면 올라올 때 바로 볼 수 있어요<small class="tr">Coming soon · Follow to catch it first</small></div></article>';

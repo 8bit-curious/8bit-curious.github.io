@@ -120,6 +120,8 @@ def main(src, tpl, out, posted_path=None, queue_path=None, reqs_path=None):
            "en_name": str(raw.get("en_name", "")),
            # off: 제품 안 보임 / name: 제품명·문구만 / link: 링크까지
            "products": raw.get("products", "off") if raw.get("products") in ("off", "name", "link") else "off",
+           # 3D 모형 출시 알림 버튼을 달 편: 주제 번호 -> 모형 이름(/3d/ 페이지)
+           "models": {str(k): str(v) for k, v in (raw.get("models") or {}).items() if re.fullmatch(r"\d+", str(k))},
            "disclosure": str(raw.get("disclosure", "")),
            "form_action": raw.get("form_action", "") if str(raw.get("form_action", "")).startswith("https://docs.google.com/forms/") else "",
            "req_csv": raw.get("req_csv", "") if str(raw.get("req_csv", "")).startswith("https://docs.google.com/spreadsheets/d/e/") else "",
