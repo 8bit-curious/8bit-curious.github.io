@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>출시 알림 그만 받기 · 8비트 잡학사전</title>
+<style>
+body{margin:0;background:#0b1026;color:#fff1e8;font:17px/1.65 'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif;word-break:keep-all}
+main{max-width:480px;margin:0 auto;padding:48px 20px}
+h1{font-size:24px;line-height:1.35;margin:0 0 12px;color:#ffa300}
+button{font:inherit;font-weight:700;min-height:52px;padding:8px 24px;margin-top:8px;border:0;background:#ffa300;color:#0b1026;cursor:pointer}
+button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #29adff;outline-offset:3px}
+a{color:#29adff}
+</style>
+</head>
+<body>
+<main>
+<h1>출시 알림을 그만 받으시겠어요?</h1>
+<p id="m" role="status">누르면 저장된 이메일 주소를 지워요.</p>
+<button id="b" type="button">그만 받기</button>
+<p><a href="/">8비트 잡학사전으로</a></p>
+</main>
+<script>
+{
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzlS55eddUi6d3lE4qsvZ0YS0Nno1RXM0zG3m5f9YyQzmqUt_1m-4ZgtScDUHmh5-ZQ/exec';
+const m = document.getElementById('m'), b = document.getElementById('b'), token = location.hash.slice(1);
+if (!/^[0-9a-f-]{36}$/.test(token)) { b.hidden = true; m.textContent = '주소가 올바르지 않아요. 8bitcurious.kr@gmail.com 으로 알려 주세요.'; }
+b.addEventListener('click', async () => {
+  b.disabled = true; m.textContent = '지우는 중이에요.';
+  try {
+    const r = await fetch(ENDPOINT, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({kind: 'cancel', token})}).then(r => r.json());
+    if (!r.ok) throw 0;
+    b.hidden = true; m.textContent = '수신을 거부하셨습니다. 이메일 주소를 지웠어요.';
+  } catch (e) { b.disabled = false; m.textContent = '지우지 못했어요. 잠시 뒤 다시 눌러 주세요.'; }
+});
+}
+</script>
+</body>
+</html>

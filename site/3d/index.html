@@ -121,7 +121,7 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-deco
 <script>
 {
 // 공개할 때 채우는 값. ENDPOINT 가 비어 있으면 초안 모드(저장 안 함).
-const ENDPOINT = '';          // Apps Script 웹 앱 주소(/exec)
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzlS55eddUi6d3lE4qsvZ0YS0Nno1RXM0zG3m5f9YyQzmqUt_1m-4ZgtScDUHmh5-ZQ/exec';          // Apps Script 웹 앱 주소(/exec)
 const KAKAO = '';             // 카카오톡 채널 친구 추가 주소(https://pf.kakao.com/_.../friend)
 const PRICES = ['2만원 미만', '2만원대', '3만원대', '4만원대', '5만원 이상'];
 const MODEL = 'engine';
@@ -151,8 +151,7 @@ const act = (d) => ENDPOINT ? post({model: MODEL, reel, src, ...d}).then(r => { 
 if (KAKAO) $('kakao').href = KAKAO; else if (ENDPOINT) { $('kakao').hidden = true; $('mail').open = true; }
 $('kakao').addEventListener('click', e => {
   if (!KAKAO) { e.preventDefault(); $('kkMsg').textContent = '초안이라 연결하지 않았어요. 공개하면 카카오톡 채널 추가 화면이 열려요.'; return; }
-  // 페이지를 떠나도 전송되도록 sendBeacon 을 쓴다
-  if (ENDPOINT) navigator.sendBeacon(ENDPOINT, JSON.stringify({kind: 'kakao', model: MODEL, reel, src}));
+  if (ENDPOINT) fetch(ENDPOINT, {method: 'POST', keepalive: true, mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({kind: 'kakao', model: MODEL, reel, src})}).catch(() => {}); // 페이지를 떠나도 전송
 });
 
 $('poll').addEventListener('submit', async e => {
