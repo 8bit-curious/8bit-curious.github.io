@@ -2795,5 +2795,13 @@
     "caption_file": "captions/ep262.txt",
     "approved": false,
     "detail": 4
+  },
+  {
+    "no": 156,
+    "title": "쇠처럼 우리 몸도 녹슨다고?",
+    "video_url": "https://8bit-curious.github.io/videos/ep156_rust_v1.mp4",
+    "caption_file": "captions/ep156.txt",
+    "approved": false,
+    "detail": 4
   }
 ]
