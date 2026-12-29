@@ -1,13 +1,11 @@
 name: Publish reel
 
 # 정시 실행은 외부 크론(cron-job.org)이 workflow_dispatch(source=cron)로 호출한다.
-# 아래 GitHub schedule은 예비용. 어느 쪽이 먼저 돌든 slot_guard가 시간대(7·10·13·17·21시 KST)당 1편만 올린다.
+# 아래 GitHub schedule은 예비용. 어느 쪽이 먼저 돌든 slot_guard가 시간대(7·13·21시 KST, 2026-12-29부터 하루 3편)당 1편만 올린다.
 on:
   schedule:
-    - cron: "17 22 * * *"   # 07:17 KST 시작(+0~20분 지연). 하루 5회
-    - cron: "17 1 * * *"    # 10:17 KST
+    - cron: "17 22 * * *"   # 07:17 KST 시작(+0~20분 지연). 하루 3회
     - cron: "17 4 * * *"    # 13:17 KST
-    - cron: "17 8 * * *"    # 17:17 KST
     - cron: "17 12 * * *"   # 21:17 KST
   workflow_dispatch:
     inputs:

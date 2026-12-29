@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Publish-slot helper for the reel workflows (does not touch publish.py logic).
 
-Slots start at 07:00, 10:00, 13:00, 17:00, 21:00 KST. One reel per slot.
+Slots start at 07:00, 13:00, 21:00 KST. One reel per slot.
   guard : prints skip=true to $GITHUB_OUTPUT if a reel was already published in the current slot.
   check : exits 1 (so GitHub emails a failure) if nothing was published in the current slot.
 """
 import datetime, json, os, sys
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
-SLOT_HOURS = (7, 10, 13, 17, 21)
+SLOT_HOURS = (7, 13, 21)  # 2026-12-29 KKH: 하루 3편. 외부 크론의 10·17시 호출은 앞 회차에 묶여 건너뜀
 
 
 def slot_start(now):
