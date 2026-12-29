@@ -24,14 +24,31 @@ def call(method, path, params=None):
             url += "?" + urllib.parse.urlencode(params)
     else:
         data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(url, data=data, method=method)
-    req.add_header("Authorization", f"Bearer {TOKEN}")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace").replace(TOKEN, "***") if TOKEN else e.read().decode()
-        sys.exit(f"API error {e.code} on {method} {path}: {body}")
+    # Meta sometimes answers 5xx "unknown error" for a moment. Retry those, but
+    # never retry media_publish: a retry there could post the same reel twice.
+    tries = 1 if path.endswith("media_publish") else 4
+    for attempt in range(1, tries + 1):
+        req = urllib.request.Request(url, data=data, method=method)
+        req.add_header("Authorization", f"Bearer {TOKEN}")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")
+            if TOKEN:
+                body = body.replace(TOKEN, "***")
+            if e.code >= 500 and attempt < tries:
+                wait = 60 * attempt
+                print(f"API error {e.code} on {method} {path} (try {attempt}/{tries}), retrying in {wait}s: {body}")
+                time.sleep(wait)
+                continue
+            sys.exit(f"API error {e.code} on {method} {path}: {body}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < tries:
+                print(f"Network error on {method} {path} (try {attempt}/{tries}): {e}; retrying")
+                time.sleep(60 * attempt)
+                continue
+            sys.exit(f"Network error on {method} {path}: {e}")
 
 
 SITE = "https://8bit-curious.github.io"
