@@ -577,7 +577,7 @@
     "title": "카메라 셔터",
     "video_url": "https://8bit-curious.github.io/videos/ep006_shutter_v9.mp4",
     "caption_file": "captions/ep006.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -649,7 +649,7 @@
     "title": "자물쇠와 열쇠",
     "video_url": "https://8bit-curious.github.io/videos/ep020_lock_v6.mp4",
     "caption_file": "captions/ep020.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -785,7 +785,7 @@
     "title": "자전거 변속기",
     "video_url": "https://8bit-curious.github.io/videos/ep018_bikegear_v6.mp4",
     "caption_file": "captions/ep018.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -817,7 +817,7 @@
     "title": "세탁기 탈수",
     "video_url": "https://8bit-curious.github.io/videos/ep024_spin_v9.mp4",
     "caption_file": "captions/ep024.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1017,7 +1017,7 @@
     "title": "하드디스크",
     "video_url": "https://8bit-curious.github.io/videos/ep012_hdd_v11.mp4",
     "caption_file": "captions/ep012.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1041,7 +1041,7 @@
     "title": "잉크젯 프린터",
     "video_url": "https://8bit-curious.github.io/videos/ep007_inkjet_v9.mp4",
     "caption_file": "captions/ep007.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1121,7 +1121,7 @@
     "title": "디젤 엔진",
     "video_url": "https://8bit-curious.github.io/videos/ep014_diesel_v9.mp4",
     "caption_file": "captions/ep014.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1185,7 +1185,7 @@
     "title": "전동칫솔",
     "video_url": "https://8bit-curious.github.io/videos/ep113_toothbrush_v6.mp4",
     "caption_file": "captions/ep113.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1273,7 +1273,7 @@
     "title": "로터리 엔진",
     "video_url": "https://8bit-curious.github.io/videos/ep013_rotary_v10.mp4",
     "caption_file": "captions/ep013.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1305,7 +1305,7 @@
     "title": "터보차저",
     "video_url": "https://8bit-curious.github.io/videos/ep016_turbo_v7.mp4",
     "caption_file": "captions/ep016.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -1321,7 +1321,7 @@
     "title": "쿼츠 시계",
     "video_url": "https://8bit-curious.github.io/videos/ep038_quartz_v8.mp4",
     "caption_file": "captions/ep038.txt",
-    "approved": false,
+    "approved": true,
     "detail": 3
   },
   {
@@ -2529,7 +2529,7 @@
     "title": "급브레이크를 밟으면 왜 페달이 떨릴까?",
     "video_url": "https://8bit-curious.github.io/videos/ep237_abs_v1.mp4",
     "caption_file": "captions/ep237.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -2569,7 +2569,7 @@
     "title": "풍력 발전기 날개는 왜 천천히 돌까?",
     "video_url": "https://8bit-curious.github.io/videos/ep257_windturbine_v1.mp4",
     "caption_file": "captions/ep257.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -2625,7 +2625,7 @@
     "title": "높은 크레인은 스스로 어떻게 키를 키울까?",
     "video_url": "https://8bit-curious.github.io/videos/ep252_towercrane_v1.mp4",
     "caption_file": "captions/ep252.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -2697,7 +2697,7 @@
     "title": "굴착기 팔은 어떻게 그렇게 힘이 셀까?",
     "video_url": "https://8bit-curious.github.io/videos/ep253_excavator_v1.mp4",
     "caption_file": "captions/ep253.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
@@ -2745,7 +2745,7 @@
     "title": "물이 끓으면 주전자 뚜껑은 왜 들썩일까?",
     "video_url": "https://8bit-curious.github.io/videos/ep256_kettle_v1.mp4",
     "caption_file": "captions/ep256.txt",
-    "approved": false,
+    "approved": true,
     "detail": 4
   },
   {
